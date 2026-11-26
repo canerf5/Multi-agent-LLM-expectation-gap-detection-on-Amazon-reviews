@@ -1,6 +1,6 @@
 # Etiketleme Kuralları (Gold Standard)
 
-Bu kurallar 40 ürünlük test setini elle etiketlerken kullanılır ve tezin ekine girer.
+Bu kurallar test kümesini elle etiketlerken kullanılır ve tezin ekine girer: pilot çalışmada 40 ürün, ana çalışmada 400 ürün (`docs/on_kayit_v2.md`). İki çalışmada da kurallar aynıdır.
 
 ## Ne okunur?
 Sadece sistemin de gördüğü metin: ürün sayfası (başlık, özellikler, açıklama, detaylar, fiyat) ve negatif yorumlar (rating ≤ 2). Ürünün kendisi değerlendirilmez.
@@ -11,7 +11,7 @@ Her ürün için önce `veri_uygun` alanı doldurulur. Aşağıdakilerden biri v
 - Ürün giyim veya ayakkabı değil (kategori filtresine rağmen kaçan)
 - Konu dışı yorumlar çıkarıldığında değerlendirilebilecek 2'den az yorum kalıyor
 
-**Yedek kuralı:** `veri_uygun = Hayır` olan her gold ürünün yerine, `Yedekler` sayfasındaki **sıradaki** ürün etiketlenir (atlama yapılmaz). Sonuçta `veri_uygun = Evet` olan 40 ürün elde edilir. Kaç ürünün neden çıkarıldığı tezde veri kalitesi bulgusu olarak raporlanır.
+**Yedek kuralı:** `veri_uygun = Hayır` olan her gold ürünün yerine, `Yedekler` sayfasındaki **sıradaki** ürün etiketlenir (atlama yapılmaz). Sonuçta `veri_uygun = Evet` olan 40 (pilot) / 400 (ana çalışma) ürün elde edilir. Kaç ürünün neden çıkarıldığı tezde veri kalitesi bulgusu olarak raporlanır.
 
 ## Sorulan soru
 Sayfanın verdiği söz ile müşterilerin şikayeti arasında çelişki var mı?
@@ -77,7 +77,7 @@ Birden fazla konu varsa en yüksek seviye yazılır.
 → gap_var = **Evet** · Malzeme = **X** · seviye = **Yüksek** · not: "Su geçirmez iddiası var, ilgili 2/2 yorum su aldığını söylüyor; kargo yorumu sayılmadı."
 
 ## Süreç kuralı
-Etiketleme bitip `data/gold/etiketleme.xlsx` GitHub'a commit edilmeden LLM sistemi çalıştırılmaz. Commit tarihi, etiketlerin sistem çıktısından önce hazırlandığının kanıtıdır.
+Etiketleme bitip `data/gold/etiketleme.xlsx` GitHub'a commit edilmeden LLM sistemi çalıştırılmaz. Commit tarihi, etiketlerin sistem çıktısından önce hazırlandığının kanıtıdır. Ana çalışmada aynı kural, ana çalışmanın etiketleme dosyası için geçerlidir: 400 ürünün etiketleri tamamlanıp commit'lenmeden ve dondurulmadan bu ürünlerde hiçbir sistem çalıştırılmaz; etiketler 50'şer ürünlük partilerle commit'lenir.
 
 **Kural revizyonu (sürüm 2):** İlk etiketlemeden sonra yapılan tutarlılık kontrolünde tip sınırlarının ("Kalite"nin Malzeme ve Dayanıklılık ile örtüşmesi; aynı yorumların iki konuya birden sayılması) ve "açık iddia" tanımının belirsiz olduğu görüldü. "Tek konu kuralı", konu tanımları/öncelik sırası ve "somut iddia" tanımı eklendi. Sistem çalıştırılmadan önce 40 ürünün tamamı yeni kurallarla yeniden gözden geçirildi. İlk etiketleme ayrı bir commit olarak saklanmaktadır ("Faz 4: ilk etiketleme (kural netleştirme öncesi)").
 

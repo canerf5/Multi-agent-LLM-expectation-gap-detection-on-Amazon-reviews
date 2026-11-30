@@ -56,3 +56,20 @@ llm_retries: 3        # hata/zaman aşımında tekrar sayısı (2, 4, 8 sn bekle
 # Değerlendirme (Faz 8; kapsam §6, yontem §7.2)
 bootstrap_n: 1000     # bootstrap tekrar sayısı (ürünler yerine koyarak yeniden örneklenir)
 bootstrap_seed: 42    # bootstrap rastgelelik tohumu (iki sistem aynı örneklemleri kullanır: eşleştirilmiş)
+
+# Model profilleri (ana çalışma). Etkin profil: llm_profile (veya LLM_PROFIL ortam değişkeni, ya da
+# pipeline.py / baseline.py --profil). Profil anahtarları yukarıdaki üst düzey anahtarların üzerine yazılır.
+llm_profile: gpt4omini
+llm_profiles:
+  gpt4omini: {}               # pilot: yukarıdaki OpenAI ayarları aynen (önbellek anahtarları değişmez)
+  sonnet:
+    provider: anthropic
+    model: claude-sonnet-5-5
+    model_verified: false     # erişim doğrulanınca true
+    effort: medium            # düşünme derinliği; iki sistemde aynı
+    max_tokens: 16000
+    # USD / 1 milyon token (Anthropic fiyat tablosu, 30 Kasım 2026'da skill referansından; doğrulanacak)
+    price_input_per_1m: 2.00
+    price_output_per_1m: 10.00
+    price_cache_write_per_1m: 2.50
+    price_cache_read_per_1m: 0.10

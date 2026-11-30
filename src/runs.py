@@ -30,6 +30,7 @@ from pathlib import Path
 
 import yaml
 
+import llm
 from agents import render_text
 from schemas import ALL_SCHEMAS, FIX_ACTIONS, GAP_TYPES, GOLD_COLS, LEVELS
 
@@ -176,7 +177,7 @@ def write_run(run_dir, *, system, split, note, products, results, metas, calls, 
     """Koşu kayıtlarını yazar ve index.csv'ye ekler. results/metas: tamamlanan ürünler (sıra korunur).
     prompts: {ad: modele giden tam metin}. Ürün klasörlerini (<asin>/) sistem kendisi yazar."""
     run_dir = Path(run_dir)
-    cfg = yaml.safe_load(CONFIG_FILE.read_text(encoding="utf-8"))
+    cfg = llm.cfg()                                   # config.yaml + etkin model profili
     (run_dir / "prompts").mkdir(exist_ok=True)
     for name, text in prompts.items():
         (run_dir / "prompts" / f"{name}.md").write_text(text, encoding="utf-8")
@@ -201,7 +202,9 @@ def write_run(run_dir, *, system, split, note, products, results, metas, calls, 
         "baslangic": started, "bitis": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "urunler_istenen": [p["parent_asin"] for p in products], "urunler_tamamlanan": done,
         "hatali_urunler": list(failed),
-        "model": cfg.get("model"), "temperature": cfg.get("temperature"), "model_verified": cfg.get("model_verified"),
+        "model": cfg.get("model"), "profil": cfg.get("llm_profile"), "provider": cfg.get("provider"),
+        "temperature": cfg.get("temperature") if cfg.get("provider") == "openai" else None,
+        "effort": cfg.get("effort"), "model_verified": cfg.get("model_verified"),
         **(git or git_state()),
         "hash": {"prompts": {k: sha256_text(v) for k, v in sorted(prompts.items())}, "prompt_toplam": prompt_hash,
                  "kurallar": sha256_text(RULES_FILE.read_text(encoding="utf-8")),

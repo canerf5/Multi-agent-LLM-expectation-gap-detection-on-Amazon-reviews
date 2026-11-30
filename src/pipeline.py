@@ -51,10 +51,15 @@ def load_cfg():
         return yaml.safe_load(f)
 
 
-SPLITS = {"dev": ("dev",), "gold": ("gold",), "rest": ("rest",), "all": ("gold", "dev", "rest")}   # all = 200 ürün
+SPLITS = {"dev": ("dev",), "gold": ("gold",), "rest": ("rest",), "all": ("gold", "dev", "rest"),   # pilot (200)
+          "test_v2": ("test_v2",)}                                                                 # ana çalışma (400)
+V2_FILE = ROOT / "data" / "processed" / "products_v2.jsonl"
 
 
 def load_products(split):
+    if split == "test_v2":
+        with open(V2_FILE, encoding="utf-8") as f:
+            return [p for p in map(json.loads, f) if p["split"] == "test_v2"]
     cfg = load_cfg()
     with open(ROOT / "data" / "processed" / f"products_{cfg['n_products']}.jsonl", encoding="utf-8") as f:
         return [p for p in map(json.loads, f) if p["split"] in SPLITS[split]]
@@ -78,9 +83,31 @@ def gold_lock(run=subprocess.run, unlock_file=None):
         raise GoldLockError(f"data/gold/ içeriği {GOLD_TAG} tag'indeki halinden farklı")
 
 
+GOLD_V2_TAG = "v0.4-data"
+GOLD_V2_DIR = str(Path("data") / "gold_v2") + "/"     # ana çalışmanın altın standart klasörü
+
+
+def gold_lock_v2(run=subprocess.run, unlock_file=None):
+    """Ana çalışma (test_v2) için kilit: kullanıcı kilidi (pilotla aynı kilit dosyası) + altın standart v2
+    klasöründe commit'lenmemiş değişiklik yok + v0.4-data tag'i var + klasör tag'deki haliyle aynı."""
+    if not Path(unlock_file or UNLOCK_FILE).exists():
+        raise GoldLockError("Kilidi kullanıcı açmalı (kilit dosyası yok; CLAUDE.md > Gold bariyeri)")
+    def git(*a):
+        return run(["git", *a], cwd=ROOT, capture_output=True, text=True)
+    st = git("status", "--porcelain", "--", GOLD_V2_DIR)
+    if st.returncode != 0:
+        raise GoldLockError(f"git status çalışmadı: {st.stderr.strip()}")
+    if st.stdout.strip():
+        raise GoldLockError("altın standart v2 klasöründe commit'lenmemiş değişiklik var:\n" + st.stdout.rstrip())
+    if git("rev-parse", "-q", "--verify", f"refs/tags/{GOLD_V2_TAG}").returncode != 0:
+        raise GoldLockError(f"{GOLD_V2_TAG} tag'i bulunamadı (ana çalışma etiketleri dondurulmamış)")
+    if git("diff", "--quiet", GOLD_V2_TAG, "--", GOLD_V2_DIR).returncode != 0:
+        raise GoldLockError(f"altın standart v2 klasörü {GOLD_V2_TAG} tag'indeki halinden farklı")
+
+
 def estimate(products, out_tokens=(600, 900, 700)):
     """API'siz kaba tahmin: girdi token ≈ karakter / 4 (+ şema), çıktı token sabit varsayım."""
-    cfg = load_cfg()
+    cfg = llm.cfg()                                   # etkin model profilinin fiyatları
     p1, p2, p3 = (agents.load_prompt(n) for n in ("expectation", "review_mining", "gap_fix"))
     sch = {k: len(json.dumps(s["schema"])) for k, s in
            (("a1", EXPECTATION_SCHEMA), ("a2", REVIEW_MINING_SCHEMA), ("a3", RESULT_SCHEMA))}
@@ -153,13 +180,19 @@ def parse_args(argv, doc):
     ap.add_argument("--asin", action="append", help="yalnızca bu ürün(ler); seçili split içinde olmalı")
     ap.add_argument("--estimate", action="store_true", help="API çağırmadan çağrı sayısı ve maliyet tahmini")
     ap.add_argument("--not", dest="note", help="koşu kaydına kısa not (ör. 'oneri formati'); klasör adına da girer")
-    return ap.parse_args(argv)
+    ap.add_argument("--profil", help="model profili (config.yaml > llm_profiles; ör. gpt4omini, sonnet)")
+    args = ap.parse_args(argv)
+    if args.profil:
+        llm.set_profile(args.profil)
+    return args
 
 
 def select_products(args):
     """Kilit denetimi (gold içeren kümelerde) + ürün seçimi. 3 ajanlı sistem ve baseline için ortak."""
     if "gold" in SPLITS[args.split]:
         gold_lock()
+    if args.split == "test_v2":
+        gold_lock_v2()
     products = load_products(args.split)
     if args.asin:
         wanted = set(args.asin)
@@ -171,13 +204,13 @@ def select_products(args):
 
 
 def print_estimate(args, e):
-    cfg = load_cfg()
+    cfg = llm.cfg()
     print(f"Küme: {args.split} | ürün: {e['urun']} | çağrı: {e['cagri']} "
           f"(tutarlılık tekrarıyla en fazla {e['cagri_tekrar_dahil_en_fazla']})")
     print(f"Tahmini token: girdi ~{e['girdi_token']:,}, çıktı ~{e['cikti_token']:,}")
     print(f"Tahmini maliyet: ~${e['maliyet_usd']:.4f} (tekrarlarla en fazla ~${e['maliyet_usd_tekrar_dahil_en_fazla']:.4f}) "
           f"| fiyat: ${cfg['price_input_per_1m']}/{cfg['price_output_per_1m']} per 1M "
-          f"(doğrulandı: {cfg.get('model_verified')})")
+          f"(doğrulandı: {cfg.get('model_verified')}) | profil: {cfg.get('llm_profile')} ({cfg['model']})")
 
 
 def execute(args, products, system, prompts, run_one):

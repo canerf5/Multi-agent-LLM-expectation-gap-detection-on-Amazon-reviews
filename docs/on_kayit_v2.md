@@ -24,7 +24,9 @@ Pilot çalışmada (40 ürünlük test kümesi; `v0.3-results`) ana metrik gap t
 - Mimari, girdi ve kurallar pilottakiyle aynıdır (3 ajanlı sistem ve onun talimatlarının toplamından türetilen tek LLM baseline; aynı model, aynı girdi, aynı şema, aynı tutarlılık kontrolü ve tek tekrar).
 - **Model:** Claude Sonnet 5.5 (`claude-sonnet-5-5`). Bu modelde `temperature` parametresi desteklenmediğinden tekrarlanabilirlik tarihli/sabit model kimliği ve önbellekle sağlanır.
 - **Prompt geliştirme:** Yalnızca geliştirme verisiyle (pilotun 5 geliştirme ürünü ve 40 etiketli ürünü); iki sisteme eşit emek; en fazla 3 koşu; prompt'lar ana çalışmanın 400 ürününe hiç dokunulmadan dondurulur. Baseline, 3 ajanın dondurulmuş talimatlarının toplamı olarak yeniden türetilir.
-- **Açık kararlar (sistem koşularından önce kesinleşir ve bu belgeye işlenir):** prompt geliştirme yapılıp yapılmayacağı; pilot modeli (GPT-4o-mini) ile ek koşu yapılıp yapılmayacağı.
+- **Kararlar (30 Kasım 2026, sistem koşularından önce):**
+  - **Prompt geliştirme yapılmaz.** İki sistem, pilotta dondurulmuş prompt'larla (`v0.2-agents`; kurallardaki "aynı sorun" eki dahil) çalışır. Yukarıdaki geliştirme maddesi uygulanmaz.
+  - **İki model koşulu:** Her iki sistem, aynı 400 ürün ve aynı etiketlerle hem Claude Sonnet 5.5 (`claude-sonnet-5-5`, effort `medium`) hem pilot modeli GPT-4o-mini (`gpt-4o-mini-2024-07-18`, temperature 0) ile çalıştırılır. Analiz her model için ayrı ve aynı plana göre yapılır (§5). **Birincil karşılaştırma Sonnet 5.5 koşulundadır**; GPT-4o-mini koşulu ikincildir; iki model koşulunun birbiriyle karşılaştırılması keşifsel olarak raporlanır.
 
 ## 5. Analiz planı (pilotla aynı; `docs/kapsam.md` §6, `docs/yontem.md` §7)
 

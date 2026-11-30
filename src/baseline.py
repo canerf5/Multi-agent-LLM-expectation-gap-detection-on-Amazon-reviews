@@ -23,6 +23,7 @@ import time
 from datetime import datetime, timezone
 
 import agents
+import llm
 import pipeline
 from schemas import RESULT_SCHEMA
 
@@ -31,7 +32,7 @@ SYSTEM = "baseline"
 
 def estimate(products, out_tokens=900):
     """API'siz kaba tahmin: girdi token ≈ karakter / 4 (+ şema), çıktı token sabit varsayım."""
-    cfg = pipeline.load_cfg()
+    cfg = llm.cfg()                                   # etkin model profilinin fiyatları
     prompt = agents.load_prompt("baseline")
     sch = len(json.dumps(RESULT_SCHEMA["schema"]))
     tin = sum((len(prompt) + len(agents.baseline_input(agents.page_text(p), agents.reviews_text(p))) + sch) / 4

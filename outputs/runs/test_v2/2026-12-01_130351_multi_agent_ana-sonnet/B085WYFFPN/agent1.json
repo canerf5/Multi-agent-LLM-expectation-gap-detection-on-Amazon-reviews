@@ -1,0 +1,74 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Durable: Full grain leather upper",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Durable: Full grain leather upper",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Breathable: Interior is crafted with a beautiful plaid-pattern lining that allows for air ventilation",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Moisture-Channeling: Comes with an absorbent RCS footbed system with heel, arch support, and double cushioning layer",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Back Zipper: Made with a full-length back zipper and an elasticized hidden stretch panel to offer the perfect fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Back Zipper: Made with a full-length back zipper and an elasticized hidden stretch panel to offer the perfect fit",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Silver Hardware: Finished with a stylish buckle on each side for a sophisticated look",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "The Dublin Calton Boots are full grain leather upper boots with moisture-wicking RCS footbed system with heel and arch support with double cushioning layer for great comfort and breathability.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Breathable nylon patterned lining.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Stylish side buckle for a sophisticated look",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "durable rubber outer sole",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "durable rubber outer sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Full length back zip and elasticized hidden stretch panel for perfect fit.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

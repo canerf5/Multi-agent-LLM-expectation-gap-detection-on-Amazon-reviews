@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "100% Suede"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Malzeme kalitesi düşük ve rahatsız olduğu belirtiliyor, oysa sayfada %100 süet olduğu iddia ediliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Suede",
+      "musteri_deneyimi": "Yorum 1, 4: Malzeme kalitesi düşük ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesinin yüksek olduğu ve rahat bir kullanım sunduğu bilgisi eklenmeli."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Ayakkabılar çok büyük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Beden seçimi konusunda dikkat edilmesi gerektiği ve bir beden küçük alınması önerisi eklenmeli."
+    }
+  ]
+}

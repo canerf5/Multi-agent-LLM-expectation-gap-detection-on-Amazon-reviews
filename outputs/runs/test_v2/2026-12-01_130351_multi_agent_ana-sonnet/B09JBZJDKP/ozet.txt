@@ -1,0 +1,16 @@
+ASIN:         B09JBZJDKP
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite, Görsel
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3, 4, 13, 15 | sayfa iddiası: 'Soft, comfortable and breathable'
+  - Kalite: yorum 6, 7, 8 | sayfa iddiası: '100% High Quality Polyester'
+  - Görsel: yorum 5, 12 | sayfa iddiası: 'Features: Solid color, slim fit, one button closure, a single chest pocket, two flap pockets at sides, padded shoulders velvet blazer'
+ana_risk:     Sayfa kumaşı yumuşak, rahat ve nefes alır olarak sunarken müşteriler kumaşı ince, ucuz görünümlü ve plastik parlaklıkta buluyor.
+öneriler:
+  - [Malzeme | değiştir] 'Soft, comfortable and breathable' ifadesini kaldırıp yerine kumaşın ince ve hafif olduğunu, parlak yüzeyli polyester olduğunu ve yapılı bir ceket hissi vermediğini yaz; kumaş kalınlığı bilgisini ekle.
+      sayfa: 'Soft, comfortable and breathable' | müşteri: Yorum 1, 2, 3, 4, 13, 15: Kumaş ince, hafif, ucuz görünümlü, yapısız ve plastik parlaklıkta; ceket için fazla ince.
+  - [Kalite | değiştir] 'High Quality' ifadesini kaldırıp sadece '100% Polyester' yaz; astar boyu ve düğme yapısı hakkında gerçek bilgiyi ürün açıklamasına ekle.
+      sayfa: '100% High Quality Polyester' | müşteri: Yorum 6, 7, 8: Genel olarak kötü işçilik, astar ceketten uzun olup alttan sarkıyor, düğmeler şıngırdıyor.
+  - [Görsel | değiştir] Açıklamaya iç astarın gerçek rengini ve desenini (yeşil-altın desenli astar) yaz ve ürün fotoğraflarına iç astarı gösteren bir görsel ekle.
+      sayfa: 'Features: Solid color, slim fit, one button closure, a single chest pocket, two flap pockets at sides, padded shoulders velvet blazer' | müşteri: Yorum 5, 12: Ürün çevrimiçi açıklamadaki gibi değil; iç astar siyah değil yeşil-altın desenli geliyor.

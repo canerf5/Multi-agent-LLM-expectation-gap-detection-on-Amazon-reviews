@@ -1,0 +1,12 @@
+ASIN:         B01LZ89J22
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 3, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler numaranın küçük geldiğini, topuğun kısa kaldığını ve ayağın arkadan çıkıp kaydığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasına kalıp uyarısı ekle: 'Kalıp numaraya göre küçük geliyor; bir üst numara almanız önerilir.' Ayrıca numaralara karşılık gelen ayak/iç taban ölçülerini içeren bir beden tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5: Belirtilen numara (6) çocuğa küçük geliyor, kalıp numaraya uymuyor.
+  - [Beden/Kalıp | ekle] Açıklamaya topuk kısmının kısa olduğunu ve yürürken ayağın arkadan çıkıp ürünün kayabileceğini belirten bir oturuş notu ekle; ürünün ayağa nasıl oturduğunu anlatan kalıp bilgisi yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4: Ayak arkadan/içinden çıkıyor, topuk kısmı kısa, yürürken ürün ileri kayıyor.

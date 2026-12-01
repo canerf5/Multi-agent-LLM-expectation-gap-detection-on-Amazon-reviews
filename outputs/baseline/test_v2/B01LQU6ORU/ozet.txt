@@ -1,0 +1,16 @@
+ASIN:         B01LQU6ORU
+gap_var:      Evet
+gap_tipleri:  Malzeme, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2 | sayfa iddiası: 'Cotton'
+  - Görsel: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 4, 6, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün %100 pamuk olduğunu iddia ediyor; ancak müşteriler gelen ürünün %89 polyester olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Ürün açıklamasında malzeme bilgisi olarak '89% Polyester, 8% Nylon, 3% Spandex' yazılmalı.
+      sayfa: 'Cotton' | müşteri: Yorum 2: Ürün %100 pamuk değil, %89 polyester, %8 naylon ve %3 spandeks içeriyor.
+  - [Görsel | ekle] Ürün sayfasına, 'Görseldeki çoraplar ile gelen çoraplar arasında farklılık olabilir' uyarısı eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: Ürün görseldeki ile aynı değil, düşük bilekli çoraplar geldi.
+  - [Kalite | ekle] Ürün sayfasına, 'Çorapların kalitesi ve dayanıklılığı hakkında daha fazla bilgi verilmeli' notu eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 6, 7: Çoraplar kalitesiz, çabuk yıpranıyor ve yeterli destek sunmuyor.

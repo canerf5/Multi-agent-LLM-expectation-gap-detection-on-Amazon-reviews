@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Synthetic Leather",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Heel height: 0.51\" , Shoe Height: 13.19\", Boot opening of size 8 : 16.14\"",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Classic waterproof construction, keep your feet away from water and snow.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft flexible non-slip outsole,casually wearing outside in winter whether snow or tile ground.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Thick fur lining and top fur keep your feet warm in cold weather ,featuring 200g thermolite insulation rated to -25F.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Shaped with PU leather upper, waterproof seam-sealed construction keeps out the wet elements for a comfortable and drier foot environment.",
+      "iddia_turu": "somut"
+    }
+  ]
+}

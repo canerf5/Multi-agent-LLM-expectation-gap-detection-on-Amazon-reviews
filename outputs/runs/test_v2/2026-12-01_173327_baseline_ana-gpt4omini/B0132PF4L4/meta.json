@@ -1,0 +1,21 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Renk: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Color not what is shown — These boots were not the tan color'",
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Product is cheaply made and appears that way as well.'",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Fell apart before I even left the house.'",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Color not what is shown — These boots were not the tan color'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Product is cheaply made and appears that way as well.'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Fell apart before I even left the house.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "parent_asin": "B0132PF4L4",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 13.983,
+  "time": "2026-12-01T14:46:52+00:00"
+}

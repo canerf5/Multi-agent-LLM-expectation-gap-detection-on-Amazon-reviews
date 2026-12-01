@@ -1,0 +1,110 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Taban/topuk kısa sürede (haftalar-aylar içinde) koptu, ayrıldı veya döküldü; ürün çabuk dağıldı",
+      "yorum_numaralari": [
+        1,
+        7,
+        10,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Tabanın üzerindeki boya/kaplama kısa kullanımda aşındı ve soyuldu, taban iki renkli kaldı",
+      "yorum_numaralari": [
+        2,
+        4,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kahverengi renk botun tabanında/kenarlarında kısa sürede aşınıp soldu",
+      "yorum_numaralari": [
+        5,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Arka topuklar kısa kullanımda soyuluyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Bot çabuk yıpranıyor, aşınma belirtileri hızlı görünüyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Aktif çocuğun kullanımına dayanmıyor, üç kullanımda bozuldu",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün deri değil, beklenen deri malzeme değil",
+      "yorum_numaralari": [
+        8,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Malzeme ince ve ucuz",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ayak bileği bölgesinde dikiş çözülüp delik oluştu",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İade sonrası fiyat artışı, fiyat şikayeti",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Kutuda tek bot geldi, iade zahmeti",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

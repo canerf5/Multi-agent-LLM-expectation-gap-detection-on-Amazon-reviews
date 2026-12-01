@@ -1,0 +1,69 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "Slimming Tummy Control Tankini Top: Sexy halter v neck tankini swimsuits, Ruched high waisted tankini, Push up tankini tops with molded cups"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        9,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Material: Polyester and spandex, Full lined, Soft and stretchy"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve kalıp iddiası var, ancak birçok müşteri uygun oturuş ve destek bulamadığını belirtiyor; ayrıca kalite sorunları da yaşanıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slimming Tummy Control Tankini Top: Sexy halter v neck tankini swimsuits, Ruched high waisted tankini, Push up tankini tops with molded cups",
+      "musteri_deneyimi": "Yorum 1, 5, 7, 10, 15: Üst kısımda destek yok ve beden uyumsuzluğu var.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında beden uyumu ve destek hakkında daha net bilgi ver."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: Polyester and spandex, Full lined, Soft and stretchy",
+      "musteri_deneyimi": "Yorum 9, 13, 14: Malzeme ince ve ağır, kalitesiz görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha fazla bilgi ekle; su geçirdiği veya ağır olduğu belirtilmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 5: Dikiş kalitesi kötü, ürün hasarlı geldi.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi ve dikiş detayları hakkında bilgi ekleyin."
+    }
+  ]
+}

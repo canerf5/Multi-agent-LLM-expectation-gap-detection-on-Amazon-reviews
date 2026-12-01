@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "S:Bust:33.07Inch,Length:23.62Inch,Sleeve:5.90Inch,Shoulder:14.17 M:Bust:34.64Inch,Length:24.01Inch,Sleeve:6.29Inch,Shoulder:14.56 L:Bust:36.22Inch,Length:24.40Inch,Sleeve:6.69Inch,Shoulder:14.96 XL:Bust:37.79Inch,Length:24.80Inch,Sleeve:7.08Inch,Shoulder:15.35"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa ölçü tablosuyla bedenlerin uyacağını vaat ederken müşteriler XL dahil ürünün küçük/dar geldiğini, dikişlerin kötü ve ürünün kalitesiz göründüğünü yaşıyor; sayfada kalite konusunda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "S:Bust:33.07Inch,Length:23.62Inch,Sleeve:5.90Inch,Shoulder:14.17 M:Bust:34.64Inch,Length:24.01Inch,Sleeve:6.29Inch,Shoulder:14.56 L:Bust:36.22Inch,Length:24.40Inch,Sleeve:6.69Inch,Shoulder:14.96 XL:Bust:37.79Inch,Length:24.80Inch,Sleeve:7.08Inch,Shoulder:15.35",
+      "musteri_deneyimi": "Yorum 1, 4, 5: Beden küçük geliyor; XL sipariş edilen ürün çocuk bedeni gibi veya dar, daha büyük beden alınmasına rağmen yine küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Ölçü tablosunun yanına 'Kalıp dardır, bir beden büyük alınız' uyarısı ekle ve tablodaki ölçüleri ürünün gerçek ölçüleriyle doğrula/güncelle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Dikiş işçiliği kötü, ürün genel olarak ucuz ve kalitesiz görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya dikişlerin ve baskının yakın çekim gerçek fotoğraflarını ekle ve ürünün basit/ekonomik üretim kalitesini yansıtan dürüst bir açıklama notu yaz."
+    }
+  ]
+}

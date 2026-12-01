@@ -1,0 +1,10 @@
+ASIN:         B074Q4L433
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 3, 4 | sayfa iddiası: '100% Cotton'
+ana_risk:     Kumaş kalitesi kötü, kaşındırıyor ve kötü bir koku var; sayfada %100 pamuk olduğu iddia ediliyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi ver; 'Kumaş kaşındırıyor ve kötü bir koku var' şeklinde uyarı ekle.
+      sayfa: '100% Cotton' | müşteri: Kumaş kalitesi kötü, kaşındırıyor ve kötü bir koku var.

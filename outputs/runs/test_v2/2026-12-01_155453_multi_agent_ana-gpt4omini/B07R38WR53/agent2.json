@@ -1,0 +1,50 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Ayakkabılarda destek yok, konfor eksikliği var.",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ayakkabılar 1 ay içinde delik oldu.",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Numara küçük geldi.",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Fiyatına değmiyor.",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Ayakkabıları beğenmedim.",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

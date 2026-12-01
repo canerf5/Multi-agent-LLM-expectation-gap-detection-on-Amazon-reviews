@@ -1,0 +1,10 @@
+ASIN:         B01LZ89J22
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler belirtilen bedenin küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya beden tablosu ve kalıp uyarısı ekle: ürün küçük geliyor, çocuğunuzun ayağı sınırdaysa bir beden büyük alın. Her bedenin hangi ay/ayak ölçüsüne uyduğunu da yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5: Beden 6 seçilmesine rağmen ürün küçük geldi; çocuğu 5 veya 6 numara olan müşteriler de ürünün küçük olduğunu söylüyor.

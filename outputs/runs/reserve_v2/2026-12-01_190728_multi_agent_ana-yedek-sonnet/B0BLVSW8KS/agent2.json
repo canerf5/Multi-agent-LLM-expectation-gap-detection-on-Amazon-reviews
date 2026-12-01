@@ -1,0 +1,103 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bot kalıbı büyük geliyor, 1-2 numara büyük; ayak içinde kayıyor",
+      "yorum_numaralari": [
+        1,
+        4,
+        12,
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Bot yeterince sıcak tutmuyor, ayaklar üşüyor",
+      "yorum_numaralari": [
+        2,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz yapılmış, kalitesiz işçilik hissi veriyor",
+      "yorum_numaralari": [
+        3,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Botun sert kenarı/arka kısmı bileğe batıyor",
+      "yorum_numaralari": [
+        6,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Astar burun kısmında kıvrılmış, bir numara küçülttü; kötü işçilik",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Taban ile üst arasındaki conta hasarlı, kötü yapım",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Bağcıklar yetersiz/farklı uzunlukta, bot ayakta durmuyor",
+      "yorum_numaralari": [
+        11,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Defolu ürün; küçük ve kusurlu yapılmış",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Botlar iki sol ayak gibi görünüyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Değişim seçeneği yok, sadece iade; iade tutarı kesintisi",
+      "yorum_numaralari": [
+        12,
+        14
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

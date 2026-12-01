@@ -1,0 +1,13 @@
+ASIN:         B086J8XMFW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 6, 8, 9, 12, 15 | sayfa iddiası: 'The hidden elastic gore provides optimal fit.'
+  - Görsel: yorum 1, 13 | sayfa iddiası: 'Fashionable slippers from Toms.'
+ana_risk:     Sayfa, 'optimal fit' iddiasında bulunuyor ancak birçok müşteri ayakkabıların kalıbının küçük olduğunu ve yanlış renk geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında '1/2 beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'The hidden elastic gore provides optimal fit.' | müşteri: Yorum 2, 5, 6, 8, 9, 12, 15: Ayakkabılar kalıbı küçük, doğru bedeni bulmak zor.
+  - [Görsel | değiştir] Ürün görsellerinin güncellenmesi ve açıklamada renk varyasyonları hakkında bilgi verilmesi.
+      sayfa: 'Fashionable slippers from Toms.' | müşteri: Yorum 1, 13: Yanlış renk geldi ve iç tasarım farklıydı.

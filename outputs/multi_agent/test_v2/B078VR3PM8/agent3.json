@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "generous fit for chubby feet"
+    }
+  ],
+  "ana_risk": "Sayfada 'geniş kalıp' iddiası var, ancak müşteriler ayakkabıların dar geldiğini ve yanlış beden gönderildiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "generous fit for chubby feet",
+      "musteri_deneyimi": "Yorum 3, 4, 5: Ayakkabı dar geldi, yanlış beden gönderildi.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'dar kalıp' uyarısı ekleyin."
+    }
+  ]
+}

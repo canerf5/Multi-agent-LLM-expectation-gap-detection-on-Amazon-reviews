@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        1
+      ],
+      "sayfa_iddiasi": "Dunham makes outdoor, work and casual shoes in more sizes and widths than anyone else."
+    }
+  ],
+  "ana_risk": "Beden iddiası var ama bazı kullanıcılar bedenin çok büyük ve çok küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Dunham makes outdoor, work and casual shoes in more sizes and widths than anyone else.",
+      "musteri_deneyimi": "Yorum 2, 1: Beden çok büyük geliyor; beden çok küçük ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçüleri hakkında daha net bilgi ver; bedenin büyük veya küçük geldiğine dair uyarı ekle."
+    }
+  ]
+}

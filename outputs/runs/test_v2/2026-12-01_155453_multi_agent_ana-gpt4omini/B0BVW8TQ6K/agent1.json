@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "60% Acrylic, 40% Polyamide",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "lightweight, breathable and soft to wear in daily life as casual clothes in Summer.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "It is recommended to choose ONE size up if runs too small.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Features: v neckline, sleeveless, solid, spaghetti strap, casual loose fit, soft material, great for all body shapes.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Pull On closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Garment Care: Hand wash or gentle machine wash in cold water/Hang or line dry/ Do not bleach;",
+      "iddia_turu": "genel"
+    }
+  ]
+}

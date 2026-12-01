@@ -1,0 +1,43 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok küçük; uzun botlara uymuyor, kadın botuna zor sığıyor, erkek botuna sığmıyor, sadece bilek botlarına uyar",
+      "yorum_numaralari": [
+        1,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün ilk kullanımda bozuk çıktı: çanta açılırken koptu, fermuar ilk kullanımda patladı",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftakine hiç benzemiyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kötü kalite; plastik üzerindeki boya çıkmış halde geldi, ucuz görünüyor",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

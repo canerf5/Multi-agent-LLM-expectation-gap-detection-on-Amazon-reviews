@@ -1,0 +1,51 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        15
+      ],
+      "sayfa_iddiasi": "Fashionable mens high neck sweater, versatile solid color long sleeves sweater, casual business style, multi-color options, perfect for spring, autumn and winter with wear."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "The fabric is light and made of 89% cotton + 11% polyamind, which makes the knitted polo sweater keep good softness and breathability while avoiding the deformation of the sweater due to improper washing or drying."
+    }
+  ],
+  "ana_risk": "Beden ve kalıp iddiası var, ancak müşteriler ürünün çok büyük olduğunu ve beklenen oturuşu sağlamadığını belirtiyor; kalite iddiası da çelişiyor, çünkü birçok müşteri ürünün kalitesiz olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Fashionable mens high neck sweater, versatile solid color long sleeves sweater, casual business style, multi-color options, perfect for spring, autumn and winter with wear.",
+      "musteri_deneyimi": "Yorum 1, 4, 5, 7, 9, 15: Ürün beklenenden çok büyük ve kalıp dar değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalıbının dar olduğu bilgisi eklenmeli; 'kalıp dar, bir beden küçük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "The fabric is light and made of 89% cotton + 11% polyamind, which makes the knitted polo sweater keep good softness and breathability while avoiding the deformation of the sweater due to improper washing or drying.",
+      "musteri_deneyimi": "Yorum 2, 8, 10, 11, 12, 13: Ürün kalitesi düşük, birçok müşteri kalitesiz olduğunu belirtiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili daha net bilgi verilmeli; 'kalite standartlarımızı gözden geçirdik, ürünlerimizde kalite kontrol süreçleri uygulanmaktadır' notu eklenmeli."
+    }
+  ]
+}

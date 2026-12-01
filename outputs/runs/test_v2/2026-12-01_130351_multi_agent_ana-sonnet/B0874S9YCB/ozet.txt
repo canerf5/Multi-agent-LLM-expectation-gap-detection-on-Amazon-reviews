@@ -1,0 +1,13 @@
+ASIN:         B0874S9YCB
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4, 11, 9, 13, 5 | sayfa iddiası: 'Our styles are made with the ideal weight of 100% cotton - not too shear and not too heavy - allowing for comfort and breathability.'
+  - Beden/Kalıp: yorum 3, 14 | sayfa iddiası: 'To find your best fit, refer to the size guide in the product description below.'
+ana_risk:     Sayfa pamuğun ağırlığının ideal olduğunu, 'çok ince de çok ağır da değil' ve rahat olduğunu vaat ederken müşteriler kumaşı ağır, kalın, sert ve kaşındırıcı buluyor.
+öneriler:
+  - [Malzeme | değiştir] 'Not too sheer and not too heavy' ve 'ideal weight' ifadesini kaldırıp kumaşın ağır/kalın dokulu ve sert hissedebileceğini, yıkamayla belirgin şekilde yumuşamayabileceğini ve hassas ciltte kaşındırabileceğini açıkça yaz; kumaş ağırlığı bilgisini ekle.
+      sayfa: 'Our styles are made with the ideal weight of 100% cotton - not too shear and not too heavy - allowing for comfort and breathability.' | müşteri: Yorum 9, 13, 5: kumaş ağır, kalın ve sert, hafif/ince pamuk beklentisi karşılanmıyor. Yorum 1, 4, 11: kumaş kaşındırıyor, sert ve pürüzlü, yıkamayla yumuşamıyor.
+  - [Beden/Kalıp | değiştir] Genel beden rehberi yönlendirmesini, bel ölçüsünü içeren beden tablosu ve 'bel kısmı dar geliyor; arada kalırsanız bir beden büyük alın' notuyla değiştir.
+      sayfa: 'To find your best fit, refer to the size guide in the product description below.' | müşteri: Yorum 3, 14: bel kısmı belirtilen bedene göre küçük/dar geliyor.

@@ -1,0 +1,14 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B095VWTWST",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 3,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 11.125,
+  "time": "2026-12-01T14:13:01+00:00"
+}

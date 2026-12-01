@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        12,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "【Ultra Soft & Warm】"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        9
+      ],
+      "sayfa_iddiasi": "close-fitting style does better in retaining body heat to keep you warm"
+    }
+  ],
+  "ana_risk": "Sayfa ürünü \"【Ultra Soft & Warm】\" diye tanıtırken müşteriler ürünün yeterince ısıtmadığını ve kumaşın ince olduğunu, ayrıca bedenin küçük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "【Ultra Soft & Warm】",
+      "musteri_deneyimi": "Yorum 2, 4, 6, 7, 10, 15: Termal olmasına rağmen yeterince ısıtmıyor, bacaklar üşüyor; Yorum 12, 13: Kumaş çok ince, sahte ipek gibi.",
+      "islem": "değiştir",
+      "duzeltme": "\"Ultra Soft & Warm\" ifadesini kaldırıp yerine kumaşın ince yapıda olduğunu ve hafif bir ara kat olarak uygun olduğunu, çok soğukta tek başına yeterli olmayabileceğini belirten bir not yaz; kumaş kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "close-fitting style does better in retaining body heat to keep you warm",
+      "musteri_deneyimi": "Yorum 5, 9: Beden küçük geliyor, bir beden büyük alınmalı.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp açıklamasına \"beden küçük geliyor; bir beden büyük almanız önerilir\" uyarısını ekle ve beden tablosunu yanına koy."
+    }
+  ]
+}

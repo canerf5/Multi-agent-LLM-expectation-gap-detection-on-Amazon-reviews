@@ -1,0 +1,13 @@
+ASIN:         B09JYKSKL5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 7, 10, 15 | sayfa iddiası: 'Moderate coverage and support'
+  - Malzeme: yorum 4, 12 | sayfa iddiası: 'Soft and stretchy'
+ana_risk:     Sayfa "Moderate coverage and support" ve "Soft and stretchy" vaat ederken müşteriler üstte büst desteği olmadığını, altın bacak/bel kısmında ise esnekliğin yetersiz olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Moderate coverage and support" ifadesini kaldırıp yerine "Büst desteği sınırlıdır; C kup ve altı için uygundur, D kup ve üzeri için önerilmez" notu yaz.
+      sayfa: 'Moderate coverage and support' | müşteri: Yorum 1, 5, 7, 10, 15: Büst desteği yok, D/DD ve 36D bedenlerde göğüs yerinde durmuyor; büyük göğüslü kadınlar için uygun değil.
+  - [Malzeme | değiştir] "Soft and stretchy" ifadesini düzelt; alt kısmın bacak ve bel elastiğinin sınırlı esnediğini belirt ve bacak/bel ölçülerini içeren detaylı beden tablosu ekle.
+      sayfa: 'Soft and stretchy' | müşteri: Yorum 4, 12: Alt kısmın bacak bölgesindeki elastik yeterince esnemiyor, vücuda oturmuyor.

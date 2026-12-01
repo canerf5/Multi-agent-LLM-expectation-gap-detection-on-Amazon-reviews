@@ -1,0 +1,48 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün kalıbı garip, beklenenden küçük.",
+      "yorum_numaralari": [
+        3,
+        7,
+        9,
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ince ve dayanıklı değil.",
+      "yorum_numaralari": [
+        5,
+        6,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün yapımında sorunlar var, fermuar çalışmıyor ve delik var.",
+      "yorum_numaralari": [
+        4,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftaki gibi görünmüyor.",
+      "yorum_numaralari": [
+        2,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

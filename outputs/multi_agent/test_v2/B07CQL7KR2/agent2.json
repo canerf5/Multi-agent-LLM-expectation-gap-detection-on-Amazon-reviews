@@ -1,0 +1,66 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Kalite",
+      "ozet": "Çok kötü kalite, dikişler düzgün değil ve rahat değil.",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        12,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabılar çok büyük ve rahat değil.",
+      "yorum_numaralari": [
+        11,
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabılar ayakta durmuyor ve kayıyor.",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ayakkabılar birkaç kullanımda parçalandı.",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ucuz malzemeden yapılmış.",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Açıklamada bilgi yoktu.",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

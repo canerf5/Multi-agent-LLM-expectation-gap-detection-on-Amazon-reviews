@@ -1,0 +1,63 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün küçük geliyor / beden küçük kalıplı, bir beden büyük alınsa bile dar",
+      "yorum_numaralari": [
+        1,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Tek yıkamada iç dikiş açıldı, bacakta iplik çıkmaları oluştu",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş beklenenden daha fazla spandex hissi veriyor; içerik açıklamadaki polyester/rayon ile uyuşmuyor (%93 polyester, %7 spandex)",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Üst ve alt farklı beden kalıbında; pantolon üsttten çok daha büyük, üst ve alt ayrı beden seçilemiyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Renk reklamdaki/beklenen renkten farklı; çelik grisi yerine daha açık gri, renk biraz farklı",
+      "yorum_numaralari": [
+        6,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Üst erkek gömleği gibi kalıplı, şekilsiz; pantolon paçası fazla uzun",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

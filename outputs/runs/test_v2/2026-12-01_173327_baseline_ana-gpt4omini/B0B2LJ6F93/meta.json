@@ -1,0 +1,24 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'This long maxi dress is versatile for all ages and body type'",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'This summer dress for women is made of lightweight, soft and'",
+    "tek konu kuralı: yorum 2 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 3 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'This long maxi dress is versatile for all ages and body type'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'This summer dress for women is made of lightweight, soft and'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'This summer dress for women is made of lightweight, soft and'",
+    "tek konu kuralı: yorum 2 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 3 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'This summer dress for women is made of lightweight, soft and'"
+  ],
+  "parent_asin": "B0B2LJ6F93",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 3,
+  "sure_duvar_sn": 12.386,
+  "time": "2026-12-01T14:37:59+00:00"
+}

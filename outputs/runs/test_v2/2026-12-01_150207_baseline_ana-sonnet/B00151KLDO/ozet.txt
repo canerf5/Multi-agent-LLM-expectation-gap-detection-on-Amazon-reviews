@@ -1,0 +1,10 @@
+ASIN:         B00151KLDO
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 6, 7 | sayfa iddiası: 'great fitting product that outlast the competition'
+ana_risk:     Sayfa "great fitting product that outlast the competition" diyerek genel bir uyum vaadi veriyor, ancak müşteriler ayakkabının dar ve küçük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel "great fitting" ifadesini yumuşat ve kalıp uyarısı ekle: "Kalıp dar ve küçük gelebilir; kararsız kalırsanız yarım beden büyük almanız önerilir." Ayrıca ayak genişliği ve uzunluğuna göre beden tablosu ekle.
+      sayfa: 'great fitting product that outlast the competition' | müşteri: Yorum 1, 5, 6, 7: Ürün dar ve küçük geliyor; alışılmış numara kısa ve dar kaldı, bir kullanıcı yarım beden büyüğünü denemek istiyor.

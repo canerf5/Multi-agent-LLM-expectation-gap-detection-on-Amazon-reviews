@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "we recommend referring to the size chart in the photo gallery so that you can choose the most suitable size."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "quality graphic apparel, durable to endure regular wear and frequent washings."
+    }
+  ],
+  "ana_risk": "Ürün sayfasında beden uyumu ile ilgili bilgi var, ancak müşteriler ürünün büyük geldiğini belirtiyor; ayrıca baskı kalitesi ile ilgili de şikayet var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "we recommend referring to the size chart in the photo gallery so that you can choose the most suitable size.",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Ürün büyük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden uyumu hakkında daha net bilgi ver; 'Bedenler normalden büyük, bir beden küçük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "quality graphic apparel, durable to endure regular wear and frequent washings.",
+      "musteri_deneyimi": "Yorum 3: Baskı kalitesi düşük, pembe görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Baskı kalitesi hakkında daha net bilgi ver; 'Baskı kalitesi yüksek, ancak bazı renklerde şeffaflık olabilir' notu ekle."
+    }
+  ]
+}

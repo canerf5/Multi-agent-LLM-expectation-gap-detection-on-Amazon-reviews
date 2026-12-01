@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve kalite ile ilgili sorunlar var; sayfa, kalıp ve dayanıklılık hakkında bilgi vermiyor ama müşteriler bu konularda şikayet ediyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 5, 6: Kalıp dar, bir buçuk beden büyük alınması öneriliyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında 'Bir buçuk beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 7: Kalite düşük, ürün kısa sürede bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına 'Daha dayanıklı bir yapı için dikkatli kullanılması önerilir' notu ekleyin."
+    }
+  ]
+}

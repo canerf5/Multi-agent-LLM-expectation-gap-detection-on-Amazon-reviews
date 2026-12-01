@@ -1,0 +1,126 @@
+{
+  "tag": "agent2:B09QMD3GMQ",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4896,
+    "output_tokens": 2359,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0261335,
+  "sure_sn": 19.331,
+  "created": "2026-12-01T10:32:59+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] Gag — Fits very frumpy. Even my hubs gave a thumbs down.\n\n2) [2★] Nice color — It was nice color and material but siz was biger than what I think\n\n3) [1★] Beware: Does not look anything like photo — I bought this dress based on the picture. The style/ comfort component wasn't terrible. However, this is a very cheaply made dress. The print that I ordered looked nothing like the print in the photo. Buy with caution.\n\n4) [1★] A complete disappointment horrible — Too small in bust and all around cheaply made garment. Took to Goodwill\n\n5) [1★] Not flattering — Cleavage clasp is way too high, but could be cut off and just use a safety pin. Will be returning this dress as it was not flattering and looked very cheap\n\n6) [2★] Not what I hoped — I was looking for a flowy, silky, light weight dress, and this was not it. Stiff and material is not soft. The dress itself is fine but not what I was wanting\n\n7) [2★] Love but not for me — I loved this dress but it was not flattering on me. It was hard to return.\n\n8) [2★] Ugh-no :( — Perfect lightweight material and nice design/floral pattern; slit makes for a cute touch that isn’t too much/too revealing; disappointed in the top, especially the sleeves - it makes me look like a milk maid and is not flattering. Return window is short - 1 month - so I missed that but otherwise would be returning. :(\n\n9) [2★] Frumpy, too much fabric — Way too much fabric gathered around the waist, adds a lot of bulk to the dress and made me look shapeless and heavy. Not flattering.\n\n10) [2★] Cheap fabric looks trashy on — This fabric is cheap and thin. The under slip is very short and made from cheap lining material. Not attractive to wear either.\n\n11) [2★] The fit was better than the others — Because of the color and style, I think, I looked and felt like I was in a very nice robe. Looked like nighttime wear to me\n\n12) [2★] Length — Beautiful and too long. I could trip with it.\n\n13) [2★] Boxy — This is very boxy. The belt folds over on itself and slides down. I’m a size 12 - 14, so I got a large. From the sizing chart it looks like a medium would be too tight on me. The color is very nice same as the picture. I think the sleeves aren’t as long as they show in the picture. Also, there were long threads everywhere that I had to trim off. I’m going to return it and get one size smaller to see if it fits better.\n\n14) [2★] Static electricity is very bad due to material — I didn’t like the material of this dress. Fits as expected but a little too low cut to me.\n\n15) [1★] Misrepresented — Not a true wrap dress. Stitched together at bust, that causes a pocket to see your boobs. Stitched and elastic waist and shirt, so you can not wrap it on your body. Thus, the way it hangs is all wrong and unattractive unless you are super thin and not curvy. Curvy girls beware. Absolutely cute on the it bite models though! I am 5'5\" 160lbs and wear a 12-14 large... hope this helps! I'm sad. This was for my daughter's wedding, now buying a different dress.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Beden beklenenden büyük geldi",
+        "yorum_numaralari": [
+          2
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Göğüs ve genel olarak çok dar/küçük geldi",
+        "yorum_numaralari": [
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Elbise çok uzun, takılıp düşme riski var",
+        "yorum_numaralari": [
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Göğüs kopçası/yaka çok yüksekte duruyor",
+        "yorum_numaralari": [
+          5
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Kalıp kutu gibi, belde fazla kumaş toplanıp hacim yapıyor ve şekilsiz gösteriyor",
+        "yorum_numaralari": [
+          9,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Görsel",
+        "ozet": "Baskı/desen fotoğraftakinden tamamen farklı geldi",
+        "yorum_numaralari": [
+          3
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Görsel",
+        "ozet": "Gerçek bir kruvaze elbise değil; dikişli göğüs ve lastikli bel nedeniyle sarılamıyor, görseldeki gibi durmuyor",
+        "yorum_numaralari": [
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş sert ve yumuşak değil; akışkan, ipeksi ve hafif beklenirken öyle çıkmadı",
+        "yorum_numaralari": [
+          6
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş ucuz ve ince, astar kısa ve ucuz malzemeden",
+        "yorum_numaralari": [
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş aşırı statik elektrik yapıyor",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Elbise yakışmadı, kötü/bol göründü, kol veya geceliği andıran tarz beğenilmedi",
+        "yorum_numaralari": [
+          1,
+          7,
+          8,
+          11
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kişisel zevk"
+      }
+    ]
+  }
+}

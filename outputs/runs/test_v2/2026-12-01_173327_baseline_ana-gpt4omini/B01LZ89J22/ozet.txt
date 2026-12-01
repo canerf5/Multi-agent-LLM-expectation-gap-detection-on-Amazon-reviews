@@ -1,0 +1,10 @@
+ASIN:         B01LZ89J22
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün beden uyumu hakkında bilgi vermiyor; ancak müşteriler ayakkabıların küçük geldiğini ve uygun oturmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün bedenleri hakkında daha net bilgi ver; 'Küçük kalıp; bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5: Ayakkabılar küçük geliyor ve iyi oturmuyor.

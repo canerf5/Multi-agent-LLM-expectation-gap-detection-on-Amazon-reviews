@@ -1,0 +1,58 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok kırışıyor ve polyester içermiyor gibi görünüyor.",
+      "yorum_numaralari": [
+        1,
+        5,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün ucuz görünüyor ve kalitesi düşük.",
+      "yorum_numaralari": [
+        2,
+        10,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor ve kalıbı uyumsuz.",
+      "yorum_numaralari": [
+        6,
+        7,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kısa geldi ve boyu tatmin edici değil.",
+      "yorum_numaralari": [
+        4,
+        8,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkandıktan sonra çok küçüldü.",
+      "yorum_numaralari": [
+        3,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

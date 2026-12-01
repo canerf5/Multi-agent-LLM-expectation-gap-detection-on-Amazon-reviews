@@ -1,0 +1,10 @@
+ASIN:         B00JGLOJ88
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: "It's something you'll experience in the uncompromising fit, flexibility, and strength in all their footwear."
+ana_risk:     Sayfa genel olarak "uncompromising fit" vaat ederken müşteriler ayakkabının çok dar olduğunu ve geniş ayaklara uymadığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Uncompromising fit" genel ifadesini kaldırıp yerine "Kalıp dardır; geniş ayaklı kullanıcılar için uygun olmayabilir" uyarısı yaz ve geniş ayaklar için bir beden büyük veya geniş kalıp seçeneği tercih edilmesi notunu ekle.
+      sayfa: "It's something you'll experience in the uncompromising fit, flexibility, and strength in all their footwear." | müşteri: Yorum 1, 3: Ayakkabı çok dar geliyor, geniş ayaklara uymuyor.

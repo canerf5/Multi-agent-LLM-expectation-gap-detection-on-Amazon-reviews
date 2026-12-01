@@ -1,0 +1,10 @@
+ASIN:         B01G1HYSI0
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada ürünün işçilik kalitesi hakkında bilgi yok; müşteriler ürünün ucuz yapıldığını, yapıştırılmış düğmelerin, fiyonkun ve tavşan kulaklarının bozuk veya kopuk geldiğini ve kumaşta delik olduğunu söylüyor.
+öneriler:
+  - [Kalite | ekle] Açıklamaya parçaların yapım şeklini ekle: düğme ve süslerin yapıştırılarak tutturulduğunu, yaka fiyonkunun küçük olduğunu ve kostümün hafif, ekonomik yapıda olduğunu yaz. Ayrıca gerçek ürün fotoğraflarını (yakadaki fiyonk, kol bileklikleri ve kulak bandı yakın çekim) ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4: Ürün ucuz yapılmış; yakadaki fiyonk küçük ve söküldü, kol bileklerindeki düğmeler dikilmemiş yapıştırılmış ve düştü, kulaklar kopuk ve kumaşı delikli geldi.

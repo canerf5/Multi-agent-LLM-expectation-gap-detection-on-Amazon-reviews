@@ -1,0 +1,13 @@
+ASIN:         B07R57ZFDS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 6, 10 | sayfa iddiası: 'Loose Fit'
+  - Malzeme: yorum 3, 8 | sayfa iddiası: 'Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable.'
+ana_risk:     Sayfa 'Loose Fit' vaat ederken müşteriler ürünün çok kısa ve beden olarak küçük geldiğini (XL'in Medium gibi olması) belirtiyor; ayrıca 'Just Like a Chiffon. Comfortable and Soft' denmesine rağmen kumaşı plastik gibi ve sert/kırçıllı buluyorlar.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Loose Fit' ifadesini kaldırıp 'Beden küçük geliyor; bir beden büyük alın, boy kısadır' uyarısı ekleyin ve ürün boyu ile göğüs ölçülerini içeren bir beden tablosu koyun.
+      sayfa: 'Loose Fit' | müşteri: Yorum 4, 6, 10: XL beden Medium gibi geliyor, ürün ortalama biri için fazla kısa ve kare kesim.
+  - [Malzeme | değiştir] 'Comfortable and Soft' ve 'Just Like a Chiffon' ifadelerini kaldırın; gerçek kumaş dokusunu (hafif, kolay buruşan, sert dokulu olabilir) ve kumaş kalınlığı bilgisini yazın.
+      sayfa: 'Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable.' | müşteri: Yorum 3, 8: Kumaş plastik gibi hissediliyor, dokusu sert/çıtır çıtır.

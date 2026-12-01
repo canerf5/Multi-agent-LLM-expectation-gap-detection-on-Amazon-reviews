@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler tişörtün beden etiketine göre çok küçük geldiğini ve en az 2 beden büyük alınması gerektiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5: Tişört beden etiketinden çok daha küçük geliyor (XL sipariş edilen ürün M gibi), en az 2 beden büyük alınması öneriliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp dar/küçük geliyor; en az 2 beden büyük sipariş etmeniz önerilir.' Ayrıca ölçü tablosunu ekle."
+    }
+  ]
+}

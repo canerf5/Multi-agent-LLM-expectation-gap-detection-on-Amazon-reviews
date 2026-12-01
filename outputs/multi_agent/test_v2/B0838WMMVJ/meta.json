@@ -1,0 +1,24 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 2 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 10 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 5 hem Kalite hem Malzeme için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 2 hem Kalite hem Malzeme için sayılmış"
+  ],
+  "parent_asin": "B0838WMMVJ",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 13,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 2 birden fazla ilgili grupta (grup 3 ve 4)",
+    "yorum 10 birden fazla ilgili grupta (grup 3 ve 4)",
+    "yorum 5 birden fazla ilgili grupta (grup 3 ve 4)"
+  ],
+  "sure_duvar_sn": 21.859,
+  "time": "2026-12-01T13:54:20+00:00"
+}

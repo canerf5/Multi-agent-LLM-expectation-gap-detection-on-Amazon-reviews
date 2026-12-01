@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Synthetic",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Breathable compression knit fabric upper provides a snug and sock-like fit",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Upper material provides a multi-zone stretch",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material designed to stretch in areas while providing structure and durability where needed",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "The process creates an extremely lightweight and resilient material for long wearing durability and responsiveness",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Highly responsive, ultra-lightweight, long-lasting HYPER BURST cushioning midsole",
+      "iddia_turu": "somut"
+    }
+  ]
+}

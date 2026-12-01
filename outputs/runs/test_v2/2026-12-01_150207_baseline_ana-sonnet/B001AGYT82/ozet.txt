@@ -1,0 +1,13 @@
+ASIN:         B001AGYT82
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 9 | sayfa iddiası: 'True to size'
+  - Görsel: yorum 5, 10 | sayfa iddiası: 'Crafted with a synthetic, croc-embossed upper'
+ana_risk:     Sayfa "True to size" diyerek bedenin tam oturacağını vaat ediyor, ancak müşteriler ayakkabıyı beklenenden küçük bulup bir beden büyük sipariş edilmesi gerektiğini söylüyor; ayrıca "Crafted with a synthetic, croc-embossed upper" ifadesine rağmen gelen ürün fotoğraftaki timsah/yılan desenine sahip değil.
+öneriler:
+  - [Beden/Kalıp | değiştir] "True to size" ifadesini kaldırıp "Kalıp küçük geliyor; normal bedeninizden bir beden büyük sipariş etmeniz önerilir" notunu ekle.
+      sayfa: 'True to size' | müşteri: Yorum 3, 9: Ayakkabı beklenenden küçük geliyor, normal bedenden bir beden büyük sipariş edilmesi gerekiyor.
+  - [Görsel | değiştir] Ürün fotoğraflarını gerçek ürünün düz parlak siyah-beyaz yüzeyini ve dokusunu gösterecek şekilde güncelle; desen farklı olabiliyorsa bunu açıklamaya yaz, yoksa croc-embossed ifadesini düzelt.
+      sayfa: 'Crafted with a synthetic, croc-embossed upper' | müşteri: Yorum 5, 10: Gelen ayakkabıda fotoğraftaki yılan/timsah deseni yok, düz parlak siyah-beyaz ve dokusu/şekli fotoğraftan farklı.

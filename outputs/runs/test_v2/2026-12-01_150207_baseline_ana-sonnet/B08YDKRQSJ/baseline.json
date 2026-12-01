@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "The style is ankle length.The inseam length is about 30 inch."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        6,
+        13
+      ],
+      "sayfa_iddiasi": "81%Polyester 13%Cotton 6%Spandex"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4,
+        8,
+        11
+      ],
+      "sayfa_iddiasi": "Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort."
+    }
+  ],
+  "ana_risk": "Sayfa 'The style is ankle length.The inseam length is about 30 inch.' diyor, ancak müşteriler pantolonun paçalarının çok kısa geldiğini, kumaşın ince ve tayt/eşofman gibi olduğunu ve ilk günden işçilik hataları olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The style is ankle length.The inseam length is about 30 inch.",
+      "musteri_deneyimi": "Yorum 5, 9, 10: Pantolon paçaları çok kısa geliyor, bilekte kısa kalıyor, 'Capri şort' gibi duruyor.",
+      "islem": "değiştir",
+      "duzeltme": "Boy bilgisini 'paçalar kısa/bilek üstü kalabilir, uzun boy tercih edenler dikkat etsin' uyarısıyla güncelle ve beden bazında gerçek içdikiş ölçüsünü gösteren bir beden tablosu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "81%Polyester 13%Cotton 6%Spandex",
+      "musteri_deneyimi": "Yorum 3, 6, 13: Kumaş ince, eşofman/tayt gibi görünüyor, cepler pantolonun dışından görünüyor; klasik chino dokusunda değil.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalınlığı/gramaj bilgisini ekle; kumaşın ince ve esnek, tayt benzeri bir yapıda olduğunu ve açık renklerde cep izinin görünebileceğini belirt."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.",
+      "musteri_deneyimi": "Yorum 1, 4, 8, 11: Kemer biti ve dikişler ilk kullanımda söküldü, ürün ucuz ve kalitesiz geldi, ütü yanığı vardı, etiket yoktu.",
+      "islem": "kaldır",
+      "duzeltme": "Kalite güvencesi iddiasını sayfadan kaldır; yerine ürünün uygun fiyatlı bir segment olduğunu ve dikiş/işçilik beklentisini dürüstçe yansıtan ifade koy."
+    }
+  ]
+}

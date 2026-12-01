@@ -1,0 +1,16 @@
+ASIN:         B08Y1M9DXX
+gap_var:      Evet
+gap_tipleri:  Kalite, Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2 | sayfa iddiası: '【Superb Quality】100% Polyester.Lightweight, soft and breathable tank top for women.'
+  - Malzeme: yorum 1, 2, 3 | sayfa iddiası: '【Superb Quality】100% Polyester.Lightweight, soft and breathable tank top for women.'
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: "Loose fit women's lace top,elegant and sexy."
+ana_risk:     Kalite, malzeme ve beden kalıbı ile ilgili iddialar var; ancak müşteriler kalitenin düşük olduğunu, malzemenin rahatsız edici olduğunu ve bedenin şeklinin hoş olmadığını belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrolü yapılmalı; ürün açıklamasında kalitenin daha iyi olduğu belirtilmeli.
+      sayfa: '【Superb Quality】100% Polyester.Lightweight, soft and breathable tank top for women.' | müşteri: Yorum 2: Kalite çok kötü, yıkandıktan sonra şekli bozuldu.
+  - [Malzeme | değiştir] Malzemenin kalitesi hakkında daha net bilgi verilmeli; 'sert ve rahatsız edici' ifadesi eklenmeli.
+      sayfa: '【Superb Quality】100% Polyester.Lightweight, soft and breathable tank top for women.' | müşteri: Yorum 1, 2, 3: Malzeme rahatsız edici, sert ve kalitesiz.
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında daha net bilgi verilmeli; 'Loose fit' ifadesinin yanı sıra 'her bedene uygun olmayabilir' uyarısı eklenmeli.
+      sayfa: "Loose fit women's lace top,elegant and sexy." | müşteri: Yorum 4, 5: Beden şekli hoş değil, pijama gibi duruyor.

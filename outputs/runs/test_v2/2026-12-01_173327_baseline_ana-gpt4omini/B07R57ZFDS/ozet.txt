@@ -1,0 +1,13 @@
+ASIN:         B07R57ZFDS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 5, 6, 9 | sayfa iddiası: 'Loose fitting hollow out deep v neck blouses are very sexy, can enhance your face shape and elongate the neck line, they can get you a lot compliments.'
+  - Malzeme: yorum 3, 5, 10 | sayfa iddiası: 'Material: 65%Rayon+35%Polyester. Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable.'
+ana_risk:     Sayfa, bedeni büyük gösteriyor; ancak müşteriler, ürünün beklenenden çok daha küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının dar olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli.
+      sayfa: 'Loose fitting hollow out deep v neck blouses are very sexy, can enhance your face shape and elongate the neck line, they can get you a lot compliments.' | müşteri: Yorum 1, 4, 5, 6, 9: Ürün kalıbı beklenenden çok daha küçük.
+  - [Malzeme | değiştir] Malzemenin ince ve düşük kaliteli olduğu bilgisi eklenmeli.
+      sayfa: 'Material: 65%Rayon+35%Polyester. Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable.' | müşteri: Yorum 3, 5, 10: Malzeme kalitesi düşük, plastik gibi hissettiriyor.

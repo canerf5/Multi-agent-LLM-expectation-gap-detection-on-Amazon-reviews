@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 3 hem Beden/Kalıp hem Renk için sayılmış",
+    "tek konu kuralı: yorum 6 hem Beden/Kalıp hem Renk için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B07WVQ83NN",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 9,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 3 birden fazla ilgili grupta (grup 1 ve 3)",
+    "yorum 6 birden fazla ilgili grupta (grup 1 ve 3)"
+  ],
+  "sure_duvar_sn": 19.568,
+  "time": "2026-12-01T14:25:34+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Cups: 86% Nylon, 14% Spandex; Lace: 90.5% Nylon, 9.5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Lace detail and soft fabric give a feminine feel without sacrificing comfort.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Wirefree cups with bump pads along the bottom provide lift for enhanced cleavage.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Lace detailing with luxurious soft fabric give this wirefree bra a feminine feel without sacrificing comfort.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Bump pads in the cups provide the perfect amount of lift.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "This bra has it all.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

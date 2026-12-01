@@ -1,0 +1,13 @@
+ASIN:         B08G53JVTT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 10, 13, 14, 15 | sayfa iddiası: 'RUNS SMALL, SIZE UP!!'
+  - Malzeme: yorum 3, 8, 11, 12 | sayfa iddiası: 'Soft Terry cloth lining inside and Textile upper with elasticisized collar'
+ana_risk:     Ayakkabılar küçük geliyor, oysa sayfada 'RUNS SMALL, SIZE UP!!' iddiası var; iç kısım ise pürüzlü ve rahatsız, sayfada 'Soft Terry cloth lining inside and Textile upper with elasticisized collar' iddiası var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Bedeninizi bir beden büyük almanız önerilir.' ifadesi eklenmeli.
+      sayfa: 'RUNS SMALL, SIZE UP!!' | müşteri: Yorum 2, 10, 13, 14, 15: Ayakkabılar çok küçük geldi.
+  - [Malzeme | değiştir] Sayfada 'İç kısım yumuşak ve rahat bir dokuya sahiptir.' ifadesi eklenmeli.
+      sayfa: 'Soft Terry cloth lining inside and Textile upper with elasticisized collar' | müşteri: Yorum 3, 8, 11, 12: İç kısım pürüzlü ve rahatsız.

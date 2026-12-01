@@ -1,0 +1,14 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [2]"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B085WYFFPN",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 4,
+  "sure_duvar_sn": 8.52,
+  "time": "2026-12-01T14:58:07+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: cotton, polyester, spandex.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "good quality, soft and comfortable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Our clothes all are designed for Asian figure, which means would be smaller than normal European sizes.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Please refer to our own size chart and you can find it in our pictures or from the description",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Hand or gentle machine wash in cold water / Do not bleach / Line dry.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Package: 1PC Jacket",
+      "iddia_turu": "somut"
+    }
+  ]
+}

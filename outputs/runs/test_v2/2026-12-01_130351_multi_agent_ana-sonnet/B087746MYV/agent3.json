@@ -1,0 +1,79 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Renk",
+    "Görsel",
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        4,
+        7,
+        8,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        2,
+        13
+      ],
+      "sayfa_iddiasi": "Letter Printed Graphic"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "sayfa_iddiasi": "Size Could Be 0.5-1inch Difference Due To Manual Measurment,Please Check"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        9,
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "Material :Cotton Blend,It's comfortable to wear."
+    }
+  ],
+  "ana_risk": "Sayfada renk konusunda bilgi yok; müşteriler fotoğraftaki mavi yerine düz, parlak royal/elektrik mavisi bir ürün aldıklarını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 7, 8, 11: Mavi renk fotoğraftakinden farklı; soluk/koyu bebek mavisi yerine düz parlak royal/elektrik mavisi geldi.",
+      "islem": "ekle",
+      "duzeltme": "Renk adını açıkça yaz (ör. düz parlak royal/elektrik mavisi), ürünün gerçek rengini yansıtan fotoğraf ekle ve ekranlara göre renk farkı olabileceği notunu koy."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Letter Printed Graphic",
+      "musteri_deneyimi": "Yorum 1, 2, 13: Fotoğraftaki melanj (heather) doku yok; ürün düz renk ve resimdeki gibi değil.",
+      "islem": "değiştir",
+      "duzeltme": "Fotoğrafları ürünün gerçek görünümüyle değiştir; kumaşın düz renk olduğunu, melanj/heather doku içermediğini açıklamaya yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size Could Be 0.5-1inch Difference Due To Manual Measurment,Please Check",
+      "musteri_deneyimi": "Yorum 3, 10: Beden küçük/dar geliyor, bir beden küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Ölçü notunun yanına kalıbın dar/küçük geldiği uyarısını ekle: bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material :Cotton Blend,It's comfortable to wear.",
+      "musteri_deneyimi": "Yorum 9, 12, 14: Kumaş sert ve kalın, yumuşak değil; ucuz basic tişört hissi veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"It's comfortable to wear\" ifadesini kaldır; yerine kumaşın kalın ve sert dokulu olduğunu belirt, kumaş kalınlığı bilgisini ekle."
+    }
+  ]
+}

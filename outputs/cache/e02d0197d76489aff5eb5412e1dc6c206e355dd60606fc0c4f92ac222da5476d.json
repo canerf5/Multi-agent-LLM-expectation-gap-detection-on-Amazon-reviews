@@ -1,0 +1,67 @@
+{
+  "tag": "agent2:B0019WS9CY",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 3082,
+    "output_tokens": 185,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.0005733,
+  "sure_sn": 3.125,
+  "created": "2026-12-01T13:09:28+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Good luck — My wife can barely get her feet into or out of these. They fit fine once they're on.\n\n2) [2★] Size 10 boot made for a 12 inch calf....I wish. — A size 10 boot with a calf this tiny seems physically impossible. The color was really pretty but nothing makes a girl feel chunky like a pair of too-tight rain boots.\n\n3) [2★] too tight and narrow — too tight and small. I cannot even tuck in my pants so that they do not get wet. Had to return them and get a pair of Hunter boots. The quality seems okay\n\n4) [2★] Attractive but not easy to get into — These are attractive boots but it was very hard to get my feet into. There is no liner, so its basically plastic inside and there are no handles so its awkward to get your foot in. They're going back.\n\n5) [2★] Too tight around the calf. — Nice design but too tight around the calf. Ended up returning them.\n\n6) [2★] Not very comfortable — Very uncomfortable boot. I have wide feet so I’m not sure if that’s why they aren’t fitting right. I ordered a size larger and there’s plenty of toe room but the height of the boot seems short and feels like it’s pushing down on the top of my foot.\n\n7) [1★] One Star — These rain boots are not waterproof. My feet get drenched (and freezing) when I wear them in the rain.\n\n8) [2★] Do not purchase if you have calf muscles — These boots are very cute. Love the patent leather look to them. Unfortunately the leg of the boot is much smaller than expected so have to return them. The leg of the boot is straight-never opens up as it rises. Must br made for someone with no calf muscles.\n\n9) [1★] SUPER SMALL and narrow — I do have big, wide feet, but not that different from the norm. I found these very small, and so narrow my feet cramped immediately. I returned them. Bummer. Bogs were great though.\n\n10) [1★] Nice boot but... — Boots are very nice, well made, but way too tight at the top. I am a size 12 and 5'4, these are impossible to get up on calves, forget getting on over jeans. So sad, huge disappointment! Love the look.\n\n11) [1★] 😭😭 — I returned this boot to amazon because it’s not fit me.\n\n12) [2★] Runs Small — I was disappointed with the fit. I read the other reviews but since every other boot and shoe that I own is an 8M, I ordered the 8M. They were not only tight but the inner sole came out when I removed them. I returned them. I did not order another size.\n\n13) [1★] ... have a bunion and thought the width would be good but unfortunately they were not — I have a bunion and thought the width would be good but unfortunately they were not.\n\n14) [1★] Dissapointed! — I was so disappointed when I got these. Everyone praised how \"fashionable\" and \"perfect\" these boots were so I excited but... just by looking at them, they look great. It's when you try them on that I was disappointed. I don't know if it was just my boots but they looked oddly shaped to me. I ordered size 8, I'm 5'3 115lbs, petite. Calf fit tight which was good bc I like boots to stick. The side view looked perfect but the front view, the most important view for me, was terrible in terms of my fashion standard. It's slim but bc it's short, the design is flawed. Rather than being \"straight\" boots or evenly shaped going from the top to base, the boot caves in like skinny jeans so it looked like I was very funky looking socks. I don't how to describe this but it hugs the shape of your calf so instead of looking like a boot it looks like a sock or something. But the side view is much wider and even, it's really weird. I personally hated the design, I looked really lame wearing these with my skinny jeans. I also don't like how short they were. If they were longer than the front design wouldn't have been as bad. So I'm returning these and getting the Kamik Ellie Boots which are knee high and supposedly have narrow calves but quite honestly, these boots were pretty tight. *Oh and because they hug your leg so much, it will make your thighs look fatter\n\n15) [1★] Tight around the ankle, no kankles! — Problem not wide enough around the ankle, in the front specifically, the shoes will slip on or off without max effort . The boots are loose everywhere else just poorly designed.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Çok dar ve sıkı geliyor",
+        "yorum_numaralari": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12,
+          14,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Su geçirmiyor",
+        "yorum_numaralari": [
+          7
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Görsel",
+        "ozet": "Ürünün görünümü beklenenden farklı",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Eksik Bilgi",
+        "ozet": "Açıklamada iç astar yoktu",
+        "yorum_numaralari": [
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

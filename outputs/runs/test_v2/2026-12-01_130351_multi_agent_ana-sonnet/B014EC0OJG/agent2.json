@@ -1,0 +1,23 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Burun kısmı dar, ayak parmakları sığmıyor; kalıp rahatsız (yarım numara büyük almak da çözmedi, bir yorumda topuk bölgesi de bol)",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı ağzı/Üst kısmı çok dar, yüksek ristli ayak içeri girmiyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

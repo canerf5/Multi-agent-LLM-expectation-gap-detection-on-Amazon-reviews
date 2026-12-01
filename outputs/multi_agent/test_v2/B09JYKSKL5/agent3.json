@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        8,
+        10,
+        11,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "Size: (Our Size Chart) S=US 4-6, M=US 8-10, L=US 12-14, XL=US 16-18, XXL=US 20"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        9,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "polyester/spandex"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında belirtilen beden ölçüleri ile müşterilerin yaşadığı beden uyumsuzluğu var; ayrıca kumaş kalitesi iddialarıyla çelişiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size: (Our Size Chart) S=US 4-6, M=US 8-10, L=US 12-14, XL=US 16-18, XXL=US 20",
+      "musteri_deneyimi": "Yorum 2, 4, 8, 10, 11, 12, 15: Ürün bedeni uygun değil, çok büyük veya küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin daha net ve doğru bir şekilde belirtildiği bir açıklama ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "polyester/spandex",
+      "musteri_deneyimi": "Yorum 9, 13, 14: Kumaş kalitesi düşük, ince veya ağır.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha detaylı bilgi verin; örneğin, kumaşın kalınlığı ve esnekliği hakkında bilgi ekleyin."
+    }
+  ]
+}

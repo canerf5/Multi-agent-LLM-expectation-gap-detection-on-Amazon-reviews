@@ -1,0 +1,10 @@
+ASIN:         B01N8SVBEU
+gap_var:      Evet
+gap_tipleri:  Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 2, 4, 5 | sayfa iddiası: 'US Size.Fashionable Ripped Holes Denim Jeans'
+ana_risk:     Sayfa 'US Size.Fashionable Ripped Holes Denim Jeans' olarak tanıtılıyor, ancak müşteriler gelen pantolonun fotoğraftaki üründen farklı olduğunu (marka yaması yok, farklı pantolon) söylüyor.
+öneriler:
+  - [Görsel | değiştir] Fotoğrafları gerçekte gönderilen ürünü gösterecek şekilde güncelle; fotoğraftaki marka yamasının üründe bulunmadığını açıkça belirt veya yamasız gerçek ürün fotoğrafı kullan.
+      sayfa: 'US Size.Fashionable Ripped Holes Denim Jeans' | müşteri: Yorum 2, 4, 5: Gelen ürün fotoğraftaki pantolondan farklı; marka yaması yok ve farklı bir pantolon geliyor.

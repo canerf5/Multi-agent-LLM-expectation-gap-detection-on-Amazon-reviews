@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "MATERIAL:Velvet,this is high quality fabric, soft and skin friendly",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "95% Polyester, 5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "two piece outfits, 2 piece velour tracksuit,two piece pants set, casual 2 piece outfit, Full-zip hoodie jacket and pants set with two pockets",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "jogging suits with two side pockets",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "you can match it with slippers or high heels or pair with sport shoes for athletics",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Velour sweatpants feature a adjustable drawstring closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Contact us 7 x 24 hours with any questions and 30 days free return",
+      "iddia_turu": "genel"
+    }
+  ]
+}

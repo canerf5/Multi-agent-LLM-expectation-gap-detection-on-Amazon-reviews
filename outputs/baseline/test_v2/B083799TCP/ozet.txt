@@ -1,0 +1,13 @@
+ASIN:         B083799TCP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden ve kalıp konusunda bilgi vermiyor; müşteriler ayakkabıların 1-2 beden küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: 1-2 beden küçük geliyor
+  - [Kalite | ekle] Ürün sayfasına 'Ürün yeni ve kullanılmamış olarak gönderilecektir' uyarısı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5: Kullanılmış ürün gönderildi ve ürün kalitesi bekleneni karşılamıyor

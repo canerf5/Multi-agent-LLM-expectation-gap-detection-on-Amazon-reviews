@@ -1,0 +1,13 @@
+ASIN:         B08KD3ZLLP
+gap_var:      Evet
+gap_tipleri:  Görsel, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Görsel: yorum 1, 3, 5, 6, 8 | sayfa iddiası: 'Fancy outfit that looks like an elegant maxi dress'
+  - Malzeme: yorum 2, 4, 7, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün şık bir maxi elbise gibi göründüğünü iddia ediyor; ancak müşteriler ürünün fotoğraftaki gibi olmadığını ve kumaşın kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Görsel | değiştir] Ürün fotoğrafını güncelle ve gerçek ürünü daha iyi yansıtan bir görsel ekle.
+      sayfa: 'Fancy outfit that looks like an elegant maxi dress' | müşteri: Yorum 1, 3, 5, 6, 8: Ürün fotoğraftaki gibi değil
+  - [Malzeme | ekle] Kumaş kalitesi hakkında bilgi ekleyin; kumaşın şeffaf olduğu ve kalitesinin düşük olduğu belirtilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4, 7, 9: Kumaş kalitesi düşük ve şeffaf

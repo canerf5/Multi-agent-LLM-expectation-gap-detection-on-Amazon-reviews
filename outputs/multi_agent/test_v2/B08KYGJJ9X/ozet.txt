@@ -1,0 +1,13 @@
+ASIN:         B08KYGJJ9X
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3, 4, 5, 10, 11, 13 | sayfa iddiası: 'Anti-Slip Outsole: Designed with sturdy soles that are the perfect base for our girls’ flats consisting of flexible TPR materials that offer a good grip.'
+  - Beden/Kalıp: yorum 1, 9, 12, 15 | sayfa iddiası: 'Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.'
+ana_risk:     Sayfada 'Anti-Slip Outsole' iddiası var, ancak kullanıcılar kalitesiz olduğunu ve 'glitter'in hemen çıktığını belirtiyor; ayrıca 'Spacious Design' iddiası var ama kullanıcılar ayakkabıların küçük geldiğini söylüyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürün sayfasında 'Glitter malzeme kalitesizdir, dikkatli kullanılması önerilir' ifadesi eklenmeli.
+      sayfa: 'Anti-Slip Outsole: Designed with sturdy soles that are the perfect base for our girls’ flats consisting of flexible TPR materials that offer a good grip.' | müşteri: Yorum 2, 3, 4, 5, 10, 11, 13: Glitter hemen çıkıyor, kalitesi kötü.
+  - [Beden/Kalıp | değiştir] Ürün sayfasında 'Bir veya iki numara büyük almanız önerilir' ifadesi eklenmeli.
+      sayfa: 'Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.' | müşteri: Yorum 1, 9, 12, 15: Küçük geliyor, bir veya iki numara büyük alınmalı.

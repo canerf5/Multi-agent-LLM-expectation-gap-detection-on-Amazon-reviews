@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        10,
+        11,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "MINIMIZER BRA: Work to reduce the appearance of your bust, added stretch helps you feel more comfortable throughout the day."
+    }
+  ],
+  "ana_risk": "Beden/Kalıp iddiası var, ancak bazı kullanıcılar bedenin çok büyük ve bazıları çok küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "MINIMIZER BRA: Work to reduce the appearance of your bust, added stretch helps you feel more comfortable throughout the day.",
+      "musteri_deneyimi": "Yorum 4, 10, 11: Beden çok büyük geliyor; Yorum 6, 8: Beden çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının daha doğru bir şekilde belirtildiği bir ifade ekleyin; 'Beden kalıbı normalden büyük veya küçük gelebilir, lütfen beden tablosunu kontrol edin.'"
+    }
+  ]
+}

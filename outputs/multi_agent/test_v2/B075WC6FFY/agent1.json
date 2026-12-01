@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Wool Blend",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Hooded cloak design,the front of cloak is button design,very Warm and comfortable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "very Warm and comfortable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Imported",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Button closure",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Easy wearing:front bandage and button, very convenient, suitable for most people wearing",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Occasion:perfect for wedding, party,take photos,outdoor, evening and any special occasions",
+      "iddia_turu": "genel"
+    }
+  ]
+}

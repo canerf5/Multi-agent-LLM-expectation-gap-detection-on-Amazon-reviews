@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "54% Cotton, 38% Polyester, 8% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "A classic skinny legging, shaped from smooth, stretch fabric, creates a put-together look that's equally lounge-worthy",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "A classic skinny legging, shaped from smooth, stretch fabric, creates a put-together look that's equally lounge-worthy",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Available in three lengths: short, regular, and tall",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Model is 5'11\" and wearing size Small, Regular",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Faux front pockets, belt loops, and functional back pockets",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Start every outfit with Daily Ritual's range of elevated basics",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Each piece is made with luxuriously soft fabrics",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "you'll want one in every color",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    }
+  ]
+}

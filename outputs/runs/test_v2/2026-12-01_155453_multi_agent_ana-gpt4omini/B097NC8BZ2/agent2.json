@@ -1,0 +1,68 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Kalite",
+      "ozet": "Kalite kötü, malzeme pilling yapıyor.",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Dikişler kötü, fermuarın etrafında delikler var.",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Fermuar 3 ay sonra kırıldı.",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün lekeli ve kullanılmış geldi.",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "İki yönlü fermuar yok, gece değişiklik zor.",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok küçük, 12-18 ay alındı ama uymuyor.",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Malzeme sert, yumuşak değil.",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

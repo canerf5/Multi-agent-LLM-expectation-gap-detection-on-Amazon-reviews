@@ -1,0 +1,16 @@
+ASIN:         B09ZJ76HW6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5 | sayfa iddiası: 'Please refer to the size chart below carefully before purchase.'
+  - Kalite: yorum 3, 4, 7 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, doğru beden ve kalıp bilgisi veriyor ancak müşteriler ayakkabıların geniş ve dengesiz olduğunu belirtiyor; ayrıca kalite sorunları da yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden bilgisi ile ilgili daha net bilgi ver; 'Geniş kalıp, bir beden küçük almanız önerilir' notu ekle.
+      sayfa: 'Please refer to the size chart below carefully before purchase.' | müşteri: Yorum 1, 2, 5: Ayakkabılar geniş ve dengesiz; kalıp hatalı.
+  - [Kalite | ekle] Ürün açıklamasına kalite ile ilgili uyarı ekle; 'Ürün kalitesi ile ilgili bazı kullanıcılar sorun yaşamıştır' notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 7: Kalite sorunları var; ayakkabılar çabuk bozuluyor ve rahatsız ediyor.
+  - [Malzeme | ekle] Malzeme bilgisine 'arka kısmı sert, dikkatli kullanılması önerilir' notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6: Malzeme sert ve rahatsız; ayakkabının arka kısmı rahatsız ediyor.

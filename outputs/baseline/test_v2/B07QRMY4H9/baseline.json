@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Quality SOLE: Flexible rubber outsole for every day wear"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Durable: Lightweight durable construction Enhances wearability"
+    }
+  ],
+  "ana_risk": "Kalite ve dayanıklılık iddiaları var, ancak müşteriler ürünün düşük kalitede olduğunu ve çabuk bozulduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Quality SOLE: Flexible rubber outsole for every day wear",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Düşük kalite, dikişler çıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrolü artırılmalı ve ürün açıklamasında kalite ile ilgili daha net bilgi verilmeli."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Durable: Lightweight durable construction Enhances wearability",
+      "musteri_deneyimi": "Yorum 3, 4: Ürün çabuk bozuluyor, iç taban ayrılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Dayanıklılık ile ilgili daha net bilgi verilmeli; örneğin, 'günlük kullanım için tasarlanmıştır' gibi ifadeler eklenmeli."
+    }
+  ]
+}

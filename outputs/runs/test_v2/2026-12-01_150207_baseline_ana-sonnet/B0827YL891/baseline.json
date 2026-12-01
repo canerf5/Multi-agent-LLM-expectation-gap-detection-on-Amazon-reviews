@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "Casual women mid rise jean shorts, raw frayed hem ripped denim shorts, comfortable and stretchy."
+    }
+  ],
+  "ana_risk": "Sayfa 'Slim fit stretchy skinny short jeans' diyerek genel bir kalıp tarif ederken müşteriler şortların çok küçük geldiğini, ayrıca ürünün fotoğraftakinden farklı göründüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion.",
+      "musteri_deneyimi": "Yorum 7, 8: Şortlar çok küçük geliyor; 8 beden giyen kız çocuğu sığmadı, bir beden büyük (2x) sipariş eden müşteriye çocuk bedeni gibi geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıbın dar/küçük geldiğini belirten bir uyarı ekle (ör. 'Kalıp küçük gelir; bir beden büyük almanız önerilir') ve beden tablosu ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Casual women mid rise jean shorts, raw frayed hem ripped denim shorts, comfortable and stretchy.",
+      "musteri_deneyimi": "Yorum 4, 6: Ürün fotoğraftakine benzemiyor; kenar püskülü fotoğraftaki gibi değil, ürün resimdekinden çok farklı geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün görsellerini gerçek ürünün püskül/yırtık detaylarını ve kumaş görünümünü yansıtacak şekilde güncelle; yakın çekim gerçek ürün fotoğrafları ekle."
+    }
+  ]
+}

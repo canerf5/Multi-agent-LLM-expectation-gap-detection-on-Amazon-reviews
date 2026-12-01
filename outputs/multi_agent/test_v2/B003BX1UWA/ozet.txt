@@ -1,0 +1,10 @@
+ASIN:         B003BX1UWA
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 3, 4, 6 | sayfa iddiası: 'Heel measures approximately 2"'
+ana_risk:     Sayfada 'Heel measures approximately 2"' iddiası var, ancak kullanıcılar ayakkabıların kısa sürede bozulduğunu bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ayakkabıların dayanıklılığı hakkında daha fazla bilgi verin; kullanıcıların yaşadığı sorunları belirtin.
+      sayfa: 'Heel measures approximately 2"' | müşteri: Yorum 1, 2, 3, 4, 6: Ayakkabılar kısa sürede bozuluyor.

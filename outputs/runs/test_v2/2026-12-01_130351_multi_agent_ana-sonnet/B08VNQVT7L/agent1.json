@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Görsel",
+      "iddia": "Cow Print",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Black White",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "160",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Girl's 3 Piece Swimsuits Cow Print Bikini Bathing Suit with Shorts",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Strap closure",
+      "iddia_turu": "somut"
+    }
+  ]
+}

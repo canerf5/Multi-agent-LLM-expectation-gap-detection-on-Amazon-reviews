@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "Mid Waisted Tummy Control Yoga Capris,19\" Inseam Leggings with Inner Pockets,Black,X-Large"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca X-Large beden etiketi veriyor ve kalıp uyarısı yapmıyor; müşteriler kalıbın küçük geldiğini, kumaşın şeffaf ve ince olduğunu, yıkamalardan sonra bel bandının söküldüğünü ve delik oluştuğunu söylüyor, sayfada kumaş ve dayanıklılık konusunda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 10, 11: Kumaş şeffaf, içini gösteriyor; ince ve ucuz hissettiriyor",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına kumaş içeriği, kumaş kalınlığı ve şeffaflık bilgisini ekle; açık renklerde veya esnetildiğinde kumaşın içini gösterebileceği uyarısını yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Mid Waisted Tummy Control Yoga Capris,19\" Inseam Leggings with Inner Pockets,Black,X-Large",
+      "musteri_deneyimi": "Yorum 2, 4, 6: Kalıp küçük geliyor, bir beden büyük alınması gerekiyor",
+      "islem": "değiştir",
+      "duzeltme": "Beden bölümüne \"Kalıp dar; bir beden büyük almanız önerilir\" notunu ekle ve beden tablosu koy."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 8: Yıkamalardan sonra bel bandı söküldü, birkaç ay yıkamada delik oluştu",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya yıkama ve bakım talimatı ekle; bel bandı ve kumaşın tekrarlı yıkamada zorlanabileceği konusunda dikkat notu yaz."
+    }
+  ]
+}

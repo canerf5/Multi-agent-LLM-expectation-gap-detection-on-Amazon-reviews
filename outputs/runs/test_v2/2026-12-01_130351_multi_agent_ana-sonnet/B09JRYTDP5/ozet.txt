@@ -1,0 +1,13 @@
+ASIN:         B09JRYTDP5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'Adjustable Hook and loop closure for a secure fit and easy on/off,to keep your little one safe, no matter at home or outdoor.'
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa ayarlanabilir cırtlı kapamayla güvenli oturuş vaat ederken müşteriler ayakkabının küçük geldiğini ve bir numara büyük alınması gerektiğini söylüyor; ayrıca dayanıklılık konusunda sayfada bilgi yok ama ayakkabı kısa kullanımda bozuluyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kapama iddiasının yanına kalıp uyarısı ekle: 'Kalıp küçüktür; bir numara büyük alınması önerilir, strap kısa kalabilir.' Beden seçimi bölümüne de aynı notu yaz.
+      sayfa: 'Adjustable Hook and loop closure for a secure fit and easy on/off,to keep your little one safe, no matter at home or outdoor.' | müşteri: Yorum 3, 4: Ayakkabı küçük kalıplı geliyor, bir numara büyük almak gerekiyor; strap kısa geliyor.
+  - [Dayanıklılık | ekle] Sayfaya Velcro, lace delikleri/metal parçalar ve kumaşın dayanıklılığı hakkında gerçekçi bilgi ekle; yoğun günlük kullanımda bu bölgelerin kısa sürede aşınabileceği uyarısını yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Kısa kullanımda Velcro ayrılıyor, lace delikleri ve metal parçalar aşınıyor, kumaş yırtılıyor.

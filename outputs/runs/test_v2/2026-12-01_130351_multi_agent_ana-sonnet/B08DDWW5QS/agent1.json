@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "75% Cotton, 23% Polyester, 1% Nylon, 1% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft Breathable Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Stain Resister Foot Bottom",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Comfortable Full Cushion Foot",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Durable Reinforced Heel & Toe",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "No-slip Stay Up Top",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "footbottom and full cushion footbed provide rugged durability and comfort in this all-purpose work sock",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Designed for feet that require comfort, durability, and quality at all times.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "For Over 95 Years Dickies has been making hard-duty work products built to stand up to whatever life throws at you.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Dickies Work Socks are built with purpose to deliver superior comfort and performance on and off the job.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

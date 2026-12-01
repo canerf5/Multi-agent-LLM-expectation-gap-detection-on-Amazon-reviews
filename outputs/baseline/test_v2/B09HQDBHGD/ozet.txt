@@ -1,0 +1,10 @@
+ASIN:         B09HQDBHGD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'The pajamas feature a light blue background with images of cookies and milk throughout.'
+ana_risk:     Sayfa, beden kalıbı hakkında bilgi veriyor ancak müşteriler ürünün çok küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının küçük olduğu ve bir beden büyük almanız gerektiği bilgisi eklenmeli.
+      sayfa: 'The pajamas feature a light blue background with images of cookies and milk throughout.' | müşteri: Yorum 1, 2, 3: Ürün kalıbı çok küçük geliyor.

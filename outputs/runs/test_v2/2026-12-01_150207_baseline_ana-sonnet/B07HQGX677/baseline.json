@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        8,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün normal bedene göre çok küçük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 8, 11, 13: Ürün çok küçük geliyor, belirtilen bedenden küçük; normal bedenden 1-2 beden büyük sipariş edilmesi gerektiği belirtiliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya beden tablosu ve kalıp uyarısı ekle: 'Kalıp küçük geliyor; normal bedeninizden 1-2 beden büyük sipariş etmeniz önerilir.'"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Extra Long - 40\"-42\""
+    }
+  ],
+  "ana_risk": "Sayfa, 'Extra Long - 40\"-42\"' iddiasında bulunuyor ancak müşteriler kısa ve belin bol olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Extra Long - 40\"-42\"",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Kısa ve belin bol olması",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında bedenin kısa olduğu bilgisini ekleyin."
+    }
+  ]
+}

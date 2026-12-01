@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Please select size according to our size guide in product description before purchase."
+    }
+  ],
+  "ana_risk": "Sayfa \"Please select size according to our size guide in product description before purchase.\" diyerek beden rehberine yönlendiriyor, ancak müşteriler bedenlerin küçük kaldığını ve pantolon/üstün giyilemediğini bildiriyor; üstelik açıklama bölümü boş olduğundan atıf yapılan beden rehberi sayfada yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please select size according to our size guide in product description before purchase.",
+      "musteri_deneyimi": "Yorum 6, 7, 8, 9: Bedenler gerçeğe uygun değil, kalıp çok küçük; 3x giyen müşteri 4x sipariş etmesine rağmen pantolonu giyemedi, üst (bluz) pantolondan daha küçük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Açıklama boş olduğu için atıf yapılan beden rehberini ekle; ifadeyi 'kalıp küçük geliyor, bir beden büyük almanız önerilir' uyarısıyla değiştir ve üst ile pantolon için ayrı ölçü tablosu koy."
+    }
+  ]
+}

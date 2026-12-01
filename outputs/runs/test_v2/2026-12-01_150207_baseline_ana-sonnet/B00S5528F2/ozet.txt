@@ -1,0 +1,10 @@
+ASIN:         B00S5528F2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'Sizes are athletic fit so order a larger size to ensure a looser fit.'
+ana_risk:     Sayfa "Sizes are athletic fit so order a larger size to ensure a looser fit." diyerek kalıp uyarısı verirken, müşteriler (özellikle XL için) eldivenin yine de küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp uyarısını güçlendir: "Kalıp küçük geliyor; XL bile bazı kullanıcılara küçük geldi, bir beden büyük almanız önerilir" notunu ekle ve beden tablosuna el/parmak ölçüsü bilgisini (parmak uzunluğu ölçüsü dahil) ekle.
+      sayfa: 'Sizes are athletic fit so order a larger size to ensure a looser fit.' | müşteri: Yorum 3, 4: Eldiven küçük geliyor; XL bile eline küçük geldi (orta ve işaret parmağı tabanından orta parmak ucuna 4" ölçülmüş).

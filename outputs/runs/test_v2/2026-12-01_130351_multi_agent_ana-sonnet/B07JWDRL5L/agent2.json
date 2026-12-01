@@ -1,0 +1,127 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğrafta süet gibi görünüyor ama gerçekte süet değil, ucuz görünen deri/malzeme; fotoğraftakinden farklı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Çiftin iki botu farklı numarada geldi (7 ve 8), üretim/kontrol hatası",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban düz ve kaygan, sert zeminde tutuş yok; yürümesi zor",
+      "yorum_numaralari": [
+        3,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Normal numara büyük geliyor; bir-iki numara büyük, bol ve ayakta kayıyor",
+      "yorum_numaralari": [
+        4,
+        7,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bot gövdesi/genişliği geniş geliyor (ayak genişliği bol)",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Baldıra/bacağa uymadı, dar geldi",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Plastik gibi görünüyor ve ucuz hissettiriyor; iç kısımdaki köpük kumaş kötü",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban/iç tabanlar çok rahatsız edici",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Malzeme çok düşük kaliteli",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Bir kez giyildikten sonra topuk kapağı koptu",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz görünüyor, fiyatına göre kalitesiz, genel kalite şikayeti",
+      "yorum_numaralari": [
+        10,
+        12,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün geç geldi, etkinlikte kullanılamadı",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    },
+    {
+      "tip": null,
+      "ozet": "Daha önce giyilmiş/iade edilmiş ürün gönderildi",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    }
+  ]
+}

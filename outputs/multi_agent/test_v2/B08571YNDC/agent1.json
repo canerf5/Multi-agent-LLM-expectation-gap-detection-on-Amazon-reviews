@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Water-friendly, Quick-dry Fabric",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "EVA Insole with Cushioned Lining",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Anti-slip Rubber with Abrasion-resistance",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Adjustable Hook&Loop Clousure with Closed-toe Design",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Closed Toe Design",
+      "iddia_turu": "somut"
+    }
+  ]
+}

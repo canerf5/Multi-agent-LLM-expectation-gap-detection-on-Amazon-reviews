@@ -1,0 +1,19 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [6]",
+    "tek konu kuralı: yorum 6 hem Beden/Kalıp hem Malzeme için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B0BQ8FZ7NT",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 8,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 6 birden fazla ilgili grupta (grup 2 ve 5)"
+  ],
+  "sure_duvar_sn": 15.816,
+  "time": "2026-12-01T13:25:06+00:00"
+}

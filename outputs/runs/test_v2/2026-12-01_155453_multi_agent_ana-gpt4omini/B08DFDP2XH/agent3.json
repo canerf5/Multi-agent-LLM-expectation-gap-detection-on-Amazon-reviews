@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "you’ll find a great-fitting lady pajama set from our wide size range of S-3X."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        8,
+        13
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    }
+  ],
+  "ana_risk": "Sayfa, 'S-3X beden aralığı' sunuyor ancak müşteriler 'küçük geldi' ve 'yıkandığında daha da küçülüyor' diyor; ayrıca '100% pamuk' iddiası var ama 'kumaş kalitesi kötü, ince ve ucuz' şikayetleri var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "you’ll find a great-fitting lady pajama set from our wide size range of S-3X.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 10, 11: Küçük geldi, yıkandığında daha da küçülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin küçük geldiğini belirtin; 'Bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Yorum 4, 8, 13: Kumaş kalitesi kötü, ince ve ucuz.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha fazla bilgi verin; 'Kumaşın ince ve ucuz olduğu belirtilmeli.'"
+    }
+  ]
+}

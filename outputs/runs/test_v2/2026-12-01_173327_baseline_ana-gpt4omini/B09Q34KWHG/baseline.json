@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "SIZE NOTICE: Size runs large, please check the size chart and condsider ordering one size down."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve kalıp ile ilgili sorunlar var; sayfada büyük beden uyarısı var ama yorumlar bu kalıpların uygun olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SIZE NOTICE: Size runs large, please check the size chart and condsider ordering one size down.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 5: Beden kalıbı uygun değil, büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının daha net bir şekilde açıklanması; 'Kalıp geniş, bir beden küçük almanız önerilir' notu eklenmeli."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4: Malzeme çok ses çıkarıyor ve sert.",
+      "islem": "ekle",
+      "duzeltme": "Malzemenin özellikleri hakkında bilgi eklenmeli; 'Malzeme ince ve sesli, dikkatli kullanılmalı' notu eklenmeli."
+    }
+  ]
+}

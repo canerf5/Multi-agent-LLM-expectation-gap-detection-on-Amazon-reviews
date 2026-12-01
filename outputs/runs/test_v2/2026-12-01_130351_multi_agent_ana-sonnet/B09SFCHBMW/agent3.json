@@ -1,0 +1,57 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        8,
+        9,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "LONGER - Full length to cover you from head to toe."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        5,
+        6,
+        14,
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "THICKER - 2.5x thicker than the average fleece mens robe."
+    }
+  ],
+  "ana_risk": "Sayfa bornozu \"2.5x thicker\" diye vaat ediyor, oysa müşteriler kumaşı ince ve ucuz hissettiğini, tüy bıraktığını ve kolların kısa kaldığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "THICKER - 2.5x thicker than the average fleece mens robe.",
+      "musteri_deneyimi": "Yorum 7, 10: Kumaş önceki alıma göre daha ince ve ucuz hissettiriyor, ince battaniye poları gibi.",
+      "islem": "kaldır",
+      "duzeltme": "\"2.5x thicker than the average fleece mens robe\" ifadesini sayfadan kaldır; yerine doğrulanabilir kumaş kalınlığı/gramaj bilgisini yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Soft Plush Fleece Hooded Bathrobe",
+      "musteri_deneyimi": "Yorum 2, 5, 6, 14: Kumaş tüy/pamuk bırakıyor, yıkamada topaklanıyor ve her yeri tüy kaplıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Açıklamaya uyarı ekle: kumaş ilk kullanımlarda ve yıkamada tüy bırakabilir, topaklanabilir; ilk yıkamayı ayrı yapmayı öner."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "LONGER - Full length to cover you from head to toe.",
+      "musteri_deneyimi": "Yorum 3, 8, 9, 11, 15: Kollar kısa geliyor; beden büyütmek kol boyunu uzatmıyor, kol bileğin 5-6 inç üstünde kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Full length ... head to toe\" ifadesini kaldırıp kol boyunun kısa kaldığını, bedeni büyütmenin kol boyunu uzatmadığını ve kolların bileğin yaklaşık 5-6 inç üstünde bitebildiğini belirten bir kalıp uyarısı ve kol boyu ölçüsü ekle."
+    }
+  ]
+}

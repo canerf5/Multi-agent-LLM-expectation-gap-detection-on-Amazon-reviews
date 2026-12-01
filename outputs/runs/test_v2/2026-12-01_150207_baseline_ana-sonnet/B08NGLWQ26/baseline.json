@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        6,
+        10
+      ],
+      "sayfa_iddiasi": "Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        7,
+        14
+      ],
+      "sayfa_iddiasi": "Each slipper is fitted with a multi-density cushioned insole topped with memory foam for a cloud-like feeling on your feet."
+    }
+  ],
+  "ana_risk": "Sayfa \"Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.\" diyerek net numara aralıkları vaat ediyor, ancak müşteriler terliğin küçük geldiğini (7 numara Medium'un dar kalması, 10 wide numaranın ayağa girmemesi) bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.",
+      "musteri_deneyimi": "Yorum 2, 6, 10: Terlik beklenenden küçük geliyor; 7 numara ayak Medium'da dar kalıyor, 10 wide numara ayağa hiç girmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosuna kalıbın küçük geldiği uyarısını ekle: \"Kalıp dar; normal numaranız iki beden arasındaysa veya geniş ayaksanız bir beden büyük alın.\" Numara aralığı ifadesini bu uyarıyla birlikte ver."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 9, 12: Ayağı çıkarırken iç taban/astar dışarı çıkıyor ve bir sonraki girişte yeniden yerleştirmek gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "İç tabanın çıkarılabilir olduğunu ve terliği çıkarırken yerinden çıkabildiğini belirten bir not ekle; iç tabanın nasıl takılacağını gösteren bir görsel veya kısa açıklama ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Each slipper is fitted with a multi-density cushioned insole topped with memory foam for a cloud-like feeling on your feet.",
+      "musteri_deneyimi": "Yorum 4, 7, 14: Tabanda destek ve yumuşaklık yok, taban ince ve yastıksız hissediliyor; çorapsız iç yüzey kaba ve tırtıklı.",
+      "islem": "değiştir",
+      "duzeltme": "\"cloud-like feeling\" ifadesini kaldır; yerine iç taban kalınlığı ve destek düzeyi hakkında gerçekçi bilgi yaz, ayrıca çorapsız kullanımda iç yüzeyin kaba hissedilebileceğini belirt."
+    }
+  ]
+}

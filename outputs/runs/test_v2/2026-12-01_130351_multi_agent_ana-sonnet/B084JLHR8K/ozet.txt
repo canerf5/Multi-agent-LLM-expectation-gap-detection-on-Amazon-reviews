@@ -1,0 +1,10 @@
+ASIN:         B084JLHR8K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 8, 9, 10, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada ayakkabının genişliği/kalıbı hakkında bilgi yok, oysa müşteriler geniş (wide) numaraya rağmen ayakkabının çok dar geldiğini ve ayağın sığmadığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp uyarısı ekle: 'Kalıp dardır; geniş (wide) numarada bile ayağa dar gelebilir, geniş ayaklar için bir beden büyük almanız önerilir.' Ayrıca ayak genişliğine göre kalıp bilgisini içeren bir beden/genişlik tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 8, 9, 10, 12: Geniş (wide) numara olmasına rağmen ayakkabı çok dar geliyor, ayak sığmıyor.

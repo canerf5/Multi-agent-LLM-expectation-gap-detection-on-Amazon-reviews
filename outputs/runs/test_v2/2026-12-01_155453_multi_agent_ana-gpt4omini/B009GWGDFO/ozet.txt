@@ -1,0 +1,10 @@
+ASIN:         B009GWGDFO
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'Genuine Leather'
+ana_risk:     Sayfada 'Gerçek Deri' iddiası var, ancak müşteriler kalitenin kötü olduğunu ve ürünün soyulduğunu bildiriyor.
+öneriler:
+  - [Kalite | değiştir] Ürün sayfasında 'Kalite sorunları yaşanabilir; dikkatli kullanılması önerilir' ifadesi ekleyin.
+      sayfa: 'Genuine Leather' | müşteri: Yorum 1, 2: Kalitesi kötü, soyuluyor.

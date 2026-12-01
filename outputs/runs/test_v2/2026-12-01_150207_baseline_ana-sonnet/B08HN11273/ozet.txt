@@ -1,0 +1,16 @@
+ASIN:         B08HN11273
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 7, 12 | sayfa iddiası: 'These adjustable parts offers a perfect fit and block the wind out, effectively keep warm'
+  - Kalite: yorum 4, 8 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 5, 6, 10, 11 | sayfa iddiası: 'The softshell jacket adopts 95% polyester and 5% spandex with superior durability and resilience'
+ana_risk:     Sayfa "perfect fit" vaat ederken müşteriler ceketin küçük geldiğini, fermuarın ilk kullanımda bozulduğunu ve birkaç hafta/ay içinde çalışmaz hale geldiğini bildiriyor; fermuar kalitesi konusunda sayfada bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Perfect fit" ifadesini kaldır; "Kalıp küçük/dar, Avrupa bedeni ölçülerine göre; bir beden büyük almanız önerilir" notunu ve beden ölçü tablosunu ekle.
+      sayfa: 'These adjustable parts offers a perfect fit and block the wind out, effectively keep warm' | müşteri: Yorum 1, 2, 7, 12: Ceket küçük geliyor, Avrupa bedeni gibi; bir beden büyük sipariş edilmesi gerekiyor.
+  - [Kalite | ekle] Fermuarın türü ve yapısı (ince dişli fermuar) hakkında bilgi ekle; fermuar için ilk kullanımda dikkat edilmesi gereken uyarıyı belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 8: Fermuar ilk kullanımda koptu/bozuldu, tasarımı kötü.
+  - [Dayanıklılık | değiştir] "superior durability and resilience" ifadesini sayfadan kaldır; fermuarın dişlerinin kapanmama sorunu yaşanabileceğini belirten bakım/kullanım notu ekle.
+      sayfa: 'The softshell jacket adopts 95% polyester and 5% spandex with superior durability and resilience' | müşteri: Yorum 5, 6, 10, 11: Fermuar 3 kullanım, 2 hafta, 1-2 ay içinde kapanmaz hale geldi.

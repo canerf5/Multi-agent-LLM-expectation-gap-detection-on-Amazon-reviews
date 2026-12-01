@@ -1,0 +1,10 @@
+ASIN:         B08VNQVT7L
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 7, 8 | sayfa iddiası: '3 Piece Swimsuits'
+ana_risk:     Sayfa, '3 Piece Swimsuits' iddiasında bulunuyor ancak müşteriler çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının küçük olduğu bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: '3 Piece Swimsuits' | müşteri: Yorum 1, 2, 3, 4, 7, 8: Çok küçük geldi

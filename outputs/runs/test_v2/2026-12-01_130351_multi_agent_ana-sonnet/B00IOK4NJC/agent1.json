@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Leather",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Heel measures approximately 1.25\"",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Leather wingtip derby shoe featuring longwing brogueing and four-eyelet laces",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Leather wingtip derby shoe featuring longwing brogueing and four-eyelet laces",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "The wingtip detailing and precise brogue details help add a punch to suits, sweaters, dress shirts and pants.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "The Cole Haan Men's Great Jones XI L Wing Oxford has it all: form, function and comfort.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Cole Haan's innovative Grand.OS technology keeps you comfortable from desk to dinner",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "lightweight EVA midsole and rubber outsole for comfort and flexibility",
+      "iddia_turu": "somut"
+    }
+  ]
+}

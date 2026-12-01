@@ -1,0 +1,10 @@
+ASIN:         B08R8LYNB6
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 4, 5, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün yıkama sonrası küçülmeyeceğini iddia ediyor ancak müşteriler yıkama sonrası ürünün küçüldüğünü belirtiyor.
+öneriler:
+  - [Dayanıklılık | ekle] Yıkama sonrası ürünün küçülme ihtimali hakkında bilgi ekleyin; 'Ürünü yıkarken dikkatli olun, yıkama sonrası küçülme olabilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4, 5, 6: Yıkama sonrası ürün küçüldü.

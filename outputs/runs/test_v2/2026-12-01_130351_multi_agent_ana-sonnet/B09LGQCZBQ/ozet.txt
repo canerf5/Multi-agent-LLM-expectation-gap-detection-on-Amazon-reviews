@@ -1,0 +1,13 @@
+ASIN:         B09LGQCZBQ
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 3, 5 | sayfa iddiası: 'Rubber sole'
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa yalnızca "Rubber sole" diyerek malzemeyi tanımlarken müşteriler taban ve üstün sert, esnek olmayan ve blok gibi hissettiğini söylüyor; ayrıca ayakkabı büyük geliyor ve sayfada beden/kalıp konusunda bilgi yok.
+öneriler:
+  - [Malzeme | değiştir] "Rubber sole" ifadesini genişlet: taban ve üst kısmın sert, az esnek bir yapıda olduğunu ve ilk kullanımda sert hissedilebileceğini belirt.
+      sayfa: 'Rubber sole' | müşteri: Yorum 3, 5: Taban ve üst kısım sert, esnek değil; ayakkabı blok gibi ağır hissettiriyor
+  - [Beden/Kalıp | ekle] Beden bölümüne kalıp uyarısı ekle: "Kalıp büyük; bir numara küçük almanız önerilir."
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4: Ayakkabı büyük geliyor, bir numara küçük almak gerekiyor

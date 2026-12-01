@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Made of high quality non-woven fabric - waterproof and durable.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "High quality waterproof and breathable materials prevent moisture and keep your shoes.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Length: 11-3/8\" X Width: 9-1/2\" X Height 18-1/2\" 3, can accommodate most leather boots, cowboy boots, snow boots, etc.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Keep your boots in tip top shape and free of dust and dirt.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Keep the boots in top shape to avoid dust and dirt.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Always dry and ventilated.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B06XSHJB4G
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: 'Comfortable and high quality'
+ana_risk:     Sayfa "Comfortable and high quality" gibi genel bir kalite iddiasında bulunuyor, ancak müşteriler sandaletlerin bir ay içinde dağıldığını ve tabanlığın üçüncü kullanımda taban kısmından ayrıldığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "high quality" genel ifadesini kaldır; yerine tabanlığın ve taban yapısının uzun süreli kullanımda ayrılabildiğini, yorumlarda bir ay ile üç kullanım içinde dağılma/ayrılma bildirildiğini belirten gerçekçi bir kullanım notu yaz.
+      sayfa: 'Comfortable and high quality' | müşteri: Yorum 1, 4: Sandaletler bir ay sonra dağılmaya başladı; tabanlık üçüncü kullanımda tabandan ayrıldı.

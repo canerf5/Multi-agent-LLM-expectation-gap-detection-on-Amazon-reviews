@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material:Cotton blend",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Clothing Length:Short",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Pattern Type:Solid",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Bohemian style,Perfect for summer,for beach jumpsuit romper",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "NOTE:This is Asia size,We are 1 or 2 sizes smaller than European and American people.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Please kindly check the picture for the size detail before you buy it.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Color:Black",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Style:Fashion",
+      "iddia_turu": "genel"
+    }
+  ]
+}

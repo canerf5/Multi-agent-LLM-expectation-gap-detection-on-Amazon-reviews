@@ -1,0 +1,13 @@
+ASIN:         B07CV6JRFP
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3 | sayfa iddiası: 'Material: Cork sole, synthetic leather, premium man made material durable.'
+  - Kalite: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'premium man made material durable' iddiasında bulunuyor; ancak müşteriler malzemenin kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver; 'kalitesiz görünüyor' gibi ifadeleri ekle.
+      sayfa: 'Material: Cork sole, synthetic leather, premium man made material durable.' | müşteri: Yorum 1, 2, 3: Malzeme kalitesiz görünüyor ve ucuz duruyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekle; 'kalite beklentisi düşük' gibi bir uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Ürün kalitesi düşük, daha iyi bir kalite bekliyordum.

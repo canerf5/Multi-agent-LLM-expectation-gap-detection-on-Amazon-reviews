@@ -1,0 +1,113 @@
+{
+  "tag": "agent2:B07HH9G3VM",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4912,
+    "output_tokens": 806,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0106355,
+  "sure_sn": 6.052,
+  "created": "2026-12-01T11:43:15+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Big Shrinkage Problem — I wear XL and ordered same. After 6-7 wash and drys the shirts have shrunk so badly I can't wear. Sometimes I have to order an L, but these are now about a Medium size. I guess you get what you pay for. Great price, bad quality.\n\n2) [1★] Boxy and baggy — Boxy and baggy. Returned. Not a slim fit!\n\n3) [1★] If You Need A Shrink, This Is Your Shirt! — Unbelievable amount of shrinkage. Large slim fit when from good fit to unwearable. Have purchased numerous Amazon Essential wardrobe items, and this is the first time I have been extremely disappointed!\n\n4) [2★] Very tight in the neck — Like other customers, I kept thinking I had the shirt backward. I did not. Bought this for a comfy loose shirt. This isn’t it.\n\n5) [1★] Completely disappointed — So to start it is a heavy shirt, lets not kid ourselves, its itchy after first wash even and unfortunately, its short, barely reaches my waist and worst of all, its so damn wide, it looks like it fits a really short fat person, probably will never buy anything like this again\n\n6) [1★] Inconsistent quality don't recommend — Two pack, same size, two completely differently fitting shirts. One was also stitched so weird, like it felt back-to-front and crimped randomly = unwearable. The other was ok but wide sleeves. Makes you wonder how many of these someone has to churn out in a day and hope Amazon checks on the conditions of those at the far end of their supply chain.\n\n7) [1★] Way too Tight. Return ASAP — These are NOT big and tall men's shirts. Way too small.\n\n8) [2★] Fits like the price, cheap! — Have usually had good luck with Amazon brand clothing. This item - not so much. The shirts were way too small. They barely met my waist area. They were also super cheap in terms of the cotton. Had to return. Keep looking!\n\n9) [2★] Faded and shrunk after 1 wash — Fit as expected, until they went through the wash. Shirts shrunk and faded after the first wash.\n\n10) [2★] Oversized and boxy — My husband is a true medium. These shirts had a great fabric but the cut was odd. It was huge in the torso. Price is amazing but the cut wasn't justifiable. These were returned.\n\n11) [2★] Neck is way too high and tight — The neck hole on these shirts is tiny and as result it sits way too high and tight on me. I do not have a thick neck at all either\n\n12) [2★] Buy up a size, shrinks a lot — Bought an XXL, and it seemed to fit upon arrival. Washed, and they shrunk about a whole size. Other than that, ok quality, and nice design. Maybe buy up a couple sizes if you like these.\n\n13) [2★] Washes poorly, shrinks after one chcke — These shrunk a lot after just one wash/dry, and the collars became extremely uncomfortable. Wouldn’t recommend.\n\n14) [1★] Damaged on arrival — Coffee stain? Blood stain? Either way, returned!\n\n15) [2★] Order a size up — Good length but tighter than I figured. Also shrinks really bad in the washer",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Yıkama/kurutmadan sonra çok çekiyor, bir iki beden küçülüp giyilemez hale geliyor",
+        "yorum_numaralari": [
+          1,
+          3,
+          9,
+          12,
+          13,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Kalıp çok geniş ve kutu gibi, slim fit değil, gövde çok bol",
+        "yorum_numaralari": [
+          2,
+          5,
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Boyun açıklığı çok dar ve yüksek, boğazı sıkıyor",
+        "yorum_numaralari": [
+          4,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Beden küçük ve dar geliyor, bel hizasına zor ulaşıyor",
+        "yorum_numaralari": [
+          7,
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş ağır ve ilk yıkamadan sonra kaşındırıyor",
+        "yorum_numaralari": [
+          5
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Aynı beden iki ürün farklı oturuyor, biri tuhaf ve düzensiz dikilmiş, giyilemez",
+        "yorum_numaralari": [
+          6
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Pamuk çok ucuz ve ince kalitede",
+        "yorum_numaralari": [
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Renk",
+        "ozet": "İlk yıkamadan sonra renk soldu",
+        "yorum_numaralari": [
+          9
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Ürün lekeli/hasarlı geldi (kahve veya kan lekesi gibi)",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

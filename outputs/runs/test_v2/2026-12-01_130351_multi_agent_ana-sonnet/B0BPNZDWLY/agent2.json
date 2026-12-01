@@ -1,0 +1,41 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Kalite",
+      "ozet": "Sağ ayakkabıda garip bir kıvrım var, ayak başparmağını sıkıştırıyor; sadece sağ ayakta üretim hatası gibi",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı çok dar, ayakları sıkıyor; her zamanki numara olmasına rağmen olmadı",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kısa süre kullanımdan sonra ayakkabı yanlardan ve ayak parmağı bölgesinden yırtılmaya/sökülmeye başlıyor",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban sert ve düz, koşu için uygun değil",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B0C67ZB164
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 8, 11, 13, 14 | sayfa iddiası: 'Fit Type: Regular'
+  - Görsel: yorum 4, 10 | sayfa iddiası: "Lee Women's Misses Secretly Shapes Regular Fit Straight Leg Jean"
+  - Malzeme: yorum 1, 5 | sayfa iddiası: '69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex'
+ana_risk:     Sayfa "Regular Fit Straight Leg Jean" ve "Fit Type: Regular" vaat ediyor, ancak müşteriler pantolonun dar/küçük geldiğini ve straight değil bol paçalı (flare) olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Fit Type: Regular" ifadesini kalıbın dar geldiğini belirten bir notla değiştir: "Kalıp dar oturuyor; bir beden büyük almanız önerilir." Beden tablosuna da ekle.
+      sayfa: 'Fit Type: Regular' | müşteri: Yorum 8, 11, 13, 14: Aynı beden başka yerden alınanlara göre çok dar, tayt gibi oturuyor; 12 beden alan 10 gibi geldiğini söylüyor.
+  - [Görsel | değiştir] Başlıktaki "Straight Leg" ifadesini düzelt veya paça kesiminin hafif bol/flare olduğunu belirt. Paça genişliğini gösteren yan profil fotoğrafı ekle.
+      sayfa: "Lee Women's Misses Secretly Shapes Regular Fit Straight Leg Jean" | müşteri: Yorum 4, 10: Pantolon straight leg değil, paçası bot kesim (flare) geliyor.
+  - [Malzeme | ekle] Malzeme bölümüne koyu renklerin tiftik ve tüyü çekebildiği uyarısını ekle; lint roller önerisi yaz.
+      sayfa: '69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex' | müşteri: Yorum 1, 5: Özellikle siyah renk tiftik, toz ve tüyü aşırı çekiyor.

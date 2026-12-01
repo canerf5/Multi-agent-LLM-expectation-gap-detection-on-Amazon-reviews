@@ -1,0 +1,13 @@
+ASIN:         B086ZRNCXV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5 | sayfa iddiası: 'A comfortable low heel with total stability for everyday wear.'
+  - Kalite: yorum 2, 6 | sayfa iddiası: 'A comfortable low heel with total stability for everyday wear.'
+ana_risk:     Sayfa, ürünün rahat ve stabil olduğunu vaat ediyor; ancak müşteriler rahatsızlık ve uyumsuzluk yaşadıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının dar olduğu ve bedenlerin standart ölçülerden farklı olabileceği bilgisi eklenmeli.
+      sayfa: 'A comfortable low heel with total stability for everyday wear.' | müşteri: Yorum 1, 3, 5: Rahat değil, uyum sağlamıyor, yanlış beden geldi.
+  - [Kalite | değiştir] Ürünün kalitesinin ve dayanıklılığının artırıldığına dair bilgi eklenmeli.
+      sayfa: 'A comfortable low heel with total stability for everyday wear.' | müşteri: Yorum 2, 6: Kalite düşük, ayak bileği kısmı rahatsız ediyor.

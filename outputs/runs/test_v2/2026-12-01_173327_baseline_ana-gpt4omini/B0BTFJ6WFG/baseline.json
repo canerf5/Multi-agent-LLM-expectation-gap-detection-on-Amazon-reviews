@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "MEN'S SIZE GUIDE: Small fits men's size 7-8, Medium fits 9-10, Large fits 11-12 and X-Large fits 13-14. If you are between sizes, please consider the next size up."
+    }
+  ],
+  "ana_risk": "Sayfa, beden rehberine rağmen ürünün küçük geldiğini belirten yorumlar alıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "MEN'S SIZE GUIDE: Small fits men's size 7-8, Medium fits 9-10, Large fits 11-12 and X-Large fits 13-14. If you are between sizes, please consider the next size up.",
+      "musteri_deneyimi": "Yorum 2, 4: Ürün küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden rehberine 'kalıp dar; bir beden büyük almanız önerilir' notu ekle."
+    }
+  ]
+}

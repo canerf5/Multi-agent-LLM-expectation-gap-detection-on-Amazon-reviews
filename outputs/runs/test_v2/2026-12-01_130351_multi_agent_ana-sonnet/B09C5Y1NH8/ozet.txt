@@ -1,0 +1,16 @@
+ASIN:         B09C5Y1NH8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 15 | sayfa iddiası: 'Size from 14W-50W.'
+  - Görsel: yorum 4, 13 | sayfa iddiası: 'A plain t shirts for women feature side twist knot, plus size, off shoulder design, trendy and cute'
+  - Malzeme: yorum 3, 10 | sayfa iddiası: 'Sexy plus size tops are Soft and comfortable, a soft-skin care & stretch well fabric,lightweight for women summer/fall tops.'
+ana_risk:     Sayfa 14W-50W beden aralığı sunarken müşteriler ürünün normal bedene göre çok bol geldiğini, fotoğraftaki gibi durmadığını ve kumaşın ince/ucuz hissettirdiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden aralığının yanına 'Kalıp büyük geliyor; normal bedeninizden 1-2 beden küçük almanız önerilir' uyarısı ekle.
+      sayfa: 'Size from 14W-50W.' | müşteri: Yorum 1, 15: Beden büyük geliyor, normal bedene göre çok bol; 1-2 beden küçük alınmalı.
+  - [Görsel | değiştir] Ürün fotoğraflarını gerçek kalıbı ve omuz kesimini yansıtan çekimlerle değiştir; farklı vücut tiplerinde giyilmiş gerçek müşteri fotoğrafları ekle.
+      sayfa: 'A plain t shirts for women feature side twist knot, plus size, off shoulder design, trendy and cute' | müşteri: Yorum 4, 13: Ürün fotoğraftaki gibi görünmüyor; kalıp kare, omuz kesimi garip.
+  - [Malzeme | değiştir] 'Soft-skin care' gibi genel ifadeleri kaldırıp kumaşın ince ve hafif olduğunu belirt; kumaş kalınlığı ve doku bilgisini ekle.
+      sayfa: 'Sexy plus size tops are Soft and comfortable, a soft-skin care & stretch well fabric,lightweight for women summer/fall tops.' | müşteri: Yorum 3, 10: Kumaş ince ve ucuz hissi veriyor; yumuşak pamuklu görünümde değil.

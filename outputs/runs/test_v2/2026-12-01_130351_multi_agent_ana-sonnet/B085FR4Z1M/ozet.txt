@@ -1,0 +1,16 @@
+ASIN:         B085FR4Z1M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 8, 9, 10 | sayfa iddiası: 'FULL BRIEF CUT: The most classic cut, the full brief cut, sits right below the belly button with hassle-free, full seat coverage.'
+  - Dayanıklılık: yorum 2, 3, 5, 11 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 12, 15 | sayfa iddiası: 'Our underwear is made of ultra soft, high quality nylon and spandex that provides comfort and support from day to night.'
+ana_risk:     Sayfa tam kapsayan klasik 'full brief' kesim vaat ederken müşteriler ürünün dar, kısa kesimli ve küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Tam kapsama vaadini düzelt; kalıp uyarısı ekle: 'Kalıp dar ve kısa kesimlidir, eski modellere göre küçük gelebilir; bir beden büyük almanız önerilir.'
+      sayfa: 'FULL BRIEF CUT: The most classic cut, the full brief cut, sits right below the belly button with hassle-free, full seat coverage.' | müşteri: Yorum 4, 8, 9, 10: Beden küçük geliyor, kalıp dar ve kısa kesilmiş, eski modellerden küçük.
+  - [Dayanıklılık | ekle] Dikiş, bel lastiği ve bacak ağzının yıkama sonrası dayanımına dair bilgi ve yıkama uyarısı ekle; sayfada dayanıklılık konusunda gerçekçi, doğrulanmış bir ifade kullan.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 5, 11: Yıkama veya birkaç kullanımdan sonra dikişler, bel lastiği ve bacak ağzı sökülüyor, dağılıyor.
+  - [Malzeme | değiştir] 'High quality' ve 'ultra soft' gibi genel ifadeleri kaldır; kumaş kalınlığı, esneklik düzeyi ve tüylenme/topaklanma eğilimi bilgisini ekle.
+      sayfa: 'Our underwear is made of ultra soft, high quality nylon and spandex that provides comfort and support from day to night.' | müşteri: Yorum 12, 15: Kumaş değişmiş; fazla esniyor, ince, daha az rahat ve tüylenip topaklanıyor.

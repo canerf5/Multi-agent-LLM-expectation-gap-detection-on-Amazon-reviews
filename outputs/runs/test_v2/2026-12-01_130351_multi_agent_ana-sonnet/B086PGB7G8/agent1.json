@@ -1,0 +1,59 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "79% Polyester, 21% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "BioEndurance: Long-lasting with 21% bio-based material",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "BioEndurance: Long-lasting with 21% bio-based material",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Block the Burn: UPF 50+ protection blocks up to 98% of the sun’s harmful rays",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "HydroBra: High Support Bra with Powerful Mesh, Removable Cups and Plush Elastic",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Moderate leg height",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Front panel compression mesh liner",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "It features core compression at the shirred front for a flattering silhouette, and a Hydrobra that offers high support.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Made from chlorine-resistant fabric with Block the Burn UPF 50+ sun protection",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Made from chlorine-resistant fabric with Block the Burn UPF 50+ sun protection",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "This retro-inspired swimsuit is ready for the sun and fun.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

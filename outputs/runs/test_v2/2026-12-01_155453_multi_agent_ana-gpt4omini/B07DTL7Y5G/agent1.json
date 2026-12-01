@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton fabric is soft and comfortable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Relaxed fit: Cut generously in the chest and waist. Size up for a looser fit.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "A vibrant print adds tropical appeal to this casual aloha shirt",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "unique prints, carefree colors, and lived-in fabrics give you a day-at-the-beach feeling",
+      "iddia_turu": "genel"
+    }
+  ]
+}

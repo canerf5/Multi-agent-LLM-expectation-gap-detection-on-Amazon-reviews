@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Thermoplastic Polyurethane sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Slip-on Ankle Design Allows You Easily Put On/off.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Better for Working/Casual/Gym/Athletic/Walking/Running/Indoor/Sports/Outdoor/Travel/Exercise/Workout and Any Occasion.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Multi-Color Choose: Black/Red/Pink/Orange/Navy Blue/Yellow/Purple/Rose Red/White/Fluorescent Green/Dark Grey and So On.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

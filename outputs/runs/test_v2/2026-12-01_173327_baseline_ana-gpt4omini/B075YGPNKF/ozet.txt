@@ -1,0 +1,13 @@
+ASIN:         B075YGPNKF
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4 | sayfa iddiası: 'For High Impact, Please Select Smaller Size & For Light or Medium Impact, Please Select Right Size.'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'We are using Stretchy & Soft comfy fabric which is perfect for both Workout and Casaul wear.'
+ana_risk:     Sayfa, yüksek yoğunluklu aktiviteler için uygun bir destek sunduğunu iddia ediyor, ancak müşteriler ürünün destekten yoksun olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Küçük beden almanız gerektiği uyarısını daha net ifade edin.
+      sayfa: 'For High Impact, Please Select Smaller Size & For Light or Medium Impact, Please Select Right Size.' | müşteri: Yorum 1, 4: Ürün kalıbı küçük, büyük geldi.
+  - [Malzeme | değiştir] Malzemenin ince olduğunu ve destek sağlamadığını belirtin.
+      sayfa: 'We are using Stretchy & Soft comfy fabric which is perfect for both Workout and Casaul wear.' | müşteri: Yorum 2, 3: Malzeme ince ve destek vermiyor.

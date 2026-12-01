@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "This softshell jacket includes a drawcord adjustable hood, cuffs with loop fastener and a drawstring hem line, which can be freely to fit your needs."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        9
+      ],
+      "sayfa_iddiasi": "The softshell jacket adopts 95% polyester and 5% spandex with superior durability and resilience,a soft lining for warm and comfort."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ceket kalıbının ayarlanabilir olduğunu iddia ediyor, ancak müşteriler ceketlerin küçük geldiğini belirtiyor; ayrıca malzeme kalitesi ile ilgili sorunlar yaşanıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This softshell jacket includes a drawcord adjustable hood, cuffs with loop fastener and a drawstring hem line, which can be freely to fit your needs.",
+      "musteri_deneyimi": "Yorum 1, 2: Ceket küçük geliyor, daha büyük beden sipariş edin.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Ceket kalıbı küçük, bir beden büyük almanız önerilir.' ifadesini ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "The softshell jacket adopts 95% polyester and 5% spandex with superior durability and resilience,a soft lining for warm and comfort.",
+      "musteri_deneyimi": "Yorum 2, 9: Velcro manşetler tutmuyor ve hızlıca aşınıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Velcro manşetlerin dayanıklılığı ile ilgili sorunlar yaşanabilir.' ifadesini ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5: Fermuar arızalı ve yapım kalitesi kötü.",
+      "islem": "ekle",
+      "duzeltme": "Sayfada 'Fermuarın kalitesi ile ilgili sorunlar yaşanabilir.' ifadesini ekleyin."
+    }
+  ]
+}

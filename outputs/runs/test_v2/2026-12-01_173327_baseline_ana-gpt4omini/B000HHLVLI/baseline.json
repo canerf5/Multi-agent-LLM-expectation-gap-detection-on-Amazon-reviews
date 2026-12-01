@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Designed for 100 percent waterproof protection, our economy line of rain suits is generously cut for ease of movement and comfort."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Ürün dayanıklılığı ile ilgili iddialar var, ancak müşteriler ürünün kısa sürede yıprandığını belirtiyor; ayrıca bedenin büyük geldiği şikayetleri var.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Designed for 100 percent waterproof protection, our economy line of rain suits is generously cut for ease of movement and comfort.",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün dayanıklı değil, kısa sürede yıpranıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün dayanıklılığı hakkında daha net bilgi ver; 'Ürün hafif iş kullanımı için tasarlanmıştır, ağır koşullarda uzun süreli kullanım için uygun olmayabilir.' ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Ürün çok büyük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün bedenleri hakkında bilgi ekleyin; 'Bedenler geniş kesimdir, normalden bir beden küçük almanız önerilir.' yazın."
+    }
+  ]
+}

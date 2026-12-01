@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kapların gerçek şekli hakkında bilgi yok; müşteriler fotoğraflarda yuvarlak görünen kapların, pedler yüzünden sivri göründüğünü yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Fotoğraflarda kaplar daha yuvarlak görünüyordu, ancak üründeki pedler kapların sivri görünmesine neden oluyor.",
+      "islem": "ekle",
+      "duzeltme": "Kapların ve alttaki dolgu pedlerinin giyildiğinde sivri/konik bir görünüm verebileceğini belirten bir not ekleyin. Ürünü giyilmiş halde yandan ve önden gösteren gerçek görseller ekleyin."
+    }
+  ]
+}

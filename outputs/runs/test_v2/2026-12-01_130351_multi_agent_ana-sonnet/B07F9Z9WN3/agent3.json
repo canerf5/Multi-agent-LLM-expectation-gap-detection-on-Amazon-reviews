@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        6,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        12
+      ],
+      "sayfa_iddiasi": "Wide elastic waistband with external drawcord offers a personalized fit and increases the range of waist line,no rolling up or down when you wear this jogger pants."
+    }
+  ],
+  "ana_risk": "Sayfa nefes alan pamuklu kumaş vaat ederken müşteriler etikette %54-58 polyester çıktığını ve kumaşın nefes almadığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry.",
+      "musteri_deneyimi": "Yorum 2, 6, 7, 8: Kumaş içeriği ilandaki pamuk oranıyla uyuşmuyor, etikette %54-58 polyester çıkıyor ve kumaş nefes almıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft cotton / breathable cotton' ifadesini kaldır; kumaşı etiketteki gerçek içerikle (polyester ağırlıklı karışım) yaz ve her renk için lif oranlarını etikete uygun güncelle; 'nefes alır, teri uzaklaştırır' iddiasını çıkar."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 13, 14: Yeni üründe kıç bölgesinde delik ve kötü onarılmış dikiş var.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya dikişlerin ve kalça/arka bölgenin yakın çekim fotoğraflarını ekle; müşterilerin yeni üründe delik ve onarılmış dikiş bildirdiğini belirten bir 'teslim alınca dikişleri ve kumaşı kontrol edin' notu ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Wide elastic waistband with external drawcord offers a personalized fit and increases the range of waist line,no rolling up or down when you wear this jogger pants.",
+      "musteri_deneyimi": "Yorum 4, 12: Belde dar, bacaklarda paraşüt gibi bol; kalıp garip duruyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Personalized fit' ve bel genişliği iddiasını yumuşat; kalıp notu ekle: 'Bel dar, bacaklar bol kesimdir; beden seçerken bel ve bacak genişliğini dikkate alın.'"
+    }
+  ]
+}

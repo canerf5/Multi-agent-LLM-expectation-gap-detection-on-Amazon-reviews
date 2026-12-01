@@ -1,0 +1,13 @@
+ASIN:         B07V7KB75X
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5, 6, 9, 11 | sayfa iddiası: 'Shaft measures approximately Ankle from arch'
+  - Kalite: yorum 8, 10, 12, 13, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların kalıbının büyük olduğunu iddia ediyor ancak birçok müşteri ayakkabıların büyük geldiğini belirtiyor; ayrıca konfor ve kalite ile ilgili ciddi şikayetler var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp büyük; bir beden küçük almanız önerilir.
+      sayfa: 'Shaft measures approximately Ankle from arch' | müşteri: Yorum 1, 2, 4, 5, 6, 9, 11: Ayakkabılar büyük geliyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha fazla bilgi verin; konfor ve dayanıklılık hakkında uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 8, 10, 12, 13, 14: Ayakkabılar çok rahatsız ve kalitesiz.

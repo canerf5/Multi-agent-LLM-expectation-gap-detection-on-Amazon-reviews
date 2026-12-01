@@ -1,0 +1,43 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden etiketten/açıklanandan küçük geliyor; bel ve basen dar, normal bedenler sıkı oluyor (ör. 32-34 bel Medium çok dar, 54 beden 52 gibi, 33x30 Medium dar)",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Paça boyu önceki 5.11 pantolonlardan 3-4 inç kısa geliyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "XL beden, kişinin sahip olduğu aynı beden ürüne göre çok bol; üretim yeri farklı (Vietnam/Çin)",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İade sürecinde etiketlerin çıkarılması ve 7 dolarlık kargo ücreti şikayeti",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

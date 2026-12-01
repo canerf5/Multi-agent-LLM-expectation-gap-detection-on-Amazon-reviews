@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Made of 90% polyester, 10% spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "this men cycling jersey is super light, breathable, moisture wicking and quick-dry",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "A moisture-wicking ribbon is designed on the back of the collar",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "waterproof material is used on the middle pocket",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Professional reflective stripes",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Reflective strip is sown on the both side of the back pocket",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "there is designed a skidproof strip to keep the hem in the same position and avoid sliding up when you are riding the bike",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Antifriction designs",
+      "iddia_turu": "genel"
+    }
+  ]
+}

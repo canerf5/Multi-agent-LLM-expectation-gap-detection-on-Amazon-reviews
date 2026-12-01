@@ -1,0 +1,19 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Vintage rugged faux suede shell fabric in a traditional trucker style",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Vintage rugged faux suede modern two pocket trucker military hybrid jacket",
+      "iddia_turu": "genel"
+    }
+  ]
+}

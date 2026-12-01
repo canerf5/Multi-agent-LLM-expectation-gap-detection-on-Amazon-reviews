@@ -1,0 +1,13 @@
+ASIN:         B08C6C6T8S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 8, 11, 13 | sayfa iddiası: 'available in different colors in 3 sizes (Small W4-6/M2-4, Medium W7-9/M5-8, and Large W10+/M 9+)'
+  - Malzeme: yorum 1, 2, 4, 10, 12, 15 | sayfa iddiası: 'made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit.'
+ana_risk:     Sayfa, ürünün farklı beden seçenekleri sunacağını iddia ediyor, ancak müşteriler bir numara küçük geldiğini belirtiyor; ayrıca kumaş kalitesinin kötü olduğunu ve dikişlerin döküldüğünü söylüyorlar.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir.'
+      sayfa: 'available in different colors in 3 sizes (Small W4-6/M2-4, Medium W7-9/M5-8, and Large W10+/M 9+)' | müşteri: Yorum 5, 8, 11, 13: Bir numara küçük geliyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Dikişlerin sağlamlığı ve kumaşın kalitesi kontrol edilmiştir.'
+      sayfa: 'made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit.' | müşteri: Yorum 1, 2, 4, 10, 12, 15: Kumaş kalitesi kötü, dikişler dökülüyor; ayrı parçalar çok kalın ve rahatsız.

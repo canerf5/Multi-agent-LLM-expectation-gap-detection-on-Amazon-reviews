@@ -1,0 +1,10 @@
+ASIN:         B08TMS64BX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 6 | sayfa iddiası: 'Bralette pack with a smooth and comfortable fit offering light support'
+ana_risk:     Sayfa "Bralette pack with a smooth and comfortable fit offering light support" diyerek genel bir rahat oturuş vaat ediyor, ancak müşteriler sütyenin bandının gevşek kaldığını ve günlük kullanımda sürekli yukarı kaydığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "smooth and comfortable fit" ifadesini daha gerçekçi bir kalıp notuyla değiştir: bandın esnek dokuması gevşeyebilir ve günlük hareketlerde arkadan yukarı kayabilir; bandın sıkılığı için beden tablosundaki ölçülerle kendi ölçünüzü karşılaştırın.
+      sayfa: 'Bralette pack with a smooth and comfortable fit offering light support' | müşteri: Yorum 1, 4, 6: Sütyen günlük kullanımda kısa sürede yukarı kayıyor, yerinde durmuyor; Yorum 1'de ayrıca beden tablosuna göre alınan Medium'un bandı çok gevşek geldi.

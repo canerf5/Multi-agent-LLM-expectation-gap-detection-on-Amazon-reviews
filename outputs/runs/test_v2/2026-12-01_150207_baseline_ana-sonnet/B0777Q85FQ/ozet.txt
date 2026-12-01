@@ -1,0 +1,16 @@
+ASIN:         B0777Q85FQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 9, 10 | sayfa iddiası: 'Fits sizes 2-12.'
+  - Kalite: yorum 4, 5 | sayfa iddiası: 'Shu-Shi develops and fashions premium quality clothes with global love.'
+  - Dayanıklılık: yorum 3, 6, 8 | sayfa iddiası: 'Made from breathable quality viscose knit.'
+ana_risk:     Sayfa "Fits sizes 2-12." diyerek tek beden vaat ediyor, ancak müşteriler ürünün küçük/dar geldiğini, ayrıca ilk kullanımlarda iplik çekmesi ve söküklerle bozulduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Fits sizes 2-12" ifadesini kaldırıp "Kalıp küçük gelir, small beden gibi oturur; ortalama yapıdaysanız veya emin değilseniz dar olabilir" uyarısı ekle.
+      sayfa: 'Fits sizes 2-12.' | müşteri: Yorum 9, 10: Tek beden denmesine rağmen ürün küçük/dar geliyor, small bedene uyuyor.
+  - [Kalite | değiştir] "premium quality" ifadesini kaldır; ürünün el yapımı olduğunu ve örgüde gevşeme/delik olabileceğini belirten, teslimatta ürünü kontrol etmeyi öneren bir not ekle.
+      sayfa: 'Shu-Shi develops and fashions premium quality clothes with global love.' | müşteri: Yorum 4, 5: Ürün yeni geldiğinde kolunun altında örgü çözülmüş ve büyük delikler vardı.
+  - [Dayanıklılık | değiştir] "quality" ifadesini kaldır; iplik çekmesi ve ilmek kaçması riskini ürün başlığına yakın, belirgin bir uyarı olarak yaz: dokunmada iplik çekebilir, ilmekler kolay kayabilir, bu yüzden takı ve sivri nesnelerden uzak durulmalı.
+      sayfa: 'Made from breathable quality viscose knit.' | müşteri: Yorum 3, 6, 8: Dokununca iplikler çekiliyor, dikişler/ilmekler açılıp deliğe dönüşüyor, ürün birkaç kullanımda giyilemez hale geliyor.

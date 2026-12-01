@@ -1,0 +1,13 @@
+ASIN:         B08KYGJJ9X
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2, 3, 4, 5, 10, 11, 13 | sayfa iddiası: 'The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design.'
+  - Beden/Kalıp: yorum 9, 12, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, kaliteli malzeme iddiasında bulunuyor ancak müşteriler ayakkabıların kalitesiz olduğunu ve hızlı bir şekilde bozulduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite ile ilgili daha gerçekçi bir ifade ekleyin; 'Ürün, hafif kullanım için tasarlanmıştır ve yoğun kullanımlarda bozulma riski vardır.'
+      sayfa: 'The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design.' | müşteri: Yorum 2, 3, 4, 5, 10, 11, 13: Kalite çok kötü, hızlıca bozuluyor.
+  - [Beden/Kalıp | ekle] Kalıp hakkında bilgi ekleyin; 'Kalıp dar; bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 9, 12, 15: Kalıp dar, bir beden büyük alın.

@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        6
+      ],
+      "sayfa_iddiasi": "Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        8,
+        9,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        11,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "Hooded cloak design,the front of cloak is button design,very Warm and comfortable"
+    }
+  ],
+  "ana_risk": "Sayfa \"Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L\" diyor, ancak müşteriler pelerinin beklenenden kısa geldiğini (5'5\" boyda diz boyu, 3-4 inç kısa) bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L",
+      "musteri_deneyimi": "Yorum 1, 2, 6: Pelerin beklenenden kısa geliyor; 5'5\" boyunda diz boyu, 3-4 inç kısa.",
+      "islem": "değiştir",
+      "duzeltme": "Boy ölçüsü ifadesini gerçek ölçüyle düzelt ve 'kısa kalıp; 5'5\" boyunda biri için diz boyunda durur' uyarısı ekle; model boyunu ve üzerindeki boyu göster."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 8, 9, 14: Düğme iliği dikilerek kapatılmış, düğme kullanılamıyor, düğme koptu veya zor tutunuyor; üründe leke ve solmuş bölgeler var.",
+      "islem": "ekle",
+      "duzeltme": "Önde düğme kapanışının gerçek durumunu açıkla: düğme ilikleri açık olmayabilir, kapanış bağcıkla yapılır. Ön kapanışın yakın çekim fotoğrafını ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Hooded cloak design,the front of cloak is button design,very Warm and comfortable",
+      "musteri_deneyimi": "Yorum 11, 12, 13: Kumaş yumuşak değil, fotoğraftaki kadar sıcak ve rahat görünmüyor, ucuz kumaş hissi veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "'very Warm and comfortable' ifadesini kaldır; kumaş içeriğini, kalınlığını ve dokusunu (yumuşaklık seviyesi) gerçeğe uygun yaz ve kumaşın yakın çekim fotoğrafını ekle."
+    }
+  ]
+}

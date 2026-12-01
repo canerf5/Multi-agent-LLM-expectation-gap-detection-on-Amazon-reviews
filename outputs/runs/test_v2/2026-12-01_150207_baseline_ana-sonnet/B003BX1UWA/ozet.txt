@@ -1,0 +1,10 @@
+ASIN:         B003BX1UWA
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 3, 4, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler ayakkabıların yan dikişinin yırtıldığını, tabanın söndüğünü ve içinin çökerek bir iki ay içinde dağıldığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürün sayfasına dayanıklılık uyarısı ekle: bazı müşteriler yan dikişlerin 1-2 ay içinde yırtıldığını, tabanın söndüğünü ve iç kısmın çöktüğünü bildiriyor; sık günlük kullanımdan çok ara sıra kullanım için uygun olduğunu belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4, 6: Ayakkabılar bir iki ay veya birkaç kullanımdan sonra bozuluyor; yan taraf yırtılıyor/ayrılıyor, taban sönüyor, iç kısım çöküyor.

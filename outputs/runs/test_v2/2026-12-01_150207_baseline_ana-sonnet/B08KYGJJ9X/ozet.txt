@@ -1,0 +1,13 @@
+ASIN:         B08KYGJJ9X
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3, 4, 7, 8, 10, 11, 13, 14 | sayfa iddiası: 'Glitter/Fabric Upper: The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design.'
+  - Beden/Kalıp: yorum 9, 12 | sayfa iddiası: 'Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.'
+ana_risk:     Sayfa "Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit." diyerek geniş ve rahat bir kalıp vaat ediyor, oysa müşteriler ayakkabıların çok küçük geldiğini ve bir veya iki beden büyük alınması gerektiğini söylüyor; ayrıca pullar/glitter birkaç kullanımda veya günlerde dökülüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Spacious Design" ve "enough space for toes" ifadesini kaldırıp yerine "Kalıp dar/küçük geliyor; bir beden büyük almanız önerilir" uyarısını yaz ve beden tablosuna bu notu ekle.
+      sayfa: 'Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.' | müşteri: Yorum 9, 12: Ayakkabı çok küçük geliyor, ayağı sıkıyor; bir veya iki beden büyük alınması gerekiyor.
+  - [Dayanıklılık | ekle] Glitter yüzeyin zamanla dökülebileceği ve yoğun günlük oyun/okul kullanımına uygun olmayabileceği, daha çok özel günler için uygun olduğu uyarısını sayfaya ekle; "carefully selected materials" ifadesini bu uyarıyla dengele.
+      sayfa: 'Glitter/Fabric Upper: The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design.' | müşteri: Yorum 2, 3, 7, 10, 11, 13: Glitter/pullar birkaç kullanımda, günlerde hatta saatler içinde dökülüyor; Yorum 4, 8, 14: Ayakkabılar soyuluyor, çabuk yıpranıyor ve günlük kullanıma dayanmıyor.

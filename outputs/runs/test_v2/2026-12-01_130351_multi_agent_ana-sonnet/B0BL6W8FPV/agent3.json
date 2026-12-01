@@ -1,0 +1,78 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık",
+    "Beden/Kalıp",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        7,
+        9,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "5 heating pads will warm you up to 60-65℃/149℉ across core body areas (left waist, right waist, left flank, right flank, and mid-back)"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "sayfa_iddiasi": "Rrtizan heating jacket with elastic band design, it will fit you better and more comfortable to wear."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        6,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa 5 ısıtma pedinin çekirdek vücut bölgelerini 60-65℃'ye kadar ısıtacağını vaat ederken müşteriler ürünün hiç ısınmadığını veya çalışmadığını ve defolu geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "5 heating pads will warm you up to 60-65℃/149℉ across core body areas (left waist, right waist, left flank, right flank, and mid-back)",
+      "musteri_deneyimi": "Yorum 2, 7, 9, 11, 13: Ürün hiç ısınmıyor veya çalışmıyor, defolu geliyor",
+      "islem": "değiştir",
+      "duzeltme": "Kesin ısınma vaadini yumuşat; ısınmanın uyumlu bir powerbank'e bağlı olduğunu ve ürünün ısınmaması halinde ilk kullanımda test edip hemen iade/değişim talep edilmesi gerektiğini belirt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 8: Isıtma kısa süre çalıştıktan sonra kapanıyor, USB bağlantısı gevşeyip kesiliyor",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya USB bağlantısının gevşeyip ısıtmanın kesilebildiği ve kısa süre çalıştıktan sonra kapanabildiği uyarısını ekle; bağlantının sıkı takılması gerektiğini yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Rrtizan heating jacket with elastic band design, it will fit you better and more comfortable to wear.",
+      "musteri_deneyimi": "Yorum 3, 10: Beden küçük/dar geliyor, bir beden büyük alınmalı",
+      "islem": "değiştir",
+      "duzeltme": "Genel rahat oturma ifadesini kaldırıp yerine 'kalıp dar; bir beden büyük almanız önerilir' notunu yaz."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 15: Powerbank/pil ürünle gelmiyor, sayfada net belirtilmemiş; satın alınması gereken pil üründen pahalı",
+      "islem": "ekle",
+      "duzeltme": "Ürün başlığına ve açıklamasına 'Powerbank/pil pakete dahil değildir, ayrıca satın alınmalıdır' ifadesini ekle."
+    }
+  ]
+}

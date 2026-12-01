@@ -1,0 +1,52 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        5,
+        8,
+        9,
+        15
+      ],
+      "sayfa_iddiasi": "Tough nylon upper acts like a gaiter when using the top collar toggle closure"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Dayanıklılık iddiası var, ancak kullanıcılar kar altında kayma ve kar birikmesi sorunları yaşıyor; beden kalıbı ile ilgili de çok sayıda şikayet var.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Tough nylon upper acts like a gaiter when using the top collar toggle closure",
+      "musteri_deneyimi": "Yorum 4, 5, 8, 9, 15: Kar altında kayma ve kar birikmesi sorunu var",
+      "islem": "değiştir",
+      "duzeltme": "Kar altında kayma ve kar birikmesi sorununu önlemek için daha iyi bir alt taban tasarımı gerektiğini belirtin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 6, 7, 10, 11, 13: Çok küçük geliyor",
+      "islem": "ekle",
+      "duzeltme": "Beden seçiminde bir beden büyük almanız önerilir."
+    }
+  ]
+}

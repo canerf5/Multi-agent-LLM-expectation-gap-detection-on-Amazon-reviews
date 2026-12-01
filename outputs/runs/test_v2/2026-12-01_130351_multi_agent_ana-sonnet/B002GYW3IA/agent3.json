@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler alt bandın kısa geldiğini, C kupun fazla küçük kaldığını ve göğüslerin sıkıştığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Alt bant kısa geliyor, C kup fazla küçük kalıyor ve göğüsler sıkışıyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: alt bant kısa ve kup küçük kalıyor, C kup için kupların dar olduğu belirtilsin ve bir beden büyük alınması önerilsin; ayrıca beden tablosu eklensin."
+    }
+  ]
+}

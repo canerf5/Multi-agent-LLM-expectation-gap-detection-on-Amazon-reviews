@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        5,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "SLIM FIT: The ultra-light boxer briefs have a form fitting design, made from soft, moisture wicking fabric which is ideal for layering."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        7,
+        12
+      ],
+      "sayfa_iddiasi": "Made from a quick-dry, wash-and-go fabric with odor resistance, this low-maintenance pair is like your favorite adventure partner: comfortable, supportive, and up for anything."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalıbının ve malzemesinin konforlu olduğunu vaat ediyor; ancak müşteriler bu ürünlerin rahatsız edici ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SLIM FIT: The ultra-light boxer briefs have a form fitting design, made from soft, moisture wicking fabric which is ideal for layering.",
+      "musteri_deneyimi": "Yorum 2, 5, 11, 15: Ürün kalıbı rahatsız ve beklenenden daha dar.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden uyumu hakkında daha net bilgi ver; 'Bu model, standart beden ölçülerine göre dar kalıp olarak tasarlanmıştır.' gibi bir not ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Made from a quick-dry, wash-and-go fabric with odor resistance, this low-maintenance pair is like your favorite adventure partner: comfortable, supportive, and up for anything.",
+      "musteri_deneyimi": "Yorum 4, 7, 12: Malzeme kalitesi düşük, rahatsız ve polyester hissi veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme içeriğini net bir şekilde belirt; 'Ürün %97 polyester ve %3 elastan içermektedir.' gibi bir ifade ekle."
+    }
+  ]
+}

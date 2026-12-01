@@ -1,0 +1,44 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban ve üst kısım sert, esnek değil; ayakkabı blok gibi ağır hissettiriyor",
+      "yorum_numaralari": [
+        3,
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı büyük geliyor, bir numara küçük almak gerekiyor",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Topuk kısmı yüksek, ayakta ısırma yapıyor; bazı yerler dar bazı yerler bol",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Yeniden satın alma sırasında fiyatın iki katına çıkması",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

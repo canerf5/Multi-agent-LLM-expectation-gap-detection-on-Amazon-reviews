@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "SLIM FIT: The ultra-light boxer briefs have a form fitting design, made from soft, moisture wicking fabric which is ideal for layering."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        7,
+        8,
+        12
+      ],
+      "sayfa_iddiasi": "made from soft, moisture wicking fabric which is ideal for layering"
+    }
+  ],
+  "ana_risk": "Sayfa 'soft, moisture wicking fabric' ve 'form fitting design' diyor, ancak müşteriler kumaşı ve iç file kısmını sert/kaşındırıcı buluyor ve ürünün aynı bedende beklenenden çok dar geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SLIM FIT: The ultra-light boxer briefs have a form fitting design, made from soft, moisture wicking fabric which is ideal for layering.",
+      "musteri_deneyimi": "Yorum 11, 13: Her zaman aldıkları Saxx bedeni bu modelde çok dar geliyor; biri 2 beden küçük hissettiğini söylüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Slim fit ifadesine kalıbın dar olduğu ve diğer Saxx modellerine göre daha küçük hissettirdiği notunu ekle; kararsız kalanlara bir beden büyük almalarını öner. Modele özel bir beden tablosu da ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "made from soft, moisture wicking fabric which is ideal for layering",
+      "musteri_deneyimi": "Yorum 3, 7, 8, 12: Kumaş sert, kaşındırıcı, plastik hissi veren polyester gibi; iç file/kanat kısımları kaba ve kaşındırıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft' ifadesini kaldır veya yumuşatılmış hâliyle yaz; kumaşın atletik, sentetik naylon/polyester yapıda olduğunu belirt. Cımbız/iç file (mesh) panellerin dokusunun daha sert olabileceğini ve pamuklu Saxx modellerinden farklı hissettirdiğini açıkça yaz."
+    }
+  ]
+}

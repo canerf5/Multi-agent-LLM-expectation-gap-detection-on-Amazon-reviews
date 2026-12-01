@@ -1,0 +1,16 @@
+ASIN:         B07JWDRL5L
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 5, 11, 14 | sayfa iddiası: 'Runs smaller: Half sizes order up'
+  - Malzeme: yorum 1, 7, 8, 10, 12, 15 | sayfa iddiası: 'These special boots feature a long – lasting thick rubber outsole'
+  - Dayanıklılık: yorum 6, 9, 13 | sayfa iddiası: 'long – lasting thick rubber outsole that is forgiving with every stride and step'
+ana_risk:     Sayfa, 'küçük kalıp' iddiasında bulunuyor; ancak müşteriler bedenlerin uyumsuz olduğunu ve büyük veya yanlış numara geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden uyumunu daha net belirtin; 'Bedenler küçük, bir beden büyük almanız önerilir' ifadesini ekleyin.
+      sayfa: 'Runs smaller: Half sizes order up' | müşteri: Yorum 2, 4, 5, 11, 14: Bedenler uyumsuz, büyük veya yanlış numara.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha fazla bilgi verin; 'Kullanılan malzeme kalitesiz görünüyor' uyarısını ekleyin.
+      sayfa: 'These special boots feature a long – lasting thick rubber outsole' | müşteri: Yorum 1, 7, 8, 10, 12, 15: Ürün ucuz görünüyor ve kalitesi düşük.
+  - [Dayanıklılık | değiştir] Dayanıklılık hakkında daha net bilgi verin; 'Ürün uzun ömürlü değil, dikkatli kullanın' ifadesini ekleyin.
+      sayfa: 'long – lasting thick rubber outsole that is forgiving with every stride and step' | müşteri: Yorum 6, 9, 13: Ürün kalitesi düşük, çabuk bozuluyor.

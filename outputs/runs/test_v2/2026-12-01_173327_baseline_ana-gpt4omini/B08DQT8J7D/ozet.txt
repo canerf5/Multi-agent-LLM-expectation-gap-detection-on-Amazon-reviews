@@ -1,0 +1,13 @@
+ASIN:         B08DQT8J7D
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2 | sayfa iddiası: 'Skechers waterproof membrane protection keeps you dry when the weather is uncooporative.'
+  - Dayanıklılık: yorum 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, su geçirmezlik iddiasında bulunuyor ancak müşteriler bu özelliğin çalışmadığını ve ürünün dayanıklılığının yetersiz olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Su geçirmezlik özelliğinin kalitesi hakkında daha net bilgi ver.
+      sayfa: 'Skechers waterproof membrane protection keeps you dry when the weather is uncooporative.' | müşteri: Yorum 2: 7 ayda dikişler yırtıldı, artık su geçirmiyor.
+  - [Dayanıklılık | ekle] Ürünün dayanıklılığı hakkında bilgi ekle; örneğin, 'Ürün 6 ay garanti süresine sahiptir' gibi.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Ürün 7 ayda yıprandı.

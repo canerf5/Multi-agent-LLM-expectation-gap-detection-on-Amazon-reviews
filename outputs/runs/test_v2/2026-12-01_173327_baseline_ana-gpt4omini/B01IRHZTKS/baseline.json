@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        8,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "Silhouette is specially cut for your curves"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "Lightweight and luxuriously soft"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalıbının özel olarak kesildiğini ve rahat bir oturuş sunduğunu iddia ediyor; ancak müşteriler bu ürünün küçük geldiğini ve kalıbının beklenenden dar olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Silhouette is specially cut for your curves",
+      "musteri_deneyimi": "Yorum 3, 8, 9, 11: Ürün kalıbı dar, beklenenden küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında kalıp hakkında 'dar kalıp; bir beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Lightweight and luxuriously soft",
+      "musteri_deneyimi": "Yorum 2, 4, 5, 10: Kumaş ince ve kalitesiz, çabuk yıpranıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında kumaş kalitesi hakkında 'kumaş ince; dikkatli yıkanması önerilir' notu ekleyin."
+    }
+  ]
+}

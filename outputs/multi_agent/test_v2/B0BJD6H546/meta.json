@@ -1,0 +1,24 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 1 hem Kalite hem Eksik Bilgi için sayılmış",
+    "tek konu kuralı: yorum 3 hem Kalite hem Eksik Bilgi için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B0BJD6H546",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 10,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 10 birden fazla ilgili grupta (grup 1 ve 2)",
+    "yorum 1 birden fazla ilgili grupta (grup 1 ve 3)",
+    "yorum 3 birden fazla ilgili grupta (grup 1 ve 3)",
+    "yorum 7 birden fazla ilgili grupta (grup 1 ve 3)",
+    "yorum 1 birden fazla ilgili grupta (grup 3 ve 4)",
+    "yorum 4 birden fazla ilgili grupta (grup 1 ve 4)"
+  ],
+  "sure_duvar_sn": 18.216,
+  "time": "2026-12-01T13:42:02+00:00"
+}

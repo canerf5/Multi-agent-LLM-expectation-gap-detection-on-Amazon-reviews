@@ -1,0 +1,10 @@
+ASIN:         B06XSHJB4G
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'Comfortable and high quality'
+ana_risk:     Sayfa, 'yüksek kaliteli' iddiasında bulunuyor ancak müşteriler ürünün kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite ile ilgili iddiayı gözden geçirerek daha gerçekçi bir ifade ekleyin.
+      sayfa: 'Comfortable and high quality' | müşteri: Yorum 1, 4: Kalite düşük, bir ay içinde parçalanmaya başladı.

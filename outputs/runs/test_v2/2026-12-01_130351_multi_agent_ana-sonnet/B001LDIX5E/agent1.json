@@ -1,0 +1,64 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Leather",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "ABZORB SBS is an engineered, non-cellular elastomer designed to provide optimal shock absorption and no compression set",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "C-CAP is a compression-molded EVA for superior midsole cushioning and flexibility",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "ROLLBAR TPU posting system minimizes rear-foot movement that, when combined with TS2 system, achieves the ultimate in motion control",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "LIGHTNING DRY lining",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Abzorb foam cushioning in the heel and toe, moisture-wicking Lightning Dry fabric, Rollbar rear-foot control technology, and the Walking Strike Path in the outsole all help to provide comfort and stability.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Abzorb foam cushioning in the heel and toe, moisture-wicking Lightning Dry fabric, Rollbar rear-foot control technology, and the Walking Strike Path in the outsole all help to provide comfort and stability.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "ABZORB provides a superior blend of cushioning and compression set features with Dupont Engage and Isoprene rubber for the ultimate ride",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Sharp in its simplicity and impressive in its performance, the 927 walking shoe from New Balance was designed for everyday wear.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Sharp in its simplicity and impressive in its performance, the 927 walking shoe from New Balance was designed for everyday wear.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Staying committed to your exercise regimen has never been easier.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

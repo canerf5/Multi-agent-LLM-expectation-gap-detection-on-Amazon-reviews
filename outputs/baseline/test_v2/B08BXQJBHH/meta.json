@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [1]",
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Sizing incorrect — Sized incorrectly.'",
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'The quality of the garment is very poor.'",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Sizing incorrect — Sized incorrectly.'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'The quality of the garment is very poor.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [1]"
+  ],
+  "parent_asin": "B08BXQJBHH",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 3,
+  "sure_duvar_sn": 10.746,
+  "time": "2026-12-01T14:40:46+00:00"
+}

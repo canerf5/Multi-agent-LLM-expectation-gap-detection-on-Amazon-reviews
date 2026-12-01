@@ -1,0 +1,16 @@
+ASIN:         B01G8O4CYQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 6, 8 | sayfa iddiası: 'Short kimono satin robe with a length extending just over the hips, perfect for sleepwear and loungewear'
+  - Malzeme: yorum 3, 9, 10 | sayfa iddiası: 'The short floral peacock kimono robe is made out of soft fabric, lightweight, smooth and comfortable'
+  - Dayanıklılık: yorum 5, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa robun boyunun kalçanın hemen üstüne uzandığını vaat ederken müşteriler robun çok kısa olduğunu, kalçayı örtmediğini ve bir beden küçük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Kalçanın hemen üstüne uzanan boy' ifadesini kaldırıp 'Robe kısa kesimdir, kalçayı tam örtmeyebilir; kalıp küçük, bir beden büyük almanız önerilir' yaz.
+      sayfa: 'Short kimono satin robe with a length extending just over the hips, perfect for sleepwear and loungewear' | müşteri: Yorum 1, 4, 6, 8: Robe çok kısa, kalçayı/arkayı örtmüyor ve bir beden küçük geliyor.
+  - [Malzeme | değiştir] 'Soft, smooth and comfortable' ifadesini kaldırıp kumaşın ince ve parlak saten yapıda olduğunu yaz; kumaş kalınlığı ve içerik bilgisini ekle.
+      sayfa: 'The short floral peacock kimono robe is made out of soft fabric, lightweight, smooth and comfortable' | müşteri: Yorum 3, 9, 10: Kumaş ince, parlak ve ucuz görünümlü; ciltte rahatsızlık veriyor.
+  - [Dayanıklılık | ekle] Sayfaya kullanım notu ekle: ince saten kumaşta dikişler birkaç haftalık kullanımda sökülebilir, ön dikiş kuşakla zorlanmamalı ve dikkatli giyilmelidir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 7: Birkaç hafta içinde dikişler sökülüyor, ön dikişten yırtılıyor.

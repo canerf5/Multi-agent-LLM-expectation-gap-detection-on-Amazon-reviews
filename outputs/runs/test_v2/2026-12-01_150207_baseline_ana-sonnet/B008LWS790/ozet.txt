@@ -1,0 +1,10 @@
+ASIN:         B008LWS790
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Regular fit is designed to fit close to the body while remaining comfortable and classic'
+ana_risk:     Sayfa "Regular fit is designed to fit close to the body while remaining comfortable and classic" diyerek normal kalıp vaat ediyor, ancak müşteriler ürünün belirgin şekilde küçük geldiğini ve normal bedenlerinden çok daha büyük beden almak gerektiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ifadesini değiştirip "Kalıp küçük geliyor; normal bedeninizden daha büyük beden (birkaç beden büyük) almanız önerilir" uyarısını ekleyin ve beden tablosu ekleyin.
+      sayfa: 'Regular fit is designed to fit close to the body while remaining comfortable and classic' | müşteri: Yorum 1, 3: Ürün çok küçük geliyor; 2X'ten küçük, 3XL için 5XL gerekiyor.

@@ -1,0 +1,13 @@
+ASIN:         B00VE9K7W2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'Please note that we are from an Asian country, so the sizes run smaller than normal US sizes'
+  - Malzeme: yorum 2 | sayfa iddiası: '100% Cotton'
+ana_risk:     Beden ve malzeme iddiaları var, ancak müşteriler ürünün oturuşunu ve kumaş kalitesini eleştiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının daha geniş olduğunu belirtin; 'Koltuk altları bol, omuzlar düşük' uyarısını ekleyin.
+      sayfa: 'Please note that we are from an Asian country, so the sizes run smaller than normal US sizes' | müşteri: Yorum 2: Ürün, fotoğraftaki gibi oturmuyor; koltuk altları çok bol ve omuzlar düşük.
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi verin; 'Kumaş sert hissettirebilir' notunu ekleyin.
+      sayfa: '100% Cotton' | müşteri: Yorum 2: Kumaş sert ve ucuz hissettiriyor.

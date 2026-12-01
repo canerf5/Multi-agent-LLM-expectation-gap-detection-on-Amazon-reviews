@@ -1,0 +1,31 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "You won't get any fuss about putting this one on!"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında beden uyumu ile ilgili bir iddia var, ancak müşteriler ürünün 2 beden küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "You won't get any fuss about putting this one on!",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 6, 9: Ürün 2 beden küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün bedenleri hakkında daha net bilgi ver; 'Kalıp dar, bir beden büyük almanız önerilir' notu ekle."
+    }
+  ]
+}

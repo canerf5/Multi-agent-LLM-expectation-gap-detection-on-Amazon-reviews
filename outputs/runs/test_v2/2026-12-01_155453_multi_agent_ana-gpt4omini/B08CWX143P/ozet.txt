@@ -1,0 +1,10 @@
+ASIN:         B08CWX143P
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'Manufactured with a lightweight and opaque four way stretch fabric'
+ana_risk:     Sayfa, hafif ve opak bir kumaş kullanıldığını iddia ediyor; ancak müşteriler kumaşın çok ince ve şeffaf olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın ince ve şeffaf olduğu bilgisini ekleyin.
+      sayfa: 'Manufactured with a lightweight and opaque four way stretch fabric' | müşteri: Yorum 1, 4: Kumaş çok ince ve şeffaf.

@@ -1,0 +1,66 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        13,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "All our hoodies are pre-shrunk with a double needle cuffs and a pouch pocket made for kids"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "Show your school pride in this pull-over hoodie with the Hogwart’s house crest across the chest."
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok ve müşteriler ürünün çok küçük geldiğini bildirirken, baskı da kısa sürede soyuluyor ve logo göğüste değil yüksekte/ceplere veya kapüşona kayık duruyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 6, 9, 13, 14, 15: Beden çok küçük geliyor; 14 yaş ölçüsüne göre alınan small/medium 7 yaşa uyacak kadar küçük, large bile extra small gibi duruyor, ürün çocuk bedeni.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıbın çok küçük olduğunu belirten bir uyarı ekle: 'Kalıp çok küçük; bir beden büyük alın'. Ürünün çocuk (youth) bedeni olduğunu ve genç/ergenler için uygun olmayabileceğini belirt, ayrıca beden tablosunu eksiksiz ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "All our hoodies are pre-shrunk with a double needle cuffs and a pouch pocket made for kids",
+      "musteri_deneyimi": "Yorum 1, 11, 12: Baskı 1 yıkamada, birkaç haftada veya 1 yıldan kısa sürede soyuldu; ayrıca tüylenme (pilling) oluştu.",
+      "islem": "ekle",
+      "duzeltme": "Baskı tekniğini (ısıyla yapıştırma/screen print) ve yıkama bakım talimatını (ters çevirip yıkama, düşük ısı) sayfaya ekle; baskının uzun süre dayanacağı izlenimi veren ifadelerden kaçın."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Show your school pride in this pull-over hoodie with the Hogwart’s house crest across the chest.",
+      "musteri_deneyimi": "Yorum 8, 10: Baskı ortalanmamış, çok yüksek veya alçakta; cebin üzerine ya da kapüşon açıklığına taşıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Gerçek ürün fotoğraflarıyla baskının tam konumunu göster; 'across the chest' ifadesini baskı konumunun beden bazında değişebildiğini belirten bir notla değiştir."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "chic floral design"
+    }
+  ],
+  "ana_risk": "Sayfa \"chic floral design\" vaat ederken müşteriler desenin fotoğraftakinden farklı, gerçekte daha yoğun ve karmaşık göründüğünü yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "chic floral design",
+      "musteri_deneyimi": "Yorum 1, 3: Desen fotoğraftakinden farklı; gerçekte daha yoğun/karmaşık görünüyor",
+      "islem": "değiştir",
+      "duzeltme": "Ürün fotoğraflarını gerçek ürünün desenini birebir yansıtan görsellerle değiştir; deseni yakından gösteren bir detay fotoğrafı ekle ve açıklamaya \"desen gerçekte fotoğraftakinden daha yoğun görünebilir\" notunu yaz."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "ELASTIC WAISTBAND: High elastic waistband with belt loop provides a personized fit"
+    }
+  ],
+  "ana_risk": "Sayfa \"High elastic waistband with belt loop provides a personized fit\" diyerek kişiye özel uyum vaat ediyor, ancak müşteriler kalıbı garip buluyor: paça/bacak boyu fazla uzun, kasık çok aşağıda ve uyluk bölgesi çok bol.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "ELASTIC WAISTBAND: High elastic waistband with belt loop provides a personized fit",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5: Kalıp garip oturuyor; erkek kalıbı gibi, çok uzun, kasık çok aşağıda, uyluk bölgesi çok bol. Yorum 1 ve 3 pantolonu fazla uzun buldu.",
+      "islem": "değiştir",
+      "duzeltme": "\"Personized fit\" ifadesini kaldırıp yerine kalıbın geniş ve uzun kesim olduğunu, kasığın düşük, uyluk bölgesinin bol olduğunu ve boyu kısa olanlar için fazla uzun gelebileceğini belirten bir kalıp notu yaz; beden tablosuna iç bacak boyu ve kasık yüksekliği ölçülerini ekle."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "COLOR CITY fashion Winter women Wool socks are made of 35% Wool, 24% Cotton, 36% Polyester, 5% Spandex.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "These Women / Girl socks come is a standard US SIZE that fit shoe sizes from US 6 - 10.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "this socks is very soft, breathable, durable and will keep your feet comfortable and warm.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "If you're not satisfied with this product for any reason, let us know and we will offer you refund meaning you never need to worry.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

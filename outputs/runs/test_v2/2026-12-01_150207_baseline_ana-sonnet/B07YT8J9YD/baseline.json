@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "Available inYouth sizes XS-XL in 3 solid colors with 2 inset back pockets."
+    }
+  ],
+  "ana_risk": "Sayfa \"Available inYouth sizes XS-XL in 3 solid colors with 2 inset back pockets.\" diyerek çocuk bedenleri vaat ediyor, ancak müşteriler ürünü yetişkin/erkek bedeni sanıp çocuk bedeni geldiğini yaşıyor ve ilanı yanıltıcı buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Available inYouth sizes XS-XL in 3 solid colors with 2 inset back pockets.",
+      "musteri_deneyimi": "Yorum 2, 3, 6, 7: Yetişkin/erkek bedeni sanılarak sipariş edildi, çocuk (youth) bedeni geldi; açıklamada youth ibaresi yalnızca tek yerde geçiyor ve belirsiz bulunuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bu ifadeyi belirgin hale getir: \"Bu ürün yalnızca çocuk (youth) bedenlerindedir (XS-XL), yetişkin bedeni DEĞİLDİR\". Aynı uyarıyı başlığın başına (ör. \"Youth\" vurgusu) ve açıklamanın ilk satırına ekle; yetişkin beden karşılığı olmadığını yaz."
+    }
+  ]
+}

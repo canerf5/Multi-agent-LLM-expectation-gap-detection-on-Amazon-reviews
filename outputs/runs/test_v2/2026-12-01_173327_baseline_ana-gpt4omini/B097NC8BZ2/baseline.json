@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "smooth flatlock seams, zipper with protective tab"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "zipper with protective tab"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    }
+  ],
+  "ana_risk": "Kalite, dayanıklılık ve malzeme ile ilgili iddialar var; ancak müşteriler ürünün kalitesiz, dayanıklı olmadığını ve malzemenin sert olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "smooth flatlock seams, zipper with protective tab",
+      "musteri_deneyimi": "Yorum 2, 4, 6: Dikişler kötü, ürün lekeli geldi ve kalitesi düşük.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında kalite kontrolü hakkında bilgi verin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "zipper with protective tab",
+      "musteri_deneyimi": "Yorum 3, 8: Fermuarın kırılması sorunu var.",
+      "islem": "değiştir",
+      "duzeltme": "Fermuarın dayanıklılığı hakkında bilgi ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Yorum 1, 7: Malzeme sert ve yumuşak değil.",
+      "islem": "değiştir",
+      "duzeltme": "Malzemenin yumuşaklığı hakkında daha net bilgi verin."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "Leather Upper with Leather Lining"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp/beden uyumu hakkında bilgi yok, müşteriler ise botların beklenenden küçük geldiğini ve bir beden büyük almak gerektiğini belirtiyor; ayrıca sayfa deri astar vaat ederken müşteriler iç kısmı sert/pürüzlü ve plastik gibi buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 6, 8: Bot beklenenden küçük geliyor; müşteriler normal bedenlerinin altında oturduğunu ve bir beden büyük alınması gerektiğini belirtiyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp küçük/dar fallıyor; normal bedeninizden bir beden büyük almanız önerilir.' Beden tablosu da ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Leather Upper with Leather Lining",
+      "musteri_deneyimi": "Yorum 5, 7: İç kısım çok pürüzlü ve blister yapıyor; malzeme plastik gibi hissediliyor ve keskin kokuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Deri tipini ve iç astarın dokusunu açıkla; yeni botlarda iç kısmın başlangıçta sert olabileceğini, kullanım öncesi tabanlık/blister bandı önerildiğini ve ilk kullanımda koku olabileceğini belirt."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "Machine Wash"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        7,
+        8,
+        13
+      ],
+      "sayfa_iddiasi": "50% cotton / 50% polyester long-sleeve pull-over hoodie."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında 'Makinede yıkanabilir' ifadesi var, ancak grafik yıkamada soyuluyor; ayrıca '50% pamuk / 50% polyester' iddiası var ama kalite ile ilgili şikayetler mevcut.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Machine Wash",
+      "musteri_deneyimi": "Yorum 1, 11, 12: Grafik 1 yıkamada soyuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün yıkama talimatlarına grafiklerin dayanıklılığı hakkında bilgi ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "50% cotton / 50% polyester long-sleeve pull-over hoodie.",
+      "musteri_deneyimi": "Yorum 2, 7, 8, 13: Kalite çok kötü, dikişler ve baskı kötü.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesi hakkında daha net bilgi verin ve dikişlerin kalitesi ile ilgili detay ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 6, 9, 10, 14, 15: Ürün çok küçük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden tablosu ekleyin ve kalıp hakkında bilgi verin; 'Ürün kalıbı standart kalıptan küçük.'"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B08B6Y4XK5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Size 2T: 3/4 slipper, size 3T: 5/6 slipper, size 4T: 7/8 slipper, size 5T: 9/10 slipper.'
+ana_risk:     Sayfa 2T için 3/4 numara terlik vaat ediyor, ancak müşteriler terliklerin çocuklarının ayağına göre çok küçük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Terlik numaralarının çocuğun normal ayakkabı numarasından küçük geldiğini belirt; terlik için ayak ölçüsü tablosu ekle ve 'terlikler küçük geliyor, çocuğunuz giydiği ayakkabı numarasına göre daha büyük bir pijama bedeni seçmeli' uyarısı koy.
+      sayfa: 'Size 2T: 3/4 slipper, size 3T: 5/6 slipper, size 4T: 7/8 slipper, size 5T: 9/10 slipper.' | müşteri: Yorum 1, 2: Terlikler çok küçük geliyor; 2T pijama ile gelen terlik 2 yaşındaki çocuğa küçük, 23 aylık ve 7 numara giyen çocuğa da küçük geldi.

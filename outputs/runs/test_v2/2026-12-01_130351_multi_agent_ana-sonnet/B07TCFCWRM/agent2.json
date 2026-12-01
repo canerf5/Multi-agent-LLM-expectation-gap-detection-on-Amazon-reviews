@@ -1,0 +1,83 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Taban kısa sürede (günler/haftalar/aylar içinde) çatlıyor, yarılıyor veya ayrılıyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ürün çok kısa sürede (2 hafta) dayanmayıp bozuluyor, genel dayanıksızlık",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Dış yüzey plastik gibi görünüyor ve hissettiriyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Üst kısım çok sert ve rahatsız edici, ayağı sıkıyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp dar; ayak üstü (spor) kısmı çok sıkı, ayak girmiyor veya bir beden büyük alınsa da sıkıyor",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kötü işçilik; denemeden önce parçalar ayrılmaya başlamış",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Şekil çok garip, sağ ve sol ayak ayırt edilemiyor",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

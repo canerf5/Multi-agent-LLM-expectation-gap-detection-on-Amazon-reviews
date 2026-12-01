@@ -1,0 +1,19 @@
+ASIN:         B0C2PFNZTP
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite, Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 2, 4, 8, 11 | sayfa iddiası: 'High quality velvet fabric, soft/comfortable to wear, breathable, flexible for all day, friendly to your skin.'
+  - Kalite: yorum 9, 12 | sayfa iddiası: '【HIGH-QUALITY】High quality velvet fabric'
+  - Beden/Kalıp: yorum 3, 5, 6 | sayfa iddiası: 'Sizes from S-2XL.'
+  - Dayanıklılık: yorum 10, 15 | sayfa iddiası: 'Machine wash/hand wash cold, do not bleach.'
+ana_risk:     Sayfa "High quality velvet fabric, soft/comfortable to wear, breathable..." diyerek kaliteli ve rahat bir kumaş vaat ediyor, ancak müşteriler kumaşı çok ince, şeffaf, pijama gibi ve şekilsiz buluyor.
+öneriler:
+  - [Malzeme | değiştir] "High quality velvet fabric" ifadesini kaldırıp kumaşın ince ve hafif olduğunu, pijama benzeri bir his verdiğini ve kalın/yapılı bir velur beklenmemesi gerektiğini yaz; kumaş kalınlığı bilgisini ekle.
+      sayfa: 'High quality velvet fabric, soft/comfortable to wear, breathable, flexible for all day, friendly to your skin.' | müşteri: Yorum 1, 2, 4, 8, 11: Kumaş çok ince, flimsy, şeffaf, pijama gibi ve şekilsiz.
+  - [Kalite | değiştir] Genel "HIGH-QUALITY" vaadini kaldır; cepler dikişle kapalı gelebileceği için ürünü kullanmadan önce ceplerin kontrol edilmesi gerektiğine dair bir not ekle.
+      sayfa: '【HIGH-QUALITY】High quality velvet fabric' | müşteri: Yorum 9, 12: Cepler dikişle kapalı geliyor, ilk günden işçilik hatası var.
+  - [Beden/Kalıp | değiştir] Beden bilgisine üst parçanın kısa kesim olduğunu, kalçayı örtmediğini ve uzun üst isteyenlerin bir beden büyük almasının önerildiğini belirten bir kalıp uyarısı ekle.
+      sayfa: 'Sizes from S-2XL.' | müşteri: Yorum 3, 5, 6: Üst kısa kalıyor, belden kısa, kalçayı örtmüyor.
+  - [Dayanıklılık | değiştir] Bakım talimatına renklerin yıkamada birbirine geçebileceği uyarısını ekle; ürünün ilk yıkamada tek başına, soğuk suda yıkanmasını öner.
+      sayfa: 'Machine wash/hand wash cold, do not bleach.' | müşteri: Yorum 10, 15: Yıkamadan sonra renkler soluyor, pembe ve siyah birbirine geçiyor.

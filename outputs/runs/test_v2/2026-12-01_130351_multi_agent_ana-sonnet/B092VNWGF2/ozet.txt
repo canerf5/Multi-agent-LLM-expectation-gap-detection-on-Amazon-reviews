@@ -1,0 +1,13 @@
+ASIN:         B092VNWGF2
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 9, 10, 13 | sayfa iddiası: 'Waterproof,Windproof,Durable,Lightweight and Breathable.'
+  - Beden/Kalıp: yorum 3, 4, 7, 8, 14 | sayfa iddiası: "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''."
+ana_risk:     Sayfa pantolonu "Waterproof,Windproof,Durable,Lightweight and Breathable." diye tanıtırken müşteriler pantolonun suyu emdiğini ve su geçirmediğini, ayrıca bedenlerin küçük ve dar geldiğini yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] "Waterproof" ifadesini kaldır; yerine kumaşın suyu emebildiğini belirten, su geçirmezlik seviyesini doğru anlatan ifade yaz (ör. "su itici değil, hafif yağmurda sınırlı koruma") ve kullanım sınırını açıkça belirt.
+      sayfa: 'Waterproof,Windproof,Durable,Lightweight and Breathable.' | müşteri: Yorum 2, 9, 10, 13: Pantolon su geçirmiyor, suyu emiyor; su geçirmezlik iddiasıyla uyuşmuyor.
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına "Kalıp dardır, normal bedeninizden bir beden büyük almanız önerilir" uyarısı ekle ve tablodaki bel aralıklarının kalıba göre doğruluğunu bu uyarıyla netleştir.
+      sayfa: "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''." | müşteri: Yorum 3, 4, 7, 8, 14: Beden küçük ve dar geliyor, kalıp normal bedenden küçük.

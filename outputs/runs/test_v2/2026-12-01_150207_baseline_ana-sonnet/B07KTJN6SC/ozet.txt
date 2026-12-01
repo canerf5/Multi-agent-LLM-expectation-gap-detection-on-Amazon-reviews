@@ -1,0 +1,10 @@
+ASIN:         B07KTJN6SC
+gap_var:      Evet
+gap_tipleri:  Renk
+seviye:       Orta
+gerekçeler:
+  - Renk: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada renk adı veya renk tonu hakkında bilgi yok; müşteriler fotoğraftaki soluk pembenin aksine canlı/parlak pembe bir ürün aldıklarını söylüyor.
+öneriler:
+  - [Renk | ekle] Her renk seçeneği için gerçek ürün fotoğrafı ekle ve renk adını netleştir; 'Dusty Pink' ve 'Cotton Candy' seçeneklerinin tonlarının farklı olduğunu belirt, ekran farklarına karşı canlı/parlak pembe geldiğine dair not düş.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Fotoğraftaki soluk (muted) pembe yerine çok parlak, bebek pembesi bir renk geldi.

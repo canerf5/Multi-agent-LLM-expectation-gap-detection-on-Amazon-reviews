@@ -1,0 +1,16 @@
+ASIN:         B075WC6FFY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 6 | sayfa iddiası: 'Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L'
+  - Kalite: yorum 4, 8, 9, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 11, 12, 13 | sayfa iddiası: 'Hooded cloak design,the front of cloak is button design,very Warm and comfortable'
+ana_risk:     Sayfa "Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L" diyor, ancak müşteriler pelerinin beklenenden kısa geldiğini (5'5" boyda diz boyu, 3-4 inç kısa) bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Boy ölçüsü ifadesini gerçek ölçüyle düzelt ve 'kısa kalıp; 5'5" boyunda biri için diz boyunda durur' uyarısı ekle; model boyunu ve üzerindeki boyu göster.
+      sayfa: 'Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L' | müşteri: Yorum 1, 2, 6: Pelerin beklenenden kısa geliyor; 5'5" boyunda diz boyu, 3-4 inç kısa.
+  - [Kalite | ekle] Önde düğme kapanışının gerçek durumunu açıkla: düğme ilikleri açık olmayabilir, kapanış bağcıkla yapılır. Ön kapanışın yakın çekim fotoğrafını ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 8, 9, 14: Düğme iliği dikilerek kapatılmış, düğme kullanılamıyor, düğme koptu veya zor tutunuyor; üründe leke ve solmuş bölgeler var.
+  - [Malzeme | değiştir] 'very Warm and comfortable' ifadesini kaldır; kumaş içeriğini, kalınlığını ve dokusunu (yumuşaklık seviyesi) gerçeğe uygun yaz ve kumaşın yakın çekim fotoğrafını ekle.
+      sayfa: 'Hooded cloak design,the front of cloak is button design,very Warm and comfortable' | müşteri: Yorum 11, 12, 13: Kumaş yumuşak değil, fotoğraftaki kadar sıcak ve rahat görünmüyor, ucuz kumaş hissi veriyor.

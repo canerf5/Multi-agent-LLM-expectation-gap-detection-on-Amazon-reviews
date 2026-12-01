@@ -1,0 +1,10 @@
+ASIN:         B003BX1UWA
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler ayakkabının yan kısmının 1-2 ay içinde yırtıldığını veya ayrıldığını yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürün açıklamasına dayanıklılık notu ekle: yan kısım yoğun kullanımda 1-2 ay içinde yırtılabilir veya ayrılabilir; kullanım ömrü ve bakım/kullanım sınırlarını belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Ayakkabının yan kısmı kısa süre (1-2 ay) içinde yırtılıyor/ayrılıyor.

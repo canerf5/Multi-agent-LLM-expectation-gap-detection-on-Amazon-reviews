@@ -1,0 +1,10 @@
+ASIN:         B07SYJVXB2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler normal bedenlerini ve bir üst bedeni aldıklarında bile ayakkabıların küçük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: kalıp dar/küçük geliyor, normal bedeninizden bir beden büyük almanız önerilir; ayrıca beden tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Normal beden ve bir üst beden alındığında bile ürün küçük geldi; beden tablosu ve kalıp bilgisi yok.

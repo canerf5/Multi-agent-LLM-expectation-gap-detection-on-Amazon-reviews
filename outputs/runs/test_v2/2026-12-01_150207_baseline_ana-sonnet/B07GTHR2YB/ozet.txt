@@ -1,0 +1,13 @@
+ASIN:         B07GTHR2YB
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 8, 9, 10, 13 | sayfa iddiası: 'NDurance rubber outsole with removable FTS 3.0 Pulsar spikes'
+  - Beden/Kalıp: yorum 4, 6, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "NDurance rubber outsole with removable FTS 3.0 Pulsar spikes" ifadesiyle dayanıklı bir taban sunuyor, ancak müşteriler tabanın bir hafta ile birkaç ay içinde ayakkabıdan ayrıldığını bildiriyor; ayrıca sayfada kalıp/genişlik konusunda bilgi yok ve müşteriler ayakkabıyı dar buluyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Taban dayanıklılığını örten ifadeyi yumuşat; "NDurance" tabanının uzun ömürlü olduğu izlenimini veren anlatımı kaldırıp taban bağlantısının yoğun kullanımda (haftada birkaç tur yürüyerek oynama) ayrılabildiğine dair kullanıcı geri bildirimini yansıtan bir not ekle ve garantinin neleri kapsadığını (taban ayrılması dahil mi) açıkça yaz.
+      sayfa: 'NDurance rubber outsole with removable FTS 3.0 Pulsar spikes' | müşteri: Yorum 1, 8, 9, 10, 13: Taban/yapıştırma bir hafta ile birkaç ay içinde ayrıldı, sıfır ıslak sahada kullanımda bile taban açıldı.
+  - [Beden/Kalıp | ekle] Sayfaya kalıbın önceki New Balance modellerine göre dar olduğunu belirten bir not ekle; genişlik konusu önemliyse geniş "W" seçeneğini sipariş etmeyi veya bir beden/genişlik büyük almayı öner.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6, 12: Ayakkabı özellikle burun ve orta ayak bölgesinde dar geliyor; geniş (W) seçeneği öneriliyor.

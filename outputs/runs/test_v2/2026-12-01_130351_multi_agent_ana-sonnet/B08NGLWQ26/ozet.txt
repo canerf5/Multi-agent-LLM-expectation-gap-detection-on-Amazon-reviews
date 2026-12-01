@@ -1,0 +1,16 @@
+ASIN:         B08NGLWQ26
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 6, 10, 13 | sayfa iddiası: 'These slippers feature inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.'
+  - Malzeme: yorum 7, 14 | sayfa iddiası: 'Each slipper is fitted with a multi-density cushioned insole topped with memory foam for a cloud-like feeling on your feet.'
+  - Kalite: yorum 1, 9, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa memory foam'lu çok yoğunluklu yastıklı tabanlık ve numaraya göre net beden aralıkları vaat ederken müşteriler tabanı ince, bandı sert ve yumuşaklıktan yoksun buluyor, kalıbı da küçük ve dar yaşıyor; ayrıca iç astarın çıkarılırken yerinden kayması konusunda sayfada bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına kalıp uyarısı ekle: 'Kalıp dar ve küçük gelir; bir beden büyük almanız önerilir.'
+      sayfa: 'These slippers feature inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.' | müşteri: Yorum 2, 4, 6, 10, 13: Kalıp küçük geliyor, dar ve sıkı.
+  - [Malzeme | değiştir] 'Cloud-like feeling' gibi aşırı yumuşaklık ifadesini kaldırıp taban kalınlığı ve elastik bandın sertliği hakkında gerçekçi bilgi yaz; tabanın ince, bandın daha sıkı olduğunu belirt.
+      sayfa: 'Each slipper is fitted with a multi-density cushioned insole topped with memory foam for a cloud-like feeling on your feet.' | müşteri: Yorum 7, 14: Sert ve kalın elastik bant, ince taban, destek ve yumuşaklık yok, rahatsız.
+  - [Kalite | ekle] Ürün açıklamasına, terliği çıkarırken iç astar/tabanlığın yerinden kayabileceğine dair kullanım uyarısı ekle ve iç astarın sabit olup olmadığını belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 9, 12: Çıkarılırken iç astar/tabanlık dışarı çıkıyor, terlik ayaktan çıkarılınca yerinden kayıyor.

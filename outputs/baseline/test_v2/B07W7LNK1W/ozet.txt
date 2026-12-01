@@ -1,0 +1,13 @@
+ASIN:         B07W7LNK1W
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1 | sayfa iddiası: "COMFORTABLE HIGH-QUALITY MATERIAL - The BEARPAW Elle Youth's 7-inch suede boot is an essential piece to add to cold weather footwear collection."
+  - Dayanıklılık: yorum 2 | sayfa iddiası: "DURABLE OUTSOLE FOR INDOOR & OUTDOOR USE: The BEARPAW Elle Youth's durable Lightweight blown rubber outsole makes this boot the perfect indoor/outdoor choice."
+ana_risk:     Sayfa, yüksek kaliteli malzeme iddiasında bulunuyor; ancak müşteriler kalitenin düşük olduğunu ve iç kısmın lumpy hale geldiğini belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrolü hakkında bilgi ekleyin; 'Ürünlerimiz sıkı kalite kontrol süreçlerinden geçmektedir.' gibi bir ifade ekleyin.
+      sayfa: "COMFORTABLE HIGH-QUALITY MATERIAL - The BEARPAW Elle Youth's 7-inch suede boot is an essential piece to add to cold weather footwear collection." | müşteri: Yorum 1: Dikişler hemen bozuldu.
+  - [Dayanıklılık | değiştir] Ürünün dayanıklılığı hakkında daha fazla bilgi ekleyin; 'Ürünlerimiz, uzun süreli kullanım için tasarlanmıştır.' gibi bir ifade ekleyin.
+      sayfa: "DURABLE OUTSOLE FOR INDOOR & OUTDOOR USE: The BEARPAW Elle Youth's durable Lightweight blown rubber outsole makes this boot the perfect indoor/outdoor choice." | müşteri: Yorum 2: İç kısımlar lumpy hale geliyor.

@@ -1,0 +1,13 @@
+ASIN:         B07TCFCWRM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: '9-10 M US'
+  - Dayanıklılık: yorum 1, 2, 7, 8, 9, 10, 11, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada tabanın dayanıklılığı hakkında bilgi yok ve müşteriler tabanın günler veya haftalar içinde çatlayıp koptuğunu, ayrıca doğru bedeni sipariş etseler bile ayak üstünün çok dar geldiğini bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Taban malzemesini (foam/kauçuk) ve tabanın ince olduğunu sayfada belirt; ürünün hafif ve ev içi kullanım için olduğunu, taban ömrünün sınırlı olabileceğini açıkça yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 7, 8, 9, 10, 11, 12: Taban 2 gün ile birkaç hafta içinde çatlıyor, ayrılıyor veya ikiye bölünüyor; bazıları hafif kullanıma rağmen bunu yaşadı.
+  - [Beden/Kalıp | değiştir] Beden bilgisine kalıp uyarısı ekle: ayak üstü kısmı dar ve sert, ayak üstü kalın veya geniş ayaklar için sıkabilir; sayfaya beden/ayak üstü ölçü tablosu koy.
+      sayfa: '9-10 M US' | müşteri: Yorum 4, 5: Ayak üstü (instep) çok dar; bir beden büyük sipariş edilmesine ve ince çorap giyilmesine rağmen ayak içeri girmiyor veya sıkıyor.

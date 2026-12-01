@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Size: Medium"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca 'Size: Medium' diyor ve kalıp uyarısı vermiyor; müşteriler Large'ın iki beden küçük geldiğini (Yorum 2) ve Medium'un erkek ölçüsü gibi büyük geldiğini (Yorum 3) söylüyor, yani beden tutarsız.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size: Medium",
+      "musteri_deneyimi": "Yorum 2: Large sipariş edildi ama iki beden küçük geldi. Yorum 3: Medium sipariş edildi ama erkek ölçüsü gibi, büyük ellere uydu. Beden tutarsız ve ne sayfada ne de yorumlarda tutarlı bir kalıp bilgisi var.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosu ekle ve kalıp uyarısı yaz: müşteriler bedenlerin tutarsız olduğunu bildiriyor (biri Large'ın iki beden küçük geldiğini, biri Medium'un erkek ölçüsü gibi büyük geldiğini söylüyor). 'Department: Womens' ile 'Size: Medium' ifadelerinin ölçü karşılığını netleştir ve alıcıdan eldeki ölçüye göre seçim yapmasını iste."
+    }
+  ]
+}

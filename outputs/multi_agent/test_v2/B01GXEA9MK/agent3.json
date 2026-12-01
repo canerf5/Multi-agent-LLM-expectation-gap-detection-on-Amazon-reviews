@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "BREATHABLE FABRIC; ANTI-ODOUR & MOISTURE - keeps you dry and comfortable even all through your intense workout or at work"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında dar kalıp iddiası var, ancak müşteriler ürünün çok dar olduğunu ve XL etiketine uygun olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "BREATHABLE FABRIC; ANTI-ODOUR & MOISTURE - keeps you dry and comfortable even all through your intense workout or at work",
+      "musteri_deneyimi": "Yorum 2, 3, 4: Ürün çok dar ve küçük, XL etiketine uygun değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalıbının dar olduğu ve XL bedenin standartlara uygun olmadığına dair uyarı ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok ince ve şeffaf, altına atlet/cami giymek gerekiyor",
+      "yorum_numaralari": [
+        2,
+        6,
+        9,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş zayıf/ucuz ve kalitesiz hissettiriyor",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün küçük geliyor, daha büyük beden alınmasına rağmen küçük kalıyor",
+      "yorum_numaralari": [
+        3,
+        4,
+        7,
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Boyun/üst kısımdan aşağı doğru çok büyük geliyor",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Bel ölçüsü verilmemiş; ürün beklenenden farklı olarak etekte daralıyor",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel olarak kötü kalite",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

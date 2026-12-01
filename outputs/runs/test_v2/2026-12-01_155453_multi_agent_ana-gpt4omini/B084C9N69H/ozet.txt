@@ -1,0 +1,10 @@
+ASIN:         B084C9N69H
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 4 | sayfa iddiası: 'Fleece pants are flame resistant'
+ana_risk:     Sayfa, fleece pantolonların alev geciktirici olduğunu iddia ediyor; ancak müşteriler ürünün fleece olmadığını ve bekleneni karşılamadığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Sayfada 'Fleece pantolonlar alev geciktirici' ifadesini 'Fleece pantolonlar değil, ince pamuk' olarak değiştir.
+      sayfa: 'Fleece pants are flame resistant' | müşteri: Yorum 2, 4: Ürün açıklamasıyla uyuşmuyor, fleece değil ince pamuk; fleece değil, bekleneni karşılamıyor.

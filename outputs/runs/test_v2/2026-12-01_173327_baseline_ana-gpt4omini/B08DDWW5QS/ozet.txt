@@ -1,0 +1,13 @@
+ASIN:         B08DDWW5QS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 10, 11, 13 | sayfa iddiası: 'designed for feet that require comfort, durability, and quality at all times.'
+  - Kalite: yorum 7, 9, 12 | sayfa iddiası: 'Dickies delivers the right work socks for every worker at every job.'
+ana_risk:     Sayfa, konfor ve kalite vaadinde bulunuyor; ancak müşteriler kalıbın büyük olduğunu ve kalitenin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp büyük; 'Bir beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'designed for feet that require comfort, durability, and quality at all times.' | müşteri: Yorum 1, 5, 10, 11, 13: çok büyük geliyor.
+  - [Kalite | değiştir] Kalite ile ilgili daha net bilgi verin; 'Ürünlerimiz yüksek kalite standartlarına sahiptir' ifadesini gözden geçirin.
+      sayfa: 'Dickies delivers the right work socks for every worker at every job.' | müşteri: Yorum 7, 9, 12: kalite düşük, çabuk yıpranıyor.

@@ -1,0 +1,13 @@
+ASIN:         B0BHZMK2CY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 6, 8, 10 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 4, 7, 9, 11 | sayfa iddiası: '80% Nylon, 20% Spandex'
+ana_risk:     Malzeme iddiası var, ancak müşteriler kumaşın ince ve kalitesiz olduğunu belirtiyor; beden iddiası yok ama bedenlerin çok küçük geldiği şikayetleri var.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasında beden ölçüleri hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Bedenleri çok küçük veya yanlış ölçüde geliyor; Yorum 2, 5, 6, 8, 10.
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi verin; 'Kumaş ince ve kalitesiz' ifadesini gözden geçirin.
+      sayfa: '80% Nylon, 20% Spandex' | müşteri: Kumaş ince ve kalitesiz, beklenen özellikleri taşımıyor; Yorum 1, 4, 7, 9, 11.

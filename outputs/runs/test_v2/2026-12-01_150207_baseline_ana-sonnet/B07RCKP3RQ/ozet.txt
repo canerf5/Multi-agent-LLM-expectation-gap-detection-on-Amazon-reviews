@@ -1,0 +1,19 @@
+ASIN:         B07RCKP3RQ
+gap_var:      Evet
+gap_tipleri:  Malzeme, Görsel, Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 5, 10 | sayfa iddiası: 'Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail'
+  - Görsel: yorum 4, 7 | sayfa iddiası: 'Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail'
+  - Beden/Kalıp: yorum 2, 6 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 3, 9 | sayfa iddiası: 'Nothing beats a well-crafted, cushioned boot.'
+ana_risk:     Sayfa premium waterproof leather veya suede vaat ederken müşteriler botu plastik gibi hissettiren, fotoğraftaki süet görünümden farklı ve dar kalıplı buluyor.
+öneriler:
+  - [Malzeme | değiştir] "premium" ifadesini kaldır ve hangi modelin deri, hangisinin süet olduğunu belirt. Su geçirmez deri modelin yüzeyinin pürüzsüz ve parlak olduğunu, süet dokusu olmadığını yaz.
+      sayfa: 'Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail' | müşteri: Yorum 5, 10: Bot plastik gibi hissettiriyor, deri beklenirken plastik hissi var.
+  - [Görsel | değiştir] Fotoğrafları gerçek ürünle eşleştir. Her renk ve malzeme seçeneği için ayrı, doğru görseller kullan ve görsellere deri mi süet mi olduğunu yaz.
+      sayfa: 'Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail' | müşteri: Yorum 4, 7: Fotoğrafta süet görünümlü bot var, gelen ürün pürüzsüz, kauçuğumsu ve neredeyse siyah.
+  - [Beden/Kalıp | ekle] Kalıp notu ekle: bot dar, burun kısmı sıkı; geniş ayaklılar için bir beden büyük almaları önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6: Bot burun bölümünde sıkıyor ve genel olarak dar geliyor.
+  - [Kalite | kaldır] "well-crafted" ve "cushioned" gibi genel kalite ve konfor ifadelerini sayfadan kaldır. Yerine ürünün hafif olduğunu ve tabanın yastıklama düzeyini somut şekilde yaz.
+      sayfa: 'Nothing beats a well-crafted, cushioned boot.' | müşteri: Yorum 1, 3, 9: Ucuz yapılmış, ikinci kalite gibi, sağ ve sol ayakkabıda farklılık var, kötü ürün.

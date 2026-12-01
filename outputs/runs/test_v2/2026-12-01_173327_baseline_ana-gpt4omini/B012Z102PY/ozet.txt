@@ -1,0 +1,16 @@
+ASIN:         B012Z102PY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 6 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 4, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında beden ve kalıp hakkında bilgi yok, ancak müşteriler büyük beden sipariş etmelerine rağmen küçük geldiğini belirtiyor; ayrıca kalitesiz malzeme ve işçilik şikayetleri var.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden kalıbının küçük olduğu ve büyük beden sipariş edenlerin küçük geldiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5: Beden küçük geliyor.
+  - [Malzeme | ekle] Kumaşın kalitesi hakkında bilgi eklenmeli; ince ve düşük kaliteli olduğu belirtilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 6: Kumaş kalitesi düşük, ince ve ucuz görünüyor.
+  - [Kalite | ekle] Ürünün kalitesi hakkında bilgi eklenmeli; dikişlerin ve elastik bandın kalitesiz olduğu belirtilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 6: Kalite düşük, dikişler ve elastik bandın kalitesi kötü.

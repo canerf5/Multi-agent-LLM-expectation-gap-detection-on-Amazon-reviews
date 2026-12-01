@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "This fabulous open front cardigan sweater steals the spotlight. Made from breathable quality viscose knit."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "One Size Fits Most – The tie front sweater stretch to fit . Available in a generous selection of 7 colors, you’re sure to find a color to fit every coordinate that you own."
+    }
+  ],
+  "ana_risk": "Kalite iddiası var, ancak birçok müşteri ürünün kalitesiz olduğunu ve kullanılamaz hale geldiğini belirtiyor; beden iddiası da çelişiyor, çünkü bazı kullanıcılar ürünün dar olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "This fabulous open front cardigan sweater steals the spotlight. Made from breathable quality viscose knit.",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 6, 8: Ürün kalitesiz, dikişleri çıkıyor ve kullanılamaz hale geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrolü yapılmalı ve ürün açıklamasında kalitenin artırıldığına dair bilgi verilmeli."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "One Size Fits Most – The tie front sweater stretch to fit . Available in a generous selection of 7 colors, you’re sure to find a color to fit every coordinate that you own.",
+      "musteri_deneyimi": "Yorum 9, 10: Ürün bir beden küçük, 'bir beden herkes için uygun' değil.",
+      "islem": "değiştir",
+      "duzeltme": "Beden bilgisi güncellenmeli; 'ortalama beden için uygun' ifadesi eklenmeli."
+    }
+  ]
+}

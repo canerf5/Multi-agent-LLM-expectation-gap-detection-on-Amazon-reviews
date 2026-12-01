@@ -1,0 +1,13 @@
+ASIN:         B07V7KB75X
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5, 6, 9, 11, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 8 | sayfa iddiası: 'cushioned footbed'
+ana_risk:     Sayfa "cushioned footbed" vaat ediyor, ancak müşteriler tabanda minder/dolgu olmadığını ve ayakkabının sert olduğunu söylüyor; ayrıca sayfada kalıbın büyük geldiğine dair bilgi yok.
+öneriler:
+  - [Malzeme | kaldır] "cushioned footbed" ifadesini sayfadan kaldır; yerine taban yapısını gerçeğe uygun anlat (tabanda belirgin minder/dolgu yok, taban sert) ve taban dolgusu bilgisini net yaz.
+      sayfa: 'cushioned footbed' | müşteri: Yorum 3, 8: Tabanda minder/dolgu yok, ayakkabı sert ve rahatsız, ayak ucunda ağrı yapıyor, yastıklama yok.
+  - [Beden/Kalıp | ekle] Ürün açıklamasının başına ve beden tablosunun yanına kalıp uyarısı ekle: "Kalıp büyük; yarım ya da 1-2 numara küçük almanız önerilir."
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4, 5, 6, 9, 11, 15: Ayakkabı büyük/bol geliyor, kalıp büyük; yarım ya da 1-2 numara küçük alınması gerekiyor.

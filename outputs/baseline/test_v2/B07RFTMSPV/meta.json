@@ -1,0 +1,23 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Below-average quality'",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'The leather is coming apart from the sole'",
+    "tek konu kuralı: yorum 1 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 2 hem Kalite hem Dayanıklılık için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Below-average quality'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'The leather is coming apart from the sole'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'The leather is coming apart from the sole'",
+    "tek konu kuralı: yorum 2 hem Kalite hem Dayanıklılık için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'The leather is coming apart from the sole'"
+  ],
+  "parent_asin": "B07RFTMSPV",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 3,
+  "sure_duvar_sn": 10.758,
+  "time": "2026-12-01T15:08:40+00:00"
+}

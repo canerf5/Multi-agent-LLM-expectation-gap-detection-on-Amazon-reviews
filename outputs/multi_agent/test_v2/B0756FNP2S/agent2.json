@@ -1,0 +1,63 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Kalite",
+      "ozet": "Kötü kalite kontrol, dikişler ve düğmeler kalitesiz.",
+      "yorum_numaralari": [
+        1,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürünler çok küçük, normal bedenden 2-3 beden büyük alınmalı.",
+      "yorum_numaralari": [
+        2,
+        3,
+        7,
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Sipariş edilen desenle gelen ürün arasında büyük fark var.",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş kalitesi kötü, rahatsız hissettiriyor.",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Ürünlerin Çin'den geldiği ve küçük bedende olduğu belirtilmemiş.",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Kargo paketi kolayca çalınabilir.",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

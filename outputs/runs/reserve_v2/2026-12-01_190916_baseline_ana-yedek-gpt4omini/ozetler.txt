@@ -1,0 +1,27 @@
+ASIN:         B0BLVSW8KS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 12, 13, 14 | sayfa iddiası: '✔ Classic waterproof construction, keep your feet away from water and snow.'
+  - Kalite: yorum 3, 7, 8, 9, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların su geçirmez olduğunu iddia ediyor ancak müşteriler, ayakkabıların kalitesiz olduğunu ve büyük ölçüde yanlış beden ölçüsü sunduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüleri hakkında 'Beden ölçüleri büyük, bir beden küçük almanız önerilir.' notunu ekleyin.
+      sayfa: '✔ Classic waterproof construction, keep your feet away from water and snow.' | müşteri: Yorum 1, 4, 12, 13, 14: Beden ölçüleri çok büyük, bir beden küçük alınmalı.
+  - [Kalite | ekle] Ürün sayfasına 'Ürün kalitesi hakkında dikkatli olun; bazı kullanıcılar defolu veya kötü yapım olduğunu belirtiyor.' uyarısını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 7, 8, 9, 15: Ürün kalitesi düşük, defolu veya kötü yapım.
+
+ASIN:         B00MDU0XCA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 6, 7, 8, 10, 11, 13 | sayfa iddiası: 'Heel measures approximately 2"'
+  - Kalite: yorum 1, 2, 14, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların kalıbı ve kalitesi hakkında bilgi veriyor; ancak müşteriler, ayakkabıların hem kalıbının küçük olduğunu hem de kalitesinin kötü olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Heel measures approximately 2"' | müşteri: Yorum 3, 4, 5, 6, 7, 8, 10, 11, 13: Ayakkabılar çok küçük geliyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekleyin; 'Ürün, yoğun kullanımda dayanıklı olmayabilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 14, 15: Kalite çok kötü, ayakkabılar hemen bozuluyor.

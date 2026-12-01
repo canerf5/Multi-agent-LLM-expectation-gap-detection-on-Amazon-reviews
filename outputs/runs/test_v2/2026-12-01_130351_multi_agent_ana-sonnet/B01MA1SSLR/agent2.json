@@ -1,0 +1,71 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün çok kalın/hacimli (bulky), özellikle uyurken ve ince yapılı kişiler için rahatsız edici",
+      "yorum_numaralari": [
+        1,
+        5,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Beklenen sherpa yerine ince mikro polar kumaş geldi; gövde ince, daha kalın olmasını istiyor",
+      "yorum_numaralari": [
+        2,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "İlk yıkamadan sonra kumaş sertleşti, kaskatı ve kötü hale geldi",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kötü dikiş; cepler yan dikişlere dikilmiş, kullanımı zor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün küçük geldi; kollar dar",
+      "yorum_numaralari": [
+        6,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Satıcı sipariş edilen renk yerine farklı bir mavi gönderdi (satıcı hatası)",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Kuşak eksik geldi, satıcıya ulaşılamıyor, kötü satın alma deneyimi",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "Please note that we are from an Asian country, so the sizes run smaller than normal US sizes"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    }
+  ],
+  "ana_risk": "Beden ve malzeme iddiaları var, ancak müşteriler ürünün oturuşunu ve kumaş kalitesini eleştiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please note that we are from an Asian country, so the sizes run smaller than normal US sizes",
+      "musteri_deneyimi": "Yorum 2: Ürün, fotoğraftaki gibi oturmuyor; koltuk altları çok bol ve omuzlar düşük.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalıbının daha geniş olduğunu belirtin; 'Koltuk altları bol, omuzlar düşük' uyarısını ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Yorum 2: Kumaş sert ve ucuz hissettiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha net bilgi verin; 'Kumaş sert hissettirebilir' notunu ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B07CS2C2Q2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: 'Vintage Fit (50% Cotton / 50% Polyester)'
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'Made in USA'
+ana_risk:     Sayfa 'Vintage Fit (50% Cotton / 50% Polyester)' ile kalıp hakkında net bir uyarı vermezken müşteriler ürünün küçük ve dar geldiğini, baskı harflerinin yanık göründüğünü ve fiyatına göre işçiliğin ucuz kaldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Vintage Fit' ifadesinin yanına kalıp uyarısı ekle: 'Kalıp dar ve küçük; bir beden büyük almanız önerilir.' Ayrıca beden tablosunu sayfaya ekle.
+      sayfa: 'Vintage Fit (50% Cotton / 50% Polyester)' | müşteri: Yorum 4, 5: Ürün beklenenden küçük ve dar geliyor, kalıp küçük.
+  - [Kalite | değiştir] Baskının gerçek görünümünü gösteren yakın çekim görseller ekle ve baskı yöntemini ile baskı görünümünü (doku, renk tonu) açıkla; 'Made in USA' ifadesini kalite vaadi gibi kullanma.
+      sayfa: 'Made in USA' | müşteri: Yorum 1, 2: Baskı harfleri yanık/kötü görünüyor, işçilik fiyatına göre ucuz kalıyor.

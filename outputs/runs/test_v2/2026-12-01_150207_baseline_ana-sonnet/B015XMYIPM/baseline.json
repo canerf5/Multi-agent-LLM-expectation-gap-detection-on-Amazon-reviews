@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp ve ayak ön kısmındaki genişlik hakkında bilgi yok; müşteriler ayakkabının burun bölümünde dar geldiğini ve dikişli dil yapısının oturuşu bozduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4: Ayak ön kısmı ve burun bölümü dar/sıkı geliyor, bağcık gevşetilse de ayak yanlarına sürtüyor. Yorum 1, 2: Dil kısmı ayakkabıya dikili olduğu için ayarlanamıyor ve oturuş rahatsız ediyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: burun bölümü dar/sıkı olabilir, ayakkabı geniş ayaklarda veya tabanlık kullanımında sıkabilir, yarım beden büyük ve geniş kalıp tercih edilmesi önerilir. Ayrıca dilin ayakkabıya dikili olduğunu ve ön kısmın ayarlanamadığını belirt."
+    }
+  ]
+}

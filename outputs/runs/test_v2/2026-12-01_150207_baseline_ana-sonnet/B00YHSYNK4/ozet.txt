@@ -1,0 +1,10 @@
+ASIN:         B00YHSYNK4
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 5, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dikiş dayanıklılığı hakkında bilgi yok; müşteriler kazağın birkaç gün giyildikten sonra (kol dikişinden) söküldüğünü bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya dikiş ve düğme dayanıklılığı hakkında uyarı ekle: kol dikişlerinin ilk giyimlerde sökülebildiği ve nazik kullanım gerektiği belirtilsin; dikiş yapısı ve düğme bilgisi eklensin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5, 6: Kazağın kol dikişi birkaç gün ile üçüncü giyimde söküldü; ayrıca bir düğme kırıldı.

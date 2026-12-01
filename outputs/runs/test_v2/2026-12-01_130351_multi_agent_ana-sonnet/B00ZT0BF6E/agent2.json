@@ -1,0 +1,23 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün çok küçük geliyor; beden tablosuna uyulmasına rağmen 6 yaş yerine ancak 18 aylık çocuğa uyacak kadar küçük",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Çocuk denerken ürün yırtıldı/koptu (ilk kullanımda üretim zayıflığı)",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

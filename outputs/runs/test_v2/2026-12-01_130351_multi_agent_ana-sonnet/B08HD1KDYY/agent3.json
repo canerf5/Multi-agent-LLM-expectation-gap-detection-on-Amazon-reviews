@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "In rain and snow, the palm temperature is still maintained"
+    }
+  ],
+  "ana_risk": "Sayfa yağmur ve karda avuç içi sıcaklığının korunacağını vaat ederken, müşteriler eldivenlerin soğuk hava deposu gibi çok soğuk ortamlarda ve yürüyüşte yeterince sıcak tutmadığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "In rain and snow, the palm temperature is still maintained",
+      "musteri_deneyimi": "Yorum 1, 4: Eldivenler soğuk hava deposu gibi çok soğuk ortamlarda ve yürüyüşte yeterince sıcak tutmuyor",
+      "islem": "değiştir",
+      "duzeltme": "Mutlak sıcaklık vaadini kaldırıp 'hafif soğuk ve yağmurlu/karlı havada sıcaklığı korur; soğuk hava deposu gibi aşırı soğuk ortamlar ve uzun yürüyüşler için yeterli olmayabilir' şeklinde kullanım sınırı belirten bir ifade yaz."
+    }
+  ]
+}

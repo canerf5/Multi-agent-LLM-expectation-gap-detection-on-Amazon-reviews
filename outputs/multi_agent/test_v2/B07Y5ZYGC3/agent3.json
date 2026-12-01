@@ -1,0 +1,51 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        13
+      ],
+      "sayfa_iddiasi": "Please Measure Baby's Feet to Match the Shoes Length."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        9,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "specific sparkly leather"
+    }
+  ],
+  "ana_risk": "Sayfada 'Ayakkabının uzunluğunu eşleştirmek için bebeğinizin ayaklarını ölçün' iddiası var, ancak müşteriler ayakkabıların çok büyük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please Measure Baby's Feet to Match the Shoes Length.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 5, 7, 8, 13: Çok büyük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin daha net belirtilmesi; 'Bebeğinizin ayak ölçüsünü alarak bir beden küçük almanız önerilir.' ifadesi eklenmeli."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "specific sparkly leather",
+      "musteri_deneyimi": "Yorum 2, 4, 9, 14, 15: Glitter her yere dökülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme açıklamasına 'Dikkat: Glitter, kullanıldıkça dökülebilir.' uyarısı eklenmeli."
+    }
+  ]
+}

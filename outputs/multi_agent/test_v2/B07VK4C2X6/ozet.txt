@@ -1,0 +1,10 @@
+ASIN:         B07VK4C2X6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 10, 11, 6, 8 | sayfa iddiası: 'MINIMIZER BRA: Work to reduce the appearance of your bust, added stretch helps you feel more comfortable throughout the day.'
+ana_risk:     Beden/Kalıp iddiası var, ancak bazı kullanıcılar bedenin çok büyük ve bazıları çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının daha doğru bir şekilde belirtildiği bir ifade ekleyin; 'Beden kalıbı normalden büyük veya küçük gelebilir, lütfen beden tablosunu kontrol edin.'
+      sayfa: 'MINIMIZER BRA: Work to reduce the appearance of your bust, added stretch helps you feel more comfortable throughout the day.' | müşteri: Yorum 4, 10, 11: Beden çok büyük geliyor; Yorum 6, 8: Beden çok küçük geliyor.

@@ -1,0 +1,13 @@
+ASIN:         B08WX171J1
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 8 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 10, 11 | sayfa iddiası: 'Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.'
+ana_risk:     Sayfada malzeme hakkında bilgi var, ancak kullanıcılar malzemenin plastik gibi olduğunu ve tabanın çok ince olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden tablosunu gözden geçirin ve doğru ölçü bilgilerini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5, 8: Bedenler 2 inç uzun, beden tablosu doğru değil, ayakkabının burun kısmı çok büyük, beden çok büyük.
+  - [Malzeme | değiştir] Kullanılan malzeme hakkında daha net bilgi verin; malzemenin kalitesi ve dayanıklılığı hakkında açıklama ekleyin.
+      sayfa: 'Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.' | müşteri: Yorum 10, 11: Kullanılan malzeme plastik gibi, taban çok ince.

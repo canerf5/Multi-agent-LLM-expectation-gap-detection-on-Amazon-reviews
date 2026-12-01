@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Each pair of women's sneakers is made using soft yet durable materials and a flexible, removable, textile-covered EVA orthotic insole.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "This lightweight active sneaker has breathable mesh uppers and elastic laces to keep you cool and comfy on even the longest walks.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "These attractive workout sneakers for women by Vionic are the perfect sneakers with arch support for all-day wear.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "These sporty casual sneakers allow you to walk in comfort with slip-on convenience, performance, and a fit that works for your feet.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Vionic Shoes offer stability, cushioning, arch support, and flexibility.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Our VIO MOTION technology is the fusion between dynamic movement and grounded stability solving whole body balance.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Our shoes help reduce common foot pains associated with over pronation, and plantar fasciitis.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Many of our products are recommended by the APMA, or American Podiatric Medical Association, providing stability, flexibility, cushioning, and arch support in every pair.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B01LYJHWES
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 8, 10 | sayfa iddiası: 'Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10.'
+  - Malzeme: yorum 5, 9 | sayfa iddiası: 'QUALITY MATERIAL: Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm; 10% Spandex, Stretchable and Comfortable; 60% Polyester, Durable and Long-last Shape Keeping.'
+  - Kalite: yorum 7, 11 | sayfa iddiası: 'Around the Toes, the Stitching Is Dense and Soft, Getting Away From the Agony of Holes and Pain Caused By Poor Socks'
+ana_risk:     Sayfa her çiftin 5-10 numara ayağa tam oturacak şekilde ölçüldüğünü vaat ederken müşteriler çorapların çok küçük/dar geldiğini, ayağa veya bileğe geçmediğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Her çift 5-10 numara ayağa tam oturacak şekilde ölçülmüştür' ifadesini kaldırıp yerine 'Kalıp dar/küçük olabilir; ayağınıza tam geçmesi için büyük numara düşünün, çoraplar küçük ayak/çocuk ölçüsüne yakın olabilir' uyarısını yaz.
+      sayfa: 'Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10.' | müşteri: Yorum 1, 2, 3, 4, 8, 10: Çoraplar çok küçük/dar geliyor, ayak, topuk veya bilek üzerinden geçmiyor, yetişkine göre değil.
+  - [Malzeme | değiştir] 'Super Thick and Warm' ifadesini kaldır; çorabın ince/hafif yapıda olduğunu belirt ve kumaş kalınlığı bilgisini ekle.
+      sayfa: 'QUALITY MATERIAL: Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm; 10% Spandex, Stretchable and Comfortable; 60% Polyester, Durable and Long-last Shape Keeping.' | müşteri: Yorum 5, 9: Çoraplar ince, yün çorap için yeterince kalın değil.
+  - [Kalite | kaldır] Parmak ucu dikişlerinin yoğun ve yumuşak olduğu ile delik/ağrıdan kurtulma vaadini sayfadan kaldır.
+      sayfa: 'Around the Toes, the Stitching Is Dense and Soft, Getting Away From the Agony of Holes and Pain Caused By Poor Socks' | müşteri: Yorum 7, 11: Çoraplar ucuz yapılmış, kalitesiz hissettiriyor.

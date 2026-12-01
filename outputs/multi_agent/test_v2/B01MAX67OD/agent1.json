@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "97% Cotton, 3% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "97% soft cotton and 3% stretchy spandex fabric is cool, breathable and flexible.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "the cute little turkey will make this your little girl's favorite!",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "the aztecan pattern and ruffled bottom on the leggings make this one an eye catcher.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "You won't get any fuss about putting this one on!",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Makes a perfect gift, birthday present or \"just because\" for your very own little love.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Make sure your kid stands out during the next holiday season!",
+      "iddia_turu": "genel"
+    }
+  ]
+}

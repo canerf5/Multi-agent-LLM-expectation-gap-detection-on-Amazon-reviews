@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalıbı ve malzeme özellikleri hakkında bilgi vermiyor; müşteriler ise ayakkabıların büyük, sert ve esnek olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5: Ayakkabılar büyük ve rahatsız; kalıp sorunları var.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında bilgi ekleyin; 'Ayakkabılar büyük kalıp; bir beden küçük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5: Ayakkabılar sert ve esnek değil; malzeme kalitesi düşük.",
+      "islem": "ekle",
+      "duzeltme": "Malzeme hakkında bilgi ekleyin; 'Sert taban yapısı nedeniyle esneklik sunmaz.'"
+    }
+  ]
+}

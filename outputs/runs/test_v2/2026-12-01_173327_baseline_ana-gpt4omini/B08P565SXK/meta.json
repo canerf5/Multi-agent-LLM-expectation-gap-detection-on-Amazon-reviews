@@ -1,0 +1,17 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Luxury Supima cotton with a lightweight finish.'",
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Satisfaction Guarantee: If you are not completely satisfied '",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Luxury Supima cotton with a lightweight finish.'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Satisfaction Guarantee: If you are not completely satisfied '"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B08P565SXK",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 19.992,
+  "time": "2026-12-01T15:09:16+00:00"
+}

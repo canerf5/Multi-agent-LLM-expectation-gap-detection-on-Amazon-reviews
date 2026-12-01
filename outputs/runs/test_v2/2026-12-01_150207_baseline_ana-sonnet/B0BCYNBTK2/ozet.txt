@@ -1,0 +1,5 @@
+ASIN:         B0BCYNBTK2
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

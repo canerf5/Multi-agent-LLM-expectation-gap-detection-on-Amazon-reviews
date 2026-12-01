@@ -1,0 +1,5 @@
+ASIN:         B06XB4ZCTC
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

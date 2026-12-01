@@ -1,0 +1,58 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kışlık bot olarak yetersiz; üst kısım bağsız ve gevşek, ayaklar ıslanıp üşüyor (su geçirmiyor, kışa uygun değil)",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabıya ayağı sokmak zor; bir numara büyük alınmasına rağmen dar/zor giriliyor, kapanma sistemi (fermuar/bağcık yok) sorunu",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Cırt cırtla sabitlemek zor, hacimli ve rahatsız",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Çok az kullanımdan sonra dil kısmı koptu, dayanıksız",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabılardan biri diğerinden biraz küçük; biri uyuyor, diğeri sıkıyor ve topuk çıkıyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Taban birkaç günde ayrıldı, yeniden yapıştırmak gerekti; 3 rengin hepsinde oldu",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

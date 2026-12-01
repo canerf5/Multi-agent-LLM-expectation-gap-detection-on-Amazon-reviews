@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "Our wool glove liners for men and women feature 200GM jersey fabric for lasting comfort"
+    }
+  ],
+  "ana_risk": "Sayfa 200GM jersey kumaşla 'lasting comfort' (uzun süreli konfor) vaat ederken müşteriler eldivenlerde kısa kullanımdan sonra delik, yırtılma ve tüylenme yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Our wool glove liners for men and women feature 200GM jersey fabric for lasting comfort",
+      "musteri_deneyimi": "Yorum 1, 3, 4, 6: Kısa kullanımdan sonra (1 kullanım, 3 gün, 1 ay, 4 ay) eldivenlerde delikler açılıyor, yırtılıyor, tüylenme oluşuyor ve eskiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'lasting comfort' ifadesini kaldırıp yerine gerçekçi bir ifade yaz; ince merino jersey yapının yoğun kullanımda delinme, yırtılma ve tüylenme yapabileceğini belirten bir bakım ve kullanım uyarısı ekle."
+    }
+  ]
+}

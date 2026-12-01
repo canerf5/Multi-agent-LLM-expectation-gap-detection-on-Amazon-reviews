@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft yak or Nappa leather crafted by ECCO",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "yabuck leather and a bit of suede detailing for added texture",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "lightweight, hardwearing PU and TPU sole provide you cushioning and flexibility with our innovative ECCO FLUIDFORM system",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "A long-lace closure system to fit your comfort level",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Featuring an uncomplicated design, the ECCO SOFT 7 Lace-up Sneaker has a minimalist design and maximum style.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

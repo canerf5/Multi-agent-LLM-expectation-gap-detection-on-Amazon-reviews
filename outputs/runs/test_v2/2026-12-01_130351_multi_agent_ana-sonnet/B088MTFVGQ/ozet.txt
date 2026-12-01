@@ -1,0 +1,10 @@
+ASIN:         B088MTFVGQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5, 6, 7, 9 | sayfa iddiası: 'Easy on/off silhouette with indoor/outdoor outsole offered in medium and wide widths.'
+ana_risk:     Sayfa kolay giyilen, medium ve wide genişlik seçenekli bir kalıp vaat ederken müşteriler ürünün 1-2 numara küçük geldiğini ve ayak giriş kısmının sıkı olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kolay giyilir (easy on/off) ifadesini yumuşat; ürün başlığının yanına 'Kalıp dar ve küçük; 1-2 beden büyük almanız önerilir' uyarısı ekle ve bu uyarıyı beden seçimi bölümünde göster.
+      sayfa: 'Easy on/off silhouette with indoor/outdoor outsole offered in medium and wide widths.' | müşteri: Yorum 1, 2, 3, 4, 5, 6, 7, 9: Ürün beklenenden 1-2 numara küçük geliyor, dar ve ayak giriş kısmı sıkı.

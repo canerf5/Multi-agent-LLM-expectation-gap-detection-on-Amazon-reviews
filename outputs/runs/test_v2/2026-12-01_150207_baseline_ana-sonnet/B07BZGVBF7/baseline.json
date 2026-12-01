@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        7,
+        12
+      ],
+      "sayfa_iddiasi": "benefits from a hook and loop closure that ensures a secure fit"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        14,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "an airy EVA footbed absorbs shock without adding weight"
+    }
+  ],
+  "ana_risk": "Sayfa güvenli oturuş ve şok emici EVA tabandan söz ederken müşteriler ayakkabının dar geldiğini, tabanın destek vermediğini ve kısa sürede soyulup ayrıldığını söylüyor; dayanıklılık konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "benefits from a hook and loop closure that ensures a secure fit",
+      "musteri_deneyimi": "Yorum 5, 7, 12: ayakkabı küçük ve dar geliyor, kayış çok sıkı, yüksek ayak üstünde batıyor ve parmak arası ağrıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Secure fit' ifadesini kalıp uyarısıyla değiştir: 'Kalıp dar ve küçük gelebilir, kayış sıkıdır; yüksek ayak üstü olanlar için uygun olmayabilir, bir beden büyük alınması önerilir.' Yarım numara bulunmadığını da belirt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 14: tabandaki çiçek desenleri normal kullanımda soyuluyor. Yorum 6, 8: taban iki kullanımda yarılıyor, bir ayda parçalanıyor.",
+      "islem": "ekle",
+      "duzeltme": "Tabandaki çiçek/desen uygulamasının nasıl yapıldığını (baskı mı aplike mi) ve taban ile tabanlığın dayanıklılığını açıkla. Sık kullanımda desenin soyulabileceği ve tabanın ayrılabileceği uyarısını ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "an airy EVA footbed absorbs shock without adding weight",
+      "musteri_deneyimi": "Yorum 1, 2: tabanlık destek vermiyor, fazla yumuşak/ezilgen ve parmak arası rahatsız ediyor.",
+      "islem": "değiştir",
+      "duzeltme": "Tabanlığı 'hafif ve yumuşak' diye tanımla; kemer desteği olmadığını açıkça yaz. Bu modelin kemer destekli sandalet arayanlar için uygun olmadığını belirt."
+    }
+  ]
+}

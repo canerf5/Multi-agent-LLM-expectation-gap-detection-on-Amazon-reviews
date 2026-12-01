@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada malzeme olarak Viscose, Nylon ve Elastane belirtiliyor, ancak müşteriler polyesterden yapıldığını belirtiyor; ayrıca kalite ile ilgili şikayetler var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Beden çok büyük, oturuşu kötü; ürün yerinde durmuyor, sürekli yukarı kayıyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbının büyük olduğunu ve oturuşunun kötü olduğunu belirtin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Ürün kısa sürede parçalandı; ürün konforlu ama rahatsız ediyor; ürün çok rahat ama uniboob yapıyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalite ile ilgili sorunları belirtin; ürünün kısa sürede parçalandığı ve rahatsızlık verdiği bilgilerini ekleyin."
+    }
+  ]
+}

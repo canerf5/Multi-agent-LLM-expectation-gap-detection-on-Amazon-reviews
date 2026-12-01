@@ -1,0 +1,98 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Bot/gövde (şaft) sert ve katı, rahatsız edici, yürümeyi zorlaştırıyor",
+      "yorum_numaralari": [
+        1,
+        3,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Konç/baldır kısmı çok geniş, bacakta boşluk bırakıyor veya bol geliyor",
+      "yorum_numaralari": [
+        6,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bot konçu çok uzun, diz arkasına sürtüyor ve acıtıyor",
+      "yorum_numaralari": [
+        8,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Numara kalıba uygun değil, normal numara küçük geliyor, bir numara büyük almak gerekti",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bot ayak bileği/topuk arkasını sıkıp acıtıyor, kalıp uymuyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün deri gibi görünmüyor ve hissettirmiyor, beklenen deri değil",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Botun bazı dikişleri eksik/tamamlanmamış",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Orijinal kutuda gelmedi, ikinci el/iade ürün gibi, tabanlar denenmiş görünüyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün kutu yerine poşetle gönderildi",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    },
+    {
+      "tip": null,
+      "ozet": "Değişim seçeneği sunulmadı, satıcıyla görüşülemedi",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

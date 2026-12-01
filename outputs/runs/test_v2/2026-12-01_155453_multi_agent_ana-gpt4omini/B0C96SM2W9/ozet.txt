@@ -1,0 +1,10 @@
+ASIN:         B0C96SM2W9
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3 | sayfa iddiası: 'the anti-puncture effect of the shoes reached 1400N'
+ana_risk:     Sayfada 'anti-puncture effect' iddiası var, ancak kullanıcılar iç tabanların bozulduğunu ve ayakkabıların rahat olmadığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürün sayfasında dayanıklılık ile ilgili daha net bilgi verin; 'İç tabanların bozulma riski vardır, düzenli bakım önerilir' ifadesini ekleyin.
+      sayfa: 'the anti-puncture effect of the shoes reached 1400N' | müşteri: Yorum 2, 3: İki haftada iç tabanlar bozuldu, bir süre sonra ayakkabılar rahat değil ve altı yırtılmaya başladı.

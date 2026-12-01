@@ -1,0 +1,23 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün küçük/dar kalıplı; normal bedeni almasına rağmen sıkı geliyor, göbeği olanlara uymuyor, bir beden büyük alınmalı",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Fermuarlar 6 ay içinde bozuluyor; kumaştan ayrılıp kopuyor, yırtılıyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

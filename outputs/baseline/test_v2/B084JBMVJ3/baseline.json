@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        7
+      ],
+      "sayfa_iddiasi": "Fabric: 90% Cotton, 10% Lycra."
+    }
+  ],
+  "ana_risk": "Beden, kalite ve malzeme ile ilgili sorunlar var; sayfada bu konularda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 6: Pantolonlar çok küçük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında 'pantolonlar küçük geliyor; bir beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 5: Kalite düşmüş, çabuk yıpranıyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalite hakkında 'ürünlerin kalitesi önceki modellerle aynı değil' uyarısı ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Fabric: 90% Cotton, 10% Lycra.",
+      "musteri_deneyimi": "Yorum 2, 7: Kumaş kalitesi değişmiş.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında 'kumaşın kalitesi önceki modellerle aynı değil' ifadesini güncelleyin."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        6,
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "CLOSED HEEL - These slippers hug your feet entirely so they won't fly off when walking, especially on stairs."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        7,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "CLOUDLIKE - Midsole padded with high-density memory foam and two support foams for extra cushioning; conforms to the curves of your underfoot to evenly distribute stress."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        4,
+        8,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabının tam oturması ve destek sunması gerektiğini vaat ediyor; ancak müşteriler, ayakkabıların büyük geldiğini ve yeterli destek sağlamadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "CLOSED HEEL - These slippers hug your feet entirely so they won't fly off when walking, especially on stairs.",
+      "musteri_deneyimi": "Yorum 1, 3, 6, 10, 11, 13: Bedenler büyük geliyor ve tam oturmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosu ekleyin ve 'Bedenler normalden büyük, bir beden küçük almanız önerilir' notunu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "CLOUDLIKE - Midsole padded with high-density memory foam and two support foams for extra cushioning; conforms to the curves of your underfoot to evenly distribute stress.",
+      "musteri_deneyimi": "Yorum 5, 7, 9, 12: Yeterli ayak desteği yok.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün destek sunmadığını belirtin ve 'Daha iyi destek için ayakkabı içi destek kullanmanız önerilir' notunu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4, 8, 14, 15: Kalite sorunları var, dikişler düzgün değil ve kayma tehlikesi var.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında daha fazla bilgi ekleyin ve 'Daha iyi dikiş kalitesi sağlanmıştır' ifadesini gözden geçirin."
+    }
+  ]
+}

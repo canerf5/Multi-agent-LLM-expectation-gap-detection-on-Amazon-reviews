@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Inseam: 29\", Front rise: 9\", Leg opening: 14.5\""
+    }
+  ],
+  "ana_risk": "Beden ölçüsü ile ilgili somut bir iddia var, ancak müşteriler beden ölçüsünün yanlış olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Inseam: 29\", Front rise: 9\", Leg opening: 14.5\"",
+      "musteri_deneyimi": "Yorum 2, 3: Beden ölçüsü yanlış",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçüsü hakkında daha net bilgi ver; 'Beden ölçüsü standartlara uygun değildir, bir beden büyük almanız önerilir' notunu ekle."
+    }
+  ]
+}

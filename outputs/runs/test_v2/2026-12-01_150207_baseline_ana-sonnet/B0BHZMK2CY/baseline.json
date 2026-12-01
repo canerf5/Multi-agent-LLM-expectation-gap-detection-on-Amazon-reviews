@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "Aero Tech Women's Compression Spandex Unpadded Fitness Capri"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        9,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa başlığı ürünü \"Compression Spandex\" capri olarak sunuyor, ancak müşteriler kumaşın ince olduğunu, sıkıştırma hissi vermediğini ve bazı yorumlarda şeffaf kaldığını söylüyor; ayrıca sayfada kalıp/beden uyumu hakkında bilgi yok ve müşteriler kesimi gevşek buluyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Aero Tech Women's Compression Spandex Unpadded Fitness Capri",
+      "musteri_deneyimi": "Yorum 1, 6, 7: Başlıkta compression yazmasına rağmen ürün sıkıştırma hissi vermiyor, kumaş ince; Yorum 1'de şeffaflık da var.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki \"Compression\" ifadesini kaldır veya sıkıştırma seviyesini açıkça belirt; sayfaya kumaşın ince/hafif olduğunu ve ışığa karşı şeffaflık riski olabileceğini ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9, 10, 11: Kesim beklenen kadar vücuda oturmuyor, bol geliyor; diz bölgesi gevşek ve sarkıyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya beden tablosu ve kalıp notu ekle: kesim bel ve diz bölgesinde bol/gevşek olabilir, vücuda tam oturma beklentisi için bir beden küçük almayı düşünün."
+    }
+  ]
+}

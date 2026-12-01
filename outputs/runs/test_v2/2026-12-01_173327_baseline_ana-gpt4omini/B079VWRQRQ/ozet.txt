@@ -1,0 +1,13 @@
+ASIN:         B079VWRQRQ
+gap_var:      Evet
+gap_tipleri:  Görsel, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 | sayfa iddiası: 'Sequins flip for toddler sizes'
+  - Eksik Bilgi: yorum 1, 4, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, flip sequin özelliği olduğunu iddia ediyor ancak müşteriler ürünün bu özelliği taşımadığını belirtiyor.
+öneriler:
+  - [Görsel | değiştir] Ürün açıklamasında 'flip sequin' ifadesini kaldırarak, gerçek özellikleri belirtin.
+      sayfa: 'Sequins flip for toddler sizes' | müşteri: Yorum 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11: Ürün flip sequin değil, bu nedenle hayal kırıklığına uğradılar.
+  - [Eksik Bilgi | ekle] Ürün sayfasına, flip sequin özelliğinin bulunmadığını belirten bir not ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 6: Ürün açıklamasında flip sequin özelliği olmadığı belirtilmemiş.

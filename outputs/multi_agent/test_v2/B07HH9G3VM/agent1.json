@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Solids: 100% Cotton; Heathers: 60% Cotton, 40% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fits close to the body for fitted, slim silhouette",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "each piece is put to the test to maintain the highest standards in quality and comfort.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

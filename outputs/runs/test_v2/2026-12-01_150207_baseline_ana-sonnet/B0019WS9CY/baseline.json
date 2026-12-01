@@ -1,0 +1,40 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        12
+      ],
+      "sayfa_iddiasi": "Boot opening measures approximately 14\" around"
+    }
+  ],
+  "ana_risk": "Sayfa bot ağzının çevresini yaklaşık 14\" olarak veriyor, ancak müşteriler botun baldır ve ağız kısmının çok dar olduğunu, ayağın içeri girip çıkmasının zor olduğunu ve botun küçük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Boot opening measures approximately 14\" around",
+      "musteri_deneyimi": "Yorum 2, 3, 5, 8, 10: Baldır ve bot ağzı çok dar; pantolon içine sokulamıyor, bot baldıra çıkmıyor. Yorum 1, 9, 12: Ayağı sokmak zor, bot dar ve küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bot ağzı ölçüsünün baldır genişliği anlamına gelmediğini belirt ve botun baldır kısmının düz ve dar kesim olduğunu açıkça yaz. Geniş baldırı olanlar için uygun olmadığı uyarısını ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9, 12: Bot dar ve küçük geliyor; normal numarasını alan müşteri sıkışıklık yaşadı. Yorum 1: Ayağı sokmak ve çıkarmak zor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp uyarısı ekle: bot dar ve küçük geliyor, geniş ayaklılar veya baldırı kalın olanlar bir beden büyük almalı. Ayrıca bacak kısmının çevre ölçüsünü ve botun ayağa giriş zorluğunu belirten not ekle."
+    }
+  ]
+}

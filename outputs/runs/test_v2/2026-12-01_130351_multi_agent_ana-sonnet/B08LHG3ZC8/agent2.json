@@ -1,0 +1,76 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Çoraplar çok ince, kullanışsız",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Seçilen beden çok büyük/bol ve uzun geliyor; küçük beden bile kendi numarasına göre kocaman, erkek çorabı gibi",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        9,
+        10,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Çoraplar %100 pamuk değil, ilanla uyuşmuyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Soğuk suda yıkama ve kurutmadan sonra çocuk boyuna küçüldü",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Çoraplar yerinde durmuyor, uykuda düşüyor",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Topuk oturmuyor, topuk kısmı uyumsuz",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "2 haftadan fazla geçmesine rağmen sipariş ulaşmadı",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

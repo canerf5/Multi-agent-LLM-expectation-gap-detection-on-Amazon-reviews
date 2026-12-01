@@ -1,0 +1,22 @@
+ASIN:         B0C2PFNZTP
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite, Beden/Kalıp, Dayanıklılık, Renk
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 4, 8, 11 | sayfa iddiası: 'High quality velvet fabric, soft/comfortable to wear, breathable, flexible for all day, friendly to your skin.'
+  - Kalite: yorum 3, 12 | sayfa iddiası: 'Velour hoodie & pants with 2 sides pockets, Half zip front, Color block design, 2 front half-kangaroo pockets, elastic sleeve and waist, Drawstring elastic waistband.'
+  - Beden/Kalıp: yorum 5, 6 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 9, 13 | sayfa iddiası: 'Machine wash/hand wash cold, do not bleach.'
+  - Renk: yorum 10, 15 | sayfa iddiası: 'Comes in a variety of other colors to choose.'
+ana_risk:     Sayfa 'Velour hoodie & pants with 2 sides pockets, Half zip front, Color block design, 2 front half-kangaroo pockets, elastic sleeve and waist, Drawstring elastic waistband.' diyor, ancak müşteriler üst cepleri dikili geldiğini, kumaşın çok ince olduğunu, üstün kısa kaldığını ve yıkamada renklerin soldurduğunu bildiriyor.
+öneriler:
+  - [Malzeme | değiştir] 'High quality' ifadesini kaldır; kumaşın ince ve hafif olduğunu, kalın bir velur beklentisiyle uyuşmayabileceğini yaz ve kumaş kalınlığı bilgisini ekle.
+      sayfa: 'High quality velvet fabric, soft/comfortable to wear, breathable, flexible for all day, friendly to your skin.' | müşteri: Yorum 1, 2, 4, 8, 11: Kumaş çok ince, şekilsiz ve şeffaf; pijama gibi duruyor.
+  - [Kalite | değiştir] Cep ifadesini kontrol edilmiş ürüne uygun hale getir; cep ağızlarının dikili gelebildiği ve kullanmadan önce kontrol edilmesi gerektiği notunu ekle.
+      sayfa: 'Velour hoodie & pants with 2 sides pockets, Half zip front, Color block design, 2 front half-kangaroo pockets, elastic sleeve and waist, Drawstring elastic waistband.' | müşteri: Yorum 3, 12: Üstteki cepler dikili halde geliyor, kullanılamıyor.
+  - [Beden/Kalıp | ekle] Beden tablosuna üst boyu ölçüsünü ekle; üstün kısa olduğunu, kalçayı örtmeyebileceğini ve kalıbın küçük geldiğini, bir beden büyük alınmasının önerildiğini yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 6: Üst kısa, kalçayı örtmüyor; kalıp küçük geliyor.
+  - [Dayanıklılık | ekle] Bakım bölümüne dikişlerin ilk kullanımlarda sökülebildiği notunu ekle ve dikiş kontrolü yapılmasını öner.
+      sayfa: 'Machine wash/hand wash cold, do not bleach.' | müşteri: Yorum 9, 13: Dikişler bir kullanımda sökülüyor/yırtılıyor.
+  - [Renk | ekle] Pembe/siyah gibi kontrast renkli modeller için yıkamada rengin solabileceği veya bulaşabileceği ve ayrı yıkanması gerektiği uyarısını ekle.
+      sayfa: 'Comes in a variety of other colors to choose.' | müşteri: Yorum 10, 15: Pembe-siyah üründe yıkamadan sonra pembe renk soldu, siyah renk bulaştı.

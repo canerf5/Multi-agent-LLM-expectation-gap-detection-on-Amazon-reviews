@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün bedenlerinin standarttan çok küçük geldiğini ve bedene uygun olmadığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ürün çok küçük geliyor, bedene uygun değil; 2XL bedeni Large gibi geldi, ceket çok küçük.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Ürün bedene göre küçük kalıplıdır; daha büyük beden (en az bir beden büyük) sipariş etmeniz önerilir.' Ayrıca beden ölçü tablosu (göğüs, bel, boy ölçüleri) ekle."
+    }
+  ]
+}

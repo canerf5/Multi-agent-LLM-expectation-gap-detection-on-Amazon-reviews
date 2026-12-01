@@ -1,0 +1,79 @@
+{
+  "tag": "agent2:B002CQTZAG",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5094,
+    "output_tokens": 542,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0083595,
+  "sure_sn": 5.424,
+  "created": "2026-12-01T10:52:37+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] One Star — Good quality but the sizes are totally wrong!!\n\n2) [1★] One Star — Shoes are sized too small, dissatisfied with them\n\n3) [1★] WAY too small! — They may have been in the wrong box as there was no size on the actual shoe.\n\n4) [2★] Too small — Not happy about this order. It doesn’t even come close to the size guide. Returned item.\n\n5) [1★] Good tho amazon took it back quickly — My grand daughter couldn't even get her foot half way in. And this is the size 3 that she takes. Order a larger size. Good tho amazon took it back quickly.\n\n6) [1★] Ive added photos if the dance shoes we received and also a photo of my daughters size 2 shoe!!! Definitely NOT the right size! — Just received my daughters in the mail..... I ordered a size 2 for her a d received a 12M. I wish I could say I was happy with my purchase.. but I have been very deceived!!\n\n7) [1★] WAY WAY WAY TOO SMALL , NOT TTS — It really makes me mad that the listing says “fits true to size - order normal size” I have ordered 2 sizes larger than their normal size and it’s still WAY TOO SMALL! I have no idea what size to order!?!\n\n8) [1★] Extremely off sizes — I ordered these twice coz they were a bit cheaper than the local stores. The first time I ordered them in 3Y and they were like the 3 month baby size. Couldn't believe that and asked them to be replaced with Women's size 3 and was extremely dissapointed that the size was like for the 3 year olds and didn't fit my 6 year old daughter. I cannot even suggest as to how many sizes up you may have to go coz their online chart is way off. You may want to speak with the seller before placing an order.\n\n9) [2★] They are completely useless to me — I must have missed where it was stated these run AT LEAST 2 sizes too small. They are completely useless to me.\n\n10) [2★] Got 2 shoes from the same side — Got 2 different shoes, both right side. Capezzio brand fits perfect\n\n11) [1★] They need a better chart and marked more clearly — These were toddler sized not kid sized. They need a better chart and marked more clearly.\n\n12) [1★] VERY BAD SIZING FOR PRODUCT. — Ordered these for my daughter who wears a size 3. That’s what we got, a size three but they are at least 2 sizes two small. Even used the sizing chart. Whoever makes these things needs to get a clue about shoe sizes. This is just flat out wrong.\n\n13) [2★] too small, back is too low — I bought these shoes for my 8 y.old son's jazz class. His street shoe size is 1. I thought 2 sizes larger will be enough (I ordered size 3). I was wrong, he couldn't even put his foot in them to try them on. I then ordered size 4 in women E series Capezio jazz shoes. They really unisex, don't look girly at all. Even size 4 was tight but fit my son for now. Another problem with these shoes is that the back part tends to slip down the foot due to a heavy elastic presence in the middle of the shoe. I decided to keep size 4, but will not reorder same shoes in different size in the future due to poor sizing and bad fit.\n\n14) [1★] Way too small!! — I'm not sure if I messed up or what but my daughter wears a size 2 1/2 so I went with the size 3 thinking better big than small but they were so small. I could tell by looking at them they were going to be way way too small. They looked like a size 13 or 1 maybe. Other than the weird sizing they looked like really nice shoes.\n\n15) [1★] Disappointed — The shoes looked as they had been worn before! Spot noted in the heel of the shoe. Disappointed when I went to put on my daughter today for recital !😫",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabılar numaranın 1-2 beden ve daha fazla küçük geliyor, beden tablosu ve 'tam kalıp' iddiası doğru değil",
+        "yorum_numaralari": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Sipariş edilen numara yerine tamamen farklı numara (12M) gönderilmiş / bebek (toddler) numarası gelmiş",
+        "yorum_numaralari": [
+          6,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Çift olarak iki ayakkabı da sağ ayak geldi (üretim/paketleme hatası)",
+        "yorum_numaralari": [
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabının arka kısmı alçak, elastik yüzünden topuk ayaktan aşağı kayıyor",
+        "yorum_numaralari": [
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Ayakkabı daha önce giyilmiş gibi görünüyor, topukta leke var",
+        "yorum_numaralari": [
+          15
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kullanılmış ürün"
+      }
+    ]
+  }
+}

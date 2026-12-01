@@ -1,0 +1,13 @@
+ASIN:         B0019WS9CY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 5, 6, 8, 10, 12 | sayfa iddiası: 'Pull-on waterproof rain boot with rubber upper, capped toe, and grippy outsole.'
+  - Kalite: yorum 7, 9, 11, 14, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalıbının uygun olduğunu vaat ediyor; ancak müşteriler, kalıbın dar olduğunu bildiriyor. Ayrıca, su geçirmezlik iddiası var ama bazı müşteriler su geçirdiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar olduğu için bir beden büyük almanız önerilir.
+      sayfa: 'Pull-on waterproof rain boot with rubber upper, capped toe, and grippy outsole.' | müşteri: Yorum 1, 2, 3, 5, 6, 8, 10, 12: Kalıp dar, zor giyiliyor.
+  - [Kalite | ekle] Su geçirmezlik özelliği ile ilgili daha net bilgi verilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 7, 9, 11, 14, 15: Su geçirmiyor, kalitesiz görünüyor.

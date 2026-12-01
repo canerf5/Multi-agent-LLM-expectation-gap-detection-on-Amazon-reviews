@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        6,
+        5
+      ],
+      "sayfa_iddiasi": "Denim"
+    }
+  ],
+  "ana_risk": "Sayfa, 'slim fit stretchy skinny short jeans' iddiasında bulunuyor, ancak müşteriler bu şortların kalıbının çok küçük olduğunu ve malzemenin gerçek denim gibi olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion.",
+      "musteri_deneyimi": "Yorum 2, 7, 8: Çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp hakkında 'normal bedene göre küçük kalıp' uyarısı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Denim",
+      "musteri_deneyimi": "Yorum 3, 6, 5: Gerçek denim gibi değil, ince ve ucuz bir malzeme.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme açıklamasına 'gerçek denim değil, esnek bir kumaş' notu ekle."
+    }
+  ]
+}

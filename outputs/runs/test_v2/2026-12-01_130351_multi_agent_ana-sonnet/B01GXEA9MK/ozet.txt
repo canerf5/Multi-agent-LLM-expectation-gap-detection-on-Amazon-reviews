@@ -1,0 +1,10 @@
+ASIN:         B01GXEA9MK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4 | sayfa iddiası: 'OFFERS EXTRA STRONG COMPRESSION AND SUPPORT for a better blood and oxygenation flow during the most strenuous activities'
+ana_risk:     Sayfa 'OFFERS EXTRA STRONG COMPRESSION AND SUPPORT for a better blood and oxygenation flow during the most strenuous activities' derken müşteriler XL etiketli çorabın çok dar ve küçük geldiğini, baldıra çekilemediğini ve bantların aşırı sıktığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Aşırı güçlü kompresyon vurgusunun yanına kalıp uyarısı ekle: 'Kalıp dar ve sıkıdır; baldıra çekilmekte zorlanıyorsanız bir beden büyük alın.' Beden tablosunu kalıp bilgisiyle güncelle ve ilk kez kullananlar için sıkılık hakkında not ekle.
+      sayfa: 'OFFERS EXTRA STRONG COMPRESSION AND SUPPORT for a better blood and oxygenation flow during the most strenuous activities' | müşteri: Yorum 2, 3, 4: XL etiketli olmasına ve beden tablosuna uymasına rağmen çok dar ve küçük geliyor, baldıra çekilemiyor, bantlar aşırı sıkı

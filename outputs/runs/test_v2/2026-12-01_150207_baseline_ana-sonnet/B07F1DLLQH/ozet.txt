@@ -1,0 +1,10 @@
+ASIN:         B07F1DLLQH
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 5, 6, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün 1-2 beden küçük geldiğini (XL'nin M/L gibi olduğunu) bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya beden tablosu ve kalıp uyarısı ekle: 'Kalıp Asya bedenidir, küçük dar gelir; en az bir beden büyük alın (örn. Asya M = ABD L, XL ≈ ABD L/M)'. Ürünün boyunun kısa olduğunu ve bel çizgisinin hemen üstünde bittiğini belirt, ürün boyu ölçüsünü ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 5, 6, 7: Beden etiketteki bedenden küçük geliyor; XL ABD M/L gibi, Asya M = ABD L, iki beden büyük alınsa bile küçük kalmış; boy da kısa (bel çizgisinin hemen üstü).

@@ -1,0 +1,16 @@
+ASIN:         B01G8O4CYQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 6, 8, 7 | sayfa iddiası: 'Please order 1-2 size up.'
+  - Kalite: yorum 4, 5, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 9, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalite ile ilgili iddialar var, ancak müşteriler ürünün kalitesiz ve küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden önerisini daha net ifade et; 'Küçük kalıp, 1-2 beden büyük almanız önerilir.' yaz.
+      sayfa: 'Please order 1-2 size up.' | müşteri: Yorum 1, 6, 8, 7: Beden küçük geliyor, 1-2 beden büyük alınması öneriliyor.
+  - [Kalite | ekle] Kalite kontrolü hakkında bilgi ekleyin; 'Kalite kontrolü yapılmıştır, ancak bazı ürünlerde sorun yaşanabilir.' yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 10, 11: Kalite düşük, dikişler kötü, ürün kısa ve kalitesiz görünüyor.
+  - [Malzeme | ekle] Kumaş kalitesi hakkında bilgi ekleyin; 'Kumaşın kalitesi değişkenlik gösterebilir.' yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 9, 2: Kumaş kalitesiz, ucuz görünüyor.

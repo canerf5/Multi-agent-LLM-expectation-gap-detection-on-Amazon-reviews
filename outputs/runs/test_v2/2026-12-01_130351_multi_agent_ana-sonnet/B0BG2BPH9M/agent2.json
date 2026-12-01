@@ -1,0 +1,116 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kapüşonun boyun kısmı yok, bağcıklar boyunda; kalıp/oturuş rahatsız edici ve garip",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün etiket bedeninden çok küçük geliyor (XXL/XL küçük, kapüşon ve cep küçük)",
+      "yorum_numaralari": [
+        7,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Fermuar çalışmıyor ve fermuarın bittiği yerde yanlış hizalama nedeniyle delik var",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni ürün cebinde delik ile geldi",
+      "yorum_numaralari": [
+        6,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "2 hafta içinde kumaşta boncuklanma, eski görünüm",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ince ve hafif, sıcak tutmuyor; fotoğrafta kalın ve bol görünüyor",
+      "yorum_numaralari": [
+        7,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Waffle kumaş beğenilmedi",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftakine benzemiyor, kutu gibi ve garip malzeme karışımı",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Açık pembe sipariş edildi, koyu şeftali rengi geldi",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Genel olarak istediği ürün değil, beğenmedi; kişisel tercih",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Renklerin yıkamada birbirine karışma endişesi ve rahatsız hissetme; iade, kişisel beğeni",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beklenen gibi oturmadı (belirsiz kalıp şikayeti)",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

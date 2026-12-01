@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "50% Polyester, 50% Cotton"
+    }
+  ],
+  "ana_risk": "Malzeme iddiası var, ancak ürün beklenenden küçük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "50% Polyester, 50% Cotton",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün beklenenden küçük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalıbının küçük olduğu bilgisi eklenmeli."
+    }
+  ]
+}

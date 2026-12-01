@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "This women's wide-leg pants are made of high-quality cotton linen material, which is lightweight and breathable, soft and skin-friendly, giving you a relaxed and comfortable wearing experience."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "This womens cotton linen pants are lightweight and loose, wide leg, solid color, relaxed fit."
+    }
+  ],
+  "ana_risk": "Sayfa kumaşı hafif, nefes alan ve rahat diye genel ifadelerle tanıtıyor ve rahat kalıp vaat ediyor, ancak müşteriler kumaşı çok ince/şeffaf buluyor ve pantolon normal bedene göre çok büyük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "This women's wide-leg pants are made of high-quality cotton linen material, which is lightweight and breathable, soft and skin-friendly, giving you a relaxed and comfortable wearing experience.",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş çok ince ve şeffaf, içi görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Genel 'high-quality' ve 'soft' ifadelerini kaldırıp 'kumaş ince ve hafiftir, şeffaflık yapabilir, içi görünebilir' uyarısını ekleyin; kumaş kalınlığı/şeffaflık bilgisini ve astarsız olduğunu belirtin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This womens cotton linen pants are lightweight and loose, wide leg, solid color, relaxed fit.",
+      "musteri_deneyimi": "Yorum 3, 7: Normal bedene göre çok büyük/bol geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "'relaxed fit' ifadesini 'kalıp çok bol ve geniştir; normal bedeninizden küçük bir beden almanız önerilir' notuyla değiştirin ve bedene göre ölçü tablosu ekleyin."
+    }
+  ]
+}

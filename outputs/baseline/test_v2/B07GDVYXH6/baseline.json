@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        10
+      ],
+      "sayfa_iddiasi": "PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        4,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün doğru bedende ve kalitede olduğunu vaat ediyor; ancak müşteriler, ürünlerin kalitesiz olduğunu ve bedeniyle ilgili sorunlar yaşadıklarını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart",
+      "musteri_deneyimi": "Yorum 6, 10: Bedenler küçük geliyor ve kalıp uyumsuz.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin kalıbının dar olduğunu ve bazı kullanıcıların küçük bulduğunu belirtin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 5: Ürün polyesterden yapılmış, ancak sayfada pamuk olduğu belirtiliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün malzemesinin polyester ve spandeks olduğunu belirtin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 8: Ürün kalitesi düşük, dikişleri ve elastikleri sorunlu.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında daha fazla bilgi verin; dikişlerin ve elastiklerin dayanıklılığı hakkında uyarı ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Knit",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Brushed fleece fabric is durable, incredibly warm & insanely comfortable",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Brushed fleece fabric is durable, incredibly warm & insanely comfortable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Unique, high neck construction provides enhanced coverage & traps warmth",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Open hand pockets",
+      "iddia_turu": "genel"
+    }
+  ]
+}

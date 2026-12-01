@@ -1,0 +1,33 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ayakkabı kısa süre kullanımdan sonra bozuluyor; taban ayrılıyor, burun kısmında tabandan söküldü, malzeme soyuluyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Malzeme doğal değil, sentetik",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Somut sebep belirtmeden ürünü kötü bulma, almayın deme (doğum günü hediyesi)",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

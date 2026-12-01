@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün bedeninin küçük olduğunu ve kalitesinin yetersiz olduğunu belirtmiyor; müşteriler ise bu sorunları yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5: Beden küçük geliyor ve ürün kayıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalıbının dar olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4, 5: Ürün kayıyor ve konforlu değil.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kayma sorununa karşı çözüm önerisi eklenmeli; örneğin, 'Ürünü sabit tutmak için ek destek önerilebilir.'"
+    }
+  ]
+}

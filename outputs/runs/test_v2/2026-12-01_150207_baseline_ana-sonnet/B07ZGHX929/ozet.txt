@@ -1,0 +1,19 @@
+ASIN:         B07ZGHX929
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 7, 11 | sayfa iddiası: 'Regular fit'
+  - Kalite: yorum 1, 8, 9 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 4, 6 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 5, 12 | sayfa iddiası: 'Rubber outsole, Textile lining'
+ana_risk:     Sayfa "Regular fit" vaat ederken müşteriler ayakkabının dar/sıkı geldiğini söylüyor; ayrıca sayfada kalite, dayanıklılık konusunda bilgi yok ve taban sert/desteksiz bulunuyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Regular fit" ifadesini "kalıp dar geliyor; geniş ayaklılar için bir beden büyük alınması önerilir" şeklinde uyarı notuyla değiştir ve ayak genişliği bilgisini ekle.
+      sayfa: 'Regular fit' | müşteri: Yorum 7, 11: Ayakkabı dar ve çok sıkı geliyor, geniş ayaklar için uygun değil.
+  - [Kalite | ekle] Resmi marka/satıcı bilgisini ve ürünün orijinal adidas ürünü olduğunu belirten ifadeyi sayfaya ekle; üretim malzemeleri ve yapı detaylarını açıkla.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 8, 9: Ürün ucuz yapılmış, kalitesiz ve sahte gibi hissettiriyor.
+  - [Dayanıklılık | ekle] Beklenen kullanım ömrü ve uygun kullanım alanı (günlük/iş yoğun kullanımı) hakkında bilgi ile dikiş ve taban bağlantısı hakkında bilgi ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6: Üst dikişler 5 günde açıldı, burun kısmı 8 ay sonra tabandan ayrıldı.
+  - [Malzeme | ekle] Taban sertliği/yastıklama düzeyi, ayak kemeri desteği olup olmadığı ve nefes alabilirlik (kaplamalı deri üstün hava geçirmediği) bilgisini sayfaya ekle; uzun süre ayakta çalışmak için uygun olmayabileceğini belirt.
+      sayfa: 'Rubber outsole, Textile lining' | müşteri: Yorum 3, 5, 12: Taban sert ve yumuşak değil, destek yok, hava dolaşımı yok; uzun süre ayakta kalınca ayak ağrıyor.

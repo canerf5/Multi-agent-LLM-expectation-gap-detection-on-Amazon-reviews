@@ -1,0 +1,53 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün beklenenden büyük geldi.",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        9,
+        10,
+        13,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş kalitesi düşük, ince ve ucuz.",
+      "yorum_numaralari": [
+        4,
+        6,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün hasarlı geldi, dikişleri kötü.",
+      "yorum_numaralari": [
+        7,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftaki gibi görünmüyor.",
+      "yorum_numaralari": [
+        4,
+        12,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

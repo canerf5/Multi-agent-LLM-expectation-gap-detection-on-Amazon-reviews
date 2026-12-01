@@ -1,0 +1,10 @@
+ASIN:         B07RFTMSPV
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'Rubber sole'
+ana_risk:     Sayfa "Rubber sole" iddiasında bulunurken müşteriler tabanı sentetik, ucuz hissettiren ve topuğu içi boş olarak yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] "Rubber sole" ifadesini tabanın gerçek malzemesini (sentetik içerik dahil) belirten net bir ifadeyle değiştir ve topuğun içi boş yapıda olduğunu açıklamaya ekle.
+      sayfa: 'Rubber sole' | müşteri: Yorum 2, 3: Topuk içi boş ve ucuz hissettiriyor, sentetik taban ucuz görünüyor

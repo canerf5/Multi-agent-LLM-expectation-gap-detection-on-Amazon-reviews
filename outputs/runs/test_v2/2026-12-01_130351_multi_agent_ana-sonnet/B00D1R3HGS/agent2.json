@@ -1,0 +1,40 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün su geçirmez olarak satılmasına rağmen su geçiriyor; ıslak çimde veya küçük su birikintisinde ayak ıslanıyor, su dikişlerden giriyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı dar geliyor, geniş olmayan ayakta bile sıkıyor ve yürüyüşte su toplamasına yol açıyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Bağcıklar çok sıkı tutuyor, ayakkabıyı giymek çıkarmak zor; bağcıklar kısa olduğu için çift düğüm atılamıyor ve yarım saatte çözülüyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Tabanlar dışarı çıkılmadan bile gıcırdıyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B07FB5VBPS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: "HAND MEASUREMENT- 14= WAIST=35.5'' INSEAM=16'' HIPS=40'' - 16= WAIST=36.5'' INSEAM=16'' HIPS=40'' 18= WAIST=38'' INSEAM=16'' HIPS=40'' 20= WAIST=39.5'' INSEAM=16'' HIPS=42'' 22= WAIST=41.5'' INSEAM=16'' HIPS=44'' 24= WAIST=43.5'' INSEAM=16'' HIPS=47''"
+ana_risk:     Sayfa her beden için ayrıntılı el ölçüsü tablosu veriyor, ancak müşteriler ürünün belirtilen bedene göre büyük geldiğini ve ölçülerin tarif edildiği gibi olmadığını söylüyor (22 alınan ürün 16 bedene oturdu).
+öneriler:
+  - [Beden/Kalıp | değiştir] Ölçü tablosunu ürünün gerçek ölçüleriyle yeniden kontrol edip düzelt; tablonun yanına 'Kalıp belirtilen bedene göre büyük geliyor, bir beden küçüğünü almanız önerilir' uyarısı ve fermuarın bel hizasında olmadığı notunu ekle.
+      sayfa: "HAND MEASUREMENT- 14= WAIST=35.5'' INSEAM=16'' HIPS=40'' - 16= WAIST=36.5'' INSEAM=16'' HIPS=40'' 18= WAIST=38'' INSEAM=16'' HIPS=40'' 20= WAIST=39.5'' INSEAM=16'' HIPS=42'' 22= WAIST=41.5'' INSEAM=16'' HIPS=44'' 24= WAIST=43.5'' INSEAM=16'' HIPS=47''" | müşteri: Yorum 2, 3: Ürün belirtilen bedene göre büyük geliyor, ölçüler tarif edildiği gibi değil; 22 alınan ürün 16 bedene oturdu, fermuar bel hizasında değil.

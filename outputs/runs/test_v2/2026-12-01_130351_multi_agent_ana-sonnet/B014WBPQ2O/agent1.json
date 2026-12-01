@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Pima Cotton,Polyester,Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "6.8 oz., 100% Peruvian Pima cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Comfort of luxurious Pima cotton",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Grey Heather is 90% cotton, 10% polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Dura-Pearl? buttons",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Rib knit cuffs",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Grey Heather is 90% cotton, 10% polyester",
+      "iddia_turu": "somut"
+    }
+  ]
+}

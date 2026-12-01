@@ -1,0 +1,34 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "You won't get any fuss about putting this one on!"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Ürünler beklenenden küçük geldi' şikayetleri ile 'Hiçbir sorun yaşamayacaksınız' iddiası arasında çelişki var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "You won't get any fuss about putting this one on!",
+      "musteri_deneyimi": "Yorum 1-10: Ürünler beklenenden küçük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalıbının küçük olduğu bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu ekleyin."
+    }
+  ]
+}

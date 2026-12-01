@@ -1,0 +1,10 @@
+ASIN:         B005L7VWCC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden ölçüsü ile ilgili bilgi vermiyor; ancak müşteriler bedenin yanlış olduğunu ve dar geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden ölçüsü ile ilgili bilgi ekleyin; 'Dar kalıp, bir beden büyük almanız önerilir'.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Beden ölçüsü yanlış, dar geliyor

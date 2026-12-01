@@ -1,0 +1,10 @@
+ASIN:         B0C24JPD97
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'Adjustable Wrist Closure and Neoprene cuff Design allow the best fitting from individuals.'
+ana_risk:     Sayfa, en iyi uyumu sağladığını iddia ediyor; ancak müşteriler ürünün çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının dar olduğu bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Adjustable Wrist Closure and Neoprene cuff Design allow the best fitting from individuals.' | müşteri: Yorum 3, 4: Çok küçük geldi.

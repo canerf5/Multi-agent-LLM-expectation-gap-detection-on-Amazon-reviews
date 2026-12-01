@@ -1,0 +1,16 @@
+ASIN:         B097NC8BZ2
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2, 4, 6 | sayfa iddiası: 'smooth flatlock seams, zipper with protective tab'
+  - Dayanıklılık: yorum 3, 8 | sayfa iddiası: 'zipper with protective tab'
+  - Malzeme: yorum 1, 7 | sayfa iddiası: '100% Cotton'
+ana_risk:     Kalite, dayanıklılık ve malzeme ile ilgili iddialar var; ancak müşteriler ürünün kalitesiz, dayanıklı olmadığını ve malzemenin sert olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Ürün sayfasında kalite kontrolü hakkında bilgi verin.
+      sayfa: 'smooth flatlock seams, zipper with protective tab' | müşteri: Yorum 2, 4, 6: Dikişler kötü, ürün lekeli geldi ve kalitesi düşük.
+  - [Dayanıklılık | değiştir] Fermuarın dayanıklılığı hakkında bilgi ekleyin.
+      sayfa: 'zipper with protective tab' | müşteri: Yorum 3, 8: Fermuarın kırılması sorunu var.
+  - [Malzeme | değiştir] Malzemenin yumuşaklığı hakkında daha net bilgi verin.
+      sayfa: '100% Cotton' | müşteri: Yorum 1, 7: Malzeme sert ve yumuşak değil.

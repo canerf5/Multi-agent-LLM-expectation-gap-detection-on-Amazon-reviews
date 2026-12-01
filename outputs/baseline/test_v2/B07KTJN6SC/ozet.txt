@@ -1,0 +1,13 @@
+ASIN:         B07KTJN6SC
+gap_var:      Evet
+gap_tipleri:  Renk, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Renk: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Renk ve beden kalıbı ile ilgili iddialar yok, ancak müşteriler ürünün renginin fotoğraftakiyle uyuşmadığını ve bedenin dar geldiğini belirtiyor.
+öneriler:
+  - [Renk | ekle] Renk açıklamasına, 'Renkler fotoğraftakiyle tam uyuşmayabilir; lütfen dikkat edin.' notunu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Renk fotoğraftaki gibi değil, çok parlak pembe geldi.
+  - [Beden/Kalıp | ekle] Kalıp hakkında bilgi ekleyin; 'Kollar dar, bir beden büyük almanız önerilir'.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4: 2x olmasına rağmen kollar dar geldi.

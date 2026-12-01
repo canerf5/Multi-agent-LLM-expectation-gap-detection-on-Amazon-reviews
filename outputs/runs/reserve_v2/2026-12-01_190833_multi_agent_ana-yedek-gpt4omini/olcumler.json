@@ -1,0 +1,69 @@
+{
+  "urun": 2,
+  "karar": {
+    "gap_var": 2,
+    "gap_var_orani": 1.0,
+    "tip_sayilari": {
+      "Beden/Kalıp": 2,
+      "Renk": 0,
+      "Görsel": 0,
+      "Kalite": 1,
+      "Malzeme": 1,
+      "Dayanıklılık": 0,
+      "Eksik Bilgi": 1
+    },
+    "seviye_dagilimi": {
+      "Yok": 0,
+      "Orta": 0,
+      "Yüksek": 2
+    }
+  },
+  "tutarlilik": {
+    "tekrar_gereken": 1,
+    "tekrar_gereken_orani": 0.5,
+    "tutarsiz": 1,
+    "tutarsiz_orani": 0.5,
+    "ilk_ihlal_turleri": {
+      "2 yorum şartı": 1,
+      "tek konu kuralı": 1
+    },
+    "kalan_ihlal_turleri": {
+      "2 yorum şartı": 1
+    }
+  },
+  "uyarilar": {
+    "agent1": 0,
+    "agent2": 2
+  },
+  "oneriler": {
+    "toplam": 5,
+    "urun_basina": 2.5,
+    "islem_dagilimi": {
+      "kaldır": 0,
+      "değiştir": 3,
+      "ekle": 2
+    }
+  },
+  "cagri": {
+    "toplam": 7,
+    "onbellekten": 0,
+    "hatali": 0
+  },
+  "token": {
+    "girdi_odenen": 23509,
+    "cikti_odenen": 2424,
+    "girdi_esdeger": 23509,
+    "cikti_esdeger": 2424
+  },
+  "maliyet_usd": {
+    "odenen": 0.00498075,
+    "esdeger": 0.00498075,
+    "urun_basina_esdeger": 0.00249037
+  },
+  "sure_sn": {
+    "api_esdeger": 42.628,
+    "urun_basina_api_esdeger": 21.314,
+    "duvar_saati": 42.65
+  },
+  "aciklama": "esdeger = önbellekten gelen çağrılar için ilk (ücretli) çağrının değerleri; sistemler arası karşılaştırmada esdeger kullanılır"
+}

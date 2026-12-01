@@ -1,0 +1,13 @@
+ASIN:         B01N8SVBEU
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Skinny-slim fit, mid-rise, tapered leg'
+  - Görsel: yorum 4, 5 | sayfa iddiası: 'Fashionable Ripped Holes Denim Jeans'
+ana_risk:     Sayfa, 'skinny-slim fit' iddiasında bulunuyor ancak müşteriler pantolonların büyük geldiğini ve kalıplarının beklenenden farklı olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi ver; 'normalden bir beden küçük alınması önerilir' notu ekle.
+      sayfa: 'Skinny-slim fit, mid-rise, tapered leg' | müşteri: Yorum 2, 3: Pantolonlar büyük geliyor ve kalıp dar değil.
+  - [Görsel | değiştir] Ürün görselinin gerçek ürünü yansıtması için açıklama ekle; 'gelen ürün, görseldekiyle birebir aynı olmayabilir' uyarısı ekle.
+      sayfa: 'Fashionable Ripped Holes Denim Jeans' | müşteri: Yorum 4, 5: Gelen ürün, fotoğraftakiyle aynı değil.

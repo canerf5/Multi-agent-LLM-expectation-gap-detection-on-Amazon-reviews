@@ -1,0 +1,40 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaşın kalitesi kötü, plastik gibi hissediliyor.",
+      "yorum_numaralari": [
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bedenler çok küçük, beklenenden dar.",
+      "yorum_numaralari": [
+        2,
+        4,
+        7,
+        9,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün kalitesi düşük, işçilik hataları var.",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

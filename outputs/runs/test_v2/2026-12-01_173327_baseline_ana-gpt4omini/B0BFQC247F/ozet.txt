@@ -1,0 +1,16 @@
+ASIN:         B0BFQC247F
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 8, 11 | sayfa iddiası: "Slip on them to relax your feet and you'll feel like walking on pillows."
+  - Kalite: yorum 4, 10, 15 | sayfa iddiası: 'These slippers are perfect for indoor, walking around the house, walking the dog and picking up mails.'
+  - Malzeme: yorum 3, 12, 13 | sayfa iddiası: 'Padded wiht high-density memory foam and cushioning EVA insole.'
+ana_risk:     Sayfa, 'yastık gibi rahatlık' vaat ediyor ama müşteriler kalıp ve konfor sorunları yaşıyor; ayrıca kalite ile ilgili ciddi şikayetler var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; 1 beden büyük almanız önerilir.
+      sayfa: "Slip on them to relax your feet and you'll feel like walking on pillows." | müşteri: Yorum 8: 13 numara ayakkabı giyen biri için dar geliyor.
+  - [Kalite | değiştir] Ürün kalitesini artırmak için daha dayanıklı malzemeler kullanıldığına dair bilgi ekleyin.
+      sayfa: 'These slippers are perfect for indoor, walking around the house, walking the dog and picking up mails.' | müşteri: Yorum 4, 10, 15: Kalite düşük, çabuk bozuluyor.
+  - [Malzeme | değiştir] Yastıklama ve destek özelliklerini gözden geçirin ve daha net bilgi verin.
+      sayfa: 'Padded wiht high-density memory foam and cushioning EVA insole.' | müşteri: Yorum 3, 12, 13: Yeterli destek yok, yürürken rahatsız ediyor.

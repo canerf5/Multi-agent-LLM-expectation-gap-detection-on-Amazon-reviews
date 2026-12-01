@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Claims to be waterproof ... not even slightly water resistant."
+    }
+  ],
+  "ana_risk": "Sayfa, su geçirmezlik iddiasında bulunuyor ancak müşteriler su geçirdiğini ve kalitesiz malzeme kullandığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Kalıp küçük, geniş seçenek yok.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalıbının küçük olduğu ve geniş seçeneklerin mevcut olmadığı bilgisini ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Claims to be waterproof ... not even slightly water resistant.",
+      "musteri_deneyimi": "Yorum 1, 2: Kalite düşük, su geçirmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Su geçirmezlik iddiasını gözden geçirin ve gerçek su geçirmezlik durumu hakkında bilgi verin."
+    }
+  ]
+}

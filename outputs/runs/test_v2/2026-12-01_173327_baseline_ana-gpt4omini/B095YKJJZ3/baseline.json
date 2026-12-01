@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "High-stitch density, so it lasts longer,suitable for all kinds of everyday life."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün uzun ömürlü olduğu iddiasında bulunuyor; ancak müşteriler, fermuarın kalitesiz olduğunu ve kısa sürede bozulduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "High-stitch density, so it lasts longer,suitable for all kinds of everyday life.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Fermuar kalitesiz, kısa sürede bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Fermuarın kalitesi hakkında daha net bilgi ver; 'Fermuar kalitesi standarttır, dikkatli kullanım önerilir.' gibi bir not ekle."
+    }
+  ]
+}

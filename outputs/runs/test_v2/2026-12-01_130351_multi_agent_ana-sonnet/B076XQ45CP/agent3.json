@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "Memory midsole"
+    }
+  ],
+  "ana_risk": "Sayfa kalıp konusunda yalnızca \"Memory midsole\" iddiasını veriyor ve dar kalıp uyarısı yapmıyor; müşteriler ayakkabının burun kısmında çok dar olduğunu, sıktığını ve ayağı kestiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Memory midsole",
+      "musteri_deneyimi": "Yorum 5, 7: Ayakkabı burun kısmında çok dar, sıkıyor ve ayağı kesiyor; kalıp dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Rahatlık vurgusu yapan \"Memory midsole\" ifadesini kalıp bilgisiyle destekle ve sayfaya \"Kalıp burun kısmında dardır, ayağı sıkabilir; geniş ayaklılar için bir beden büyük almanız önerilir\" uyarısı ekle."
+    }
+  ]
+}

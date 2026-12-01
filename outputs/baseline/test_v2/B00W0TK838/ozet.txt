@@ -1,0 +1,10 @@
+ASIN:         B00W0TK838
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün bedeni ve kalıbı hakkında bilgi vermiyor; müşteriler ise ürünün kısa ve dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp ve beden bilgisi ekleyin; 'Kısa ve dar kalıp; şort giymeniz önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Ürün kısa ve dar; kalıp uygun değil.

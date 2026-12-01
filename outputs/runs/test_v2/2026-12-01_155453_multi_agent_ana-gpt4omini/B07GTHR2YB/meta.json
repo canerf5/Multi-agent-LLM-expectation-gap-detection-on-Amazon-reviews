@@ -1,0 +1,18 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Eksik Bilgi: en az 2 farklı destekleyen yorum gerekli, 1 var [14]"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B07GTHR2YB",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 14,
+  "agent1_uyarilari": [
+    "beklenti 6: iddia sayfada birebir geçmiyor: 'REVlite midsole provides lightweight cushioning & premium re'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 25.644,
+  "time": "2026-12-01T14:19:49+00:00"
+}

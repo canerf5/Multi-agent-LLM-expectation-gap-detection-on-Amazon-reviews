@@ -1,0 +1,10 @@
+ASIN:         B07KTJN6SC
+gap_var:      Evet
+gap_tipleri:  Renk
+seviye:       Orta
+gerekçeler:
+  - Renk: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Müşteriler fotoğraftaki soluk/mat pembenin yerine canlı parlak pembe bir renk aldığını söylüyor, sayfada ürünün gerçek rengi hakkında bilgi yok.
+öneriler:
+  - [Renk | ekle] Renk açıklamasına gerçek tonun fotoğraftakinden daha canlı ve parlak pembe olabildiği notunu ekle ve pembe seçeneği için gerçek ışıkta çekilmiş ek fotoğraf koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Renk fotoğraftaki soluk/mat pembeden farklı, canlı parlak pembe geliyor

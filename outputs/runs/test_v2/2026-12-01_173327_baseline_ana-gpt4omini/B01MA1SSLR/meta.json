@@ -1,0 +1,17 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'The double stitched hem ensures that the fluffy fleece cardi'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'The double stitched hem ensures that the fluffy fleece cardi'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "parent_asin": "B01MA1SSLR",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 10,
+  "sure_duvar_sn": 13.158,
+  "time": "2026-12-01T15:19:42+00:00"
+}

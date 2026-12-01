@@ -1,0 +1,13 @@
+ASIN:         B00AH7WOIC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Size: Medium'
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'Lightweight, flexible top hand fabrics offer maximum comfort & performance'
+ana_risk:     Ürün sayfasında 'Medium' bedene dair bir iddia var, ancak müşteriler bu bedeni çok küçük buluyor; ayrıca malzeme kalitesi ile ilgili şikayetler var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük olduğu bilgisi eklenmeli; 'Beden kalıbı küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'Size: Medium' | müşteri: Yorum 2, 3: Beden çok küçük geliyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verilmeli; 'Malzeme kalitesi düşük, beklentiyi karşılamayabilir.'
+      sayfa: 'Lightweight, flexible top hand fabrics offer maximum comfort & performance' | müşteri: Yorum 1, 2: Malzeme kalitesi düşük.

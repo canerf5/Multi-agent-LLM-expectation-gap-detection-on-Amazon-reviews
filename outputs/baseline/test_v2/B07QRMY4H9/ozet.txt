@@ -1,0 +1,13 @@
+ASIN:         B07QRMY4H9
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2, 4 | sayfa iddiası: 'Quality SOLE: Flexible rubber outsole for every day wear'
+  - Dayanıklılık: yorum 3, 4 | sayfa iddiası: 'Durable: Lightweight durable construction Enhances wearability'
+ana_risk:     Kalite ve dayanıklılık iddiaları var, ancak müşteriler ürünün düşük kalitede olduğunu ve çabuk bozulduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrolü artırılmalı ve ürün açıklamasında kalite ile ilgili daha net bilgi verilmeli.
+      sayfa: 'Quality SOLE: Flexible rubber outsole for every day wear' | müşteri: Yorum 1, 2, 4: Düşük kalite, dikişler çıkıyor.
+  - [Dayanıklılık | değiştir] Dayanıklılık ile ilgili daha net bilgi verilmeli; örneğin, 'günlük kullanım için tasarlanmıştır' gibi ifadeler eklenmeli.
+      sayfa: 'Durable: Lightweight durable construction Enhances wearability' | müşteri: Yorum 3, 4: Ürün çabuk bozuluyor, iç taban ayrılıyor.

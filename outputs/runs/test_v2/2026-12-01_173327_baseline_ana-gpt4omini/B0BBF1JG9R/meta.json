@@ -1,0 +1,22 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 11 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 2 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 14 hem Beden/Kalıp hem Kalite için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 11 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 2 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 14 hem Beden/Kalıp hem Kalite için sayılmış"
+  ],
+  "parent_asin": "B0BBF1JG9R",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 17.744,
+  "time": "2026-12-01T15:29:43+00:00"
+}

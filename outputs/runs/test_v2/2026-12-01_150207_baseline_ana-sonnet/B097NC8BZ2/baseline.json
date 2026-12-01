@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "Prewashed fabric for added softness"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        8
+      ],
+      "sayfa_iddiasi": "Smooth flatlock seams, zipper with protective tab"
+    }
+  ],
+  "ana_risk": "Sayfa \"Prewashed fabric for added softness\" diyerek yumuşaklık vaat ederken müşteriler kumaşı sert/pütürlü ve yumuşak olmayan olarak, ayrıca \"Smooth flatlock seams, zipper with protective tab\" iddiasına rağmen fermuarda delik ve bozukluk yaşadıklarını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Prewashed fabric for added softness",
+      "musteri_deneyimi": "Yorum 1, 7: Kumaş yumuşak değil, sert hissediliyor ve ilk yıkamada tüylenmeye başladı; çocuk geceyi giyerek geçiremedi.",
+      "islem": "değiştir",
+      "duzeltme": "\"Prewashed fabric for added softness\" ifadesini kaldırıp yerine kumaşın rib örme pamuklu yapısını ve dokusunu yansıtan, yumuşaklık garantisi vermeyen nötr bir ifade yaz; ilk yıkamada hafif tüylenme olabileceği notunu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Smooth flatlock seams, zipper with protective tab",
+      "musteri_deneyimi": "Yorum 2, 8: Fermuar çevresinde delikler oluşmuş veya fermuar yıkamadan sonra bozuk çıkmış.",
+      "islem": "değiştir",
+      "duzeltme": "\"Smooth flatlock seams, zipper with protective tab\" ifadesini yumuşatıp fermuar çevresindeki dikişlerin ve fermuarın kullanım öncesi kontrol edilmesi gerektiği uyarısını ekle; fermuarın ilk kullanımdan önce kontrol edilmesini öner."
+    }
+  ]
+}

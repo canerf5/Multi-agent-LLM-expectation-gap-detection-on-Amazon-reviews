@@ -1,0 +1,16 @@
+ASIN:         B0BMZD27Q1
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 12 | sayfa iddiası: 'bilgi yok'
+  - Renk: yorum 7, 10, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 4, 5 | sayfa iddiası: 'Insanely soft, breathable fabric & articulated mesh fly panel & gusset'
+ana_risk:     Sayfada beden/kalıp ve paket içindeki renk kombinasyonu hakkında bilgi yok; müşteriler ürünün küçük geldiğini ve pakette beklemedikleri renkte çiftler çıktığını, kumaşın da çok ince olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden/kalıp notu ekle: kalıp küçük geliyor, bir beden büyük alınması önerilir. Beden tablosu da ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3, 12: Ürün çok küçük ve dar geliyor; büyük beden sipariş eden kişiye küçük beden gibi geldi.
+  - [Renk | ekle] Her çoklu paket seçeneği için pakette hangi renklerin kaç çift geldiğini yaz (ör. bir mavi, bir siyah) ve görseli gerçek paket içeriğini gösterecek şekilde güncelle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 7, 10, 13: Paketlerde mavi seçilmesine rağmen bir çift mavi, diğeri siyah veya rastgele başka renkte geliyor; görsel yanıltıcı bulunuyor.
+  - [Malzeme | değiştir] Kumaşın ince ve hafif olduğunu belirt, kumaş kalınlığı/ağırlığı bilgisini ekle.
+      sayfa: 'Insanely soft, breathable fabric & articulated mesh fly panel & gusset' | müşteri: Yorum 2, 4, 5: Kumaş çok ince ve hafif, yeterince kalın ve esnek değil; bant ucuz ve kaşıntılı hissediliyor.

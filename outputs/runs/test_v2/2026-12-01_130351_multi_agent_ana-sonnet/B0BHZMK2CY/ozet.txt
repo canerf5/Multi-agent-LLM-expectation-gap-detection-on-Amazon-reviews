@@ -1,0 +1,13 @@
+ASIN:         B0BHZMK2CY
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 6 | sayfa iddiası: '80% Nylon, 20% Spandex'
+  - Beden/Kalıp: yorum 9, 10, 11 | sayfa iddiası: 'Compression Spandex Unpadded Fitness Capri'
+ana_risk:     Sayfa 'Compression Spandex Unpadded Fitness Capri' diyerek sıkı bir kompresyon kalıbı vaat ederken müşteriler kalıbı bol bulup özellikle diz bölgesinde gevşek buluyor; ayrıca kumaşın ince ve şeffaf olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Başlıktaki 'Compression' ifadesini kaldır veya düzelt; sayfaya 'Kalıp bol, özellikle diz bölgesi gevşek oturur; daha sıkı oturuş için bir beden küçük almanız önerilir' notunu ekle.
+      sayfa: 'Compression Spandex Unpadded Fitness Capri' | müşteri: Yorum 9, 10, 11: Kalıp büyük/bol, vücuda yeterince oturmuyor, özellikle diz bölgesi gevşek.
+  - [Malzeme | değiştir] Kumaş bileşiminin yanına 'Kumaş ince yapıdadır, açık renklerde ve esnetildiğinde ışığı geçirebilir' uyarısı ekle ve kumaş kalınlığı bilgisini belirt.
+      sayfa: '80% Nylon, 20% Spandex' | müşteri: Yorum 1, 6: Kumaş ince ve şeffaf, ışığı geçiriyor.

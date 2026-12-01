@@ -1,0 +1,13 @@
+ASIN:         B07TCFCWRM
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 7, 8, 9, 12 | sayfa iddiası: 'Foam sole'
+  - Beden/Kalıp: yorum 4, 5, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'Foam sole' iddiasında bulunuyor ancak müşteriler tabanın dayanıklılığından şikayet ediyor; ayrıca kalıp ve beden uyumu ile ilgili sorunlar yaşanıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürün sayfasında tabanın dayanıklılığı hakkında bilgi verin; 'Taban, uzun süreli kullanım için uygun değildir' uyarısını ekleyin.
+      sayfa: 'Foam sole' | müşteri: Yorum 1, 2, 7, 8, 9, 12: Taban dayanıklılığı düşük, kısa sürede hasar görüyor.
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp hakkında bilgi ekleyin; 'Kalıp dar, bir beden büyük almanız önerilir' notunu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 10: Kalıp dar, rahat oturmuyor.

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Designed to be worn with bare feet, but if you would prefer to wear it with socks, consider ordering a half size up"
+    }
+  ],
+  "ana_risk": "Sayfa çorapla giyilecekse yarım beden büyük alınmasını önerirken, müşteriler burun kısmının dar olduğunu, ayak parmaklarının sığmadığını ve yarım numara büyük almanın da sorunu çözmediğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Designed to be worn with bare feet, but if you would prefer to wear it with socks, consider ordering a half size up",
+      "musteri_deneyimi": "Yorum 2, 3: Burun kısmı dar, ayak parmakları sığmıyor; yarım numara büyük almak da çözmedi, bir yorumda topuk bölgesi bol geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Yarım beden büyük alma önerisini tek başına bırakma; yanına 'burun kısmı dardır, geniş ayak yapısına sahipseniz ayak parmaklarınız sıkışabilir; yarım beden büyük almak her zaman çözmeyebilir' uyarısını ekle."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B08CTFPBN5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 10, 15 | sayfa iddiası: "These slippers hug your feet entirely so they won't fly off when walking, especially on stairs."
+  - Malzeme: yorum 5, 6, 7, 9, 12 | sayfa iddiası: 'Midsole padded with high-density memory foam and two support foams for extra cushioning'
+  - Dayanıklılık: yorum 3, 8, 11 | sayfa iddiası: 'no need to ever worry about damaging or creasing the material'
+ana_risk:     Sayfa terliklerin ayağı tamamen sardığını ve yüksek yoğunluklu hafıza köpüğü ile destek köpükleri sunduğunu vaat ederken müşteriler terliklerin bol olduğunu, ayakta kalmadığını ve tabanda ayak desteği bulunmadığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Ayağı tamamen sarar, merdivende bile çıkmaz' ifadesini kaldırıp yerine 'kalıp bol ve geniş olabilir, ayağa tam oturmayabilir' uyarısını yaz.
+      sayfa: "These slippers hug your feet entirely so they won't fly off when walking, especially on stairs." | müşteri: Yorum 1, 10, 15: Terlik büyük ve geniş geliyor, ayakta durmuyor, bol ve kaygan.
+  - [Malzeme | değiştir] Köpük katmanlarının destek sağladığı vurgusunu yumuşat; tabanın düz olduğunu, belirgin ayak kemeri veya ayak ön kısmı desteği sunmadığını sayfada belirt.
+      sayfa: 'Midsole padded with high-density memory foam and two support foams for extra cushioning' | müşteri: Yorum 5, 6, 7, 9, 12: Tabanda ve tabanlıkta ayak desteği yok, arch/ball support yetersiz, reklamı yapılan destek bulunmuyor.
+  - [Dayanıklılık | kaldır] 'Malzemenin zarar görmesi veya buruşması konusunda endişelenmeye gerek yok' ifadesini sayfadan sil; yerine 'kısa süre kullanımdan sonra terlik esneyip genişleyebilir' uyarısını ekle.
+      sayfa: 'no need to ever worry about damaging or creasing the material' | müşteri: Yorum 3, 8, 11: Terlik kısa sürede esniyor ve genişliyor, hafıza köpüğü şeklini koruyamıyor, destek kayboluyor.

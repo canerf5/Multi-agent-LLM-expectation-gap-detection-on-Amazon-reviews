@@ -1,0 +1,16 @@
+ASIN:         B07Y5ZYGC3
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 6, 8, 12, 13 | sayfa iddiası: "The Age is for Your Reference,Please Measure Baby's Feet to Match the Shoes Length.If Your Baby has a Tiny Feet,You May need to Choose a Size Down,Thanks"
+  - Malzeme: yorum 2, 4, 5, 9, 14 | sayfa iddiası: 'specific sparkly leather'
+  - Kalite: yorum 1, 2, 4, 11, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların kalıbı ve ölçüleri hakkında bilgi veriyor ancak müşteriler bu konuda büyük uyumsuzluk yaşıyor; birçok yorum, ayakkabıların beklenenden büyük veya küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Ayakkabılar genellikle büyük veya küçük gelebilir, lütfen ölçüleri dikkatlice kontrol edin ve gerekirse bir beden küçük veya büyük sipariş edin.' ekleyin.
+      sayfa: "The Age is for Your Reference,Please Measure Baby's Feet to Match the Shoes Length.If Your Baby has a Tiny Feet,You May need to Choose a Size Down,Thanks" | müşteri: Yorum 1, 2, 3, 6, 8, 12, 13: Ayakkabılar beklenenden büyük veya küçük geliyor.
+  - [Malzeme | değiştir] Malzeme hakkında daha net bilgi ver; 'Simlerin dökülmesini önlemek için özel bir kaplama kullanılmıştır, ancak bazı kullanıcılar simlerin döküldüğünü belirtmiştir.' ekleyin.
+      sayfa: 'specific sparkly leather' | müşteri: Yorum 2, 4, 5, 9, 14: Ayakkabılardaki simler dökülüyor ve bu durum rahatsızlık yaratıyor.
+  - [Kalite | ekle] Ürün açıklamasına kalite ile ilgili bilgi ekleyin; 'Bu ayakkabılar, yeni yürümeye başlayan çocuklar için tasarlanmıştır, ancak bazı kullanıcılar dayanıklılık konusunda sorun yaşamıştır.' ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4, 11, 14: Ayakkabılar kalitesiz ve dayanıklılığı düşük.

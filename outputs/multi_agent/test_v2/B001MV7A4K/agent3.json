@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "100% Synthetic"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabıların %100 sentetik malzemeden yapıldığını iddia ediyor, ancak müşteriler ayakkabıların plastik gibi olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Synthetic",
+      "musteri_deneyimi": "Yorum 2, 4: Ayakkabılar artık plastik gibi, konforlu değil.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme açıklamasını gözden geçirerek daha net bilgi verin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 5: Ayakkabılar çok dar geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbı hakkında bilgi ekleyin; 'Dar kalıp, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 10: Kalite düşmüş, ayakkabılar kısa sürede bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalite ile ilgili bilgi ekleyin; 'Ürünlerin dayanıklılığı hakkında daha fazla bilgi verin.'"
+    }
+  ]
+}

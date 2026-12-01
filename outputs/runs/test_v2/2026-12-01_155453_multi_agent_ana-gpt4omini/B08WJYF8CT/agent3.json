@@ -1,0 +1,75 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        10,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "Slip-on Ankle Design Allows You Easily Put On/off."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "Breathable and Durable Air Mesh Upper Allow the Foot to Breathe."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        8,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates."
+    }
+  ],
+  "ana_risk": "Sayfada 'kolay giyilebilir' iddiası var, ancak müşteriler ayakkabıların hem çok büyük hem de dar geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slip-on Ankle Design Allows You Easily Put On/off.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 6, 9, 10, 12, 15: Ayakkabılar çok büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden seçimi konusunda daha net bilgi verin; 'Beden seçerken bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slip-on Ankle Design Allows You Easily Put On/off.",
+      "musteri_deneyimi": "Yorum 4, 6, 12: Ayakkabılar dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden seçimi konusunda daha net bilgi verin; 'Beden seçerken bir beden küçük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.",
+      "musteri_deneyimi": "Yorum 1, 7: Kullanılan malzeme sert ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Kullanılan malzemenin özelliklerini belirtin; 'Kullanılan malzeme yumuşak ve esnek değil, serttir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.",
+      "musteri_deneyimi": "Yorum 5, 8, 13, 14: Ayakkabılar çabuk bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün dayanıklılığı hakkında daha fazla bilgi verin; 'Ürün, uzun süreli kullanımda bozulma riski taşımaktadır.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Machine Wash"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca \"Machine Wash\" diyerek makinede yıkamayı öneriyor, ancak müşteriler ürünün ilk yıkamada çok çekip birkaç beden küçüldüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Machine Wash",
+      "musteri_deneyimi": "Yorum 4, 5: İlk yıkamada ürün çok çekiyor ve birkaç beden küçülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Machine Wash\" ifadesini çekme uyarısıyla birlikte yaz: \"İlk yıkamada çekme yapabilir, ürün birkaç beden küçülebilir; bu nedenle bir veya daha fazla beden büyük almanız önerilir.\" Yıkama talimatı bölümüne bu çekme uyarısını da ekle."
+    }
+  ]
+}

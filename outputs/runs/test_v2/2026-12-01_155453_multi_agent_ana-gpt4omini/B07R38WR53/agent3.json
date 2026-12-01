@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "Breathable Mesh Upper Provides Great Breathability And Durability, Keeping Your Feet Cool When You Sporting"
+    }
+  ],
+  "ana_risk": "Sayfada malzeme kalitesi ile ilgili iddia var, ancak kullanıcılar ayakkabılarda destek ve konfor eksikliği yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Breathable Mesh Upper Provides Great Breathability And Durability, Keeping Your Feet Cool When You Sporting",
+      "musteri_deneyimi": "Yorum 1, 3: Ayakkabılarda destek yok, konfor eksikliği var.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında 'Destekleyici malzeme ile tasarlanmıştır' ifadesini ekleyin."
+    }
+  ]
+}

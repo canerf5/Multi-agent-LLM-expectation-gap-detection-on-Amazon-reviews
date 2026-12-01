@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün XL etiketine rağmen belirgin şekilde küçük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 4: XL beden çok küçük geliyor, beden tablosu uyumsuz, ürün Junior bedeni gibi hissettiriyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıbın dar/küçük geldiği uyarısını ekle (\"kalıp küçük; bir beden büyük almanız önerilir\") ve beden ölçü tablosu ekle."
+    }
+  ]
+}

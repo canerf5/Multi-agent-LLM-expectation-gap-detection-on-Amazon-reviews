@@ -1,0 +1,13 @@
+ASIN:         B0B93RX2XF
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5, 6, 7, 8, 9 | sayfa iddiası: 'Slim fit but not too tight.'
+  - Malzeme: yorum 2, 10 | sayfa iddiası: 'Breathable, fast wicking and quick dry, helps to keep you cool and comfortable during sport'
+ana_risk:     Sayfa "Slim fit but not too tight." diyerek çok dar olmayan bir kalıp vaat ederken müşteriler ürünün normal bedenden 1-2 beden küçük ve dar geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Slim fit but not too tight." ifadesini kaldırıp yerine "Kalıp dardır, normal bedeninizden 1-2 beden küçük gelebilir; bir beden büyük almanız önerilir" uyarısını yazın.
+      sayfa: 'Slim fit but not too tight.' | müşteri: Yorum 1, 3, 5, 6, 7, 8, 9: Kalıp çok küçük ve dar geliyor, normal bedenden 1-2 beden küçük.
+  - [Malzeme | değiştir] "helps to keep you cool" vurgusunu kaldırın; kumaşın kalın ve sıcak tuttuğunu belirten bir not ekleyin (serin havalar için daha uygun) ve kumaş kalınlığı/ağırlığı bilgisini ekleyin.
+      sayfa: 'Breathable, fast wicking and quick dry, helps to keep you cool and comfortable during sport' | müşteri: Yorum 2, 10: Kumaş çok kalın, ağır ve sıcak tutuyor.

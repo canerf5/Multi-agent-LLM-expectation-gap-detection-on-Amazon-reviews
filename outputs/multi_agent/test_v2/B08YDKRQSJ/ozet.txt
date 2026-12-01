@@ -1,0 +1,16 @@
+ASIN:         B08YDKRQSJ
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 6, 7, 11, 12 | sayfa iddiası: 'Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.'
+  - Beden/Kalıp: yorum 9, 10 | sayfa iddiası: 'Model is 189cm, 89kg, Wearing Size 32.Please Go One Size up if You Like More Relaxed.'
+  - Malzeme: yorum 3, 4, 8 | sayfa iddiası: '81%Polyester 13%Cotton 6%Spandex'
+ana_risk:     Kalite iddiası var, ancak müşteriler dikişlerin açıldığını bildiriyor; beden kalıbı iddiası var ama pantolonların çok kısa olduğu şikayet ediliyor; malzeme iddiası var ama malzeme kalitesinin düşük olduğu belirtiliyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrol süreçlerini gözden geçirin ve müşteri geri bildirimlerine göre iyileştirmeler yapın.
+      sayfa: 'Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.' | müşteri: Yorum 1, 6, 7, 11, 12: Kalite kötü, dikişler açılıyor.
+  - [Beden/Kalıp | değiştir] Beden tablosunu güncelleyerek daha doğru beden önerileri ekleyin.
+      sayfa: 'Model is 189cm, 89kg, Wearing Size 32.Please Go One Size up if You Like More Relaxed.' | müşteri: Yorum 9, 10: Pantalonlar çok kısa.
+  - [Malzeme | değiştir] Kullanılan malzeme kalitesini artırın ve malzeme hakkında daha net bilgi verin.
+      sayfa: '81%Polyester 13%Cotton 6%Spandex' | müşteri: Yorum 3, 4, 8: Malzeme kalitesi düşük, ince ve ucuz görünüyor.

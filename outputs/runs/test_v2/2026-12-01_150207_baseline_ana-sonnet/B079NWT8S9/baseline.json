@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Lightweight, Classic fit, Double-needle sleeve and bottom hem"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Lightweight, Classic fit, Double-needle sleeve and bottom hem"
+    }
+  ],
+  "ana_risk": "Sayfa \"Classic fit\" ve beden tablosu vaat ederken müşteriler XL dahil büyük bedenlerin bile çok küçük, dar ve çocuk bedeni gibi geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Lightweight, Classic fit, Double-needle sleeve and bottom hem",
+      "musteri_deneyimi": "Yorum 1, 4, 5: XL ve daha büyük beden sipariş edilmesine rağmen ürün çok küçük/dar geldi, çocuk bedeni gibi.",
+      "islem": "değiştir",
+      "duzeltme": "\"Classic fit\" ifadesini kaldırıp yerine \"Kalıp küçük gelmektedir; bir veya daha fazla beden büyük almanız önerilir\" notunu yaz; beden tablosunu bu uyarıyla birlikte öne çıkar."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Lightweight, Classic fit, Double-needle sleeve and bottom hem",
+      "musteri_deneyimi": "Yorum 2, 3: Ürün ucuz görünüyor, dikişler ve dudak üzerindeki dikiş işçiliği kötü, kumaş kalitesi düşük.",
+      "islem": "değiştir",
+      "duzeltme": "Dikiş ve pul işlemeli dudak deseninin üretim detaylarını net anlat; \"Double-needle\" ifadesini yalnızca doğruysa tut ve yakın çekim dikiş/pul detay fotoğrafları ekle."
+    }
+  ]
+}

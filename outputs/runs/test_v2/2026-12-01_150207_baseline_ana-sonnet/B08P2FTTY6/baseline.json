@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Comfortable Lightweight 5MM Drop Trail Running Shoes"
+    }
+  ],
+  "ana_risk": "Sayfa dayanıklılık konusunda yalnızca genel 'Comfortable Lightweight' dili kullanırken müşteriler ayakkabının birkaç ay, 15 yürüyüş veya yaklaşık beş kullanımda arkasının, tabanının ve üst kısmının aşındığını/yırtıldığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 4: Topuk arkası 2,5 ayda aşındı, taban tırtılı 15 yürüyüşte soyuldu ve topuk içi kumaşı aşındı, üst kısımda yaklaşık beş kullanımda delik oluştu.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya hafif yapının üst kumaşı, topuk içi ve taban tırtılında yoğun yürüyüş/sırt çantası kullanımında erken aşınma yaşanabildiğine dair bir dayanıklılık notu ve beklenen kullanım ömrü bilgisi ekle."
+    }
+  ]
+}

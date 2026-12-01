@@ -1,0 +1,18 @@
+ASIN:         B00NJT7ZY8
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 7, 12 | sayfa iddiası: 'For more than 20 years on rivers, in canyons, and across the trails of the great outdoors, athletes and enthusiasts have traveled the globe comfortably and confidently in Teva footwear.'
+  - Beden/Kalıp: yorum 4, 5, 9, 14, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 8, 10, 11, 13 | sayfa iddiası: 'Thong flip-flop with multicolor stacked EVA midsole'
+ana_risk:     Sayfa Teva'nın uzun yıllardır dışarıda rahat ve güvenle kullanıldığını söylerken müşteriler taban katmanının birkaç hafta/ay içinde ayrıldığını, ayakkabının küçük ve dar geldiğini (sayfada kalıp bilgisi yok) ve kayış ile tabanın rahatsız edici olduğunu yaşıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Marka geçmişine dayalı 'rahat ve güvenle' vurgusunu ürün dayanıklılığı vaadi gibi sunma; ifadeyi markanın tarihçesiyle sınırla ve taban katmanının sürekli ıslanma/yoğun kullanımda ayrılabileceğine dair kullanım notu ekle.
+      sayfa: 'For more than 20 years on rivers, in canyons, and across the trails of the great outdoors, athletes and enthusiasts have traveled the globe comfortably and confidently in Teva footwear.' | müşteri: Yorum 2, 7, 12: Taban katmanı birkaç hafta/ay içinde ayrılıyor, yapışkan dayanmıyor.
+  - [Beden/Kalıp | ekle] Beden tablosunun yanına 'kalıp dar ve küçük geliyor; bir beden büyük almanız önerilir' uyarısı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 9, 14, 15: Ayakkabı küçük geliyor, ayak sığmıyor veya kayışlar çok sıkı.
+  - [Malzeme | değiştir] Kayış kumaşının yapısını açıkça yaz ve kayışın cilde sürtünebileceği, tırmalayıcı hissettirebileceği uyarısını ekle.
+      sayfa: '100% Textile' | müşteri: Yorum 8, 10: Kayış/malzeme tahriş edici, tırmalayıcı veya dokunuşu rahatsız edici.
+  - [Malzeme | değiştir] Taban açıklamasına tabanın sert ve ağır bir yapıda olduğunu ve parmak arası bölümün rahatsız edebileceğini belirten not ekle.
+      sayfa: 'Rubber sole' | müşteri: Yorum 11, 13: Taban sert, kaba ve ağır; parmak arası rahatsız.

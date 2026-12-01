@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "WATERPROOF&WINTERPROOF"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        6,
+        7,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "keeps hands warm all day long"
+    }
+  ],
+  "ana_risk": "Sayfa eldivenleri \"WATERPROOF&WINTERPROOF\" olarak vaat ederken müşteriler eldivenlerin karda kısa sürede ıslandığını ve ellerinin üşüdüğünü, ayrıca birkaç hafta/ay içinde dağıldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "WATERPROOF&WINTERPROOF",
+      "musteri_deneyimi": "Yorum 4, 5, 8, 9, 10, 12, 13, 15: Eldivenler su geçirmez değil; karda kısa sürede ıslanıyor, ıslak kalıyor ve eller üşüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"WATERPROOF&WINTERPROOF\" ifadesini kaldırıp \"su itici, hafif kar için uygundur; uzun süre ıslak karda kullanımda su alabilir\" gibi gerçek kullanım koşullarını yansıtan bir ifade yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "As we use the breathable waterproof material,so the gloves will waterproof and breathable enough.",
+      "musteri_deneyimi": "Yorum 4, 5, 8, 9, 10, 12, 13, 15: Eldivenler karda ıslanıyor, su geçirmezlik beklentisi karşılanmıyor.",
+      "islem": "kaldır",
+      "duzeltme": "Eldivenlerin yeterince su geçirmez olduğunu söyleyen bu cümleyi sayfadan kaldır; yerine suya dayanıklılığın sınırlarını belirten kısa bir kullanım notu ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "keeps hands warm all day long",
+      "musteri_deneyimi": "Yorum 3, 6, 7, 11, 14: Birkaç hafta/ay kullanımda avuç içi aşınıyor, dikişler sökülüyor, parmak arası yırtılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"keeps hands warm all day long\" ifadesini kaldırıp uzun süreli kullanımı vaat etmeyen bir ifade yaz; sayfaya avuç içi ve dikişlerin yoğun kullanımda zamanla aşınabileceğine dair bir bakım ve kullanım notu ekle."
+    }
+  ]
+}

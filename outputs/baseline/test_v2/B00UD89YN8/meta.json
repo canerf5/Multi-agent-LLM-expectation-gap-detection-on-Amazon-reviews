@@ -1,0 +1,26 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Terrible quality!'",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'They are not leather!'",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Wear quickly.'",
+    "tek konu kuralı: yorum 2 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 10 hem Kalite hem Dayanıklılık için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Terrible quality!'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'They are not leather!'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Wear quickly.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'They are not leather!'",
+    "tek konu kuralı: yorum 2 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 10 hem Kalite hem Dayanıklılık için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'They are not leather!'"
+  ],
+  "parent_asin": "B00UD89YN8",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 13.252,
+  "time": "2026-12-01T14:36:17+00:00"
+}

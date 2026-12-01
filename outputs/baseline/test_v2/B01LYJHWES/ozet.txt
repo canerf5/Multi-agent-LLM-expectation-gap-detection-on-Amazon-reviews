@@ -1,0 +1,13 @@
+ASIN:         B01LYJHWES
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 8, 10 | sayfa iddiası: 'STANDARD SIZE: Considering the Common Size Problem, Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10. Saying Goodbye to "too short to put on" "too large to fit"'
+  - Kalite: yorum 5, 7, 11 | sayfa iddiası: 'QUALITY MATERIAL: Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm; 10% Spandex, Stretchable and Comfortable; 60% Polyester, Durable and Long-last Shape Keeping.'
+ana_risk:     Sayfa, her bir çorap çiftinin 5-10 numara ayakkabılara uyacak şekilde ölçüldüğünü iddia ediyor, ancak birçok müşteri çorapların çok küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Çorapların kalıbının dar olduğunu belirtin; "Çoraplar 5-10 numara ayakkabılar için tasarlanmış olsa da, bazı kullanıcılar için dar gelebilir. Daha büyük numara tercih edilebilir."
+      sayfa: 'STANDARD SIZE: Considering the Common Size Problem, Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10. Saying Goodbye to "too short to put on" "too large to fit"' | müşteri: Yorum 1, 2, 3, 4, 8, 10: Çoraplar çok küçük, yetişkinler için uygun değil.
+  - [Kalite | değiştir] Çorapların kalitesinin değişken olduğunu belirtin; "Bazı çoraplar kalitesiz ve ince olabilir, bu nedenle dikkatli seçim yapılması önerilir."
+      sayfa: 'QUALITY MATERIAL: Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm; 10% Spandex, Stretchable and Comfortable; 60% Polyester, Durable and Long-last Shape Keeping.' | müşteri: Yorum 5, 7, 11: Çoraplar kalitesiz ve ince.

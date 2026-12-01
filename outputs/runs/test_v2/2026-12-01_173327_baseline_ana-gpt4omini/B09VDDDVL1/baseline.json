@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "This women's wide-leg pants are made of high-quality cotton linen material, which is lightweight and breathable, soft and skin-friendly, giving you a relaxed and comfortable wearing experience."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün yüksek kaliteli pamuk-linenden yapıldığını iddia ediyor; ancak müşteriler, ürünün ince ve şeffaf olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 5, 7: Bedenleri büyük geliyor ve kalıp beklenenden farklı.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında bilgi ekleyin; 'Bedenler büyük, bir beden küçük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "This women's wide-leg pants are made of high-quality cotton linen material, which is lightweight and breathable, soft and skin-friendly, giving you a relaxed and comfortable wearing experience.",
+      "musteri_deneyimi": "Yorum 1, 3, 4, 6, 8: Kumaşın şeffaf ve ince olduğu belirtiliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın şeffaflığı hakkında uyarı ekleyin; 'Kumaş ince ve şeffaf olabilir, dikkatli giyinmelisiniz.'"
+    }
+  ]
+}

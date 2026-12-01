@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        10,
+        13,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "RUNS SMALL, SIZE UP!!"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4,
+        6,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 'küçük geliyor' iddiasında bulunuyor ama birçok müşteri ayakkabıların beklenenden çok daha küçük olduğunu ve kalitesiz yapıldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "RUNS SMALL, SIZE UP!!",
+      "musteri_deneyimi": "Yorum 2, 3, 10, 13, 14, 15: Küçük geliyor, 2 beden büyük alınması öneriliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Küçük geldiği için 2 beden büyük almanız gerektiğini belirtin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 6, 11, 12: Kalite sorunları var, dikişler rahatsız ediyor ve yapımında hatalar var.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında bilgi ekleyin; 'Dikişlerin kalitesiz olduğu ve bazı ürünlerin hatalı gelebileceği konusunda dikkatli olun'."
+    }
+  ]
+}

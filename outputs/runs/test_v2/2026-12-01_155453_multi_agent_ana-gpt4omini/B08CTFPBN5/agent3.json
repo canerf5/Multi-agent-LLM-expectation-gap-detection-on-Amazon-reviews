@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        10,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        7,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "Sherpa Fleece"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        8
+      ],
+      "sayfa_iddiasi": "Sole is joined to the upper via sewn side seams (not glued on), greatly improving the durability of the slipper; they're also machine washable so simply throw them in the wash and they'll come out as good as new."
+    }
+  ],
+  "ana_risk": "Sayfa, malzeme kalitesi hakkında bilgi veriyor ancak kullanıcılar destek eksikliği yaşıyor; beden kalıbı da büyük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Bedenleri büyük geliyor ve rahat oturmuyor; Yorum 3, 4, 10, 13, 15.",
+      "islem": "ekle",
+      "duzeltme": "Beden seçiminde bir beden küçük almanız önerilir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Sherpa Fleece",
+      "musteri_deneyimi": "Ayakkabılarda hiç destek yok; Yorum 5, 7, 9, 12.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında destekleyici malzeme bilgisi ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Sole is joined to the upper via sewn side seams (not glued on), greatly improving the durability of the slipper; they're also machine washable so simply throw them in the wash and they'll come out as good as new.",
+      "musteri_deneyimi": "Zamanla ayakkabılar genişliyor ve destek kayboluyor; Yorum 8.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında zamanla genişleme ve destek kaybı hakkında bilgi verin."
+    }
+  ]
+}

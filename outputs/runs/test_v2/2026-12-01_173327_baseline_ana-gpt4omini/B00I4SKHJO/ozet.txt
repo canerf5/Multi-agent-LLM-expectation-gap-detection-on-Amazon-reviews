@@ -1,0 +1,13 @@
+ASIN:         B00I4SKHJO
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 6, 7, 10, 11, 13 | sayfa iddiası: 'Shaft measures approximately 11" from arch'
+  - Dayanıklılık: yorum 4, 5, 8, 9, 15 | sayfa iddiası: 'All Terrain Grip outsole provides a specific lug pattern for ideal traction'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri ayakkabıların küçük olduğunu ve rahat olmadığını belirtiyor; ayrıca dayanıklılık iddiası var ama kar birikimi nedeniyle kayganlık ve güvenlik sorunları yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Kalıp dar, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'Shaft measures approximately 11" from arch' | müşteri: Yorum 2, 3, 6, 7, 10, 11, 13: Ayakkabılar çok küçük ve rahatsız.
+  - [Dayanıklılık | değiştir] Kar ve karlı zeminlerde kullanım için dikkatli olunması gerektiğini belirten bir uyarı ekle.
+      sayfa: 'All Terrain Grip outsole provides a specific lug pattern for ideal traction' | müşteri: Yorum 4, 5, 8, 9, 15: Kar birikimi nedeniyle kaygan ve tehlikeli.

@@ -1,0 +1,10 @@
+ASIN:         B019G07YQW
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: '100% Synthetic'
+ana_risk:     Sayfada %100 sentetik malzeme iddiası var, ancak kullanıcılar strapların plastik gibi olduğunu ve rengin soyulduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme açıklamasına 'straplar plastik gibi' ifadesini ekleyin.
+      sayfa: '100% Synthetic' | müşteri: Yorum 1, 4: Renk soyuluyor ve straplar plastik gibi.

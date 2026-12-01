@@ -1,0 +1,48 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Deri kayış kısa sürede (birkaç kullanım veya ilk ay içinde) kopuyor/ayrılıyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kayışlar dar/sıkı, ayak için fazla dar geliyor",
+      "yorum_numaralari": [
+        1,
+        5,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tabanda yastık yok, taban sert ve ağır, rahatsız",
+      "yorum_numaralari": [
+        7,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Deri kalitesi eski modele göre düşük, taban rengi ucuz gösteriyor",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

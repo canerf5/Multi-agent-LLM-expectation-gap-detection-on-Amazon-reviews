@@ -1,0 +1,65 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        7,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Please read detailed description about the size, in general, Asia will be small than the US, please messure will fit you, thank you"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        6,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "Its a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        5,
+        12
+      ],
+      "sayfa_iddiasi": "it's not cheap feeling at all"
+    }
+  ],
+  "ana_risk": "Sayfa 'Asia will be small than the US' diye genel bir uyarı yapıyor ve 'it's not cheap feeling at all' diyor, ancak müşteriler ürünün beklenenden küçük geldiğini, kumaşın ince ve şeffaf olduğunu ve işçiliğin ucuz/kötü olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please read detailed description about the size, in general, Asia will be small than the US, please messure will fit you, thank you",
+      "musteri_deneyimi": "Yorum 3, 4, 7, 13, 14: Ürün küçük geliyor; iki beden büyük alan da yine küçük bulmuş, bedenler etiketten daha küçük gibi gelmiş.",
+      "islem": "değiştir",
+      "duzeltme": "Belirsiz uyarıyı net bir kalıp notuyla değiştir: 'Kalıp küçük gelmektedir; bir beden büyük almanız önerilir.' Beden tablosunun yanına bu notu da ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Its a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy",
+      "musteri_deneyimi": "Yorum 2, 6, 9, 11: Kumaş çok ince ve şeffaf; altına atlet/cami giymek gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince ve şeffaf olduğunu açıkça yaz ve 'Altına atlet/cami giyilmesi gerekir' uyarısını ekle; 'not cheap feeling at all' ifadesini çıkar."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "it's not cheap feeling at all",
+      "musteri_deneyimi": "Yorum 1, 5, 12: Ürün ucuz işçilikli, kötü kalitede; bir tarafta iplikler daha giyilmeden çıkmış.",
+      "islem": "kaldır",
+      "duzeltme": "'it's not cheap feeling at all' ifadesini sayfadan kaldır ve yerine ürünün basit/temel bir üst olduğunu belirten nötr bir tanım koy."
+    }
+  ]
+}

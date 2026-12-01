@@ -1,0 +1,10 @@
+ASIN:         B08N1HMQH2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Officially Licensed Grateful Dead Adult Unisex Knit Sweater'
+ana_risk:     Sayfa ürünü 'Officially Licensed Grateful Dead Adult Unisex Knit Sweater' olarak tanıtıyor ancak müşteriler kalıbın birkaç beden dar geldiğini yaşıyor (Large XXS gibi, 3XL XL gibi oturuyor).
+öneriler:
+  - [Beden/Kalıp | ekle] Beden bilgisine kalıp uyarısı ekle: 'Kalıp dardır, birkaç beden küçük oturur; normal bedeninizden daha büyük beden almanız önerilir.' Ayrıca beden ölçü tablosu ekle.
+      sayfa: 'Officially Licensed Grateful Dead Adult Unisex Knit Sweater' | müşteri: Yorum 2, 3: Kalıp normalden birkaç numara dar geliyor; Large XXS gibi, 3XL XL gibi oturuyor.

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kumaş yapısı ve kalınlığı hakkında bilgi yok; müşteriler kumaşın çok ince olduğunu, esneyince şeffaf/beyaz çizgili göründüğünü ve kışlık olmadığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş çok ince ve dayanıksız hissettiriyor; giyilince esneyip şeffaf/beyaz çizgili görünüyor, kışlık değil.",
+      "islem": "ekle",
+      "duzeltme": "Kumaş kalınlığı ve içeriği bilgisini ekle; kumaşın ince olduğunu, giyilince esneyip şeffaflaşabileceğini ve kışlık olmadığını belirten bir uyarı notu yaz."
+    }
+  ]
+}

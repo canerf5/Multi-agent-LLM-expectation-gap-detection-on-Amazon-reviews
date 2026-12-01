@@ -1,0 +1,51 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "composite three-layers soft shell and the insert waterproof TPU membrane"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        6,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "provides entirely guards to keep hands dry in long time snow sports at outdoors"
+    }
+  ],
+  "ana_risk": "Sayfada su geçirmeyen malzeme iddiası var, ancak müşteriler ellerinin ıslak kaldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "composite three-layers soft shell and the insert waterproof TPU membrane",
+      "musteri_deneyimi": "Yorum 4, 5, 8, 9, 10, 12, 13, 15: Su geçirmiyor, eller ıslanıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Su geçirmeyen özelliği hakkında daha net bilgi ver."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "provides entirely guards to keep hands dry in long time snow sports at outdoors",
+      "musteri_deneyimi": "Yorum 3, 6, 11, 14: Bir ay içinde tamamen parçalanıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün dayanıklılığı hakkında daha net bilgi ver."
+    }
+  ]
+}

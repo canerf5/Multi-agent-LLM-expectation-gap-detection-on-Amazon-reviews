@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Features a sophisticated herringbone stitch in an easy pullover silhouette with faux suede elbow patches."
+    }
+  ],
+  "ana_risk": "Sayfa 'easy pullover silhouette' ile genel bir kalıp tarifi verirken müşteriler bedenlerin tutarsız olduğunu ve yaka açıklığının çok dar olup çocuğun kafasından zor geçtiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Features a sophisticated herringbone stitch in an easy pullover silhouette with faux suede elbow patches.",
+      "musteri_deneyimi": "Yorum 2, 3: Bedenler tutarsız/doğru değil; yaka açıklığı çok dar, çocuğun kafasından zor geçiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Easy pullover silhouette' ifadesini kaldırıp yerine 'Yaka açıklığı dardır; kafa geçirme yeri zor olabilir, bedenler tutarsız olabilir, beden seçerken bunu dikkate alın' uyarısını yaz ve beden tablosuna yaka açıklığı ölçüsünü ekle."
+    }
+  ]
+}

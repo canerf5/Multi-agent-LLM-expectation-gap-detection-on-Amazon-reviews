@@ -1,0 +1,16 @@
+ASIN:         B09RDMDSXM
+gap_var:      Evet
+gap_tipleri:  Görsel, Kalite, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Görsel: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 4, 5, 6 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 2, 3, 6, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa görseli ve açıklaması ile ilgili bilgi yok, ancak müşteriler gönderilen ürünün fotoğraftaki ile uyuşmadığını ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Görsel | ekle] Ürün sayfasında gönderilen ürünün fotoğrafı ile açıklaması arasında uyum sağlanması gerektiği notu eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Gönderilen ürün fotoğraftaki ile uyuşmuyor.
+  - [Kalite | ekle] Ürün sayfasında kalitenin garanti edilmediği veya dikkat edilmesi gereken bir uyarı eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 6: Ürün kalitesi düşük, çabuk yıpranıyor ve delik çıkıyor.
+  - [Dayanıklılık | ekle] Ürün sayfasında dayanıklılık hakkında bilgi eklenmeli; örneğin, 'Ürünün dayanıklılığı konusunda dikkatli olunması önerilir' gibi.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 6, 7: Ürün kısa sürede delik açıyor ve dayanıklılığı düşük.

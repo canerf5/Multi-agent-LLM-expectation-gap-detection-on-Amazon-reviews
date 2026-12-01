@@ -1,0 +1,83 @@
+{
+  "tag": "agent1:B08KYGJJ9X",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4191,
+    "output_tokens": 838,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3551,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0100151,
+  "sure_sn": 4.82,
+  "created": "2026-12-01T11:13:31+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: DREAM PAIRS Girls Ballerina Dress Shoes Mary Jane Flats\n\nFİYAT: $33.99\n\nÖZELLİKLER:\n• Rubber sole\n• Glitter/Fabric Upper: The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design.\n• Round Toe Design: These mary jane shoes for girls feature a carefully curved top offering a timeless appearance that will make your child stand out.\n• Anti-Slip Outsole: Designed with sturdy soles that are the perfect base for our girls’ flats consisting of flexible TPR materials that offer a good grip.\n• Soft Insoles: Made with PU and latex materials that offer support for their feet.\n• Crossover Straps: These flats are easy to slip on and off their feet with stretchy straps that also offer a secure fit.\n• Made For Occasions: Fits in seamlessly with everyday wear as well as special events including weddings and parties.\n• Lightweight: Our mary jane shoes for girls are made for a full day of fun and play thanks to the light design.\n• Variety Of Colors: These girls’ dress shoes come in many colors, carefully selected to perfectly match your little darling’s wardrobe.\n• Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.\n• Easy To Walk: Offers a pleasant walking experience, our dress shoes for girls have been carefully crafted to make walking easier than ever.\n\nAÇIKLAMA: (yok)\n\nDETAYLAR:\n- Package Dimensions: 9.72 x 4.49 x 3.39 inches; 12.35 Ounces\n- Department: Girls\n- Date First Available: November 16, 2019\n- Manufacturer: DREAM PAIRS",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Malzeme",
+        "iddia": "Rubber sole",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Glitter/Fabric Upper: The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "Round Toe Design: These mary jane shoes for girls feature a carefully curved top offering a timeless appearance that will make your child stand out.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Anti-Slip Outsole: Designed with sturdy soles that are the perfect base for our girls’ flats consisting of flexible TPR materials that offer a good grip.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "Designed with sturdy soles",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Soft Insoles: Made with PU and latex materials that offer support for their feet.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Crossover Straps: These flats are easy to slip on and off their feet with stretchy straps that also offer a secure fit.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Made For Occasions: Fits in seamlessly with everyday wear as well as special events including weddings and parties.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Lightweight: Our mary jane shoes for girls are made for a full day of fun and play thanks to the light design.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Renk",
+        "iddia": "Variety Of Colors: These girls’ dress shoes come in many colors, carefully selected to perfectly match your little darling’s wardrobe.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "Easy To Walk: Offers a pleasant walking experience, our dress shoes for girls have been carefully crafted to make walking easier than ever.",
+        "iddia_turu": "genel"
+      }
+    ]
+  }
+}

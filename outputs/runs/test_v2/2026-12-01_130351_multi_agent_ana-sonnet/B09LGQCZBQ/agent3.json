@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "Rubber sole"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca \"Rubber sole\" diyerek malzemeyi tanımlarken müşteriler taban ve üstün sert, esnek olmayan ve blok gibi hissettiğini söylüyor; ayrıca ayakkabı büyük geliyor ve sayfada beden/kalıp konusunda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Rubber sole",
+      "musteri_deneyimi": "Yorum 3, 5: Taban ve üst kısım sert, esnek değil; ayakkabı blok gibi ağır hissettiriyor",
+      "islem": "değiştir",
+      "duzeltme": "\"Rubber sole\" ifadesini genişlet: taban ve üst kısmın sert, az esnek bir yapıda olduğunu ve ilk kullanımda sert hissedilebileceğini belirt."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4: Ayakkabı büyük geliyor, bir numara küçük almak gerekiyor",
+      "islem": "ekle",
+      "duzeltme": "Beden bölümüne kalıp uyarısı ekle: \"Kalıp büyük; bir numara küçük almanız önerilir.\""
+    }
+  ]
+}

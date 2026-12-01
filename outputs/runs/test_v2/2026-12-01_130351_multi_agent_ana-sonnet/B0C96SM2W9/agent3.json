@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beyaz kısımların lekelenmesi ve temizlenmesi konusunda bilgi yok, oysa müşteriler beyaz kısımda temizlenmeyen siyah izler oluştuğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Beyaz kısımda siyah izler oluşuyor, temizlenmiyor; doku nedeniyle temizlemesi zor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına, beyaz kısımlarda siyah izlerin oluşabileceği ve dokusu nedeniyle temizlenmesinin zor olduğu uyarısını ekle; ayrıca bu yüzeyler için temizlik ve bakım bilgisini yaz."
+    }
+  ]
+}

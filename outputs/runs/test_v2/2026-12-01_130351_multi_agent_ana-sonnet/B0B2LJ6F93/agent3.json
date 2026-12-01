@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler elbisenin etiket bedeninden yaklaşık 2 beden küçük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Elbise beden etiketinden çok daha küçük geliyor, yaklaşık 2 beden küçük; 2X sipariş edilen elbise 12 yaşındaki bir çocuğa zor oluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına kalıp uyarısı ekle: 'Kalıp küçük geliyor, yaklaşık 2 beden küçük; bir veya iki beden büyük sipariş etmeniz önerilir.' Ayrıca gerçek ölçüleri içeren bir beden tablosu ekle."
+    }
+  ]
+}

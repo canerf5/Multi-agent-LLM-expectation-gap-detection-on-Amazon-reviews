@@ -1,0 +1,13 @@
+ASIN:         B09MTQFKTQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 9 | sayfa iddiası: 'the loose version design allows you to wear it on the basis of existing clothing at any time.'
+  - Kalite: yorum 1, 2, 5, 6, 7, 10 | sayfa iddiası: 'High-quality fabric'
+ana_risk:     Sayfa bol kesim tasarımı sayesinde mevcut kıyafetin üzerine giyilebileceğini vaat ederken müşteriler ürünün normal bedenden dar ve küçük geldiğini, ayrıca yeni üründe siyah/mavi boya bulaşması ve çıkmayan lekeler olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bol kalıp ve üzerine giyilebilir ifadesini kaldırıp yerine 'Kalıp dardır, normal bedeninizden küçük gelebilir; bir beden büyük almanız önerilir' notunu yaz.
+      sayfa: 'the loose version design allows you to wear it on the basis of existing clothing at any time.' | müşteri: Yorum 3, 9: Beden küçük geliyor, normal bedenden dar.
+  - [Kalite | kaldır] 'High-quality fabric' ifadesini sayfadan kaldır ve siyah/mavi boyanın beyaz alanlara bulaşabildiğini belirten bir uyarı notu ekle.
+      sayfa: 'High-quality fabric' | müşteri: Yorum 1, 2, 5, 6, 7, 10: Yeni üründe lekeler var; siyah/mavi boya beyaz alana bulaşmış, lekeler çıkmıyor.

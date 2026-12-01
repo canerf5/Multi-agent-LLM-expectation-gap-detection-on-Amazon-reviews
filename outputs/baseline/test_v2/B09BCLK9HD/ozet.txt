@@ -1,0 +1,16 @@
+ASIN:         B09BCLK9HD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5, 10 | sayfa iddiası: 'Open boot design: With widened top and back opening, these designs prevent the shaft from slipping down'
+  - Kalite: yorum 3, 4, 6, 8, 9 | sayfa iddiası: 'Comfortable Suede and PU'
+  - Görsel: yorum 4, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalıbının iyi oturduğunu ve kaymadığını vaat ediyor; ancak müşteriler, botların kaydığını ve kalıbının geniş olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve oturuş hakkında daha net bilgi ver; 'Kalıp geniş, dar bacaklılar için uygun değil' notu ekle.
+      sayfa: 'Open boot design: With widened top and back opening, these designs prevent the shaft from slipping down' | müşteri: Yorum 1, 2, 5, 10: Botlar kayıyor ve geniş kalıp
+  - [Kalite | değiştir] Kalite hakkında daha net bilgi ver; 'Ürün kalitesi düşük, dikkatli kullanın' notu ekle.
+      sayfa: 'Comfortable Suede and PU' | müşteri: Yorum 3, 4, 6, 8, 9: Kalite düşük, ürün hasarlı veya kullanılmış geldi
+  - [Görsel | ekle] Ürün görsellerinin gerçek ürünü yansıtması için güncelleme yap.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 9: Ürün görseldeki gibi değil, renk ve stil farklı

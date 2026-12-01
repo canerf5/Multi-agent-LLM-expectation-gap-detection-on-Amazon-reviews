@@ -1,0 +1,101 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı dar, burun kısmı sivri ve dar kalıp",
+      "yorum_numaralari": [
+        5,
+        6,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Burun kısmı Birkenstock'un kare burnuna benzemiyor, şekli kötü ve ön kısım uzun/garip biçimli",
+      "yorum_numaralari": [
+        9,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Numara tutarsız, yarım numara yok; bir numara küçük ya da büyük geliyor",
+      "yorum_numaralari": [
+        4,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bir numara küçük geliyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bir miktar geniş/bol geliyor",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tabanın içi (footbed) rahatsız ediyor; kemer desteği sert/yanlış yerde, topuk önü yerine yükselti var",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Taban deseni 3 ayda aşınıyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz yapılmış, garip oturuyor; ayak altında sıkışma sesi",
+      "yorum_numaralari": [
+        8,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Garip oturuş, rahat değil",
+      "yorum_numaralari": [
+        1,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İade ve geri ödeme nasıl yapılır sorusu",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

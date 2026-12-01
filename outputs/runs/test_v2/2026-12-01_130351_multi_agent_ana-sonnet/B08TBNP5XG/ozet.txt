@@ -1,0 +1,10 @@
+ASIN:         B08TBNP5XG
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'Protect your child,safe to walk in daily life.'
+ana_risk:     Sayfa genel olarak "Protect your child,safe to walk in daily life." diyor, ancak müşteriler ürünün ucuz göründüğünü, işçiliğinin kötü ve yapıştırılmış gibi olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Genel koruma ve güvenlik vurgusunu kaldırıp yerine ürünün gerçek yapısını anlatan ifade yaz: taban yapıştırmalı birleşim, mikrofiber deri üst yüzey; ürün fotoğraflarına taban ve dikiş birleşimini gösteren yakın çekim ekle.
+      sayfa: 'Protect your child,safe to walk in daily life.' | müşteri: Yorum 1, 2: Ürün ucuz görünüyor, işçilik kötü, yapıştırılmış gibi duruyor.

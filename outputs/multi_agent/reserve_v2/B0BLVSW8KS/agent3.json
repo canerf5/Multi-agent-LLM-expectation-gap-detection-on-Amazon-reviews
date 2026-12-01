@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        12,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Heel height: 0.51\" , Shoe Height: 13.19\", Boot opening of size 8 : 16.14\""
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "Synthetic Leather"
+    }
+  ],
+  "ana_risk": "Beden kalıbı ile ilgili iddia var, ancak kullanıcılar bedenlerin çok büyük geldiğini belirtiyor; ayrıca malzeme iddiası var ama kışın ayakları sıcak tutmadığı şikayet ediliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Heel height: 0.51\" , Shoe Height: 13.19\", Boot opening of size 8 : 16.14\"",
+      "musteri_deneyimi": "Yorum 1, 4, 12, 13, 14: Bedenler çok büyük geliyor",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının daha dar olduğu bilgisi eklenmeli; 'Bedenler normalden büyük, bir beden küçük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Synthetic Leather",
+      "musteri_deneyimi": "Yorum 2, 5: Kışın ayakları sıcak tutmuyor",
+      "islem": "değiştir",
+      "duzeltme": "Kışın sıcak tutma özelliği ile ilgili daha net bilgi verilmeli; 'Kış aylarında daha iyi sıcak tutması için kalın çorap önerilir' notu ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "SHELL : 100% POLYAMIDE LINING : 100% POLYESTER"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "MEASUREMENTS (Inches) AAWCJL0054 S - Chest : 38 / Shoulder : 16 / Sleeve : 24 / Length : 32 M - Chest : 40 / Shoulder : 17 / Sleeve : 24.5 / Length : 32.5 L - Chest : 42 / Shoulder : 18 / Sleeve : 25 / Length : 33 XL - Chest : 44 / Shoulder : 18.5 / Sleeve : 25.5 / Length : 33.5 2XL - Chest : 46 / Shoulder : 19 / Sleeve : 26 / Length : 34"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında malzeme kalitesi ile ilgili somut bir iddia var, ancak müşteriler dikişlerin çarpık olduğunu ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "SHELL : 100% POLYAMIDE LINING : 100% POLYESTER",
+      "musteri_deneyimi": "Yorum 3, 7: Dikişler çarpık ve kalitesiz, bir düğme koptu.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesini vurgulayan ifadeyi gözden geçirerek, dikiş kalitesinin kontrol edildiğine dair bilgi ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "MEASUREMENTS (Inches) AAWCJL0054 S - Chest : 38 / Shoulder : 16 / Sleeve : 24 / Length : 32 M - Chest : 40 / Shoulder : 17 / Sleeve : 24.5 / Length : 32.5 L - Chest : 42 / Shoulder : 18 / Sleeve : 25 / Length : 33 XL - Chest : 44 / Shoulder : 18.5 / Sleeve : 25.5 / Length : 33.5 2XL - Chest : 46 / Shoulder : 19 / Sleeve : 26 / Length : 34",
+      "musteri_deneyimi": "Yorum 4, 5: Ürün çok küçük ve kısa geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin yanı sıra, 'Bir beden büyük almanız önerilir' ifadesini ekleyin."
+    }
+  ]
+}

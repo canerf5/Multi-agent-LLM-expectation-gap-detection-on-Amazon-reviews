@@ -1,0 +1,10 @@
+ASIN:         B07XR6GM8C
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Shaft measures approximately mid-top from arch'
+ana_risk:     Sayfada 'Shaft measures approximately mid-top from arch' iddiası var, ancak müşteriler ayakkabıların hem dar hem de büyük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüleri hakkında daha net bilgi ver; 'Dar kalıp, bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'Shaft measures approximately mid-top from arch' | müşteri: Yorum 1: Ayakkabılar çok dar geliyor; Yorum 2: Ayakkabılar beklenenden büyük

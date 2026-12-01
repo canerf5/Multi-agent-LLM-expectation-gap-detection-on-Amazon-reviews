@@ -1,0 +1,13 @@
+ASIN:         B0733KLG8K
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 9 | sayfa iddiası: '100 % Cotton Natural And Process Organic Cotton'
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, %100 pamuk iddiasında bulunuyor ancak müşteriler kumaş kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi düşük' yorumlarına dikkat edin.
+      sayfa: '100 % Cotton Natural And Process Organic Cotton' | müşteri: Yorum 1, 9: Kumaş kalitesi düşük.
+  - [Beden/Kalıp | ekle] Ürün kalıbının küçük olduğu bilgisini ekleyin; 'Bir beden büyük almanız önerilir' notunu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Çok küçük geldi.

@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Sumptuous Thick Lambswool Inner with Wool Cuff for Warmth and Comfort"
+    }
+  ],
+  "ana_risk": "Sayfa \"Sumptuous Thick Lambswool Inner with Wool Cuff for Warmth and Comfort\" diyerek gerçek kuzu yünü astar vaat ediyor, ancak müşteriler astar ve manşetin sentetik/plastik, yün içermeyen bir malzeme olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Sumptuous Thick Lambswool Inner with Wool Cuff for Warmth and Comfort",
+      "musteri_deneyimi": "Yorum 2, 3, 4: Astar ve manşet gerçek kuzu yünü/koyun postu değil, sentetik (man made) malzeme; ayakkabıda hiç yün yok.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki, özelliklerdeki ve açıklamadaki 'Lambswool' ve 'Wool Cuff' ifadelerini kaldırıp astar ve manşetin gerçek malzemesini (örneğin sentetik astar ise 'sentetik yün görünümlü astar') açıkça yaz; astarın kuzu yünü olmadığı belirtilmeli."
+    }
+  ]
+}

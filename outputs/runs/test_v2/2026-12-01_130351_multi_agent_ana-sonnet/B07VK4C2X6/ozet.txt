@@ -1,0 +1,13 @@
+ASIN:         B07VK4C2X6
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 7, 13, 15 | sayfa iddiası: 'WIREFREE BRA: Ensuring comfort in your everyday wear, with a non-wired elastic stretch underband provide good support.'
+  - Beden/Kalıp: yorum 6, 8, 9, 10, 2, 4, 11 | sayfa iddiası: 'FULL COVERAGE CUPS: Full figure bra keeps you natural coverage, featuring wide straps with cushioned lining.'
+ana_risk:     Sayfa telsiz sutyenin esnek bandıyla iyi destek sağladığını vaat ederken müşteriler (Yorum 1, 7, 13, 15) sutyenin yumuşak ve gevşek kaldığını, yeterli destek vermediğini yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] "provide good support" ifadesini kaldırıp yerine telsiz ve yumuşak yapıda olduğunu, desteğinin hafif olduğunu ve güçlü destek bekleyenler için uygun olmayabileceğini yaz.
+      sayfa: 'WIREFREE BRA: Ensuring comfort in your everyday wear, with a non-wired elastic stretch underband provide good support.' | müşteri: Yorum 1, 7, 13, 15: Sutyen yeterli destek vermiyor, yumuşak/gevşek; fotoğrafta destekliyor gibi görünüyor.
+  - [Beden/Kalıp | değiştir] Sayfaya kalıbın tutarsız olduğunu belirten bir beden uyarısı ekle: bazı müşteriler kap ve bandı küçük/dar, bazıları 2 beden büyük buluyor. Ayrıca kap ve göğüs altı ölçülerini içeren bir beden tablosu ve ölçüye göre seçim yapılması notunu ekle.
+      sayfa: 'FULL COVERAGE CUPS: Full figure bra keeps you natural coverage, featuring wide straps with cushioned lining.' | müşteri: Yorum 6, 8, 9, 10: Kaplar ve göğüs altı bandı küçük/dar geliyor, band yukarı kayıp batıyor. Yorum 2, 4, 11: Kap ve göğüs altı 2 beden büyük geliyor.

@@ -1,0 +1,5 @@
+ASIN:         B07N6594NP
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

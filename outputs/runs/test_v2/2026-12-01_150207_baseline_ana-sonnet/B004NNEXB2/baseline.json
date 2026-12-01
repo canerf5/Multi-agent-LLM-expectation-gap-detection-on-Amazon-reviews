@@ -1,0 +1,36 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Trotter's develops a separate last (the form around which the leather is shaped) for each size and width. So every pair feels like it was made just for you."
+    }
+  ],
+  "ana_risk": "Sayfa her beden ve genişlik için ayrı kalıp geliştirildiğini ve her çiftin sanki size özel yapılmış gibi hissettirdiğini vaat ederken, müşteriler belirtilen genişlik/bedenin tutmadığını (dar/geniş işaretli ayakkabının çok geniş, çok dar veya gevşek geldiğini) bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "So every pair feels like it was made just for you.",
+      "musteri_deneyimi": "Yorum 1, 3, 4, 5: Genişlik/beden işaretiyle gerçek kalıp uyuşmuyor; narrow çok geniş, 7WW çok dar geldi, ayak ayakkabının içinde kayıyor veya çıkıyor.",
+      "islem": "kaldır",
+      "duzeltme": "'So every pair feels like it was made just for you' ve her beden/genişlik için ayrı kalıp geliştirildiği iddiasını sayfadan kaldır veya kalıp tutarlılığını garanti eder gibi yazılmayan bir ifadeyle değiştir."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3, 4, 5: Genişlik ve beden etiketleri beklenenle uyuşmuyor; kalıp tutarsız, topuktan çıkma ve bol/dar hissi var.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp uyarısı ekle: genişlik ölçüleri (narrow/wide/WW) ile gerçek kalıp farklı hissedilebilir, ayak topukta kayabilir; tam oturuş için müşterilerin gerçek ayak ölçüsüne göre beden/genişlik seçmesi gerektiğini ve beden tablosunu (ayak genişliği ölçüleri) sayfaya ekle."
+    }
+  ]
+}

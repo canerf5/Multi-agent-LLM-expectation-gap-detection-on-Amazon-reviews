@@ -1,0 +1,91 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Baldır kısmı çok bol/geniş geliyor, sarkık ve dağınık görünüyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        7,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayak bölümü numaradan küçük geliyor (10 numara 8-8,5 gibi)",
+      "yorum_numaralari": [
+        4,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Doğru oturmadı (yön belirtilmemiş)",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Malzeme suni deri gibi değil, ucuz plastik/kauçuk hissi veriyor",
+      "yorum_numaralari": [
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün çizik/sıyrık geldi, malzeme ucuz",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz yapılmış, kötü işçilik, yürürken gürültü yapıyor",
+      "yorum_numaralari": [
+        8,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yan fermuar yalnızca kısmi, işlevsiz",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Farklı marka/model ürün gönderilmiş (satıcı hatası)",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Botu beğenmedi, kargo iyiydi",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

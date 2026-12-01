@@ -1,0 +1,79 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        11,
+        8
+      ],
+      "sayfa_iddiasi": "Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18). Please refer to the size measurement chart to find the best size before you purchase."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        6,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        10,
+        14
+      ],
+      "sayfa_iddiasi": "Skin-friendly fabric,breathable and soft"
+    }
+  ],
+  "ana_risk": "Beden ve kalıp iddiası var, ancak birçok müşteri ürünün büyük geldiğini ve uygun oturmadığını belirtiyor; ayrıca kalite ile ilgili şikayetler de mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18). Please refer to the size measurement chart to find the best size before you purchase.",
+      "musteri_deneyimi": "Yorum 1, 5, 11, 8: Küçük beden büyük geliyor ve uygun oturmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu daha net ve açıklayıcı hale getir; 'Küçük beden, bazı kullanıcılar için büyük gelebilir' notunu ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 6, 10: Ürün görseldeki gibi değil, beklenen görünümden uzak.",
+      "islem": "ekle",
+      "duzeltme": "Ürün görsellerinin gerçekçi ve yanıltıcı olmaması için açıklama ekle; 'Ürün görseldeki gibi görünmeyebilir, lütfen dikkat edin.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 14, 15: Kalite ile ilgili şikayetler var, dikişler ve malzeme kalitesi düşük.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında daha fazla bilgi ver; 'Ürün kalitesi kullanıcı yorumlarına göre değişiklik gösterebilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Skin-friendly fabric,breathable and soft",
+      "musteri_deneyimi": "Yorum 10, 14: Malzeme kalitesi düşük, rahatsız edici.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi ver; 'Malzeme kalitesi kullanıcı yorumlarına göre değişiklik gösterebilir.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "Real zipper front closure with button at the waist."
+    }
+  ],
+  "ana_risk": "Sayfa 'Real zipper front closure with button at the waist.' diyerek fermuarı öne çıkarırken, müşteriler fermuarın ilk yıkamada veya 3 yıkama/5 kullanımda bozulduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Real zipper front closure with button at the waist.",
+      "musteri_deneyimi": "Yorum 1, 3: Fermuar ilk yıkamada koptu; 3 yıkama ve 5 kullanım sonrası fermuar takılıp alttan açıldı.",
+      "islem": "değiştir",
+      "duzeltme": "Fermuar ifadesini fermuarın dayanıklılığı konusunda abartılı algı yaratmayacak şekilde düzenle; yıkama sırasında fermuarı kapatıp ters çevirerek yıkama uyarısı ve bazı kullanıcıların fermuarın birkaç yıkama/kullanım sonrası bozulduğunu bildirdiği notunu ekle."
+    }
+  ]
+}

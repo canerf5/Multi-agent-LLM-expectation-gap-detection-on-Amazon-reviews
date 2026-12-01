@@ -1,0 +1,10 @@
+ASIN:         B001AS8VOS
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: 'A use-extending Goodyear welt construction'
+ana_risk:     Sayfa 'A use-extending Goodyear welt construction' ile uzun kullanım vaat ederken müşteriler bağcık kancalarının/metal gözlüklerin kısa sürede koptuğunu veya deriden çıktığını yaşıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Goodyear welt ifadesinin yalnızca tabanın bağlantı yapısını kapsadığını belirt; 'uzun ömürlü' izlenimi veren ifadeyi kaldır ve bağcık kancaları/metal gözlüklerin aşınabileceğine dair kullanım ve bakım uyarısı ekle.
+      sayfa: 'A use-extending Goodyear welt construction' | müşteri: Yorum 1, 4: Bağcık kancaları/metal gözlükler kısa sürede koptu veya deriden çıktı.

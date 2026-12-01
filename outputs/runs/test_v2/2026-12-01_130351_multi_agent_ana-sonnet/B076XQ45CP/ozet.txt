@@ -1,0 +1,10 @@
+ASIN:         B076XQ45CP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 7 | sayfa iddiası: 'Memory midsole'
+ana_risk:     Sayfa kalıp konusunda yalnızca "Memory midsole" iddiasını veriyor ve dar kalıp uyarısı yapmıyor; müşteriler ayakkabının burun kısmında çok dar olduğunu, sıktığını ve ayağı kestiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Rahatlık vurgusu yapan "Memory midsole" ifadesini kalıp bilgisiyle destekle ve sayfaya "Kalıp burun kısmında dardır, ayağı sıkabilir; geniş ayaklılar için bir beden büyük almanız önerilir" uyarısı ekle.
+      sayfa: 'Memory midsole' | müşteri: Yorum 5, 7: Ayakkabı burun kısmında çok dar, sıkıyor ve ayağı kesiyor; kalıp dar geliyor.

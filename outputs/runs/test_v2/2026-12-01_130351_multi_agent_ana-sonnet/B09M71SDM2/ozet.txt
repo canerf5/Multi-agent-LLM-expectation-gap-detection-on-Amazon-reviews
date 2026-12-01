@@ -1,0 +1,13 @@
+ASIN:         B09M71SDM2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 9 | sayfa iddiası: "Tested Size US6 : Heel heihth: 3.94”(approx), women's high boots platform Measures:0.2”(approx),Shaft Height: 22.83” (approx) ,Ankle girth: 7.67”(approx) , leg girth:11.81”(approx) ,Top opening circumference : 15.35”(approx)."
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'Patent Leather PU'
+ana_risk:     Sayfa ölçü tablosuyla kolay beden seçimi vaat ederken müşteriler botun çok dar ve küçük olduğunu, baldırı sıktığını, malzemenin hiç esnemediğini ve nefes aldırmadığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ölçü bilgisinin yanına kalıp uyarısı ekle: 'Kalıp dardır, baldır kısmı sıkabilir; sadece ince bacaklara uyar, kalın baldırlı veya geniş ayaklı müşterilerin bir beden büyük alması önerilir.' Burun yapısının sivri ve dar olduğunu da belirt.
+      sayfa: "Tested Size US6 : Heel heihth: 3.94”(approx), women's high boots platform Measures:0.2”(approx),Shaft Height: 22.83” (approx) ,Ankle girth: 7.67”(approx) , leg girth:11.81”(approx) ,Top opening circumference : 15.35”(approx)." | müşteri: Yorum 1, 4, 9: Bot dar ve sivri burunlu, ayağı ve baldırı sıkıyor; kalıp çok küçük, sadece çok ince bacaklara uyuyor.
+  - [Malzeme | değiştir] Malzeme açıklamasına 'Malzeme esnek değildir, baldır/uyluk kısmında esneme yoktur ve nefes alma özelliği sınırlıdır' notunu ekle; malzemenin esneklik ve nefes alırlık durumunu açıkça yaz.
+      sayfa: 'Patent Leather PU' | müşteri: Yorum 2, 3: Bot baldır/uyluk kısmında hiç esnemiyor, çok dar; PVC malzeme nefes aldırmıyor.

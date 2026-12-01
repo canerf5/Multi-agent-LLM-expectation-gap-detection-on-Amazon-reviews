@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "95% Polyester, 5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft hand feeling and brushed inside cotton fleece. The premium, soft fabric retains its shape well wash after wash.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Resistance to pilling.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "High-stitch density, so it lasts longer",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "A variety of colors are available, perfect for daily wear and school uniform, outdoor sports, athletic, jogging, running, traveling, etc.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Full cotton lining in hood makes it more comfortable.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Machine wash, quick drying, easy care, durable.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

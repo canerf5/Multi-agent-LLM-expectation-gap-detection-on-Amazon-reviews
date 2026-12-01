@@ -1,0 +1,16 @@
+ASIN:         B08WLYS4MQ
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 11, 12 | sayfa iddiası: 'Machine Wash'
+  - Kalite: yorum 2, 7, 8, 13 | sayfa iddiası: '50% cotton / 50% polyester long-sleeve pull-over hoodie.'
+  - Beden/Kalıp: yorum 3, 4, 5, 6, 9, 10, 14, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında 'Makinede yıkanabilir' ifadesi var, ancak grafik yıkamada soyuluyor; ayrıca '50% pamuk / 50% polyester' iddiası var ama kalite ile ilgili şikayetler mevcut.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürünün yıkama talimatlarına grafiklerin dayanıklılığı hakkında bilgi ekleyin.
+      sayfa: 'Machine Wash' | müşteri: Yorum 1, 11, 12: Grafik 1 yıkamada soyuluyor.
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha net bilgi verin ve dikişlerin kalitesi ile ilgili detay ekleyin.
+      sayfa: '50% cotton / 50% polyester long-sleeve pull-over hoodie.' | müşteri: Yorum 2, 7, 8, 13: Kalite çok kötü, dikişler ve baskı kötü.
+  - [Beden/Kalıp | ekle] Beden tablosu ekleyin ve kalıp hakkında bilgi verin; 'Ürün kalıbı standart kalıptan küçük.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5, 6, 9, 10, 14, 15: Ürün çok küçük geliyor.

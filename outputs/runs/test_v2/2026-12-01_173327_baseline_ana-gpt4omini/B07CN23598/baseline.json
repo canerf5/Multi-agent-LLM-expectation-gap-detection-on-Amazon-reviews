@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "7\" Inseam"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 7\" inseam iddiasında bulunuyor ancak müşteriler bu şortların kalıbının uygun olmadığını ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "7\" Inseam",
+      "musteri_deneyimi": "Yorum 2: Kalıp uygun değil, bel halkaları çok büyük.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp hakkında daha net bilgi ver; 'bel halkaları standart ölçülerde değil, büyük bel halkaları için uygun değil' notu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Ürün kalitesiz, iyi yapılmamış.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında bilgi ekle; 'kalite kontrolü yapılmıştır, ancak bazı kullanıcılar dikiş ve malzeme kalitesinden memnun kalmamış olabilir' notu ekle."
+    }
+  ]
+}

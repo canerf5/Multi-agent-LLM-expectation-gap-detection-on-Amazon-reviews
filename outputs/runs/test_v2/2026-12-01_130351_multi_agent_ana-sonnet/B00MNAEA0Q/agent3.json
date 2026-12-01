@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        9,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "Premium Cotton construction with single ply loops on the inside and also on the outside make it absorbent and gentle to your skin"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "You may conveniently wash your luxurious bathrobe with other clothes"
+    }
+  ],
+  "ana_risk": "Sayfa kumaşın cildi yormayacağını (\"gentle to your skin\") vaat ederken müşteriler kumaşı sert, kaba ve kaşındırıcı buluyor; ayrıca birkaç yıkamada iplikler çözülüp dikişler sökülüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Premium Cotton construction with single ply loops on the inside and also on the outside make it absorbent and gentle to your skin",
+      "musteri_deneyimi": "Yorum 7, 9, 12, 15: Kumaş sert, kaba, tırmalayıcı ve kaşındırıyor; yumuşak değil.",
+      "islem": "değiştir",
+      "duzeltme": "\"Gentle to your skin\" ifadesini kaldırıp kumaşın dokusunu dürüstçe tarif et: havlu dokulu pamuk, ilk kullanımda sert/kaba hissedilebilir ve yıkadıkça yumuşar. Hassas ciltler için ilk kullanım öncesi yıkama uyarısı ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "You may conveniently wash your luxurious bathrobe with other clothes",
+      "musteri_deneyimi": "Yorum 3, 5, 6, 8: Birkaç yıkama veya kısa kullanımdan sonra iplikler çözülüyor, dikişler sökülüyor, kumaş dağılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Diğer kıyafetlerle rahatça yıkanabilir\" ifadesini kaldır; yerine bakım uyarısı yaz: bornozu tek başına, hassas programda yıka ve ilk yıkamalarda dikiş ile iplik durumunu kontrol et."
+    }
+  ]
+}

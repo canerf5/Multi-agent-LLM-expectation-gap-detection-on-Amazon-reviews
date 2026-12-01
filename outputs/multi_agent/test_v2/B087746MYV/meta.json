@@ -1,0 +1,19 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 1 hem Beden/Kalıp hem Görsel için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B087746MYV",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 1 birden fazla ilgili grupta (grup 1 ve 2)",
+    "yorum 14 birden fazla ilgili grupta (grup 1 ve 4)"
+  ],
+  "sure_duvar_sn": 28.236,
+  "time": "2026-12-01T13:11:24+00:00"
+}

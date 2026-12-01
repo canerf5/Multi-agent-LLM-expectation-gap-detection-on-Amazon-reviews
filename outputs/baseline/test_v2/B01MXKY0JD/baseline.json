@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 'tummy control' ve 'non see-through' iddialarında bulunuyor; ancak müşteriler bu özelliklerin eksik olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4, 6, 7, 9: Beden kalıbı tutarsız, küçük veya çok büyük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi ver; 'kalıp dar, bir beden büyük almanız önerilir' notunu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 10, 11: Kumaş ince ve şeffaf, kalitesiz görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Kumaş kalitesi hakkında bilgi ekle; 'kumaş ince, şeffaf ve kalitesiz' uyarısını ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 8: Ürün kalitesi düşük, dikişleri hemen açılıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında bilgi ekle; 'ilk yıkamada dikişleri açılabilir' uyarısını ekle."
+    }
+  ]
+}

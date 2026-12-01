@@ -1,0 +1,16 @@
+ASIN:         B07JWDRL5L
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 11, 14 | sayfa iddiası: 'Runs smaller: Half sizes order up'
+  - Malzeme: yorum 1, 7, 8, 12, 15 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 6, 10, 12, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'Runs smaller: Half sizes order up' iddiasında bulunuyor, ancak birçok müşteri yanlış beden gönderildiğini ve kalıbın büyük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin büyük geldiğine dair uyarı ekleyin; 'Bedenler normalden büyük, bir beden küçük almanız önerilir.'
+      sayfa: 'Runs smaller: Half sizes order up' | müşteri: Yorum 2, 4, 11, 14: Bedenler uyumsuz, büyük geliyor.
+  - [Malzeme | ekle] Ürün malzemesi hakkında bilgi ekleyin; 'Ürün kalitesi hakkında daha fazla bilgi verin.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 7, 8, 12, 15: Ürün kalitesi düşük, ucuz görünüyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekleyin; 'Ürün kalitesi ve dayanıklılığı hakkında daha fazla bilgi verin.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 10, 12, 13: Kalite sorunları var, dayanıklılığı düşük.

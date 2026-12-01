@@ -1,0 +1,16 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B0BSZ74WW4",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "grup 4: ilgili = false ama ilgisiz_sebebi yok"
+  ],
+  "sure_duvar_sn": 12.081,
+  "time": "2026-12-01T13:42:14+00:00"
+}

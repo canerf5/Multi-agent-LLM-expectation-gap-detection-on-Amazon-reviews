@@ -1,0 +1,10 @@
+ASIN:         B08VNQVT7L
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 6, 7, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün yaş bedenine göre çok küçük geldiğini ve esnemediğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıbın küçük geldiği uyarısı ekle: 'Kalıp küçük, kumaş esnemiyor; çocuğunuz için bir veya iki beden büyük almanız önerilir.' Ayrıca yaş bedenlerine karşılık gelen ölçüleri gösteren bir beden tablosu ve şortun esnemediği bilgisini ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4, 6, 7, 8: Ürün çok küçük geliyor, şortlar çok dar, kumaş esnemiyor; 11 yaşındaki çocuğa 12 beden küçük geldi, beden tablosu yanıltıcı bulundu.

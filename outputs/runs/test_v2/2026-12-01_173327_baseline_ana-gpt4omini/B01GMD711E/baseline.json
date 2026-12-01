@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "The bra, beautiful printing floral, plus size unlined, and underwire, will give comfortable and fashion."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "The bra, beautiful printing floral, plus size unlined, and underwire, will give comfortable and fashion."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün bedeninin tam oturacağı ve kaliteli olacağı iddiasında bulunuyor; ancak müşteriler, bedenin küçük veya büyük olduğunu ve kalitenin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The bra, beautiful printing floral, plus size unlined, and underwire, will give comfortable and fashion.",
+      "musteri_deneyimi": "Yorum 4, 5: Beden küçük/büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının küçük/büyük olabileceğine dair uyarı ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "The bra, beautiful printing floral, plus size unlined, and underwire, will give comfortable and fashion.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Kalite düşük, konforlu değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün kalitesi hakkında daha net bilgi ver; kalitenin düşük olabileceğine dair uyarı ekle."
+    }
+  ]
+}

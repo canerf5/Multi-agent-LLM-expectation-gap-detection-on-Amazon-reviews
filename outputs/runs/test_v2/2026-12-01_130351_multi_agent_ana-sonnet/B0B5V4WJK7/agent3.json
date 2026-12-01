@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "available in size : S 28”-30”; M 32”-34”; L 36”-38”; XL 40”-42”; XXL 44”-46”; XXXL 48”-50”."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "Double stitched for durability"
+    }
+  ],
+  "ana_risk": "Sayfa etiket bedenine göre belirli bel ölçüsü aralıkları ve çift dikişle dayanıklılık vaat ederken müşteriler ürünün etiketteki bedene göre çok küçük geldiğini ve birkaç kullanımda iç bacak alt dikişinde delik oluştuğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "available in size : S 28”-30”; M 32”-34”; L 36”-38”; XL 40”-42”; XXL 44”-46”; XXXL 48”-50”.",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 8, 9: Ürün etiketteki bedene göre çok küçük geliyor, bacak delikleri ve genel ölçü dar, 1-2 beden büyük almak gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden aralığı ifadesinin yanına kalıp uyarısı ekle: \"Kalıp dardır, etiket bedeninden küçük gelir; bir veya iki beden büyük almanız önerilir.\" Beden tablosundaki bel aralıklarının gerçek ürün ölçüsüyle uyumlu olup olmadığını kontrol edip tabloyu buna göre düzelt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Double stitched for durability",
+      "musteri_deneyimi": "Yorum 1, 5: Birkaç kullanımda iç bacak alt dikişinde delikler oluşuyor, ürün beklenen kadar dayanmıyor.",
+      "islem": "kaldır",
+      "duzeltme": "\"Double stitched for durability\" ifadesini sayfadan kaldır ve dayanıklılığı garanti eder gibi görünen ifadeler yerine dikiş yapısını nesnel biçimde anlatan bir cümle kullan."
+    }
+  ]
+}

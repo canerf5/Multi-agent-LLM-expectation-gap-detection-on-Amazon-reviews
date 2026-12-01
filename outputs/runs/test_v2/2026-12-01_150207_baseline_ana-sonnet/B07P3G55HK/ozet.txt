@@ -1,0 +1,13 @@
+ASIN:         B07P3G55HK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 6, 7 | sayfa iddiası: 'Wide calf Boot Dimensions: shaft Width 8.26 inches, Shaft Circumference 16.53 inches, Shaft height 14.96 inches'
+  - Malzeme: yorum 1, 8 | sayfa iddiası: 'Premium leather'
+ana_risk:     Sayfa geniş baldır (wide calf) ölçüleri vaat ederken müşteriler bot şaftının baldırda fazla geniş olduğunu, boşluk bıraktığını ve açıldığını, ayrıca derinin sert olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Wide calf ifadesinin yanına uyarı ekle: şaft baldırda geniş duruyor ve kalıp büyük geliyor; ince veya normal baldırlı müşteriler için baldırda boşluk kalabilir. Şaft çevresi ve yüksekliğinin kısa boylu kullanıcılarda nasıl durduğunu belirten bir ölçü rehberi ekle.
+      sayfa: 'Wide calf Boot Dimensions: shaft Width 8.26 inches, Shaft Circumference 16.53 inches, Shaft height 14.96 inches' | müşteri: Yorum 3, 6, 7: Baldır kısmı çok geniş, bot baldırda açılıyor ve her yanda boşluk kalıyor; yorum 6'ya göre kalıp büyük geliyor.
+  - [Malzeme | değiştir] Genel 'Premium leather' ifadesinin yanına deri ve şaftın başlangıçta sert olduğunu, alışması için kullanım gerektiğini belirten bir not ekle.
+      sayfa: 'Premium leather' | müşteri: Yorum 1, 8: Bot sert ve katı hissediliyor, şaft yürümeyi ve hareketi kısıtlıyor.

@@ -1,0 +1,10 @@
+ASIN:         B008LWS790
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Two-tone work shirt in traditional Dickies style with a generous fit across the shoulder'
+ana_risk:     Sayfa omuzda 'generous fit' (bol kalıp) vaat ederken müşteriler ürünün normal bedenlerden belirgin şekilde küçük geldiğini ve birkaç beden büyük almak gerektiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Generous fit across the shoulder' ifadesini kaldırıp yerine kalıp uyarısı yaz: 'Kalıp küçük; normal bedeninizden birkaç beden büyük almanız önerilir.'
+      sayfa: 'Two-tone work shirt in traditional Dickies style with a generous fit across the shoulder' | müşteri: Yorum 1, 3: Ürün normal bedenlerden belirgin şekilde küçük geliyor, birkaç beden büyük alınması gerekiyor

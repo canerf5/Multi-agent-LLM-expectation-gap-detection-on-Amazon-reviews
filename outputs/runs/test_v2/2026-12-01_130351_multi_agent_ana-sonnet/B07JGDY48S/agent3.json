@@ -1,0 +1,65 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        9,
+        2,
+        3,
+        6,
+        12,
+        4,
+        5,
+        8,
+        11
+      ],
+      "sayfa_iddiasi": "Length:75cm/29.5\", over knee high stretchable socks fit most of people."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "Step on foot design, extended length, anti-slip,extra stretch yarn giving it better elasticity."
+    }
+  ],
+  "ana_risk": "Sayfa \"fit most of people\" ve diz üstü uzunluk vaat ederken müşteriler ürünün kısa kaldığını, bazılarında çok bol, bazılarında çok dar geldiğini yaşıyor; ayrıca \"better elasticity\" vaadine rağmen kumaş yeterince esnemiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Length:75cm/29.5\", over knee high stretchable socks fit most of people.",
+      "musteri_deneyimi": "Yorum 4, 5, 8, 11: Çok dar/küçük geliyor; yalnızca çok ince bacaklara veya çocuklara uyuyor, normal uyluğa olmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"fit most of people\" ifadesini kaldır; yerine \"Dar kalıp; yalnızca ince bacaklara uygundur, normal uyluk ölçüsünde dar gelebilir\" uyarısını yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Length:75cm/29.5\", over knee high stretchable socks fit most of people.",
+      "musteri_deneyimi": "Yorum 2, 3, 6, 12: Çok bol ve sarkık duruyor, bacakta durmuyor, ayak kısmı çok uzun/bol.",
+      "islem": "değiştir",
+      "duzeltme": "Beden bölümüne \"Bazı kullanıcılarda bol ve sarkık durabilir, ayak kısmı uzun gelebilir\" notu ekle; bacak ölçüsüne göre uyum bilgisi yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Length:75cm/29.5\", over knee high stretchable socks fit most of people.",
+      "musteri_deneyimi": "Yorum 1, 9: Boy beklenenden kısa; diz üstü olması gerekirken dize kadar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"over knee high\" ifadesini düzelt; \"Boy kullanıcıya göre dize kadar gelebilir, diz üstü uzunluk garanti değildir\" notunu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Step on foot design, extended length, anti-slip,extra stretch yarn giving it better elasticity.",
+      "musteri_deneyimi": "Yorum 7, 10: Kumaş yeterince elastik değil, bacağı sarmıyor, bilekte şişiyor ve aşağı doğru kıvrılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"better elasticity\" vaadini kaldır veya yumuşat; \"Esneme sınırlıdır, bilekte şişme ve aşağı kıvrılma olabilir\" uyarısını ekle."
+    }
+  ]
+}

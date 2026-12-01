@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18)."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        10,
+        14
+      ],
+      "sayfa_iddiasi": "Skin-friendly fabric,breathable and soft"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında belirtilen beden seçenekleri ile müşterilerin yaşadığı beden uyumsuzluğu var; ayrıca kumaş kalitesi iddiası ile ilgili şikayetler mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18).",
+      "musteri_deneyimi": "Yorum 1, 5: Küçük beden büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir'."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 6: Ürün fotoğraftaki gibi değil.",
+      "islem": "ekle",
+      "duzeltme": "Ürün görselinin gerçek üründen farklı olabileceğine dair uyarı ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Skin-friendly fabric,breathable and soft",
+      "musteri_deneyimi": "Yorum 10, 14: Kumaş kalitesi düşük.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi ile ilgili şikayetler var'."
+    }
+  ]
+}

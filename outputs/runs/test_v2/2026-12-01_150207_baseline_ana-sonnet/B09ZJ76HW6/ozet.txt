@@ -1,0 +1,13 @@
+ASIN:         B09ZJ76HW6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5 | sayfa iddiası: '5-9 US, Please refer to the size chart below carefully before purchase.'
+  - Malzeme: yorum 4, 6 | sayfa iddiası: 'soft padded insole'
+ana_risk:     Sayfa "soft padded insole" vaat ederken müşteriler tabanlığın sert olduğunu ve arka kısmın sert halatının ayak bileğini yaraladığını söylüyor; ayrıca ayakkabılar beklenenden büyük ve geniş geliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden bölümüne "Kalıp geniş ve yarım beden büyük geliyor; yarım beden küçük almanız önerilir" notunu ekle ve beden tablosunu bu uyarıyla birlikte göster.
+      sayfa: '5-9 US, Please refer to the size chart below carefully before purchase.' | müşteri: Yorum 1, 2, 5: Ayakkabı önerilen bedende büyük ve geniş geliyor, ayak içinde kayıyor; yarım beden büyük hissediliyor.
+  - [Malzeme | değiştir] "soft padded insole" ifadesini tabanlığın gerçek sertliğini yansıtacak şekilde düzelt ve arka kısmın sert örgülü halat/jüt olduğunu, ilk kullanımlarda ayak bileğini sürtebileceğini belirten bir not ekle.
+      sayfa: 'soft padded insole' | müşteri: Yorum 6: Tabanlık sert. Yorum 4: Arka kısım sert halattan yapılmış ve ayak bileğini yaraladı.

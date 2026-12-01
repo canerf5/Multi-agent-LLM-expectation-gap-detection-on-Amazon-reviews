@@ -1,0 +1,16 @@
+ASIN:         B01M18M1O9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 7, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 2, 5, 10, 15 | sayfa iddiası: '100% Cotton'
+  - Kalite: yorum 1, 9, 12 | sayfa iddiası: 'Strong warm and cozy fabric with a full wide cut for easy movement and maximum comfort.'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu ve %100 pamuk olduğunu vaat ediyor; ancak müşteriler ince, kalitesiz ve rahat olmayan bir ürün aldıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden tablosu ekleyin ve kalıp hakkında bilgi verin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 7, 14: Bedenler beklenenden küçük veya yanlış geldi.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Bu ürün yaz ayları için uygundur, kış için önerilmez' gibi bir not ekleyin.
+      sayfa: '100% Cotton' | müşteri: Yorum 1, 2, 5, 10, 15: Kumaş ince ve kalitesiz, flanel değil.
+  - [Kalite | değiştir] Kalite iddiasını gözden geçirin ve daha gerçekçi bir açıklama ekleyin.
+      sayfa: 'Strong warm and cozy fabric with a full wide cut for easy movement and maximum comfort.' | müşteri: Yorum 1, 9, 12: Kalite düşük, ince ve rahat değil.

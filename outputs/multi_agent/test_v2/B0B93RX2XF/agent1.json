@@ -1,0 +1,79 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "85% Polyester +15% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "soft, stretchy and anti-wrinkle fabric for enhanced movement",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Breathable, fast wicking and quick dry",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Slim fit but not too tight",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "features contrast stripe from shoulder to sleeves create a fashion style and sporty modern looks",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "the unique and timeless design elevates your look and make you active",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "adds a polished touch to the traditional t-shirt silhouette",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "a go-to choice for every outdoor or relaxed occasion",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "boost your confidence during sport",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Zipper closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "quarter zipper design lets you adjust for the right amount of ventilation",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Sun UV protection fabric, prevents you from harmful Sun or UV rays",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "pair perfectly with workout leggings, skort skirts, sweatpants, skirts, jeans for sport or casual look",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Great womens golf&tennis shirts, also ideal for outdoor sports, horse riding, running, yoga, hiking, climbing, gym, fitness or daily wear",
+      "iddia_turu": "genel"
+    }
+  ]
+}

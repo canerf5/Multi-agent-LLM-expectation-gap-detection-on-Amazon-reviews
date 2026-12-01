@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        8,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "available in different colors in 3 sizes (Small W4-6/M2-4, Medium W7-9/M5-8, and Large W10+/M 9+)"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        10,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün farklı beden seçenekleri sunacağını iddia ediyor, ancak müşteriler bir numara küçük geldiğini belirtiyor; ayrıca kumaş kalitesinin kötü olduğunu ve dikişlerin döküldüğünü söylüyorlar.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "available in different colors in 3 sizes (Small W4-6/M2-4, Medium W7-9/M5-8, and Large W10+/M 9+)",
+      "musteri_deneyimi": "Yorum 5, 8, 11, 13: Bir numara küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit.",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 10, 12, 15: Kumaş kalitesi kötü, dikişler dökülüyor; ayrı parçalar çok kalın ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'Dikişlerin sağlamlığı ve kumaşın kalitesi kontrol edilmiştir.'"
+    }
+  ]
+}

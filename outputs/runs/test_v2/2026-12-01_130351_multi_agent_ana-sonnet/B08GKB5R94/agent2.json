@@ -1,0 +1,73 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden etiketten çok küçük geliyor (XL orta/small gibi, çocuk/genç bedeni gibi, Asya bedeni), büyük göğüslü için sıkıcı",
+      "yorum_numaralari": [
+        3,
+        5,
+        7,
+        9,
+        12,
+        13,
+        15,
+        8,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ince, ucuz, sert/kaşındırıcı, esnemiyor, polyester gibi",
+      "yorum_numaralari": [
+        4,
+        7,
+        8,
+        11,
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Boy beklenenden çok kısa (göbek yerine göğüs altına geliyor)",
+      "yorum_numaralari": [
+        10,
+        14,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Boyun/baş açıklığı çok dar, omuzlar dar",
+      "yorum_numaralari": [
+        2,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftaki gibi değil, modeldeki görünümden farklı",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Ürünün içinde beden etiketi yok, gönderilen beden anlaşılmıyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

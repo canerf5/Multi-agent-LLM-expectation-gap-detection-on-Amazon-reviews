@@ -1,0 +1,13 @@
+ASIN:         B093PM61GR
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 5, 14 | sayfa iddiası: '95% Polyester, 5% Spandex'
+  - Beden/Kalıp: yorum 6, 7, 9 | sayfa iddiası: 'Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).'
+ana_risk:     Sayfada %95 polyester içeren bir kumaş iddiası var, ancak müşteriler kumaşın polyester içermediğini ve çok kırıştığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi verin; 'Kumaş %95 polyester, ancak bazı kullanıcılar kırışıklık sorunları yaşıyor.' ekleyin.
+      sayfa: '95% Polyester, 5% Spandex' | müşteri: Yorum 1, 5, 14: Kumaş çok kırışıyor ve polyester içermiyor gibi görünüyor.
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük geldiğine dair uyarı ekleyin; 'Bedeninizden bir büyük almanız önerilir.' yazın.
+      sayfa: 'Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).' | müşteri: Yorum 6, 7, 9: Beden küçük geliyor ve kalıbı uyumsuz.

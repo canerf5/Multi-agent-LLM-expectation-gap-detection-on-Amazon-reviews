@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "58% Cotton, 42% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Natural stretch fabric provides comfort that moves with you",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Easy Care: Machine washable so you can wear it straight from the dryer",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Extra smooth 2 toned fabric with refined windowpane plaid overprint",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Also available in Big and Tall sizes",
+      "iddia_turu": "somut"
+    }
+  ]
+}

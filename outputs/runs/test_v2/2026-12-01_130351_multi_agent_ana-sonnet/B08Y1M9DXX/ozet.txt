@@ -1,0 +1,10 @@
+ASIN:         B08Y1M9DXX
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 3 | sayfa iddiası: 'soft and breathable'
+ana_risk:     Sayfa kumaşı "soft and breathable" olarak tanıtırken müşteriler kumaşı sırt çantası astarı gibi dokulu, sert, esnemeyen ve kaygan bulduğunu söylüyor.
+öneriler:
+  - [Malzeme | değiştir] "soft and breathable" ifadesini kaldırıp yerine kumaşın gerçek hissini yaz: dokulu, esnemeyen ve kaygan bir polyester kumaş; kumaşın esnekliği ve dokusu hakkında dürüst bir not ekle.
+      sayfa: 'soft and breathable' | müşteri: Yorum 1, 3: Kumaş sırt çantası astarı gibi dokulu, esnemiyor, sert ve kaygan; üzerinde kayıyor ve rahatsız ediyor.

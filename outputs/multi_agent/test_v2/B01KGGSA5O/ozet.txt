@@ -1,0 +1,10 @@
+ASIN:         B01KGGSA5O
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden kalıbı hakkında bilgi yok, ancak müşteriler beden açıklamasının yanlış olduğunu ve ürünün büyük veya küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün bedenleri hakkında net bilgi ekleyin; 'Bedenler standart kalıplara göre tasarlanmıştır, beden seçiminizi yaparken dikkat ediniz.' ifadesini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Beden açıklaması yanlış, çok büyük geldi. Yorum 2: Biraz küçük geldi.

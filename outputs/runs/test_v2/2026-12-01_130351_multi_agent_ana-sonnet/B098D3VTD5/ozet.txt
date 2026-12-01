@@ -1,0 +1,13 @@
+ASIN:         B098D3VTD5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 8 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 7 | sayfa iddiası: '100% Leather'
+ana_risk:     Sayfada beden/kalıp uyarısı konusunda bilgi yok, müşteriler botun normal numaradan 1 numara küçük geldiğini; "100% Leather" ifadesine rağmen derinin ucuz, plastik gibi ve keskin kokulu olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden bölümüne kalıp uyarısı ekle: "Kalıp dar/küçük; normal numaranızdan bir beden büyük almanız önerilir."
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 8: Bot normal numaradan 1 numara küçük oturuyor.
+  - [Malzeme | değiştir] "100% Leather" ifadesini deri türünü ve yüzey işlemini belirten şekilde değiştir (ör. hangi deri/kaplama olduğu) ve derinin başlangıçta sert hissedebileceği ile hafif kokusu olabileceği notunu ekle.
+      sayfa: '100% Leather' | müşteri: Yorum 1, 7: Deri ucuz ve kalitesiz hissettiriyor, plastik gibi ve keskin kokulu.

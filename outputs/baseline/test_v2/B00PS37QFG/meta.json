@@ -1,0 +1,15 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'zero support.'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'zero support.'"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B00PS37QFG",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 6,
+  "sure_duvar_sn": 15.833,
+  "time": "2026-12-01T15:04:56+00:00"
+}

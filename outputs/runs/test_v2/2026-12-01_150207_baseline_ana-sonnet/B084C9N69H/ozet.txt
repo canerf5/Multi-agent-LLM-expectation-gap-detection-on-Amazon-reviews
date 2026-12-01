@@ -1,0 +1,10 @@
+ASIN:         B084C9N69H
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 4 | sayfa iddiası: '4-Piece Fleece Pajama Set (Short-Sleeve Poly Top & Fleece Bottom)'
+ana_risk:     Sayfa "4-Piece Fleece Pajama Set (Short-Sleeve Poly Top & Fleece Bottom)" diyerek fleece vaat ediyor, ancak müşteriler ürünün fleece olmadığını, ince pamuk gibi olduğunu söylüyor.
+öneriler:
+  - [Malzeme | değiştir] Başlıktaki ve özelliklerdeki fleece ifadesini ürünün gerçek kumaşına göre düzelt; pantolon kumaşının ince ve hafif olduğunu belirt ve kumaş kalınlığı bilgisini ekle.
+      sayfa: '4-Piece Fleece Pajama Set (Short-Sleeve Poly Top & Fleece Bottom)' | müşteri: Yorum 2, 4: Sayfada fleece yazıyor ama ürün fleece değil, ince pamuk gibi; önceki fleece pijamalardan farklı.

@@ -1,0 +1,10 @@
+ASIN:         B078X374WW
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'Our socks are made from the highest quality fabrics designed to wick away moisture providing maximum comfort and breathability.'
+ana_risk:     Sayfa "Our socks are made from the highest quality fabrics designed to wick away moisture providing maximum comfort and breathability." diyerek genel bir kalite vaadi veriyor, ancak müşteriler çoraplarda dikişlerde delik ve içeride gevşek iplikler gibi ilk günden işçilik hataları yaşıyor.
+öneriler:
+  - [Kalite | değiştir] "highest quality" gibi genel kalite ifadesini kaldır; yerine kumaş içeriği (98% polyester / 2% spandex) ve dikiş yapısı gibi doğrulanabilir bilgilere dayanan nötr bir ifade yaz.
+      sayfa: 'Our socks are made from the highest quality fabrics designed to wick away moisture providing maximum comfort and breathability.' | müşteri: Yorum 1, 4: Çoraplar dikişlerde delikli geldi ve içlerinde çok sayıda gevşek iplik vardı.

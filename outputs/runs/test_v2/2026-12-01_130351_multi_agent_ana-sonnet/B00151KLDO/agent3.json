@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "Since 1989, Chaco has been creating great fitting product that outlast the competition"
+    }
+  ],
+  "ana_risk": "Sayfa Chaco'nun 'great fitting' ürünler yaptığını söylüyor, ancak müşteriler sandaletin dar ve kısa geldiğini, normal numaradan küçük kaldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Since 1989, Chaco has been creating great fitting product that outlast the competition",
+      "musteri_deneyimi": "Yorum 1, 5, 6, 7: Ayakkabı dar ve kısa geliyor, normal numaradan küçük kalıyor; yarım veya bir numara büyük alınması gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Genel 'great fitting' ifadesinin yanına kalıp uyarısı ekle: 'Kalıp dar ve kısa; normal numaranızdan yarım veya bir numara büyük almanız önerilir.'"
+    }
+  ]
+}

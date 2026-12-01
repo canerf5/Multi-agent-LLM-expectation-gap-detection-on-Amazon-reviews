@@ -1,0 +1,36 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        6,
+        1,
+        11
+      ],
+      "sayfa_iddiasi": "Elastic wasitband with drawstring for a adjustable fit."
+    }
+  ],
+  "ana_risk": "Sayfa \"Elastic wasitband with drawstring for a adjustable fit.\" diyerek ayarlanabilir bir oturuş vaat ediyor, ancak müşteriler ürünün 1-2 beden küçük geldiğini ve paçaların kısa boylular için çok uzun olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Elastic wasitband with drawstring for a adjustable fit.",
+      "musteri_deneyimi": "Yorum 4, 6: Beden küçük geliyor, kalıp gerçek bedene uymuyor (1-2 beden küçük).",
+      "islem": "değiştir",
+      "duzeltme": "Ayarlanabilir oturuş ifadesinin yanına kalıp uyarısı ekle: \"Kalıp dar; bir beden büyük almanız önerilir.\" ve beden tablosu koy."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Stretchy ankle cuffs for a sporty look and easy wear",
+      "musteri_deneyimi": "Yorum 1, 11: Paçalar/boy çok uzun, ayak bileğine kadar iniyor, kısa boylular için uygun değil.",
+      "islem": "değiştir",
+      "duzeltme": "Paça ifadesine boy uyarısı ekle: \"Paçalar uzun geliyor, kısa boylular için uygun olmayabilir.\" ve beden tablosuna iç bacak boyu bilgisini ekle."
+    }
+  ]
+}

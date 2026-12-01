@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Dual comfort foam footbed on top of a croslite foam midsole"
+    }
+  ],
+  "ana_risk": "Sayfa \"Dual comfort foam footbed on top of a croslite foam midsole\" diyerek yumuşak, dolgulu bir taban vaat ediyor, ancak müşteriler tabanı/topuğu sert, esnek olmayan plastik gibi ve Crocs tabanı kadar rahat olmayan şekilde deneyimliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Dual comfort foam footbed on top of a croslite foam midsole",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Taban/topuk sert ve yeterince yumuşak değil; Crocs tabanı gibi dolgulu ve rahat değil, sert ve esnek olmayan plastik hissi veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Dual comfort foam footbed on top of a croslite foam midsole\" ifadesini, tabanın ve topuğun sert, esnek olmayan plastik hissi verdiğini ve klasik Crocs tabanı kadar yumuşak olmadığını belirten bir notla değiştir; yumuşaklık/konfor vaadini kaldır."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban sert, ayak kemeri desteği yok, ürün ağır ve kauçuk/plastik malzeme ayak parmaklarını tahriş edip yaraladı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün dar geliyor, dar ayaklara uygun",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün numarası belirtilen bedene göre küçük geliyor, kalıp çok küçük (Asya bedeni, 3-4 numara büyük almak gerekir)",
+      "yorum_numaralari": [
+        3,
+        4,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Erkek modeli çok büyük ve geniş, ayak içinde kayıyor ve ayakta durmuyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

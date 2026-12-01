@@ -1,0 +1,10 @@
+ASIN:         B00JL5WCKQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 8 | sayfa iddiası: 'no matter what path you take, Dunham fits'
+ana_risk:     Sayfa "no matter what path you take, Dunham fits" diyerek genel bir uyum vaadinde bulunurken müşteriler ayakkabının 2-3 numara büyük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel uyum vaadini kaldırıp yerine kalıp uyarısı yaz: "Kalıp büyük; normal numaranızdan 2-3 numara küçük almanız önerilir. Diğer Dunham modellerine göre daha iri kalıplıdır."
+      sayfa: 'no matter what path you take, Dunham fits' | müşteri: Yorum 2, 6, 8: Ayakkabı 2-3 numara büyük/uzun geliyor, kalıp diğer Dunham modellerine göre iri.

@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        8,
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        7,
+        12
+      ],
+      "sayfa_iddiasi": "the padded collar and insole offer superior comfort"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "The upper features a sporty cut"
+    }
+  ],
+  "ana_risk": "Sayfa \"the padded collar and insole offer superior comfort\" diyerek üstün konfor vaat ediyor, ancak müşteriler tabanı sert, plastik gibi ve yetersiz yastıklı bulup ayaklarının ağrıdığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 8, 10, 11, 13: Taban birkaç gün ile birkaç ay içinde topuktan veya deriden ayrılıyor, sökülüyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına, tabanın kullanımda topuk bölgesinde deriden ayrılabildiğine dair bir uyarı ekle ve müşteri yorumlarına dayanan taban dayanıklılığı bilgisini şeffaf biçimde belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "the padded collar and insole offer superior comfort",
+      "musteri_deneyimi": "Yorum 2, 4, 7, 12: Taban ve ara taban sert, plastik gibi, esnemiyor, yastıklama yetersiz; ayaklar ağrıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"superior comfort\" ifadesini kaldırıp yerine taban ve ara tabanın sert ve az esnek bir yapıda olduğunu, yastıklamanın sınırlı olduğunu belirten gerçekçi bir açıklama yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The upper features a sporty cut",
+      "musteri_deneyimi": "Yorum 1, 5: Ayakkabı eski modellere göre daha dar geliyor, burun kısmı sıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"sporty cut\" ifadesinin yanına kalıp notu ekle: \"Kalıp dar, burun kısmı sıkabilir; eski modellere göre daha dar geldiği için bir beden büyük veya daha geniş seçenek düşünün.\""
+    }
+  ]
+}

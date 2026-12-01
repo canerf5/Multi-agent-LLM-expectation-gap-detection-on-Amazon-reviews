@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "98.4% Cotton,1.6% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "comfortable lightweight cotton twill fabric",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Elastic waistband with adjustable internal drawstring for a custom fit.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "This cool classic designed cotton cargo jersey shorts has seersucker linen like fabric while retaining its sturdiness and softness.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Some of the goods may have a little smell to it, please wash the shorts before use.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

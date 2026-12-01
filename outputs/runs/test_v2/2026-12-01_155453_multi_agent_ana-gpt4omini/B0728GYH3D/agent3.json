@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, %100 pamuk iddiasında bulunuyor ancak müşteriler tişörtün ince ve kaşındırdığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Tişört çok ince ve kaşındırıyor; Yorum 2, 6, 7.",
+      "islem": "değiştir",
+      "duzeltme": "Tişörtün ince olduğu ve kaşındırabileceği bilgisi eklenmeli."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Tişörtteki marka logosu fotoğraflardaki gibi değil; Yorum 4. Tişörtteki yazılar fotoğraflarda görünmüyor; Yorum 8.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasında tişörtün gerçek görüntüsü ile ilgili daha fazla bilgi ve gerçek fotoğraflar eklenmeli."
+    }
+  ]
+}

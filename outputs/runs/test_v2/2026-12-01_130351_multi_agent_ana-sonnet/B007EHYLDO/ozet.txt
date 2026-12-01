@@ -1,0 +1,10 @@
+ASIN:         B007EHYLDO
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Boys slim cut flat-front short'
+ana_risk:     Sayfa ürünü "Boys slim cut flat-front short" olarak tanıtırken müşteriler slim 8 beden almalarına rağmen bacak kısımlarının aşırı geniş olduğunu ve şortun tuhaf durduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Slim cut" ifadesini kaldırın veya değiştirin; bacak kısımlarının geniş olduğunu belirten bir kalıp uyarısı ekleyin (ör. "bacak kısımları geniş kesim, slim kalıp beklemeyin") ve ürün fotoğraflarına bacak genişliğini gösteren ölçü tablosu ekleyin.
+      sayfa: 'Boys slim cut flat-front short' | müşteri: Yorum 1, 3: Slim beden alınmasına rağmen kalıp slim değil; bacak kısımları çok geniş, şort tuhaf duruyor ve çocuğa uymadı.

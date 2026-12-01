@@ -1,0 +1,15 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: en az 2 farklı destekleyen yorum gerekli, 1 var [4]",
+    "tek konu kuralı: yorum 2 hem Beden/Kalıp hem Malzeme için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B01KGGSA5O",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 5,
+  "sure_duvar_sn": 11.122,
+  "time": "2026-12-01T14:55:55+00:00"
+}

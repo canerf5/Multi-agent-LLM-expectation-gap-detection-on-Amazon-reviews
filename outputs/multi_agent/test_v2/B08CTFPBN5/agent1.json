@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Sherpa Fleece",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "CLOSED HEEL - These slippers hug your feet entirely so they won't fly off when walking, especially on stairs.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Covered in plush sherpa fleece from inside to outside, this slipper will wrap your feet in a cocoon of warmth so they'll never feel cold.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "CLOUDLIKE - Midsole padded with high-density memory foam and two support foams for extra cushioning; conforms to the curves of your underfoot to evenly distribute stress.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Sole is joined to the upper via sewn side seams (not glued on), greatly improving the durability of the slipper; they're also machine washable so simply throw them in the wash and they'll come out as good as new.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "100% vegan-friendly: contains no animal parts.",
+      "iddia_turu": "somut"
+    }
+  ]
+}

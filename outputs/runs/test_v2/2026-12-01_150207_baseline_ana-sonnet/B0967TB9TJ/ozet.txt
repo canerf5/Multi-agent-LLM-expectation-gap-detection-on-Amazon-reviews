@@ -1,0 +1,10 @@
+ASIN:         B0967TB9TJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 6 | sayfa iddiası: 'Elastic wasitband with drawstring for a adjustable fit.'
+ana_risk:     Sayfa beden veya kalıp konusunda yalnızca genel bir ayarlanabilir uyum ifadesi veriyor, oysa müşteriler pantolonun beden etiketine göre küçük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Uyum ifadesinin yanına kalıp uyarısı ekle: 'Kalıp küçük geliyor, bir beden büyük almanız önerilir.' Ayrıca beden tablosu ve bacak boyu bilgisi ekle; yorumlara göre kısa boylular için paçaların uzun kalabileceğini belirt.
+      sayfa: 'Elastic wasitband with drawstring for a adjustable fit.' | müşteri: Yorum 1, 4, 6: Pantolon beklenenden küçük geliyor (yorum 4'te yaklaşık 2 beden küçük, yorum 6'da beden etiketine uymuyor). Yorum 1 ve 11 ayrıca boyun kısa kişiler için uzun olduğunu söylüyor.

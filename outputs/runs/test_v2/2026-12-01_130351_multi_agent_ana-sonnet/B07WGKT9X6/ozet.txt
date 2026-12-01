@@ -1,0 +1,10 @@
+ASIN:         B07WGKT9X6
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kumaş yapısı ve kalınlığı hakkında bilgi yok; müşteriler kumaşın çok ince olduğunu, esneyince şeffaf/beyaz çizgili göründüğünü ve kışlık olmadığını yaşıyor.
+öneriler:
+  - [Malzeme | ekle] Kumaş kalınlığı ve içeriği bilgisini ekle; kumaşın ince olduğunu, giyilince esneyip şeffaflaşabileceğini ve kışlık olmadığını belirten bir uyarı notu yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Kumaş çok ince ve dayanıksız hissettiriyor; giyilince esneyip şeffaf/beyaz çizgili görünüyor, kışlık değil.

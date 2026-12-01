@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Material: 92% Polyester 8% Spandex, It is thin stretchy soft and comfortable to wear all the year around."
+    }
+  ],
+  "ana_risk": "Kumaş ince olduğu iddia ediliyor, ancak müşteriler kumaşın çok ince olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: 92% Polyester 8% Spandex, It is thin stretchy soft and comfortable to wear all the year around.",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş çok ince.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince olduğunu belirtin; 'Kumaş ince, ancak şeffaf değil' ifadesini ekleyin."
+    }
+  ]
+}

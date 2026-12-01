@@ -1,0 +1,10 @@
+ASIN:         B07GJR8JMZ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Runs true to size.'
+ana_risk:     Sayfa ayakkabının "Runs true to size." olduğunu vaat ederken müşteriler ayakkabının en az 1-2 numara büyük geldiğini, özellikle topuğun bol olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Runs true to size." ifadesini kaldırıp yerine "Kalıp büyük geliyor; en az 1-2 numara küçük alınması önerilir, topuk kısmı bol olabilir" notunu yaz.
+      sayfa: 'Runs true to size.' | müşteri: Yorum 1, 2: Ayakkabılar en az 1-2 numara büyük geliyor, özellikle topuk kısmı bol.

@@ -1,0 +1,13 @@
+ASIN:         B01GMD711E
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: 'The bra, beautiful printing floral, plus size unlined, and underwire, will give comfortable and fashion.'
+  - Kalite: yorum 1, 2, 3 | sayfa iddiası: 'The bra, beautiful printing floral, plus size unlined, and underwire, will give comfortable and fashion.'
+ana_risk:     Sayfa, ürünün bedeninin tam oturacağı ve kaliteli olacağı iddiasında bulunuyor; ancak müşteriler, bedenin küçük veya büyük olduğunu ve kalitenin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük/büyük olabileceğine dair uyarı ekle.
+      sayfa: 'The bra, beautiful printing floral, plus size unlined, and underwire, will give comfortable and fashion.' | müşteri: Yorum 4, 5: Beden küçük/büyük geliyor.
+  - [Kalite | değiştir] Ürünün kalitesi hakkında daha net bilgi ver; kalitenin düşük olabileceğine dair uyarı ekle.
+      sayfa: 'The bra, beautiful printing floral, plus size unlined, and underwire, will give comfortable and fashion.' | müşteri: Yorum 1, 2, 3: Kalite düşük, konforlu değil.

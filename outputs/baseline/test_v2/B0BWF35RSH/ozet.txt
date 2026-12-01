@@ -1,0 +1,16 @@
+ASIN:         B0BWF35RSH
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 6, 10, 14 | sayfa iddiası: 'Full cut provides roomier fit'
+  - Kalite: yorum 1, 5, 12, 15 | sayfa iddiası: 'Ultra-soft premium cotton feels great against your skin'
+  - Malzeme: yorum 4, 9 | sayfa iddiası: 'Heavyweight ring-spun cotton'
+ana_risk:     Sayfa, 'Full cut provides roomier fit' iddiasında bulunuyor, ancak müşteriler ürünün yıkama sonrası küçüldüğünü ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Yıkama sonrası beden küçülmesi hakkında uyarı ekle.
+      sayfa: 'Full cut provides roomier fit' | müşteri: Yorum 2, 3, 6, 10, 14: Yıkama sonrası beden küçülüyor.
+  - [Kalite | değiştir] Kalite kontrolü hakkında bilgi ekle.
+      sayfa: 'Ultra-soft premium cotton feels great against your skin' | müşteri: Yorum 1, 5, 12, 15: Kalite düşük, dikişler bozuluyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver.
+      sayfa: 'Heavyweight ring-spun cotton' | müşteri: Yorum 4, 9: Ürün ağır değil, kalitesiz malzeme kullanılmış.

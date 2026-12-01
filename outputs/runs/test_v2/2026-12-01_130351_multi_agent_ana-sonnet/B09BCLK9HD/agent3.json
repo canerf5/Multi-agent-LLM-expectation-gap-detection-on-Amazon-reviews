@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "With widened top and back opening, these designs prevent the shaft from slipping down"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "TPR outsole brings good wear resistance and durability"
+    }
+  ],
+  "ana_risk": "Sayfa genişletilmiş üst ve arka açıklıkla konç kısmının aşağı kaymadığını vaat ederken müşteriler botun diz üstünde durmadığını, yürürken aşağı kaydığını ve topuğun ilk giyişte koptuğunu veya kırıldığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "With widened top and back opening, these designs prevent the shaft from slipping down",
+      "musteri_deneyimi": "Yorum 1, 2: Bot diz üstünde durmuyor, yürürken aşağı kayıyor; boy yeterince yüksek değil.",
+      "islem": "değiştir",
+      "duzeltme": "'Konç aşağı kaymaz' ifadesini kaldırıp yerine 'Yürürken konç kısmı diz üzerinde durmayıp aşağı kayabilir' uyarısını yaz; boyun beklenenden kısa kalabileceğini belirt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "TPR outsole brings good wear resistance and durability",
+      "musteri_deneyimi": "Yorum 6, 8: Topuk ilk giyişte veya bir saat içinde koptu ya da kırıldı.",
+      "islem": "değiştir",
+      "duzeltme": "'Good wear resistance and durability' ifadesini kaldır ya da yumuşat; topuğun ilk kullanımda kopma/kırılma şikayetleri olduğunu belirten bir kullanım uyarısı ekle ve topuk bağlantısının nasıl yapıldığı bilgisini yaz."
+    }
+  ]
+}

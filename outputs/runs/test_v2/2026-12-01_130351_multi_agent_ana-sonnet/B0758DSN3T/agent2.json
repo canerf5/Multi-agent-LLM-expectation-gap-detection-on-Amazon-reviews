@@ -1,0 +1,89 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş/materyal çok ince ve hafif, sıcak tutmuyor, ışığa tutulunca içi görünüyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        7,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Dikişler kötü: sarkan ipler, eksik dikişler, saçaklanan etek; genel kalitesiz/ucuz işçilik",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Fermuar kolay açılıp kapanmıyor, kötü çalışıyor",
+      "yorum_numaralari": [
+        6,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Renk yanlış: şarap rengi yerine parlak kırmızı geldi",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Göğüs bölgesinde dar/küçük geliyor, kalıp küçük",
+      "yorum_numaralari": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kol altı kumaşı söküldü",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İade sürecinde ücretli iade etiketi, iade kargosunun pahalı olması, Çin'den gelen iade etiketi, kısmi iade teklifi",
+      "yorum_numaralari": [
+        1,
+        6,
+        9
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Paket üzerindeki etikette ürün değerinin düşük yazması",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

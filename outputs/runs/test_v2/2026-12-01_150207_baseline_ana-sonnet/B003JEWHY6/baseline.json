@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Rubber"
+    }
+  ],
+  "ana_risk": "Sayfada dayanıklılık konusunda bilgi yok; müşteriler botların birkaç ay ya da en fazla 20 kullanımda çatlayıp ayrıldığını ve suyun içeri girdiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3, 5: Botlar kısa sürede çatlıyor, yarılıyor veya dikiş yerinden ayrılıyor; yaklaşık 2 ay ile 6 ay (yaklaşık 20 kullanım) içinde bozulma görülmüş.",
+      "islem": "ekle",
+      "duzeltme": "Kauçuk yüzeyin ve taban-burun birleşim yerinin sık kullanımda çatlama/ayrılma yaptığına dair müşteri geri bildirimini yansıtan bir kullanım ömrü ve bakım notu ekle; ürünün yağmurda ne kadar sık kullanıma uygun olduğunu belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Rubber",
+      "musteri_deneyimi": "Yorum 2, 4: Bot kutudan çıktığında çok güçlü kauçuk/plastik kokusu var; koku dolabı kaplıyor ve uzun süre havalandırmak gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme bilgisini koku konusunda uyarı içerecek şekilde güncelle: 'Kauçuk malzeme ilk kullanımda güçlü koku yapabilir; giymeden önce bir süre havalandırın.'"
+    }
+  ]
+}

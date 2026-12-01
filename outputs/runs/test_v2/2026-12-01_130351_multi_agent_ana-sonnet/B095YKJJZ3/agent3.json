@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Machine wash, quick drying, easy care, durable."
+    }
+  ],
+  "ana_risk": "Sayfa ürünün \"Machine wash, quick drying, easy care, durable.\" olduğunu vaat ederken müşteriler fermuarın birkaç kullanım veya birkaç hafta içinde bozulduğunu, koptuğunu ya da çalışmaz hale geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Machine wash, quick drying, easy care, durable.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Fermuar birkaç kullanım veya birkaç hafta içinde bozuluyor, kopuyor ya da çalışmaz hale geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"durable\" ifadesini kaldırıp yalnızca bakım bilgisini bırak (\"Machine wash, quick drying, easy care\"); fermuarın dayanıklı olduğu izlenimi veren ifadeleri sayfadan çıkar ve fermuarın kısa sürede bozulabildiği yönünde kullanım uyarısı ekle."
+    }
+  ]
+}

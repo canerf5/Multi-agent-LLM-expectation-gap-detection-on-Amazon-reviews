@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesi hakkında bilgi vermiyor; müşteriler kalitesiz ürünler aldıklarını belirtiyorlar.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Kalite sorunları var; ayakkabılar çabuk bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında bilgi ekleyin; 'Ürünlerin kalitesi beklenenden düşük olabilir.'"
+    }
+  ]
+}

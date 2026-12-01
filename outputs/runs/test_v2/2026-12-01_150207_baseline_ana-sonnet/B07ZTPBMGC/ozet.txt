@@ -1,0 +1,18 @@
+ASIN:         B07ZTPBMGC
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 3, 4, 5, 10, 12, 13, 14 | sayfa iddiası: 'The innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.'
+  - Dayanıklılık: yorum 9, 11, 15 | sayfa iddiası: 'The extreme temperature may cause the shoes to shrink for lasting usage.'
+  - Beden/Kalıp: yorum 2, 7 | sayfa iddiası: 'unmatched fit'
+ana_risk:     Sayfa "superior forefoot cushioning, and ultimate arch support midsole" diyor, ancak müşteriler tabanın ince, sert ve kemer desteğinin yetersiz olduğunu, ayrıca dar/küçük geldiğini ve kısa sürede aşındığını bildiriyor.
+öneriler:
+  - [Malzeme | değiştir] "ultimate arch support" ve "superior forefoot cushioning" ifadelerini kaldırıp yerine taban/tabanlığın ince ve hafif olduğunu, plaj/günlük rahat kullanım için tasarlandığını ve plantar fasiit gibi rahatsızlıklarda yoğun destek beklentisine tam uymayabileceğini belirten bir not yaz.
+      sayfa: 'The innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.' | müşteri: Yorum 3, 11, 14: taban ince ve yastıklama yok; Yorum 4, 5, 10, 13: kemer desteği yetersiz; Yorum 12: kemer bölgesinde sert bir bar gibi hissettiriyor.
+  - [Malzeme | ekle] Topuğun yumuşak kumaş nedeniyle çökebileceğini ve ayakkabının arkasının sert olmadığını açıkça belirten bir not ekle.
+      sayfa: 'Super soft and fashion-frayed slip-on, Malibu is made with nautral materials, making womens shoes very light and comfortable.' | müşteri: Yorum 5: kumaş çok yumuşak olduğu için topuk çöküyor, giyilmesi zor; Yorum 12: sert bir bar gibi hissediliyor.
+  - [Dayanıklılık | ekle] Taban kaplamasının ve tabanlığın yoğun günlük kullanımda hızlı aşınabileceğini belirten bir kullanım notu ekle; ayakkabının plaj/hafif kullanım için uygun olduğunu belirt.
+      sayfa: 'The extreme temperature may cause the shoes to shrink for lasting usage.' | müşteri: Yorum 9, 15: taban 30 gün içinde dökülmeye, keçe benzeri kaplama soyulmaya başladı; Yorum 11: bir haftada ön taban aşındı.
+  - [Beden/Kalıp | değiştir] "unmatched fit" ifadesini kaldır; yerine kalıbın dar/küçük geldiğini ve yarım ya da bir beden büyük alınması önerildiğini belirten bir beden notu yaz.
+      sayfa: 'unmatched fit' | müşteri: Yorum 2: dar; Yorum 7: bir numara büyüğüne rağmen hâlâ küçük, 11 gerekir gibi.

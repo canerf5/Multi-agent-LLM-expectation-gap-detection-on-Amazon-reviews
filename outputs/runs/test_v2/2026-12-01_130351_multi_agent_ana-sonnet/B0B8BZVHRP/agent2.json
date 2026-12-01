@@ -1,0 +1,61 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün çok küçük/dar geliyor, kalıp beden etiketinden 1-2 numara küçük; bir beden büyük alınması gerekiyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "İplik/yün bir gün içinde tüylenip örümcek ağı gibi dökülüyor; terlik kısa sürede bozuluyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Rahat değil ve uzun ömürlü olmadı, çabuk bozuldu",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İade kargo ücretinin alıcıdan alınması ve beden uymadığı halde iade/değişim yapılamaması",
+      "yorum_numaralari": [
+        10,
+        13,
+        8
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Yanlış renk gönderildi",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

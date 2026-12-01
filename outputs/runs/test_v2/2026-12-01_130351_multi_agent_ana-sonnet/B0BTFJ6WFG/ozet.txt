@@ -1,0 +1,10 @@
+ASIN:         B0BTFJ6WFG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4 | sayfa iddiası: "MEN'S SIZE GUIDE: Small fits men's size 7-8, Medium fits 9-10, Large fits 11-12 and X-Large fits 13-14."
+ana_risk:     Sayfa beden rehberinde numara aralıklarına uygun oturduğunu vaat ederken müşteriler terliğin dar ve küçük geldiğini, ağız açıklığının dar olduğunu ve ayağa geçirmenin zor olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden rehberindeki numara aralıklarını kalıp küçük ve dar olduğunu belirten bir uyarıyla güncelle; 'Kalıp dar ve küçük geliyor, ağız açıklığı dar; bir beden büyük alın' notunu beden tablosunun yanına ekle.
+      sayfa: "MEN'S SIZE GUIDE: Small fits men's size 7-8, Medium fits 9-10, Large fits 11-12 and X-Large fits 13-14." | müşteri: Yorum 2, 3, 4: Terlik dar ve küçük geliyor, kalıp küçük, ağız açıklığı dar olduğu için ayağa geçirmek zor.

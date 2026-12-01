@@ -1,0 +1,13 @@
+ASIN:         B09BD2NJ1T
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 7 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 3, 4, 6 | sayfa iddiası: "Each pair of women's sneakers is made using soft yet durable materials and a flexible, removable, textile-covered EVA orthotic insole."
+ana_risk:     Sayfa, ayakkabıların malzeme kalitesinin yüksek olduğunu iddia ediyor, ancak müşteriler sert ve rahatsız olduğunu belirtiyor; ayrıca plastik detayların düşmesi gibi sorunlar yaşıyorlar.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfada ayakkabıların dar kalıp olduğu bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 7: Ayakkabılar çok dar, geniş numara değil.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verilmeli; 'sert ve rahatsız' olduğu belirtilmeli.
+      sayfa: "Each pair of women's sneakers is made using soft yet durable materials and a flexible, removable, textile-covered EVA orthotic insole." | müşteri: Yorum 2, 3, 4, 6: Ayakkabılar sert ve rahatsız; plastik detay ilk günden düşmeye başladı.

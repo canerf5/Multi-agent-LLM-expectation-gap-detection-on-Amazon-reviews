@@ -1,0 +1,13 @@
+ASIN:         B08YR1L4Q9
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2, 5, 7, 8, 9 | sayfa iddiası: 'Material: Cotton Blend,Soft and Comfortable.'
+  - Beden/Kalıp: yorum 3, 6 | sayfa iddiası: 'SIZE NOTE: The US size 2XL should be tag size 3XL.'
+ana_risk:     Kalite iddiası var, ancak müşteriler yazıların ilk yıkamada döküldüğünü ve kalitenin düşük olduğunu belirtiyor; beden kalıbı da beklenenden küçük geliyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrolü yapılmalı ve ürün açıklamasında yazıların kalitesi hakkında daha net bilgi verilmeli.
+      sayfa: 'Material: Cotton Blend,Soft and Comfortable.' | müşteri: Yorum 1, 2, 5, 7, 8, 9: Yazılar ilk yıkamada dökülüyor.
+  - [Beden/Kalıp | değiştir] Beden önerisi eklenmeli; 'Bir beden büyük almanız önerilir' notu eklenmeli.
+      sayfa: 'SIZE NOTE: The US size 2XL should be tag size 3XL.' | müşteri: Yorum 3, 6: Kalıp çok küçük, birkaç beden büyük alınmalı.

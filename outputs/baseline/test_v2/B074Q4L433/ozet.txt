@@ -1,0 +1,13 @@
+ASIN:         B074Q4L433
+gap_var:      Evet
+gap_tipleri:  Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'TOP QUALITY: Our Graphic Tees Professionally screen printed designed in USA by Feelin Good Tees.'
+  - Malzeme: yorum 1, 3 | sayfa iddiası: 'GREAT FEEL: Our Shirts are 100% preshrunk cotton exceptions; AshGrey is 99/1cotton/poly; SportGrey is 90/10cotton/poly if available.'
+ana_risk:     Kalite ve malzeme ile ilgili iddialar var, ancak müşteriler ürünün kalitesiz olduğunu ve kötü bir his verdiğini belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrolü yapıldığına dair bilgi ekleyin.
+      sayfa: 'TOP QUALITY: Our Graphic Tees Professionally screen printed designed in USA by Feelin Good Tees.' | müşteri: Yorum 1, 4: Kalite düşük, kötü hissettiriyor.
+  - [Malzeme | değiştir] Kumaş kalitesi ve koku ile ilgili daha fazla bilgi verin.
+      sayfa: 'GREAT FEEL: Our Shirts are 100% preshrunk cotton exceptions; AshGrey is 99/1cotton/poly; SportGrey is 90/10cotton/poly if available.' | müşteri: Yorum 1, 3: Kumaş kalitesiz ve kötü bir koku var.

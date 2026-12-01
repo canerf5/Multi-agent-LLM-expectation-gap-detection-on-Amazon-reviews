@@ -1,0 +1,77 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        7,
+        11
+      ],
+      "sayfa_iddiasi": "Regular fit"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        5,
+        12
+      ],
+      "sayfa_iddiasi": "Synthetic sole"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"Regular fit\" vaat ederken müşteriler ayakkabının dar geldiğini ve ayağı sıktığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Regular fit",
+      "musteri_deneyimi": "Yorum 7, 11: Ayakkabı dar geliyor, ayağı sıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Regular fit\" ifadesini \"Kalıp dar geliyor; ayağı geniş olanlar için bir beden büyük almanız önerilir\" uyarısıyla değiştir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Synthetic sole",
+      "musteri_deneyimi": "Yorum 3, 5, 12: Taban sert, desteksiz ve düz; havalandırma yok, ayağı ağrıtıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Taban açıklamasına tabanın sert ve düz olduğunu, ayak desteği ile havalandırmasının bulunmadığını ekle; konforla ilgili bir ima varsa kaldır."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 6, 9: Kısa kullanımda dikişler ayrıldı, burun kısmı tabandan ayrıldı, birkaç ayda atılacak hale geldi.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya, ayakkabının yoğun günlük kullanıma uygun olmayabileceğini ve dikiş ile burun-taban birleşiminin kısa sürede ayrılabildiğini belirten bir kullanım notu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 8: Genel olarak ucuz ve kötü kalite, taklit gibi.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya ürünün üretim yeri, markası ve orijinallik bilgisini ekle; gerçek ürün fotoğraflarıyla işçilik ve malzeme yakın çekimleri koy."
+    }
+  ]
+}

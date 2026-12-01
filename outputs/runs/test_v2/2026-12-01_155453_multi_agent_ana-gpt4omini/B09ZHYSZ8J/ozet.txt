@@ -1,0 +1,10 @@
+ASIN:         B09ZHYSZ8J
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'sewing well with four threads flatlock stitch.'
+ana_risk:     Sayfada dayanıklılık ile ilgili iddia var, ancak müşteriler ürünün dayanıklılığı ile ilgili sorunlar yaşıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürün sayfasında 'Zipper ilk kullanımdan sonra kırılabilir' uyarısını ekleyin.
+      sayfa: 'sewing well with four threads flatlock stitch.' | müşteri: Yorum 1, 2: Zipper ilk kullanımdan sonra kırıldı.

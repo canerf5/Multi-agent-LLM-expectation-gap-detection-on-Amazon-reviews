@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Slim fit, casual style,great for pairing it with leggings, t'",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Make of soft and stretchy comfortable fabric material.'",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Slim fit, casual style,great for pairing it with leggings, t'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Make of soft and stretchy comfortable fabric material.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Make of soft and stretchy comfortable fabric material.'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Make of soft and stretchy comfortable fabric material.'"
+  ],
+  "parent_asin": "B08GKB5R94",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 12.828,
+  "time": "2026-12-01T14:51:49+00:00"
+}

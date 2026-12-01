@@ -1,0 +1,44 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ince ve kalitesiz.",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        9,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün kalitesi düşük, dikişler ve yapım hataları var.",
+      "yorum_numaralari": [
+        3,
+        5,
+        10,
+        12,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün beklenenden küçük veya uygun değil.",
+      "yorum_numaralari": [
+        6,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

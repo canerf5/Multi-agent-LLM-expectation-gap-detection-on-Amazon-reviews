@@ -1,0 +1,13 @@
+ASIN:         B007E5V07G
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'Claims to be waterproof ... not even slightly water resistant.'
+ana_risk:     Sayfa, su geçirmezlik iddiasında bulunuyor ancak müşteriler su geçirdiğini ve kalitesiz malzeme kullandığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının küçük olduğu ve geniş seçeneklerin mevcut olmadığı bilgisini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Kalıp küçük, geniş seçenek yok.
+  - [Malzeme | değiştir] Su geçirmezlik iddiasını gözden geçirin ve gerçek su geçirmezlik durumu hakkında bilgi verin.
+      sayfa: 'Claims to be waterproof ... not even slightly water resistant.' | müşteri: Yorum 1, 2: Kalite düşük, su geçirmiyor.

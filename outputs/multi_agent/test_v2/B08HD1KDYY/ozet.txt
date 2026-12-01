@@ -1,0 +1,10 @@
+ASIN:         B08HD1KDYY
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'super-soft polyester lining'
+ana_risk:     Sayfa, soğuk hava koşullarında etkili olacağı iddiasında bulunuyor; ancak müşteriler ürünün soğuk hava koşullarında etkisiz olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | ekle] Ürünün soğuk hava koşullarında performansı hakkında bilgi ekleyin; 'Soğuk hava koşullarında etkili olduğu test edilmiştir' gibi bir ifade ekleyin.
+      sayfa: 'super-soft polyester lining' | müşteri: Yorum 1, 4: Soğuk hava koşullarında etkisiz.

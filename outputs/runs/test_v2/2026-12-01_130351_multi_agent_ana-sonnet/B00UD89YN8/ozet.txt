@@ -1,0 +1,13 @@
+ASIN:         B00UD89YN8
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 7, 10, 13, 2, 4, 14, 5, 6 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 8, 12 | sayfa iddiası: 'Faux-leather upper with classic western stitch.'
+ana_risk:     Sayfada tabanın dayanıklılığı konusunda bilgi yok; müşteriler taban ve boyanın haftalar-aylar içinde koptuğunu, ayrıldığını ve soyulduğunu yaşıyor, ayrıca malzemeyi 'Faux-leather upper with classic western stitch.' ifadesine rağmen deri beklediği için deri olmadığından şikayet ediyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürün açıklamasına kullanım uyarısı ekle: taban ve topuk boyası/kaplaması yoğun kullanımda kısa sürede aşınıp soyulabilir, taban kısa sürede ayrılabilir; aktif çocuk kullanımı için uygun olmayabilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 7, 10, 13: taban/topuk haftalar-aylar içinde koptu, ayrıldı veya döküldü; Yorum 2, 4, 5, 6, 14: tabanın boyası/kaplaması kısa kullanımda aşındı ve soyuldu, taban iki renkli kaldı.
+  - [Malzeme | değiştir] İfadeyi 'Gerçek deri değildir; tamamen sentetik (suni deri) üst malzeme' şeklinde değiştir ve başlıkta ile ilk açıklama satırında bunu açıkça belirt.
+      sayfa: 'Faux-leather upper with classic western stitch.' | müşteri: Yorum 8, 12: ürün deri değil, müşteriler deri malzeme bekliyordu.

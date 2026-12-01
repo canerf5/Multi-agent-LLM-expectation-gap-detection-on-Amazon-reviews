@@ -1,0 +1,13 @@
+ASIN:         B08TMS64BX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 6 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 4, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada malzeme olarak Viscose, Nylon ve Elastane belirtiliyor, ancak müşteriler polyesterden yapıldığını belirtiyor; ayrıca kalite ile ilgili şikayetler var.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden kalıbının büyük olduğunu ve oturuşunun kötü olduğunu belirtin.
+      sayfa: 'bilgi yok' | müşteri: Beden çok büyük, oturuşu kötü; ürün yerinde durmuyor, sürekli yukarı kayıyor.
+  - [Kalite | ekle] Kalite ile ilgili sorunları belirtin; ürünün kısa sürede parçalandığı ve rahatsızlık verdiği bilgilerini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Ürün kısa sürede parçalandı; ürün konforlu ama rahatsız ediyor; ürün çok rahat ama uniboob yapıyor.

@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Manufactured with a lightweight and opaque four way stretch fabric"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "SUPERIOR CRAFTSMANSHIP"
+    }
+  ],
+  "ana_risk": "Sayfa kumaşın opak (şeffaf olmayan) olduğunu vaat ederken müşteriler kumaşın çok ince ve şeffaf olduğunu, squat testini geçmediğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Manufactured with a lightweight and opaque four way stretch fabric",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş çok ince ve şeffaf, squat testini geçmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Opaque\" ifadesini sayfadan kaldır; kumaşın ince olduğunu ve eğilme/çömelme hareketlerinde şeffaflaşabileceğini belirten bir uyarı notu ekle, kumaş kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "SUPERIOR CRAFTSMANSHIP",
+      "musteri_deneyimi": "Yorum 2, 3: Yanlış birleştirilmiş parçalar, dikişte delik ve kalite kontrol eksikliği var.",
+      "islem": "kaldır",
+      "duzeltme": "\"SUPERIOR CRAFTSMANSHIP\" başlığını sayfadan kaldır veya işçilik hakkında abartısız, doğrulanabilir bir ifadeyle değiştir."
+    }
+  ]
+}

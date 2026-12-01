@@ -1,0 +1,16 @@
+ASIN:         B01MA1SSLR
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 9 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 4, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu ve konforlu olduğunu vaat ediyor; ancak müşteriler, ürünün kalitesiz dikişleri ve rahatsız edici yapısı nedeniyle şikayet ediyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının dar olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 9: Ürün çok dar ve rahatsız.
+  - [Malzeme | ekle] Kumaşın kalitesi ve dayanıklılığı hakkında daha net bilgi verilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Ürün beklenenden ince ve kalitesiz geldi.
+  - [Kalite | ekle] Dikiş kalitesi hakkında daha fazla bilgi verilmeli ve müşteri hizmetleri iletişim bilgileri eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 10: Dikişler kalitesiz ve ürün eksik geldi.

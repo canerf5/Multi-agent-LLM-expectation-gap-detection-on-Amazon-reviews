@@ -1,0 +1,19 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 8 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 4 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 12 hem Malzeme hem Dayanıklılık için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 8 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 4 hem Kalite hem Dayanıklılık için sayılmış"
+  ],
+  "parent_asin": "B00DVZPROA",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 12,
+  "sure_duvar_sn": 18.421,
+  "time": "2026-12-01T14:52:52+00:00"
+}

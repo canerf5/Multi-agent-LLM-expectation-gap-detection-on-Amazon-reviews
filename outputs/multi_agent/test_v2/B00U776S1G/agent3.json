@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        14
+      ],
+      "sayfa_iddiasi": "Size S Waist: Could cover approx.59cm-90cm /23.5\"-36\" Size:M Waist: Could cover approx.70cm-104cm /28\"-41\" Size:L Waist:Could cover approx.79cm-117cm /31\"-46\" Size:XL Waist:could cover approx.89cm-127cm/35\"-50\""
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "inner material:lining:a synthetic fiber"
+    }
+  ],
+  "ana_risk": "Sayfa, kumaşın sentetik olduğunu iddia ediyor ancak müşteriler ağır ve kötü bir kimyasal kokusu olduğunu belirtiyor; ayrıca beden ölçüleriyle ilgili de şikayetler var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size S Waist: Could cover approx.59cm-90cm /23.5\"-36\" Size:M Waist: Could cover approx.70cm-104cm /28\"-41\" Size:L Waist:Could cover approx.79cm-117cm /31\"-46\" Size:XL Waist:could cover approx.89cm-127cm/35\"-50\"",
+      "musteri_deneyimi": "Yorum 5, 14: Beden çok büyük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerini gözden geçirerek daha doğru bilgiler verin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "inner material:lining:a synthetic fiber",
+      "musteri_deneyimi": "Yorum 7, 8: Ürün çok kötü bir kimyasal kokuyor ve kumaş ağır ve nefes almıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın özellikleri hakkında daha net bilgi verin ve kimyasal kokunun sebebini açıklayın."
+    }
+  ]
+}

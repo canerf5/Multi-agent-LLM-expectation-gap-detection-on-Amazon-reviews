@@ -1,0 +1,15 @@
+ASIN:         B01MA1SSLR
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 5, 9, 2, 8 | sayfa iddiası: 'the lightweight polyester alleviates the cumbersomeness of longer, heavier robes'
+  - Beden/Kalıp: yorum 6, 10 | sayfa iddiası: 'Hanging just a bit loosely for comfort'
+ana_risk:     Sayfa hafif polyester ve rahat, bol duruş vaat ederken müşteriler ürünü çok kalın/hacimli, bazıları da ince mikro polar bulmuş; ayrıca küçük geldiğini ve kolların dar olduğunu söylüyor.
+öneriler:
+  - [Malzeme | değiştir] 'Hafif' vurgusunu kaldırıp ürünün kalın ve hacimli bir yapıda olduğunu belirt; uyurken ve ince yapılı kişilerde hacimli durabileceği notunu ekle.
+      sayfa: 'the lightweight polyester alleviates the cumbersomeness of longer, heavier robes' | müşteri: Yorum 1, 5, 9: Ürün çok kalın ve hacimli, özellikle uyurken ve ince yapılı kişiler için rahatsız edici.
+  - [Malzeme | değiştir] Kumaş açıklamasına ürünün sherpa değil mikro polar fleece olduğunu ve gövde kumaşının ince olduğunu yaz; kumaş kalınlığı bilgisini ekle.
+      sayfa: "Women's bed jacket is made of 100% Polyester Fleece." | müşteri: Yorum 2, 8: Sherpa beklenirken ince mikro polar kumaş geldi; gövde ince bulundu.
+  - [Beden/Kalıp | değiştir] Bu ifadeyi kaldırıp yerine 'Kalıp küçük/dar, özellikle kollar dar; bir beden büyük almanız önerilir' notunu yaz.
+      sayfa: 'Hanging just a bit loosely for comfort' | müşteri: Yorum 6, 10: Ürün küçük geldi, kollar dar.

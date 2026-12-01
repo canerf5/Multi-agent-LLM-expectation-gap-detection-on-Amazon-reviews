@@ -1,0 +1,19 @@
+ASIN:         B00DVZPROA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 10 | sayfa iddiası: 'Lace-up hiking boot in female-specific construction featuring waterproof, breathable Dri-Tec membrane'
+  - Malzeme: yorum 3, 6 | sayfa iddiası: '100% Leather'
+  - Kalite: yorum 4, 8, 11 | sayfa iddiası: 'waterproof, breathable Dri-Tec membrane'
+  - Dayanıklılık: yorum 4, 8, 12 | sayfa iddiası: 'waterproof, breathable Dri-Tec membrane'
+ana_risk:     Sayfa, '100% Leather' iddiasında bulunuyor ancak müşteriler bu ürünün kalitesiz malzemeden yapıldığını ve dayanıklılığının düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Beden büyük geliyor, bir beden küçük almanız önerilir' notu ekle.
+      sayfa: 'Lace-up hiking boot in female-specific construction featuring waterproof, breathable Dri-Tec membrane' | müşteri: Yorum 1, 5, 10: Beden büyük geliyor ve rahatsız ediyor.
+  - [Malzeme | değiştir] Malzeme hakkında daha net bilgi ver; 'Ürün %100 deri değil, sentetik karışım içerebilir' notu ekle.
+      sayfa: '100% Leather' | müşteri: Yorum 3, 6: Ürün gerçek deri değil, kalitesiz malzeme kullanılmış.
+  - [Kalite | değiştir] Kalite hakkında daha net bilgi ver; 'Ürün su geçirmezlik garantisi yoktur' notu ekle.
+      sayfa: 'waterproof, breathable Dri-Tec membrane' | müşteri: Yorum 4, 8, 11: Kalite çok kötü, su geçirmiyor ve dayanıklılığı düşük.
+  - [Dayanıklılık | değiştir] Dayanıklılık hakkında daha net bilgi ver; 'Ürün uzun süreli kullanım için tasarlanmamıştır' notu ekle.
+      sayfa: 'waterproof, breathable Dri-Tec membrane' | müşteri: Yorum 4, 8, 12: Ürün kısa sürede bozuluyor ve dayanıklılığı düşük.

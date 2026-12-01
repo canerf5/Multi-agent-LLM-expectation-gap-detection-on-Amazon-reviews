@@ -1,0 +1,85 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        9,
+        13,
+        2,
+        12
+      ],
+      "sayfa_iddiasi": "This mini dress features short sleeve, A line, loose fit iand pleated detail along bust."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        8
+      ],
+      "sayfa_iddiasi": "It’s made of breathable and soft fabric"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "We have newly upgraded the fabric and adjusted the version, just to get more customers a better shopping experience"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "Chic design with loose style and you will definitely love it!"
+    }
+  ],
+  "ana_risk": "Sayfa \"loose fit\" bol kalıp vaat ederken müşteriler elbiseyi kimi zaman çok büyük, kimi zaman göğüs ve kollarda dar bulduğu için kalıp beklentisi tutmuyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This mini dress features short sleeve, A line, loose fit iand pleated detail along bust.",
+      "musteri_deneyimi": "Yorum 1, 9, 13: Beden çok büyük ve bol geliyor, küçük beden alınsa bile fazla büyük.",
+      "islem": "değiştir",
+      "duzeltme": "\"Loose fit\" ifadesinin yanına kalıbın çok bol olduğunu belirten not ekle: \"Kalıp bol; küçük beden seçseniz bile büyük gelebilir.\""
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This mini dress features short sleeve, A line, loose fit iand pleated detail along bust.",
+      "musteri_deneyimi": "Yorum 2, 12: Beden küçük geliyor, göğüs ve kollar dar, bir beden büyük alınsa bile olmuyor.",
+      "islem": "ekle",
+      "duzeltme": "Göğüs ve kol bölgesinin dar kalabildiğini belirten uyarı ekle ve beden tablosuna göğüs ile kol ölçülerini yaz; geniş göğüs/kol yapısı olanlar için bu bölgelerin dar olabileceğini belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "It’s made of breathable and soft fabric",
+      "musteri_deneyimi": "Yorum 4, 8: Kumaş ucuz görünüyor ve rahatsız edici.",
+      "islem": "değiştir",
+      "duzeltme": "\"Breathable and soft\" ifadesini kaldırıp gerçek kumaş hissini anlat: %100 polyester, dokusu ve kalınlığı. Yorumlara göre kumaşın ucuz görünüp rahatsız edebileceğini belirt."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "We have newly upgraded the fabric and adjusted the version, just to get more customers a better shopping experience",
+      "musteri_deneyimi": "Yorum 5, 7: Kötü işçilik, büzgüler düzensiz ve topaklı, genel kalite düşük.",
+      "islem": "kaldır",
+      "duzeltme": "\"Newly upgraded fabric\" ifadesini sayfadan kaldır; pileli büzgü detayının elde dikim gibi düzensiz görünebileceğini belirten bir not ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Chic design with loose style and you will definitely love it!",
+      "musteri_deneyimi": "Yorum 10, 11: Ürün fotoğraftakine benzemiyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"You will definitely love it\" ifadesini kaldır; fotoğrafları ürünün gerçek duruşunu, bolluğunu ve kumaş dokusunu gösterecek şekilde değiştir ve gerçek ürün fotoğrafı ekle."
+    }
+  ]
+}

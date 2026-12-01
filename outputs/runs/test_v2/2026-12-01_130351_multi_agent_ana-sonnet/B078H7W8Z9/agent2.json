@@ -1,0 +1,86 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ince ve şeffaf, özellikle beyaz renk içini gösteriyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Dar/küçük geliyor",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok parlak/ışıltılı, beklenenden farklı parlaklık",
+      "yorum_numaralari": [
+        5,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kumaştaki boya lavaboyu, tezgahı ve tırnakları lekeliyor (aşırı boya çıkıyor)",
+      "yorum_numaralari": [
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Tek kullanımdan sonra yırtıldı",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Askılar çok uzun, elbise olması gerekenden aşağıda duruyor",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Elbise çok büyük geldi",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Yakanın beklenen gibi olmaması, beğenmeme",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

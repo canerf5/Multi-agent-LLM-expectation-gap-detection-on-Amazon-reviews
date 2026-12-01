@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "One Side Zipper: comes with an easy to use flip, zip and go zipper-closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "complete with an attractive adjustable lace-up for a perfect fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Warm Faux Shearing Interior: Soft feeling, breathable",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "durable to keep your child's foot warm",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Heel Support: reinforce the heel cup, increase support for healthy foot grwoth, and reduce over-pronation.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Plush Insole:preserve warmth and mosture- wicking for your child all day comfort at winter time.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "EVA outsole offers maximum cushioning and durability for more support and stablity of your child's foot.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "EVA outsole offers maximum cushioning and durability",
+      "iddia_turu": "genel"
+    }
+  ]
+}

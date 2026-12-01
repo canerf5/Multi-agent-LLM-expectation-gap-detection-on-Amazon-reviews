@@ -1,0 +1,10 @@
+ASIN:         B07TJ72HZ8
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 3, 4, 5 | sayfa iddiası: 'Designed to protect kids body from injury. Effectively protect your shoulders, chest, ribs & back in sports activities.'
+ana_risk:     Sayfa, ürünün dayanıklılığı ile ilgili koruma sağladığını iddia ediyor, ancak müşteriler ürünün kısa sürede bozulduğunu belirtiyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürünün dayanıklılığı hakkında daha net bilgi verin; 'Ürün, yoğun kullanımda bile uzun süre dayanıklıdır' ifadesini ekleyin.
+      sayfa: 'Designed to protect kids body from injury. Effectively protect your shoulders, chest, ribs & back in sports activities.' | müşteri: Yorum 1, 2, 3, 4, 5: Ürün kısa sürede bozuluyor.

@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "65% Polyester 35% Ring-Spun Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Junior fit ladies' Tank Top. Please check the detailed size information from our size chart at the images.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Ring-spun Cotton,Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Recommend Cold Water Washing & Line",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Printed in the US. Exclusively Promotion & Beyond Brand",
+      "iddia_turu": "genel"
+    }
+  ]
+}

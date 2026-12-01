@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Size: Please refer to the size chart as below before ordering (not amazon size)"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        2,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden/Kalıp iddiası var, ancak müşteriler küçük beden geldiğini bildiriyor; Görsel ve Kalite ile ilgili şikayetler de mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size: Please refer to the size chart as below before ordering (not amazon size)",
+      "musteri_deneyimi": "Yorum 1, 4: Küçük beden geldi",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu daha belirgin hale getirerek, 'Beden tablosuna dikkat edin; küçük beden almayın' uyarısı ekleyin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 10: Kısa geldi",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına 'Kısa kalıp uyarısı: Ürünün kalıbı normalden kısa olabilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 11: İlk giyimde bozuldu",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'Ürünün ilk giyimde bozulabileceği konusunda dikkatli olun' uyarısı ekleyin."
+    }
+  ]
+}

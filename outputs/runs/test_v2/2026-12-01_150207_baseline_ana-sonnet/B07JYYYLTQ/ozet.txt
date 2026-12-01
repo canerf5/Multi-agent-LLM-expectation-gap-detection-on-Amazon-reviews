@@ -1,0 +1,10 @@
+ASIN:         B07JYYYLTQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabıların standart bedenden en az bir ila 1,5 beden büyük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp uyarısı ekle: 'Kalıp büyük; normal numaranızdan yarım ila bir beden küçük almanız önerilir.' Ayrıca beden tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Ayakkabılar bir tam beden ile 1,5 beden arasında büyük geliyor; 10M alan müşteriye 11M gibi oturmuş.

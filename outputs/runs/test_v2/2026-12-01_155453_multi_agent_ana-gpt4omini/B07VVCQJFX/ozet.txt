@@ -1,0 +1,19 @@
+ASIN:         B07VVCQJFX
+gap_var:      Evet
+gap_tipleri:  Renk, Beden/Kalıp, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Renk: yorum 1, 5, 12, 13, 14 | sayfa iddiası: 'The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.'
+  - Beden/Kalıp: yorum 2, 3, 4, 8, 10 | sayfa iddiası: 'sleeveless, short vest'
+  - Kalite: yorum 9, 11, 15 | sayfa iddiası: 'bilgi yok'
+  - Görsel: yorum 6, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, gerçek gri leopar rengini vaat ediyor ama müşteriler renklerin fotoğraftakinden farklı olduğunu belirtiyor.
+öneriler:
+  - [Renk | değiştir] Renk açıklamasını güncelle; 'Gerçek gri leopar rengi, fotoğraftaki gibi değil' ifadesini ekle.
+      sayfa: 'The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.' | müşteri: Yorum 1, 5, 12, 13, 14: Renk fotoğraftakinden farklı.
+  - [Beden/Kalıp | değiştir] Beden ölçüleri hakkında daha net bilgi ver; 'Beden ölçüleri standart kalıplara göre küçük/büyük olabilir' ifadesini ekle.
+      sayfa: 'sleeveless, short vest' | müşteri: Yorum 2, 3, 4, 8, 10: Beden ölçüleri yanlış; çok küçük veya büyük.
+  - [Kalite | ekle] Ürün sayfasına 'Zipper kalitesi hakkında bilgi verin; ilk günden bozulma riski olabilir' notunu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 9, 11, 15: Zipper ilk günden bozuldu; kalitesiz görünüyor.
+  - [Görsel | ekle] Ürün sayfasına 'Ürün görseli, gerçek üründen farklılık gösterebilir' uyarısını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 7: Ürün fotoğraftaki görünümden farklı.

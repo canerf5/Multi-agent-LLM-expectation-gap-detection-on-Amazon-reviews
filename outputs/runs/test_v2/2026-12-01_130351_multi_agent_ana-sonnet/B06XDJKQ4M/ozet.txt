@@ -1,0 +1,10 @@
+ASIN:         B06XDJKQ4M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5, 6, 7 | sayfa iddiası: 'Pre shrunk for a great fit'
+ana_risk:     Sayfa "Pre shrunk for a great fit" diyerek iyi bir kalıp vaat ediyor, ancak müşteriler ürünün çocuk/genç bedeni gibi küçük geldiğini ve yetişkin beden tablosuna uymadığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Pre shrunk for a great fit" ifadesini kaldırıp yerine "Kalıp küçüktür; normal bedeninizden daha büyük beden almanız önerilir" uyarısını yaz ve beden tablosunu gerçek ürün ölçüleriyle güncelle.
+      sayfa: 'Pre shrunk for a great fit' | müşteri: Yorum 1, 2, 4, 5, 6, 7: Ürün beklenenden küçük geliyor, çocuk/genç bedeni gibi; beden tablosu yetişkin bedeni gösterse de normal yetişkin bedeni küçük kalıyor.

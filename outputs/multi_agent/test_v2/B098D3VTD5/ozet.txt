@@ -1,0 +1,13 @@
+ASIN:         B098D3VTD5
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 7 | sayfa iddiası: '100% Leather'
+  - Beden/Kalıp: yorum 6, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, %100 deri iddiasında bulunuyor ancak müşteriler kötü kalitede deri ile ilgili şikayet ediyor.
+öneriler:
+  - [Malzeme | değiştir] Deri kalitesinin yüksek olduğu bilgisi eklenmeli.
+      sayfa: '100% Leather' | müşteri: Yorum 1, 7: Kötü kalitede deri.
+  - [Beden/Kalıp | ekle] Bedenin küçük geldiğine dair bir uyarı eklenmeli; 'Bir beden büyük almanız önerilir'.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 8: Beden küçük geliyor.

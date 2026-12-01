@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "All Shoes Are Full Strictly Quality Control And Well-Packed Before Shipment."
+    }
+  ],
+  "ana_risk": "Kalite iddiası var, ancak müşteriler ayakkabıların destek ve dayanıklılık açısından yetersiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "All Shoes Are Full Strictly Quality Control And Well-Packed Before Shipment.",
+      "musteri_deneyimi": "Yorum 1, 3, 5: Ayakkabılar kalitesiz, destek yok ve çabuk yıpranıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrol sürecinin detaylarını ekleyin ve ürünün dayanıklılığı hakkında daha fazla bilgi verin."
+    }
+  ]
+}

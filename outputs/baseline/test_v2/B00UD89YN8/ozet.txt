@@ -1,0 +1,16 @@
+ASIN:         B00UD89YN8
+gap_var:      Evet
+gap_tipleri:  Kalite, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2, 3, 4, 10, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 8, 12 | sayfa iddiası: 'They are not leather!'
+  - Dayanıklılık: yorum 2, 7, 9, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu vaat ediyor; ancak müşteriler, ürünlerin kısa sürede bozulduğunu ve kalitesiz olduğunu bildiriyor.
+öneriler:
+  - [Kalite | ekle] Ürünün kalitesi hakkında bilgi ekle; 'Ürünler yoğun kullanımda hızlıca bozulabilir' gibi bir uyarı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4, 10, 13: Kalite çok kötü, kısa sürede bozuluyor.
+  - [Malzeme | değiştir] Ürünün malzemesi hakkında net bilgi ver; '100% Synthetic' ifadesini vurgula.
+      sayfa: 'They are not leather!' | müşteri: Yorum 8, 12: Ürünün deri olmadığı belirtilmeli.
+  - [Dayanıklılık | ekle] Ürünün dayanıklılığı hakkında bilgi ekle; 'Ürünler yoğun kullanımda hızlıca aşınabilir' gibi bir uyarı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 7, 9, 10: Ürünlerin dayanıklılığı hakkında bilgi ekle.

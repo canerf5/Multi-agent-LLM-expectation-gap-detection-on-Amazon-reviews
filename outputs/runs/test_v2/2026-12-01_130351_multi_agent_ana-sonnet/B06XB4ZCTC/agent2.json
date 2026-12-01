@@ -1,0 +1,58 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Kalite",
+      "ozet": "Bağcıkların geçtiği altın halkaların altında kumaş birleşmemiş, üretim hatası var; ürünün orijinal olmadığı şüphesi",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Sırt askıları sırttaki yağı belirginleştiriyor, sosis görünümü veriyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Yanlış ürün geldi; yüksek yakalı model gönderildi",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "10 beden büyük geldi, 8 bedenle arası uymadı",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Mayo yeni ürün olarak yırtık/hasarlı geldi (üst ön kısım yırtık)",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Genel olarak duruşunu/oturuşunu beğenmedi, ayrıntı yok",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B00MNAEA0Q
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 7, 9, 12, 13, 15 | sayfa iddiası: 'It will get softer with each wash because of the quality of Turkish Cotton'
+  - Dayanıklılık: yorum 3, 5, 6, 8, 11 | sayfa iddiası: 'You may conveniently wash your luxurious bathrobe with other clothes'
+ana_risk:     Sayfa kumaşın cildi yormadığını ve her yıkamada yumuşayacağını, rahatça yıkanabileceğini vaat ederken müşteriler bornozu sert/kaşındırıcı buluyor ve birkaç yıkama ya da haftalık kullanımda iplik çözülmesi, sökülme ve ilmeklerin çekilmesi yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] 'Her yıkamada yumuşar' iddiasını kaldır; yerine havlu dokusunun kalınlığı ve dokunuş hissi (kaba/sert olabileceği) hakkında gerçekçi bir not yaz, kumaş gramajını ekle.
+      sayfa: 'It will get softer with each wash because of the quality of Turkish Cotton' | müşteri: Yorum 7, 12, 15: Kumaş yıkamadan sonra bile sert, kaba ve kaşındırıcı; Yorum 9, 13: Havlu kumaşı kaba ve beklenenden ince.
+  - [Dayanıklılık | değiştir] 'Diğer çamaşırlarla rahatça yıkanabilir' ifadesini kaldır; yerine ilmek/iplik çıkması ve çekilmesi olabileceğine dair bakım uyarısı ekle (ör. hassas programda ve başka kıyafetlerden ayrı yıkayın).
+      sayfa: 'You may conveniently wash your luxurious bathrobe with other clothes' | müşteri: Yorum 3, 5, 6, 8, 11: Birkaç yıkama veya haftalar/aylar içinde iplikler çözüldü, dikişler söküldü, kumaş ilmekleri çekildi ve aşındı.

@@ -1,0 +1,10 @@
+ASIN:         B08P2FTTY6
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 3, 4 | sayfa iddiası: 'synthetic-and-rubber'
+ana_risk:     Sayfa, kullanılan malzemenin kalitesiz olduğunu iddia eden yorumlarla çelişiyor.
+öneriler:
+  - [Malzeme | değiştir] Sayfada kullanılan malzeme kalitesizdir; bu konuda daha net bilgi verin.
+      sayfa: 'synthetic-and-rubber' | müşteri: Yorum 3, 4: Kullanılan malzeme kalitesiz.

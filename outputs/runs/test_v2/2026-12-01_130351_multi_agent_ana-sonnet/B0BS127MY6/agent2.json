@@ -1,0 +1,50 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Elbise çok küçük geliyor; 3 beden büyük sipariş edilmesine rağmen küçük kaldı, yanlış beden gönderildi",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Arka bağlama kurdelesi eksik geldi ve elbise etkinlikten sonra çok geç teslim edildi; kısmi iade yapıldı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    },
+    {
+      "tip": null,
+      "ozet": "Satıcı iade sürecini yürütmedi, iade etiketi vermedi, kısmi iade teklif etti, 5 yıldızlı yorum istedi",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Elbise kızına uymadı; resimden neyin uyacağını anlamak imkansız",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Elbise kızı için fazla uzun geldi",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

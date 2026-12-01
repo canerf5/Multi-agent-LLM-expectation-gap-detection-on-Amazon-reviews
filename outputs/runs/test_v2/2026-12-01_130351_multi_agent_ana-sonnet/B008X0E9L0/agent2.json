@@ -1,0 +1,68 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Üründe güçlü kimyasal koku var",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Alt kısım fotoğrafta bol/dökümlü görünüyor ama gerçekte büzgülü; kalıp geniş siluet veriyor, hamile bluzu gibi çan şeklinde duruyor",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftakiyle aynı değil",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel kalite kötü, fiyatına rağmen kalitesiz",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Yorum olumlu; küçük beden aldı, bir sonraki sefer daha büyük ve uzun isteyecek (şikayet değil, kişisel tercih)",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş cildi kaşındırıyor, kimyasal tepki ve kurdeşen yapıyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Etek ucu ve kol ağızları dikiş aralarından yıpranıp param param oldu",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

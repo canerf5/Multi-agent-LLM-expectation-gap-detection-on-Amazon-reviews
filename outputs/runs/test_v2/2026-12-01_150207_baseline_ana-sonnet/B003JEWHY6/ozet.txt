@@ -1,0 +1,13 @@
+ASIN:         B003JEWHY6
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 3, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 4 | sayfa iddiası: 'Rubber'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler botların birkaç ay ya da en fazla 20 kullanımda çatlayıp ayrıldığını ve suyun içeri girdiğini bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Kauçuk yüzeyin ve taban-burun birleşim yerinin sık kullanımda çatlama/ayrılma yaptığına dair müşteri geri bildirimini yansıtan bir kullanım ömrü ve bakım notu ekle; ürünün yağmurda ne kadar sık kullanıma uygun olduğunu belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3, 5: Botlar kısa sürede çatlıyor, yarılıyor veya dikiş yerinden ayrılıyor; yaklaşık 2 ay ile 6 ay (yaklaşık 20 kullanım) içinde bozulma görülmüş.
+  - [Malzeme | değiştir] Malzeme bilgisini koku konusunda uyarı içerecek şekilde güncelle: 'Kauçuk malzeme ilk kullanımda güçlü koku yapabilir; giymeden önce bir süre havalandırın.'
+      sayfa: 'Rubber' | müşteri: Yorum 2, 4: Bot kutudan çıktığında çok güçlü kauçuk/plastik kokusu var; koku dolabı kaplıyor ve uzun süre havalandırmak gerekiyor.

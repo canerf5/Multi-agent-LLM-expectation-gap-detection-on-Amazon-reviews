@@ -1,0 +1,56 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Renk",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada renk, kalite ve malzeme ile ilgili iddialar yok; ancak müşteriler renk, kalite ve malzeme ile ilgili sorunlar yaşıyorlar.",
+  "oneriler": [
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1: Renk fotoğraftaki gibi değil",
+      "islem": "ekle",
+      "duzeltme": "Ürünün renk seçenekleri hakkında bilgi ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Kalite çok ucuz",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında daha net bilgi ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Sürekli tüy döküyor",
+      "islem": "ekle",
+      "duzeltme": "Malzemenin tüy dökme durumu hakkında bilgi ekleyin."
+    }
+  ]
+}

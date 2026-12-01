@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kumaş/malzeme hakkında bilgi yok; müşteriler kumaşın çok ince ve dökümlü olduğunu, giyince desenin kaybolup şeffaf görünüm oluştuğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş çok ince ve zayıf; kışlık için yetersiz, giyilince esneyip şeffaf çizgiler görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Kumaş kompozisyonunu ve kalınlığını ekle; kumaşın ince olduğunu, giyildiğinde esneyince desenin kaybolup açık tenlerde şeffaf görünebildiğini, kışın uzun tunik veya kazakla giyilmesi gerektiğini belirt."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B07XBJPZ73
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4 | sayfa iddiası: 'If you wear the L size in normal, please choose the XL, run one size up.'
+ana_risk:     Beden ve kalıp iddiası var, ancak müşteriler ürünün küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden önerisini daha net ifade et; 'Normalde L giyiyorsanız, 2 beden büyük almanız önerilir.' yaz.
+      sayfa: 'If you wear the L size in normal, please choose the XL, run one size up.' | müşteri: Yorum 1, 2, 3, 4: Bedenler küçük geliyor.

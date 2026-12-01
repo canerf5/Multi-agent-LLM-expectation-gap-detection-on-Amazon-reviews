@@ -1,0 +1,15 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 3 hem Beden/Kalıp hem Renk için sayılmış",
+    "tek konu kuralı: yorum 6 hem Beden/Kalıp hem Renk için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B07WVQ83NN",
+  "split": "test_v2",
+  "run_id": "2026-12-01_150207_baseline_ana-sonnet",
+  "n_reviews": 9,
+  "sure_duvar_sn": 10.224,
+  "time": "2026-12-01T12:51:07+00:00"
+}

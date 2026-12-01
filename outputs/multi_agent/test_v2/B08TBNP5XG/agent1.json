@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Ethylene Vinyl Acetate sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft EVA Sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Microfiber Leather:Lightweight materials.Comfortable to wear.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Wrap Toe &Flexible Non-slip Sole design.Protect your child,safe to walk in daily life.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "HOOk&LOOP:Fit for wearing and Adjustable.Easy to take on&Off",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Suitable for daily walking,sport.beach,a good gift for your child in summer.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

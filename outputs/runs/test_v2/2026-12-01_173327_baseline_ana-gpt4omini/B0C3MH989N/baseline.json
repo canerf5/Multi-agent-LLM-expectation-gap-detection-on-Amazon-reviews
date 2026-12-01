@@ -1,0 +1,58 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "Super lightweight fit for comfort."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesinin yüksek olduğunu ve konforlu bir oturuş sunduğunu vaat ediyor; ancak müşteriler kalitesiz ve rahat olmayan bir ürün aldıklarını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Super lightweight fit for comfort.",
+      "musteri_deneyimi": "Yorum 3: Ayakkabı numaram 11 ama çoraplar topukta kısa kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Çorapların kalıbının küçük olduğu ve ayakkabı numarası 6-12 arası için uygun olduğu bilgisi eklenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 5: Kalite çok düşük, rahat değil, çabuk yırtılıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesiz olduğu ve çabuk yıprandığına dair uyarı eklenmeli."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5: Çoraplar 2-3 giyimde delik açıyor.",
+      "islem": "ekle",
+      "duzeltme": "Kullanılan malzemenin kalitesi hakkında daha net bilgi verilmeli."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+ASIN:         B06XSX3SM4
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

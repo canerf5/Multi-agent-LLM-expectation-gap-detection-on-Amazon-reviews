@@ -1,0 +1,73 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ayakkabı birkaç hafta/maç kullanımda parçalanıyor, taban ayrılıyor, çivi (krampon) aşınıyor",
+      "yorum_numaralari": [
+        2,
+        6,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Bağcıklar elde parçalandı, ilk kullanımda dağıldı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı büyük geliyor, burun kısmı geniş/uzun, beden tablosu doğru değil",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban çok ince, çiviler ayaktan hissediliyor, taban sert ve rahatsız",
+      "yorum_numaralari": [
+        9,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Malzeme plastik gibi, deri veya sentetik deri değil",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Satın alma sonrası iade süresinin geçmesi, iade yapılamaması",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Belirsiz genel memnuniyetsizlik ('aşınma ve kalıp hiç iyi değil')",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

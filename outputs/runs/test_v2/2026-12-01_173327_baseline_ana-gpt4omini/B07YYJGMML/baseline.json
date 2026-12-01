@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalıbı hakkında bilgi vermiyor; müşteriler kalıbın küçük olduğunu ve kalitenin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1: Kalıbı küçük, 11 numara tam oturmuyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında bilgi ekleyin; 'Kalıp küçük, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Kalite düşük, ürünün kullanılmış geldiği ve çabuk bozulacağı belirtiliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında bilgi ekleyin; 'Ürünlerin dayanıklılığı hakkında bilgi verin.'"
+    }
+  ]
+}

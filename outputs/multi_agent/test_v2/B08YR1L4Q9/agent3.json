@@ -1,0 +1,32 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Elastic, durable, make it easy to full on and very comfortable to wear."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kaliteli ve dayanıklı olduğunu iddia ediyor; ancak müşteriler yazıların ilk kullanımda veya birkaç yıkamada çıktığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Elastic, durable, make it easy to full on and very comfortable to wear.",
+      "musteri_deneyimi": "Yazılar ilk kullanımda veya birkaç yıkamada çıkıyor; Yorum 1, 2, 5, 6, 7, 8, 9.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesinin daha iyi olduğunu belirtmek için 'Yazılar dayanıklıdır ve yıkamaya karşı dirençlidir.' ifadesini ekleyin."
+    }
+  ]
+}

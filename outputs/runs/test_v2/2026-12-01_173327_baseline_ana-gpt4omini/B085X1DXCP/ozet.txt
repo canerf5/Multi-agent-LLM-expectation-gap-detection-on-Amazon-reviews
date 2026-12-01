@@ -1,0 +1,16 @@
+ASIN:         B085X1DXCP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 9, 12, 15 | sayfa iddiası: "MENS FIT: This is a fitted men's shirt made of ring spun cotton."
+  - Kalite: yorum 1, 2, 7, 10, 11, 14 | sayfa iddiası: 'SUPERIOR DESIGN: All our tees are designed and printed in the USA. We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability.'
+  - Malzeme: yorum 1, 13, 14 | sayfa iddiası: 'They are made from ringspun cotton to get that comfortable vintage fit and feel.'
+ana_risk:     Sayfa, beden kalıbı ve kalite ile ilgili somut iddialarda bulunuyor; ancak müşteriler, ürünün kalıbının yanlış olduğunu ve kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında daha net bilgi verin; 'Yıkama sonrası küçülme riski var, bir beden büyük almanız önerilir.' ekleyin.
+      sayfa: "MENS FIT: This is a fitted men's shirt made of ring spun cotton." | müşteri: Yorum 4, 9, 12, 15: Beden kalıbı yanlış; yıkama sonrası küçülüyor.
+  - [Kalite | değiştir] Kalite ile ilgili iddiaları gözden geçirin; 'Ürün yıkama sonrası bozulma riski taşımaktadır.' uyarısını ekleyin.
+      sayfa: 'SUPERIOR DESIGN: All our tees are designed and printed in the USA. We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability.' | müşteri: Yorum 1, 2, 7, 10, 11, 14: Kalite düşük; yıkama sonrası bozuluyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Ürün ince ve hafif bir kumaştan yapılmıştır.' ekleyin.
+      sayfa: 'They are made from ringspun cotton to get that comfortable vintage fit and feel.' | müşteri: Yorum 1, 13, 14: Malzeme kalitesi düşük; ince ve dayanıksız.

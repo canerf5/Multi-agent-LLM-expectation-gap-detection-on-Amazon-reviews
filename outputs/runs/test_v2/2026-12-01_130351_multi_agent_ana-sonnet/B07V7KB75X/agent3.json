@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        9,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "cushioned footbed"
+    }
+  ],
+  "ana_risk": "Sayfa \"cushioned footbed\" vaat ediyor, ancak müşteriler tabanda minder/dolgu olmadığını ve ayakkabının sert olduğunu söylüyor; ayrıca sayfada kalıbın büyük geldiğine dair bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "cushioned footbed",
+      "musteri_deneyimi": "Yorum 3, 8: Tabanda minder/dolgu yok, ayakkabı sert ve rahatsız, ayak ucunda ağrı yapıyor, yastıklama yok.",
+      "islem": "kaldır",
+      "duzeltme": "\"cushioned footbed\" ifadesini sayfadan kaldır; yerine taban yapısını gerçeğe uygun anlat (tabanda belirgin minder/dolgu yok, taban sert) ve taban dolgusu bilgisini net yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5, 6, 9, 11, 15: Ayakkabı büyük/bol geliyor, kalıp büyük; yarım ya da 1-2 numara küçük alınması gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasının başına ve beden tablosunun yanına kalıp uyarısı ekle: \"Kalıp büyük; yarım ya da 1-2 numara küçük almanız önerilir.\""
+    }
+  ]
+}

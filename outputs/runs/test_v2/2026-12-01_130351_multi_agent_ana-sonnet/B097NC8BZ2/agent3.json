@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "Prewashed fabric for added softness"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        8
+      ],
+      "sayfa_iddiasi": "Smooth flatlock seams, zipper with protective tab"
+    }
+  ],
+  "ana_risk": "Sayfa 'Prewashed fabric for added softness' diyerek ekstra yumuşaklık vaat ediyor, ancak müşteriler kumaşı sert/kaba buluyor ve ilk yıkamada tüylenme yaşıyor; ayrıca 'Smooth flatlock seams, zipper with protective tab' vaadine rağmen fermuar çevresinde dikiş delikleri ve ilk günden bozuk fermuar bildiriliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Prewashed fabric for added softness",
+      "musteri_deneyimi": "Yorum 1, 7: Kumaş yeterince yumuşak değil, sert/kaba geliyor; ilk yıkamada tüylenme (pilling) görülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Önceden yıkanmış kumaşın 'ekstra yumuşak' olduğu ifadesini kaldırıp daha ölçülü yaz; kumaşın dokusunun bazı kullanıcılarca sert bulunabildiğini ve ilk yıkamada tüylenme olabileceğini belirt, bakım talimatına yıkama önerisi ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Smooth flatlock seams, zipper with protective tab",
+      "musteri_deneyimi": "Yorum 2, 8: Fermuar boyunca dikiş delikleri oluşmuş, dikiş işçiliği kötü; bir ürünün fermuarı ilk kullanımdan önce, yıkandıktan sonra bozuk çıkmış.",
+      "islem": "değiştir",
+      "duzeltme": "Dikişlerin ve fermuarın kusursuz olduğu izlenimi veren ifadeyi yumuşat; ilk kullanımdan önce fermuarı ve fermuar çevresi dikişleri kontrol etmeyi öneren bir not ekle."
+    }
+  ]
+}

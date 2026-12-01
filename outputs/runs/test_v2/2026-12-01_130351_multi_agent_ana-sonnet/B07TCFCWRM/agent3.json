@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "9-10 M US"
+    }
+  ],
+  "ana_risk": "Sayfada tabanın dayanıklılığı hakkında bilgi yokken müşteriler tabanın günler veya haftalar içinde çatlayıp ayrıldığını, kalıbın da dar olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 7, 9, 10, 11, 12: Taban günler, haftalar veya aylar içinde çatlıyor, yarılıyor ya da ayrılıyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya taban dayanıklılığıyla ilgili bir uyarı ekle: bazı kullanıcılar tabanın kısa sürede çatladığını veya ayrıldığını bildirdi. Taban malzemesinin türünü ve kullanım ömrü beklentisini de yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "9-10 M US",
+      "musteri_deneyimi": "Yorum 4, 5: Kalıp dar; ayak üstü kısmı çok sıkı, ayak zor giriyor veya bir beden büyük alınsa da sıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden bilgisinin yanına kalıp uyarısı ekle: kalıp dardır, ayak üstü kısmı sıkıdır; geniş ayaklı kullanıcılar bir beden büyük almalı. Bir beden büyük alsa da sıkıldığını söyleyen kullanıcılar olduğunu belirt."
+    }
+  ]
+}

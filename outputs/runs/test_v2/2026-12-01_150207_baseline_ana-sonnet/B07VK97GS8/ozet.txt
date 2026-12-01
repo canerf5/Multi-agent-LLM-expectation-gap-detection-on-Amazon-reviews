@@ -1,0 +1,10 @@
+ASIN:         B07VK97GS8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'FIT / True to size, please refer to our size chart for best fit.'
+ana_risk:     Sayfa "FIT / True to size, please refer to our size chart for best fit." diyerek bedenin tam oturduğunu vaat ediyor, ancak müşteriler ayakkabının beklenenden büyük geldiğini ve yarım numara büyük alınması gerektiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'True to size' ifadesini kaldırıp 'Kalıp büyük geliyor; yarım numara küçük alınması önerilir' notu ekle.
+      sayfa: 'FIT / True to size, please refer to our size chart for best fit.' | müşteri: Yorum 1, 3: Ayakkabı beklenenden büyük geliyor; bir yorum 'true size değil, yarım numara büyük alın' diyor.

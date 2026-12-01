@@ -1,0 +1,13 @@
+ASIN:         B07J4MDBM9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 10, 11, 12 | sayfa iddiası: 'waist band ensure a perfect fit.'
+  - Malzeme: yorum 2, 3, 9, 6 | sayfa iddiası: 'High quality and soft material provide a comfortable wearing, waist band ensure a perfect fit.'
+ana_risk:     Sayfa, bel kısmının sıkı olmayacağını ve kumaşın yumuşak olacağını vaat ediyor; ancak müşteriler bel kısmının çok sıkı olduğunu ve kumaşın kalın, ağır ve şeffaf olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bel kısmının sıkı olabileceği bilgisini ekleyin.
+      sayfa: 'waist band ensure a perfect fit.' | müşteri: Yorum 4, 10, 11, 12: Ürün belirtilen ölçülere uymuyor, çok büyük geliyor.
+  - [Malzeme | değiştir] Kumaşın kalın ve ağır olabileceği bilgisini ekleyin.
+      sayfa: 'High quality and soft material provide a comfortable wearing, waist band ensure a perfect fit.' | müşteri: Yorum 2, 3, 6, 9: Kumaş çok kalın, ağır ve şeffaf.

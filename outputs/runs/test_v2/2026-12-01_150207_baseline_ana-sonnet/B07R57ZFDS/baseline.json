@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        6,
+        10
+      ],
+      "sayfa_iddiasi": "Loose Fit"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable."
+    }
+  ],
+  "ana_risk": "Sayfa 'Loose Fit' vaat ederken müşteriler ürünün çok kısa ve beden olarak küçük geldiğini (XL'in Medium gibi olması) belirtiyor; ayrıca 'Just Like a Chiffon. Comfortable and Soft' denmesine rağmen kumaşı plastik gibi ve sert/kırçıllı buluyorlar.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Loose Fit",
+      "musteri_deneyimi": "Yorum 4, 6, 10: XL beden Medium gibi geliyor, ürün ortalama biri için fazla kısa ve kare kesim.",
+      "islem": "değiştir",
+      "duzeltme": "'Loose Fit' ifadesini kaldırıp 'Beden küçük geliyor; bir beden büyük alın, boy kısadır' uyarısı ekleyin ve ürün boyu ile göğüs ölçülerini içeren bir beden tablosu koyun."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable.",
+      "musteri_deneyimi": "Yorum 3, 8: Kumaş plastik gibi hissediliyor, dokusu sert/çıtır çıtır.",
+      "islem": "değiştir",
+      "duzeltme": "'Comfortable and Soft' ve 'Just Like a Chiffon' ifadelerini kaldırın; gerçek kumaş dokusunu (hafif, kolay buruşan, sert dokulu olabilir) ve kumaş kalınlığı bilgisini yazın."
+    }
+  ]
+}

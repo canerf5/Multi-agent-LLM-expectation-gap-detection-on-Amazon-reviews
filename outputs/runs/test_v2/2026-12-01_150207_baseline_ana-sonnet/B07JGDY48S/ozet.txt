@@ -1,0 +1,10 @@
+ASIN:         B07JGDY48S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 5, 8, 9, 11 | sayfa iddiası: 'Length:75cm/29.5", over knee high stretchable socks fit most of people.'
+ana_risk:     Sayfa "over knee high stretchable socks fit most of people" diye vaat ederken müşteriler çorapların diz üstüne ulaşmadığını, uyluk için dar/küçük geldiğini ve sadece ince bacaklara uyduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "fit most of people" ifadesini kaldır; yerine "Uzun boylu kullanıcılarda diz üstüne ulaşmayabilir, dize kadar gelebilir. Uyluk kısmı dardır, ince bacaklara uygundur; geniş bacaklar için uygun değildir" notunu ekle.
+      sayfa: 'Length:75cm/29.5", over knee high stretchable socks fit most of people.' | müşteri: Yorum 1, 9: Düşündüklerinden kısa, 1,68 m boyunda biri için sadece dize kadar geliyor. Yorum 4, 5, 8, 11: Uyluklar için dar, sadece ince bacaklara veya çocuklara uygun, yeterince esnemiyor.

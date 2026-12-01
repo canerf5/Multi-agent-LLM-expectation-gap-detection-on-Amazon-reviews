@@ -1,0 +1,13 @@
+ASIN:         B093S5T1T4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'Cushioned insole, lightweight components, flexible sole and breathable linings.'
+  - Kalite: yorum 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabının konforlu ve hafif olduğunu iddia ediyor; ancak müşteriler ayakkabının rahat olmadığını ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi ver; 'dar kalıp' ifadesini gözden geçir.
+      sayfa: 'Cushioned insole, lightweight components, flexible sole and breathable linings.' | müşteri: Yorum 2: Ayakkabı dar kalıp değil, çok geniş geliyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekle; 'kalite sorunları yaşanabilir' uyarısı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4: Ayakkabı kalitesiz ve rahat değil.

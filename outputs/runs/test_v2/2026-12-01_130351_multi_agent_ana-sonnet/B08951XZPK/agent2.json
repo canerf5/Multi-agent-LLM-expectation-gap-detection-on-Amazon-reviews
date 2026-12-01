@@ -1,0 +1,122 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden aynı olmasına rağmen iç çamaşırı beklenenden çok dar/küçük geliyor (1-2 beden küçük, fazla sıkı)",
+      "yorum_numaralari": [
+        7,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş polyester, plastik gibi sert/pürüzlü ve nem çekmiyor; sayfadaki 'süper yumuşak nem emici kumaş' iddiasıyla çelişiyor",
+      "yorum_numaralari": [
+        4,
+        7,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ballpark pouch/iç kanatların kumaşı kaşındırıyor, pürüzlü ve sert; pamuk yumuşak değil",
+      "yorum_numaralari": [
+        2,
+        3,
+        8,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ballpark pouch kesimi rahatsız ediyor, sıkıştırıyor, dikiş çiziyor ve pouch çok küçük",
+      "yorum_numaralari": [
+        1,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kasık ile bel bandı arası kısa, iç çamaşırı düşecek gibi duruyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Vibe modeline göre kalıp farklı, rahat değil",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Vibe sanılarak alınmış, ön yırtmaç (fly) var; müşteri dikkatsizliği/kişisel tercih",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Paket açılmış gelmiş",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    },
+    {
+      "tip": null,
+      "ozet": "Satın alındıktan sonra iade edilemiyor, para boşa gitti",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Fiyatına değmiyor, pahalı",
+      "yorum_numaralari": [
+        1,
+        3,
+        8
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel kalite çok kötü, ürünler arasında kalite tutarsız, 'çöp'",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Genel rahatsızlık/rahat değil, somut sebep belirtilmemiş",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

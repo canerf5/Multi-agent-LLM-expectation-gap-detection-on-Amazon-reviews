@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        8
+      ],
+      "sayfa_iddiasi": "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12)."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "100 PERCENT COTTON SOCKS WOMEN - Buster Brown non elastic socks for women made from hypo-allergenic, 100% cotton for sensitive feet are recommended for those with allergies to synthetic fibers."
+    }
+  ],
+  "ana_risk": "Sayfada 100% pamuk olduğu iddiası var, ancak müşteriler soketlerin ince olduğunu ve 100% pamuk olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12).",
+      "musteri_deneyimi": "Yorum 1, 8: Soketler çok büyük ve bol geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının daha dar olduğunu belirtin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100 PERCENT COTTON SOCKS WOMEN - Buster Brown non elastic socks for women made from hypo-allergenic, 100% cotton for sensitive feet are recommended for those with allergies to synthetic fibers.",
+      "musteri_deneyimi": "Yorum 2, 3: Soketler çok ince ve kullanışsız.",
+      "islem": "değiştir",
+      "duzeltme": "Soketlerin kalitesinin daha iyi olduğunu belirtin."
+    }
+  ]
+}

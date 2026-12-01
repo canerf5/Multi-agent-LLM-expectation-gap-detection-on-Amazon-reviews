@@ -1,0 +1,10 @@
+ASIN:         B07R38WR53
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 3 | sayfa iddiası: 'Elastic Sole can spread the impact evenly and reduce the load on the feet, allows your feet comfort all day.'
+ana_risk:     Sayfa elastik tabanın darbeyi yayarak ayağın yükünü azalttığını ve gün boyu konfor sağladığını vaat ederken müşteriler tabanın ince köpük gibi olduğunu, destek ve yastıklama sunmadığını ve uzun kullanımda ayak ile sırt ağrısı yaptığını söylüyor.
+öneriler:
+  - [Malzeme | değiştir] 'allows your feet comfort all day' ve darbeyi eşit yaydığı ifadesini kaldır; yerine taban ince ve hafif köpük yapıdadır, yastıklaması sınırlıdır, uzun süre ayakta kalmak için ek destek gerekebilir notunu yaz.
+      sayfa: 'Elastic Sole can spread the impact evenly and reduce the load on the feet, allows your feet comfort all day.' | müşteri: Yorum 1, 3: Tabanda destek ve yastıklama yok, taban ince köpük gibi; uzun süre giyince ayak ve sırt ağrıtıyor.

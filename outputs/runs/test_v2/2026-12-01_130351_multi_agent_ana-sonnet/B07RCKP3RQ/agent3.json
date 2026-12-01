@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail"
+    }
+  ],
+  "ana_risk": "Sayfa premium su geçirmez deri veya süet üst malzeme vaat ederken müşteriler botu plastik hissi veren, pürüzsüz ve fotoğraftaki süet görünümden farklı buluyor; ayrıca sayfada burun kısmının darlığı konusunda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail",
+      "musteri_deneyimi": "Yorum 5, 10: Malzeme plastik hissi veriyor, beklenen kalitede değil.",
+      "islem": "değiştir",
+      "duzeltme": "Her renk/model seçeneği için üst malzemeyi ayrı ayrı belirt (deri, süet veya sentetik kaplamalı deri) ve pürüzsüz yüzeyli versiyonda 'premium deri veya süet' ifadesini kaldırıp gerçek yüzey dokusunu yaz."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 7: Fotoğraftaki süet görünümlü bot yerine pürüzsüz, kauçuk/plastik görünümlü, neredeyse siyah bot geldi.",
+      "islem": "ekle",
+      "duzeltme": "Seçilen renk için gerçek ürünün pürüzsüz, koyu/siyaha yakın yüzeyini gösteren fotoğraflar ekle; süet görünümlü fotoğrafları yalnızca gerçekten süet olan varyantta kullan ve 'yüzey görünümü ürün seçeneğine göre değişir' notu ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 6: Burun kısmı dar, ayakkabı genel olarak dar geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden bölümüne 'Kalıp özellikle burun kısmında dardır; geniş ayaklar için bir beden büyük alınması önerilir' notu ekle."
+    }
+  ]
+}

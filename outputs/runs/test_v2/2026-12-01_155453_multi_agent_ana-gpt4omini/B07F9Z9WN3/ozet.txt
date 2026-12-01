@@ -1,0 +1,13 @@
+ASIN:         B07F9Z9WN3
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 6, 7, 8 | sayfa iddiası: "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry."
+  - Beden/Kalıp: yorum 4, 9, 12 | sayfa iddiası: 'ELASTIC WAISTBAND WITH DRAWSTRING - Wide elastic waistband with external drawcord offers a personalized fit and increases the range of waist line,no rolling up or down when you wear this jogger pants.'
+ana_risk:     Sayfada belirtilen kumaş içeriği doğru değil, ayrıca bel kısmı çok sıkı ve oturuşu rahatsız.
+öneriler:
+  - [Malzeme | değiştir] Kumaş içeriği hakkında doğru bilgi verin.
+      sayfa: "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry." | müşteri: Yorum 2, 6, 7, 8: Ürün açıklamasında belirtilen kumaş içeriği doğru değil.
+  - [Beden/Kalıp | değiştir] Bel kısmının daha esnek olduğu bilgisini ekleyin.
+      sayfa: 'ELASTIC WAISTBAND WITH DRAWSTRING - Wide elastic waistband with external drawcord offers a personalized fit and increases the range of waist line,no rolling up or down when you wear this jogger pants.' | müşteri: Yorum 4, 9, 12: Bel kısmı çok sıkı, oturuşu rahatsız.

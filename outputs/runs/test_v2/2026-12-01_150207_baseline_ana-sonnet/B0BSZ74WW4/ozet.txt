@@ -1,0 +1,19 @@
+ASIN:         B0BSZ74WW4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4 | sayfa iddiası: "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size"
+  - Malzeme: yorum 5, 10, 15 | sayfa iddiası: 'the plush LiteRide foam footbed delivers support and cushioning where your feet need it most'
+  - Kalite: yorum 6, 8, 11, 12 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 7, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "relaxed fit" vaat ederken müşteriler ayakkabının dar ve küçük geldiğini, ayrıca tabanda yeterli yastıklama olmadığını, iç kısımda keskin kenar/dikiş bulunduğunu ve bağcık deliklerinin yırtıldığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Relaxed fit" ifadesini kaldırıp "Kalıp dar ve küçük geliyor, geniş ayaklar için uygun değil; bir beden büyük alın" uyarısı yazın.
+      sayfa: "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size" | müşteri: Yorum 2, 3, 4: Ayakkabı dar ve küçük geliyor, çorapla bile giyilmiyor, geniş ayaklara uymuyor.
+  - [Malzeme | değiştir] Yastıklama ve "plush" ifadesini yumuşatıp taban yapısını açıkça yazın: tabanda çıkıntılı doku var, taban nispeten sert ve ince hissedilebilir. Taban kalınlığı bilgisini ekleyin.
+      sayfa: 'the plush LiteRide foam footbed delivers support and cushioning where your feet need it most' | müşteri: Yorum 5, 10, 15: Taban sert ve az yastıklı, tabandaki çıkıntılar ayağı acıtıyor, ayakkabı katı hissediliyor.
+  - [Kalite | ekle] Sayfaya iç kısımdaki sert plastik arka parça ve iç kenarların bazı kullanıcılarda ayağa batabileceği uyarısını, ayrıca iç kısmı gösteren bir görsel ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 8, 11, 12: İçeride batan dikiş, keskin plastik kenarlar, arkada sert plastik parça ve pürüzlü kenarlar ayağı yaralıyor.
+  - [Dayanıklılık | ekle] Bağcık deliklerinin güçlendirilmediğini ve yoğun kullanımda yırtılabileceğini belirten bir not ekleyin; bağcık deliği yapısını gösteren yakın çekim görsel koyun.
+      sayfa: 'bilgi yok' | müşteri: Yorum 7, 13: Bağcık delikleri güçlendirilmediği için bir-üç ay içinde yırtıldı veya bağcık delikten çekildi.

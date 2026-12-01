@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        6,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        7,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        8,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün konfor ve kalitesini vurguluyor; ancak müşteriler, ayakkabıların rahatlık ve kalite açısından beklentilerini karşılamadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 6, 9, 10: Beden ölçüleri tutarsız, ayakkabılar büyük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden ölçüleri hakkında daha net bilgi ver; 'Beden ölçüleri standart dışı olabilir, bir beden küçük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 7, 12, 15: Kalite düşmüş, ayakkabılar kısa sürede bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında daha net bilgi ver; 'Ürün kalitesi önceki modellerle kıyaslandığında düşmüş olabilir' notu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 8, 11, 14: Malzeme kalitesi düşük, ayakkabılar kötü kokuyor.",
+      "islem": "ekle",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi ver; 'Ayakkabılar suya maruz kaldığında kötü koku yapabilir' notu ekleyin."
+    }
+  ]
+}

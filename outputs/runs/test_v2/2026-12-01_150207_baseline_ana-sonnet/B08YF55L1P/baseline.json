@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Durable rubber outsole for added traction"
+    }
+  ],
+  "ana_risk": "Sayfa \"Durable rubber outsole for added traction\" diyor, ancak müşteriler yeni üründe kauçuk dikişin ayrıldığını, tabanda yapışkan lekesi olduğunu ve logonun ortada olmadığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Durable rubber outsole for added traction",
+      "musteri_deneyimi": "Yorum 1, 2: Kauçuk dikiş ayrılıyor, taban ile ayakkabı arasında yapışkan lekesi var, logo ortada değil ve iki ayakkabı birbirinin aynısı görünmüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Durable rubber outsole\" ifadesini kaldırıp yerine sadece tabanın kauçuk olduğunu belirten nötr bir ifade yaz; taban ve dikiş birleşimini gösteren yakın çekim görsel ekle."
+    }
+  ]
+}

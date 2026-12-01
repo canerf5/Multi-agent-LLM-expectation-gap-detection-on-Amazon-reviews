@@ -1,0 +1,19 @@
+ASIN:         B08DFDP2XH
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Renk, Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3, 6, 9, 11 | sayfa iddiası: 'the ladies’ pajama sets handle well in the wash without losing shape or running color.'
+  - Renk: yorum 12, 14 | sayfa iddiası: 'the ladies’ pajama sets handle well in the wash without losing shape or running color.'
+  - Kalite: yorum 4, 8 | sayfa iddiası: 'Everything from the stitching to the hem lining is beautifully done'
+  - Beden/Kalıp: yorum 1, 10 | sayfa iddiası: 'Available in S-3X to fit the petite to the plus size.'
+ana_risk:     Sayfa ürünün yıkamada şeklini kaybetmeyeceğini ve rengini akıtmayacağını vaat ederken müşteriler yıkamadan sonra ürünün belirgin şekilde çektiğini ve rengin beyaz giysilere, çarşafa ve ele bulaştığını yaşıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] 'Yıkamada şeklini kaybetmez' ifadesini kaldır; yerine 'Yıkamadan sonra özellikle boyda çekme olabilir, bir beden büyük almanız önerilir' uyarısı yaz.
+      sayfa: 'the ladies’ pajama sets handle well in the wash without losing shape or running color.' | müşteri: Yorum 2, 3, 6, 9, 11: Yıkamadan sonra üst ve pantolon belirgin şekilde çekiyor, boy kısalıyor.
+  - [Renk | değiştir] 'Rengi akıtmaz' ifadesini sayfadan kaldır; yerine 'İlk yıkamalarda renk akabilir, ayrı yıkayın ve beyazlarla temas ettirmeyin' bakım uyarısı ekle.
+      sayfa: 'the ladies’ pajama sets handle well in the wash without losing shape or running color.' | müşteri: Yorum 12, 14: Renk akıyor; beyaz giysi, çarşaf, el ve deri koltuk pembeye/renge boyanıyor.
+  - [Kalite | değiştir] 'Dikişten paçaya her şey kusursuz' ifadesini kaldır; elle boyama nedeniyle desen hizasının ve paça ağızlarının ürünler arasında farklılık gösterebileceği notunu ekle.
+      sayfa: 'Everything from the stitching to the hem lining is beautifully done' | müşteri: Yorum 4, 8: Desenli pantolonda baskılar hizalı değil, paça ağızları farklı ölçüde.
+  - [Beden/Kalıp | değiştir] Beden aralığı ifadesinin yanına 'Kalıp dar; bir beden büyük almanız önerilir' kalıp uyarısı ekle.
+      sayfa: 'Available in S-3X to fit the petite to the plus size.' | müşteri: Yorum 1, 10: Ürün küçük geliyor, yıkamada çekmeye pay bırakmayacak kadar dar kalıp.

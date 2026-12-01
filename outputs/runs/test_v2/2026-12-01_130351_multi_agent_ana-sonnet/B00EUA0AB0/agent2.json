@@ -1,0 +1,46 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabılar küçük geliyor; belirtilen numaradan 1-2 numara küçük",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yaklaşık dört aylık kullanımdan sonra üst malzeme parçalanmaya/yırtılmaya başladı",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayak öne kayıyor, parmaklar ayakkabının ucuna çarpıyor; yarım numara büyük alınması gerekebilir",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Satıcı kusur kabul etmiyor, kargo ücretini ödemiyor ve iade kabul etmiyor; iade için 15 dolar ödemek zorunda kalma, iade bilgisi bulamama",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

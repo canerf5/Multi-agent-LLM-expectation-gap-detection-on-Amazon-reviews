@@ -1,0 +1,13 @@
+ASIN:         B0BKTJDRM6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5, 6, 9, 10, 11, 12 | sayfa iddiası: 'The thermal slim winter leggings for women are lined with thick and soft padding material to keep you warm and comfortable throughout the winter.'
+  - Malzeme: yorum 6, 7, 8, 10 | sayfa iddiası: 'These leggings have a full-length design and are lined with thermal fleece to provide you with comfortable and warm coverage in winter to resist cold weather.'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri ürünün çok küçük olduğunu belirtiyor; ayrıca malzeme kalitesi de beklentileri karşılamıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında bedenlerin küçük geldiğine dair bir uyarı ekleyin; 'Bir beden büyük almanız önerilir'.
+      sayfa: 'The thermal slim winter leggings for women are lined with thick and soft padding material to keep you warm and comfortable throughout the winter.' | müşteri: Yorum 1, 2, 3, 4, 5, 6, 9, 10, 11, 12: Bedenler çok küçük geliyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'İç astar kalitesi, görsellerdeki kadar kalın olmayabilir'.
+      sayfa: 'These leggings have a full-length design and are lined with thermal fleece to provide you with comfortable and warm coverage in winter to resist cold weather.' | müşteri: Yorum 6, 7, 8, 10: Malzeme kalitesi beklentileri karşılamıyor.

@@ -1,0 +1,16 @@
+ASIN:         B0827YL891
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 7, 8 | sayfa iddiası: 'Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion.'
+  - Malzeme: yorum 3, 5 | sayfa iddiası: 'Denim'
+  - Görsel: yorum 4, 6 | sayfa iddiası: 'distressed details and frayed ripped raw hem'
+ana_risk:     Sayfa ürünü "Denim" olarak tanıtırken müşteriler kumaşın gerçek denim olmadığını, ince ve spandex/streç bir malzeme olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasına kalıp uyarısı ekle: "Kalıp küçük geliyor; bir beden büyük almanız önerilir." Beden tablosunu ekleyip küçük kalıbı belirt.
+      sayfa: 'Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion.' | müşteri: Yorum 7, 8: Beden çok küçük geliyor; bir beden büyük alınsa bile çocuk bedeni gibi duruyor.
+  - [Malzeme | değiştir] "Denim" ifadesini gerçek kumaş bileşimiyle değiştir (ör. denim görünümlü streç karışım, spandex oranı) ve kumaşın ince, yüksek esnek yapıda olduğunu yaz.
+      sayfa: 'Denim' | müşteri: Yorum 3, 5: Kumaş gerçek denim gibi değil; ince, ucuz hissettiren spandex/streç bir malzeme.
+  - [Görsel | değiştir] Fotoğrafları gerçek üründeki yıpratma ve saçaklı kenar detayını yansıtacak şekilde güncelle; yakın çekim ekle ve yıpratmanın makine yapımı, düzenli göründüğünü belirt.
+      sayfa: 'distressed details and frayed ripped raw hem' | müşteri: Yorum 4, 6: Ürün fotoğraftakinden farklı; kenardaki yıpratma fazla mükemmel ve yapay görünüyor.

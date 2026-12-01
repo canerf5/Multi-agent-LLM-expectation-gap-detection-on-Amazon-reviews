@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Size 2T: 3/4 slipper, size 3T: 5/6 slipper, size 4T: 7/8 slipper, size 5T: 9/10 slipper."
+    }
+  ],
+  "ana_risk": "Sayfa her beden için belirli terlik numarası (ör. 2T için 3/4) vaat ederken, müşteriler terliğin çocuklarına çok küçük geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size 2T: 3/4 slipper, size 3T: 5/6 slipper, size 4T: 7/8 slipper, size 5T: 9/10 slipper.",
+      "musteri_deneyimi": "Yorum 1, 2: Setle gelen terlik çok küçük geliyor (2 yaş için verilen 4 numara, 7 numara giyen çocuğa küçük kalıyor).",
+      "islem": "değiştir",
+      "duzeltme": "Terlik numarası ifadesinin yanına 'Terlikler küçük kalıyor; çocuğunuzun ayak numarasından büyük bir numara düşünün veya terliğin küçük gelebileceğini unutmayın' uyarısı ekle ve terlik numaralarının yaklaşık ayak ölçüsü karşılığını belirt."
+    }
+  ]
+}

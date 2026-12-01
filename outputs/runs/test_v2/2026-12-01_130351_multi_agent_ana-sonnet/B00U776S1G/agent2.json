@@ -1,0 +1,108 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Bir kez giyildikten sonra etek ucu (hem) param parça olmaya başladı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş sert/katı, ucuz malzeme, düzelmeyen kırışıklık ve nefes almıyor; yeterince kabarık değil",
+      "yorum_numaralari": [
+        2,
+        4,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kıyafet yeterince kabarmıyor, hacim vermiyor, şişkinlik/kabarıklık beklentinin altında",
+      "yorum_numaralari": [
+        3,
+        6,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden çok büyük geliyor, daraltmak gerekti",
+      "yorum_numaralari": [
+        5,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Büyük bedenlerde (16, 3XL) dar geliyor/olmuyor",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Güçlü kimyasal koku",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kabarıklık beklenenden fazla; iki kat sert ipek benzeri kumaş belden itibaren topaklanıp şişiyor",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğraftakinden farklı: elastik ile jüpon arasında boşluk yok, kalçayı ve beli kocaman gösteriyor",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Belde elastik bant yok, ürün beklentiyle uyuşmuyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Astarda 3 inç'lik yırtık/delik ile yeni ürün geldi",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün çantada buruşmuş/sıkışmış şekilde geldi (paketleme)",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

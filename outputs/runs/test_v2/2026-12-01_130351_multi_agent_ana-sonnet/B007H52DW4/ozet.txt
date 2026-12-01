@@ -1,0 +1,16 @@
+ASIN:         B007H52DW4
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 4, 6, 7, 8, 9, 10, 13, 15 | sayfa iddiası: 'Reusable'
+  - Malzeme: yorum 2, 5, 11, 14 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'sizes a, b, c, d'
+ana_risk:     Sayfa ürünü "Reusable" olarak sunuyor, ancak müşteriler yapışkan kanatların hareket ve terle ya da kısa sürede tutmayıp kalktığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "Reusable" ifadesini kaldırıp yerine yapışkanın hareket ve terde tutmayıp kalkabileceği uyarısını ve kaç kullanım boyunca tuttuğu bilgisini yaz; temiz ve kuru cilde uygulama talimatı ekle.
+      sayfa: 'Reusable' | müşteri: Yorum 4, 6, 7, 8, 9, 10, 13, 15: Yapışkan hareket veya terle ya da kısa süre sonra tutmuyor, bantlar/kanatlar yerinde durmuyor ve kalkıyor.
+  - [Malzeme | ekle] Ürünün hangi göğüs boyları için yeterli destek verdiğini sayfaya yaz; B-DD gibi büyük göğüslerde sınırlı destek verdiği uyarısını ekle ve kumaşın/kupanın destek seviyesini belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5, 11, 14: Destek sağlamıyor, büyük göğüslerde (B-DD) tutmuyor, göğsü olduğu gibi bırakıyor.
+  - [Beden/Kalıp | ekle] Kupa kapsama alanının sınırlı olduğunu, göğüs yanlardan taşıyabileceğini ve dekoltede görünebileceğini belirten bir kalıp uyarısı ile beden seçim notu ekle.
+      sayfa: 'sizes a, b, c, d' | müşteri: Yorum 1, 3: Kalıp/ölçü uymuyor; kupalar göğsü kapatmıyor, yanlardan taşıyor ve dekoltede görünüyor.

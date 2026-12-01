@@ -1,0 +1,10 @@
+ASIN:         B0BLHYST4T
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 3 | sayfa iddiası: 'This soft fitted knit cardigan sweaters are made out of high quality material (Viscose and Nylone blend).'
+ana_risk:     Sayfa hırkanın yüksek kaliteli malzemeden (Viscose ve Nylon karışımı) yapıldığını söylüyor, müşteriler ise kumaşı çok ucuz ve kalitesiz hissettiğini belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] "high quality material" ifadesini kaldır, yalnızca kumaş karışımını (70% Viscose, 30% Nylon) yaz ve kumaşın kalınlığı ile dokusunu açıkça tarif eden bir cümle ekle; kumaşın bazı müşterilere ucuz hissettirebileceğini belirt.
+      sayfa: 'This soft fitted knit cardigan sweaters are made out of high quality material (Viscose and Nylone blend).' | müşteri: Yorum 1, 3: Malzeme çok ucuz ve kalitesiz hissettiriyor.

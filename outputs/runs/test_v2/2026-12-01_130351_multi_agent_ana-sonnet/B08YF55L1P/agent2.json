@@ -1,0 +1,40 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ayakkabının kauçuk dikişi/tabanı 4 kullanımda ayrılmaya başladı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Taban ile ayakkabı arasında yapışkan lekesi, iki ayakkabı birbirinin aynısı değil, arkadaki logo ortalanmamış (üretim hatası)",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Doğru numara sipariş edilmesine rağmen ayakkabı çok büyük geliyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Yorum olumlu (iyi kalite, zamanında geldi); şikayet içermiyor, yıldız puanıyla çelişiyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

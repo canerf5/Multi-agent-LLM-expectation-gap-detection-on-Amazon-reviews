@@ -1,0 +1,13 @@
+ASIN:         B07Y5ZYGC3
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 4, 7, 9, 15 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 1, 3, 5, 13 | sayfa iddiası: 'If Your Baby has a Tiny Feet,You May need to Choose a Size Down,Thanks'
+ana_risk:     Sayfa küçük ayaklar için bir beden küçük seçmeyi öneriyor, ancak müşteriler ayakkabıyı hem uzun hem çok geniş ve büyük buluyor; ayrıca glitterın aşırı döküldüğü konusunda sayfada bu konuda bilgi yok.
+öneriler:
+  - [Malzeme | ekle] Ürün açıklamasına glitter kaplamanın döküldüğü uyarısını ekle: kullanım sırasında pul/glitter dökülebilir, bebeğin ağzına temas etmemesi için gözetim altında kullanılmalı.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4, 7, 9, 15: Glitter çok fazla dökülüyor; ortalığa, saça, tene ve bebeğin ağzına bulaşıyor.
+  - [Beden/Kalıp | değiştir] Bu ifadeyi kalıbın büyük ve geniş olduğunu belirten nota çevir: 'Kalıp büyük ve geniş geliyor; bebeğin ayağının ölçüsüne göre bir beden küçük seçmeniz önerilir.' Ayak uzunluğu ve genişliğini gösteren bir beden tablosu ekle.
+      sayfa: 'If Your Baby has a Tiny Feet,You May need to Choose a Size Down,Thanks' | müşteri: Yorum 1, 3, 5, 13: Ayakkabı büyük geliyor; hem uzun hem çok geniş.

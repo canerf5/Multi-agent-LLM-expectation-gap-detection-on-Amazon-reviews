@@ -1,0 +1,16 @@
+ASIN:         B071WW77CD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 10, 11 | sayfa iddiası: 'Best for: All-day wear , Getting around town'
+  - Malzeme: yorum 6, 9, 15 | sayfa iddiası: '100% Synthetic'
+  - Kalite: yorum 4, 7, 8, 12, 14 | sayfa iddiası: 'Mush topsole cushions and forms to your foot for amazing comfort'
+ana_risk:     Sayfa, 'Beden/Kalıp' ve 'Malzeme' konularında somut iddialar sunarken, müşteriler bu iddialarla çelişen sorunlar yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının dar olduğu ve rahatsızlık verebileceği bilgisi eklenmeli.
+      sayfa: 'Best for: All-day wear , Getting around town' | müşteri: Yorum 2, 5, 10, 11: Çok dar ve rahatsız.
+  - [Malzeme | değiştir] Malzemenin kalitesiz olduğu ve ucuz hissettirdiği bilgisi eklenmeli.
+      sayfa: '100% Synthetic' | müşteri: Yorum 6, 9, 15: Kalite düşük, ucuz hissettiriyor.
+  - [Kalite | değiştir] Ürünün ilk günden itibaren rahatsızlık verdiği bilgisi eklenmeli.
+      sayfa: 'Mush topsole cushions and forms to your foot for amazing comfort' | müşteri: Yorum 4, 7, 8, 12, 14: İlk günden itibaren rahatsız edici.

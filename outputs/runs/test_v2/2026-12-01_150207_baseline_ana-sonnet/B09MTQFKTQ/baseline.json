@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        9
+      ],
+      "sayfa_iddiasi": "The loose design allows you to freely jump, dance, perform and relax without restriction."
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        2,
+        5,
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "Color: Mainly white, with black as embellishment."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "High-quality fabric: This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear."
+    }
+  ],
+  "ana_risk": "Sayfa \"The loose design allows you to freely jump, dance, perform and relax without restriction.\" diyerek bol kalıp vaat ediyor, ancak müşteriler ürünün küçük geldiğini, siyah renklerin beyaza bulaştığını ve ürünün lekeli geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The loose design allows you to freely jump, dance, perform and relax without restriction.",
+      "musteri_deneyimi": "Yorum 3, 9: Ürün küçük geliyor; normalde bol giyen biri için Large zor sığıyor ve yetişkin bedeninden çok genç bedeni gibi duruyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Loose design\" ifadesini kaldırıp yerine \"Kalıp küçük gelebilir; bir beden büyük almanız önerilir\" notunu yaz ve beden tablosunda bunu belirt."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "Color: Mainly white, with black as embellishment.",
+      "musteri_deneyimi": "Yorum 2, 5, 7, 10: Siyah renkler beyaz kısımlara bulaşmış, renkler lekeli şekilde birbirine karışmış olarak gelmiş.",
+      "islem": "ekle",
+      "duzeltme": "Renk bölümüne siyah kısımların beyaz kumaşa bulaşabildiğini belirten bir uyarı ve ilk yıkama/bakım talimatı ekle (ör. ayrı yıka, ilk yıkamada dikkatli ol)."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "High-quality fabric: This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear.",
+      "musteri_deneyimi": "Yorum 1, 6, 8: Ürün yeni olmasına rağmen mavi boya gibi lekelerle ve lekeli şekilde geldi; yıkamayla çıkmayan lekeler var.",
+      "islem": "değiştir",
+      "duzeltme": "\"High-quality fabric\" ifadesini kaldır veya yumuşat; ürün görsellerine gerçek ürün fotoğrafları ekle ve lekelenme/boya bulaşması şikayetleri için sayfaya bir bakım ve kontrol notu ekle."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "60% Cotton, 40% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Sizes: SM: 6-8, (Chest: 14-3/4\", F.L HPS: 21-1/2\", Your Measurements - Chest: 25-27\", Height: 45-54\"); M: 10-12, (Chest: 16-1/4\", F.L HPS: 23-3/4\", Your Measurements - Chest: 28-30\", Height: 55-59\"); L: 14-16, (Chest: 17-3/4\", F.L HPS: 26-1/4\", Your Measurements - Chest: 31-33\", Height: 60-62\"); XL: 18, (Chest: 18-3/4\", F.L HPS: 28-1/4\", Your Measurements - Chest: 34-35\", Height: 63-64\")",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Colors come in Dark H.Gray/Black, CobaltBlue, Navy, White and more",
+      "iddia_turu": "somut"
+    }
+  ]
+}

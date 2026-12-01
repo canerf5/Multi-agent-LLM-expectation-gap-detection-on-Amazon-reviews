@@ -1,0 +1,18 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Size 2T pajama set comes with size 3/4 slipper, size 3T come'",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Size 2T pajama set comes with size 3/4 slipper, size 3T come'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Size 2T pajama set comes with size 3/4 slipper, size 3T come'",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Size 2T pajama set comes with size 3/4 slipper, size 3T come'"
+  ],
+  "parent_asin": "B08B6Y4XK5",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 3,
+  "sure_duvar_sn": 11.628,
+  "time": "2026-12-01T14:58:54+00:00"
+}

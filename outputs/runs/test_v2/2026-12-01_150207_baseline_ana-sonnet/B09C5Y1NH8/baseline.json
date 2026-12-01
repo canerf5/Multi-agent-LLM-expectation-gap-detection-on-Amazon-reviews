@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        15
+      ],
+      "sayfa_iddiasi": "Size from 14W-50W. Please refer to the below size chart in descriptions before place an order."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        9,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa 14W-50W beden aralığı ve beden tablosuna bakılmasını söylüyor, ancak müşteriler ürünün sipariş edilen bedenden çok büyük geldiğini yaşıyor; ayrıca fotoğraftaki görünüm konusunda sayfada bilgi yok ve omuz askısı düşüyor, ürün fotoğraftaki gibi durmuyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size from 14W-50W. Please refer to the below size chart in descriptions before place an order.",
+      "musteri_deneyimi": "Yorum 1, 2, 15: Ürün sipariş edilen bedenden çok büyük geliyor, üst kısım gevşek; normal bedenden 1-2 beden küçük alınması gerektiği belirtiliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden bilgisine kalıp uyarısı ekle: kalıp bol geliyor, normal bedeninizden bir veya iki beden küçük almanız önerilir; üst kısmın bol olduğunu belirt."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9, 12, 13: Omuz askısı sürekli omuzdan düşüyor, ürün fotoğraftaki gibi durmuyor, kesim kare ve omuz kesimi farklı görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Omuzdan düşen (cold shoulder) tasarımın gerçek duruşunu gösteren yeni müşteri/model fotoğrafları ekle ve askının omuzdan kayabileceği notunu yaz."
+    }
+  ]
+}

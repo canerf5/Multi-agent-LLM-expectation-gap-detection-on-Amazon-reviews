@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "95% Polyester, 5% Spandex"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        2,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, kumaşın %95 polyester ve %5 spandeks olduğunu iddia ediyor, ancak müşteriler kumaşın ince ve dayanıklı olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 7: Ürün kalıbı garip, beklenenden küçük.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında 'garip ve beklenenden küçük' olduğu bilgisini ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "95% Polyester, 5% Spandex",
+      "musteri_deneyimi": "Yorum 5, 6: Kumaş ince ve dayanıklı değil.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince olduğu ve dayanıklı olmadığı bilgisini düzeltin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 14: Ürün fotoğraftaki gibi görünmüyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün fotoğraftaki görünümünden farklı olduğu bilgisini ekleyin."
+    }
+  ]
+}

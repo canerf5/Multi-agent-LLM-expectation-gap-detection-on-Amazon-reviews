@@ -1,0 +1,67 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        7,
+        8,
+        14
+      ],
+      "sayfa_iddiasi": "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        9,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "Surface layer Soft shell Polyester. Waterproof,Windproof,Durable,Lightweight and Breathable."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        6,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında su geçirmezlik ve kalıp bilgisi var, ancak müşteriler bu pantolonların su geçirmediğini ve kalıbının yanlış olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''.",
+      "musteri_deneyimi": "Yorum 3, 4, 7, 8, 14: Kalıp yanlış, küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp bilgisine 'kalıp dar; bir beden büyük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Surface layer Soft shell Polyester. Waterproof,Windproof,Durable,Lightweight and Breathable.",
+      "musteri_deneyimi": "Yorum 2, 3, 9, 10, 13: Su geçirmiyor, su geçirmezlik iddiası doğru değil.",
+      "islem": "değiştir",
+      "duzeltme": "Su geçirmezlik iddiasını gözden geçir ve 'mild water resistant' olarak güncelle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 6, 11, 12: Kalite düşük, dikiş hataları var.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalite kontrol bilgisi ekle."
+    }
+  ]
+}

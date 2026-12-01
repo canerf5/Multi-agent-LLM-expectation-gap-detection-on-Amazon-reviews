@@ -1,0 +1,13 @@
+ASIN:         B079NWT8S9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 5 | sayfa iddiası: 'Lightweight, Classic fit, Double-needle sleeve and bottom hem'
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'Lightweight, Classic fit, Double-needle sleeve and bottom hem'
+ana_risk:     Sayfa "Classic fit" ve beden tablosu vaat ederken müşteriler XL dahil büyük bedenlerin bile çok küçük, dar ve çocuk bedeni gibi geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Classic fit" ifadesini kaldırıp yerine "Kalıp küçük gelmektedir; bir veya daha fazla beden büyük almanız önerilir" notunu yaz; beden tablosunu bu uyarıyla birlikte öne çıkar.
+      sayfa: 'Lightweight, Classic fit, Double-needle sleeve and bottom hem' | müşteri: Yorum 1, 4, 5: XL ve daha büyük beden sipariş edilmesine rağmen ürün çok küçük/dar geldi, çocuk bedeni gibi.
+  - [Kalite | değiştir] Dikiş ve pul işlemeli dudak deseninin üretim detaylarını net anlat; "Double-needle" ifadesini yalnızca doğruysa tut ve yakın çekim dikiş/pul detay fotoğrafları ekle.
+      sayfa: 'Lightweight, Classic fit, Double-needle sleeve and bottom hem' | müşteri: Yorum 2, 3: Ürün ucuz görünüyor, dikişler ve dudak üzerindeki dikiş işçiliği kötü, kumaş kalitesi düşük.

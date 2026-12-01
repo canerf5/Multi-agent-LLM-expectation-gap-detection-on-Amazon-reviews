@@ -1,0 +1,31 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "Pre shrunk for a great fit"
+    }
+  ],
+  "ana_risk": "Sayfa \"Pre shrunk for a great fit\" diyerek iyi bir kalıp vaat ediyor, ancak müşteriler ürünün çocuk/genç bedeni gibi küçük geldiğini ve yetişkin beden tablosuna uymadığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Pre shrunk for a great fit",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5, 6, 7: Ürün beklenenden küçük geliyor, çocuk/genç bedeni gibi; beden tablosu yetişkin bedeni gösterse de normal yetişkin bedeni küçük kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Pre shrunk for a great fit\" ifadesini kaldırıp yerine \"Kalıp küçüktür; normal bedeninizden daha büyük beden almanız önerilir\" uyarısını yaz ve beden tablosunu gerçek ürün ölçüleriyle güncelle."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+ASIN:         B0BFQC247F
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 8, 11 | sayfa iddiası: 'Microsuede upper and sherpa fleece lining with classic moccasin design to create comfortable and fashion slip on slippers.'
+  - Malzeme: yorum 4, 10, 15 | sayfa iddiası: 'Microsuede upper and sherpa fleece lining with classic moccasin design to create comfortable and fashion slip on slippers.'
+  - Kalite: yorum 12, 13, 14 | sayfa iddiası: 'Microsuede upper and sherpa fleece lining with classic moccasin design to create comfortable and fashion slip on slippers.'
+  - Eksik Bilgi: yorum 1, 5, 7 | sayfa iddiası: 'Microsuede upper and sherpa fleece lining with classic moccasin design to create comfortable and fashion slip on slippers.'
+ana_risk:     Sayfada malzeme kalitesi ile ilgili olumlu bir iddia var, ancak müşteriler kötü kalite ve destek eksikliği yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden seçiminde daha net bilgi verin; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Microsuede upper and sherpa fleece lining with classic moccasin design to create comfortable and fashion slip on slippers.' | müşteri: Yorum 8, 11: Bedenleri küçük geliyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Kalite garantisi yoksa, iade süreci hakkında bilgi ekleyin'.
+      sayfa: 'Microsuede upper and sherpa fleece lining with classic moccasin design to create comfortable and fashion slip on slippers.' | müşteri: Yorum 4, 10, 15: Kötü kalite, bir hafta sonra parçalanmaya başladı.
+  - [Kalite | değiştir] Ürünün destek özellikleri hakkında bilgi ekleyin; 'Yürüyüş için uygun değil' notu ekleyin.
+      sayfa: 'Microsuede upper and sherpa fleece lining with classic moccasin design to create comfortable and fashion slip on slippers.' | müşteri: Yorum 12, 13, 14: Destek yok, yürümek zor.
+  - [Eksik Bilgi | ekle] Ürün açıklamasına destek özellikleri ve rahatlık hakkında bilgi ekleyin.
+      sayfa: 'Microsuede upper and sherpa fleece lining with classic moccasin design to create comfortable and fashion slip on slippers.' | müşteri: Yorum 1, 5, 7: Yeterli destek yok, rahat değil, yürümek zor.

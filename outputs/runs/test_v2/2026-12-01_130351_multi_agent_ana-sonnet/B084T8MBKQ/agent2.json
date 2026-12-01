@@ -1,0 +1,35 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ayakkabı çok kısa sürede (iki kullanım, birkaç ay) parçalanıyor, ayrılıyor",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp dar ve küçük geliyor, bir buçuk beden büyük almak gerekiyor; geniş ayaklara olmuyor, ayağa girmiyor",
+      "yorum_numaralari": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Fazla geniş, gevşek oturuyor, bedene uymuyor, bağcıklar çok uzun",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

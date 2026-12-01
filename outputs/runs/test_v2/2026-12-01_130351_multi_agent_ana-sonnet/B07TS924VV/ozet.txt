@@ -1,0 +1,13 @@
+ASIN:         B07TS924VV
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 6, 8 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 3, 5, 7 | sayfa iddiası: 'STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather.'
+ana_risk:     Sayfa gövdede bol bir standart kalıp vaat ederken müşteriler kolların aşırı bol/hacimli olduğunu, manşet bulunmadığını ve kalıbın eski modelden farklı olduğunu bildiriyor; ayrıca sayfada kumaşın tüylenmeye karşı dayanıklılığı konusunda bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Standart kalıp' ifadesini düzelt: kolların bol/hacimli olduğunu, kolalarda manşet bulunmadığını ve kalıbın önceki modelden farklı olduğunu belirten bir kalıp uyarısı ekle.
+      sayfa: 'STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather.' | müşteri: Yorum 3, 5, 7: Kollar çok bol/hacimli, manşet yok, ceket altına sığmıyor; kalıp eski modelden farklı.
+  - [Dayanıklılık | ekle] Sayfaya kumaşın birkaç yıkama/kullanım sonrası tüylenme (pilling) yapabileceği uyarısını ve bu durumu azaltacak bakım talimatını ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6, 8: Birkaç yıkama veya kullanımdan sonra kumaşta tüylenme/boncuklanma oluşuyor, ürün eski ve yıpranmış görünüyor.

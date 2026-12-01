@@ -1,0 +1,16 @@
+ASIN:         B08WLYS4MQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Görsel
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 6, 9, 13, 14, 15 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 1, 11, 12 | sayfa iddiası: 'All our hoodies are pre-shrunk with a double needle cuffs and a pouch pocket made for kids'
+  - Görsel: yorum 8, 10 | sayfa iddiası: 'Show your school pride in this pull-over hoodie with the Hogwart’s house crest across the chest.'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok ve müşteriler ürünün çok küçük geldiğini bildirirken, baskı da kısa sürede soyuluyor ve logo göğüste değil yüksekte/ceplere veya kapüşona kayık duruyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıbın çok küçük olduğunu belirten bir uyarı ekle: 'Kalıp çok küçük; bir beden büyük alın'. Ürünün çocuk (youth) bedeni olduğunu ve genç/ergenler için uygun olmayabileceğini belirt, ayrıca beden tablosunu eksiksiz ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5, 6, 9, 13, 14, 15: Beden çok küçük geliyor; 14 yaş ölçüsüne göre alınan small/medium 7 yaşa uyacak kadar küçük, large bile extra small gibi duruyor, ürün çocuk bedeni.
+  - [Dayanıklılık | ekle] Baskı tekniğini (ısıyla yapıştırma/screen print) ve yıkama bakım talimatını (ters çevirip yıkama, düşük ısı) sayfaya ekle; baskının uzun süre dayanacağı izlenimi veren ifadelerden kaçın.
+      sayfa: 'All our hoodies are pre-shrunk with a double needle cuffs and a pouch pocket made for kids' | müşteri: Yorum 1, 11, 12: Baskı 1 yıkamada, birkaç haftada veya 1 yıldan kısa sürede soyuldu; ayrıca tüylenme (pilling) oluştu.
+  - [Görsel | değiştir] Gerçek ürün fotoğraflarıyla baskının tam konumunu göster; 'across the chest' ifadesini baskı konumunun beden bazında değişebildiğini belirten bir notla değiştir.
+      sayfa: 'Show your school pride in this pull-over hoodie with the Hogwart’s house crest across the chest.' | müşteri: Yorum 8, 10: Baskı ortalanmamış, çok yüksek veya alçakta; cebin üzerine ya da kapüşon açıklığına taşıyor.

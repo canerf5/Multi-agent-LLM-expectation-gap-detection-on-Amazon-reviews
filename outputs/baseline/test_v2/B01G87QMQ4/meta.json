@@ -1,0 +1,14 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 3 hem Malzeme hem Görsel için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B01G87QMQ4",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 5,
+  "sure_duvar_sn": 16.389,
+  "time": "2026-12-01T15:32:28+00:00"
+}

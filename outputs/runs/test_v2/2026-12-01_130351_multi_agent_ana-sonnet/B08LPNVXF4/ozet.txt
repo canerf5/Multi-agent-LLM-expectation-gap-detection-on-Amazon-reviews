@@ -1,0 +1,19 @@
+ASIN:         B08LPNVXF4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 7, 15 | sayfa iddiası: 'Polo Slim Fit Mens Clothe Business Casual Long Sleeve Turtleneck Sweater'
+  - Renk: yorum 9, 14 | sayfa iddiası: 'multi-color options'
+  - Görsel: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 10, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa ürünü "Polo Slim Fit Mens Clothe Business Casual Long Sleeve Turtleneck Sweater" diye sunarken müşteriler ürünün slim fit olmadığını, bol ve bir iki beden büyük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Başlıktaki "Slim Fit" ifadesini kaldır; kalıbın bol olduğunu ve bir beden küçük almanın önerildiğini belirten bir kalıp uyarısı ekle.
+      sayfa: 'Polo Slim Fit Mens Clothe Business Casual Long Sleeve Turtleneck Sweater' | müşteri: Yorum 5, 7, 15: Ürün büyük/bol geliyor, slim fit değil, bir iki beden büyük.
+  - [Renk | değiştir] "multi-color options" yerine her rengin adını yaz, beyaz seçeneğin gerçek tonunu (krem tonuna yakın olabileceğini) belirt ve renk fotoğraflarını gerçek ürün tonuna göre güncelle.
+      sayfa: 'multi-color options' | müşteri: Yorum 9, 14: Beyaz yerine krem renkte geldi, renk fotoğraftakinden farklı.
+  - [Görsel | ekle] Ürünün omuz ve genel duruşunu gösteren, iğnesiz ve işlenmemiş gerçek ürün fotoğraflarını ekle; mankende sabitlenmiş görseller varsa bunu belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Omuz kısımları kirli görünüyor, fotoğraflardaki gibi değil; manken üzerinde iğnelerle sabitlenmiş gibi duruyor.
+  - [Kalite | ekle] Dikiş, omuz ve kumaş yüzeyinin yakın çekim gerçek ürün fotoğraflarını ekle ki müşteri işçilik ve görünümü satın almadan önce görebilsin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 10, 11: Genel kalite kötü, ucuz yapılmış.

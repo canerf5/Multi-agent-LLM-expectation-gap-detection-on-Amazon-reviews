@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "And with Justin´s patented J-Flex® Comfort System you will be wearing the most comfortable boots ever made."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa J-Flex Comfort System ile 'şimdiye kadar yapılmış en rahat bot' vaadinde bulunurken müşteriler etikete rağmen botun küçük/dar geldiğini ve genel olarak rahatsız, giyilemez olduğunu yaşıyor; kalite konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "And with Justin´s patented J-Flex® Comfort System you will be wearing the most comfortable boots ever made.",
+      "musteri_deneyimi": "Yorum 1, 7: Etiketteki bedene rağmen bot küçük/dar geliyor, ayak sığmıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'En rahat bot' vaadini yumuşat ve yanına kalıp uyarısı ekle: 'Kalıp dar/küçük geliyor; bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 12: Bot genel olarak rahatsız, giyilemeyecek kadar kötü bulunuyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya botun yapısı (burun tipi, taban, astar) ve rahatlık beklentisiyle ilgili gerçekçi bir açıklama ekle; botun ilk giyimde rahatsız edebileceği ve beden seçiminin önemli olduğu notunu yaz."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B086PGB7G8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 9, 10, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler mayonun dar ve gövdesinin kısa olduğunu, bir beden büyük alınsa bile giyilemediğini ve askıların omuzları çektiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: kalıp dar, esneme az, gövde kısa. Dar kalıp nedeniyle bir beden büyük almak gerekebilir. Gövdesi uzun veya uzun boylu müşteriler için askıların omuzları çekebileceğini belirt. Beden tablosuna gövde uzunluğu ölçüsünü ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 13: Bir beden büyük alınmasına rağmen mayo çok dar geldi, zor giyildi veya hiç giyilemedi. Yorum 9, 10: Gövde kısa, askılar omuzları çok çekiyor; 5'10" boyundaki müşteri düzgün duramadı.

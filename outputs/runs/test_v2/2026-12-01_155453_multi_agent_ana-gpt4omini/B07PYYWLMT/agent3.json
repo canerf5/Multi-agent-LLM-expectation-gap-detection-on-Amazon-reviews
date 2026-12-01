@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        9,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        10,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada malzeme ile ilgili somut iddialar var, ancak müşteriler ürünün kalitesiz olduğunu belirtiyor; beden kalıbı ve görsel ile ilgili de şikayetler mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 10, 11, 13: Bedenleri küçük veya yanlış geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9, 14: Şekli kötü, ayaklar için uygun değil.",
+      "islem": "ekle",
+      "duzeltme": "Ürün görselinin gerçek görünümünü yansıttığını belirtin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 10, 12, 15: Rahat değil, işçilik hataları var.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında daha fazla bilgi ekleyin; işçilik hataları ile ilgili uyarı yapın."
+    }
+  ]
+}

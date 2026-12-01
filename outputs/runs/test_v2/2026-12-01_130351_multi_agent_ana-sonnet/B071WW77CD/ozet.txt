@@ -1,0 +1,19 @@
+ASIN:         B071WW77CD
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp, Dayanıklılık, Kalite
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 7, 14 | sayfa iddiası: '100% Synthetic'
+  - Beden/Kalıp: yorum 2, 11 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 13, 15 | sayfa iddiası: 'supports your foot and stands up to abuse'
+  - Kalite: yorum 1, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa '100% Synthetic' malzeme ve 'stands up to abuse' dayanıklılık söylerken müşteriler taban boyasının ayağa bulaştığını, bantların kısa sürede koptuğunu ve kalıbın dar geldiğini yaşıyor; kalıp ve genel kalite konusunda sayfada bilgi yok.
+öneriler:
+  - [Malzeme | değiştir] Malzeme bölümüne taban/ayak yatağındaki siyah boyanın ayağa ve parmaklara bulaşabileceği uyarısını ekle.
+      sayfa: '100% Synthetic' | müşteri: Yorum 7, 14: Taban/ayak yatağındaki siyah boya ayağa ve parmaklara bulaşıyor, ayakları karartıyor.
+  - [Beden/Kalıp | ekle] Beden bölümüne 'kalıp dar geliyor, ayağı sıkabilir; bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 11: Ürün dar/küçük geliyor, kalıp ayağı sıkıyor.
+  - [Dayanıklılık | değiştir] 'stands up to abuse' ifadesini kaldır; bant/askı dayanıklılığı için gerçekçi kullanım bilgisi yaz ve yoğun kullanımda bantların erken aşınabileceğini belirt.
+      sayfa: 'supports your foot and stands up to abuse' | müşteri: Yorum 13, 15: Birkaç hafta/bir sezon içinde bant koptu veya ürün bozuldu.
+  - [Kalite | ekle] Sayfaya taban ve bant yapısı ile üretim detaylarını ekle; eski Teva modellerinden farkları açıkça belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 9: Ürün ucuz yapılmış, genel kalite düşük, eski Teva'lara göre kötü.

@@ -1,0 +1,13 @@
+ASIN:         B086J8XMFW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 7, 8, 9, 12 | sayfa iddiası: 'The hidden elastic gore provides optimal fit.'
+  - Malzeme: yorum 10, 13 | sayfa iddiası: 'Latex arch insert for added support'
+ana_risk:     Sayfa "Latex arch insert for added support" diyerek kemer desteği vaat ediyor, ancak müşteriler tabanlığın düz olduğunu ve ayak desteği vermediğini söylüyor.
+öneriler:
+  - [Malzeme | değiştir] Kemer desteği vurgusunu kaldırıp tabanlığın düz ve minimal destekli olduğunu belirt; ayakkabı gibi sert destek beklemeyen kullanıcılar için uygun olduğunu yaz.
+      sayfa: 'Latex arch insert for added support' | müşteri: Yorum 10, 13: Tabanlık düz, kemer/ayak desteği yok, ayakkabı gibi hissettirmiyor.
+  - [Beden/Kalıp | değiştir] "Optimal fit" ifadesini kaldırıp kalıp uyarısı ekle: "Kalıp dar ve kısa; yarım ila bir beden büyük almanız önerilir." Beden tablosuna da bu notu ekle.
+      sayfa: 'The hidden elastic gore provides optimal fit.' | müşteri: Yorum 6, 7, 8, 9, 12: Ayakkabı yarım ile iki numara arası dar ve kısa geliyor.

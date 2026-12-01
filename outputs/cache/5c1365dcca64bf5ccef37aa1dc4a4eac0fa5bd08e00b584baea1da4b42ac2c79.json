@@ -1,0 +1,85 @@
+{
+  "tag": "agent2:B094YKNG3Q",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 3377,
+    "output_tokens": 279,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.00067395,
+  "sure_sn": 4.189,
+  "created": "2026-12-01T13:20:45+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Too narrow, heel causes blisters. — Surprisingly lacking in arch support. Heel comes up WAY too high in the back and would cause terrible blisters.\n\n2) [2★] Broke down quickly, smells terrible — First of all, these shoes made my feet smell like death. My feet don't smell in any of my other shoes. I've taken the insoles out and scrubbed them I don't know how many times. Three wears later, they're stankin again. Lather, rinse, repeat for 9 months. Second, they've broken down so quickly... the heels are worn out. there's a hole in the side that lets water in when it rains. I don't even commute by walking to work - these have been worn lightly (to church, to my desk job) and have rarely been worn over the last few months due to shelter-in-place. The style is cute and the support is great. But there's no way I'd spend over $100 on a new pair. I've had Kmart shoes last longer and smell better.\n\n3) [2★] Two Stars — Pinches on the top of the last.\n\n4) [1★] Not enough support, low toe box — Out of the feet The shoes look nice and well made, but when I put Them in they made my feet look very wide, I do have a wide feet and flat feet and I did not feel enough support, you can see my foot falling, also there’s not enough room for the toes because it is too low, I decided to return it, I bought the leopard one and it felt and looked better, I’m a 11 and the length was ok, but was loose on the sides\n\n5) [2★] Two Stars — Returned as they run big.\n\n6) [1★] Really off size wize — Really cute shoe but sizing is way off. Runs really long.\n\n7) [2★] Arch support — I wear Vionics almost exclusively due to issues with plantars fasciitis. Most are great. But these Minnas seem to have the arch support to far back on the foot. I feel like my heel is raised and the arch is not protected at all. I will keep them as they were ordered for a special event and I don’t have time to find anything else. But I would not buy this style again and I would return them if I had time.\n\n8) [2★] Two Stars — I really can's wear them and be comfortable\n\n9) [2★] Good for looks only — I had my eye on these shoes for a long time and finally bought them. I love Vionic, but these shoes did NOT work for me. They fit me correctly, but the heel slipped. It slipped very easily. These shoes would have to be two sizes too small to NOT slip for me. And with a pointed toe, I couldn't size down at all or my toes would be scrunched. So unfortunately, I have to say that all these shoes have going for them is their good looks. I returned them, but will purchase from Vionic again.\n\n10) [1★] Low quality shoe — I should have heeded the reviews. I was surprised to find the inner sole insert was removable. Combine that with the fact this was a far inferior shoe and was so cheaply made and glued together it certainly would have fallen apart in no time. I returned the shoes; it's crazy to pay this price for a less then Wal-Mart quality shoe.\n\n11) [2★] Had to go with a half size bigger and C/D wide now she is happy. Wonderful quality product — Don't blame the shoe here, I would have given it a 5 but her foot wouldn't even fit in the toe part of the shoe it was so narrow. So unless you have narrow feet you are going to have trouble with these. I have a pair of the Minna's that fit perfectly and bought these for my daughter hoping to have the same luck. Had to go with a half size bigger and C/D wide now she is happy. Wonderful quality product.\n\n12) [1★] If you are looking for a foot beneficial shoe...this isn't for you. — I generally love Vionic. But these were not supportive or comfortable. I returned them.\n\n13) [2★] Cute shoe but runs too small and has little arch support — I bought the grey snake color of these shoes. I had actually tried on the black leather shoes at Dillard's prior to buying this online. When I tried on the black shoes, I was a size 7 and they were comfortable but I had concerns about the arch support. The shoes were cheaper online so I was going to buy the black shoes and then saw the grey snake color and decided to order those instead thinking the size and fit should be the same. The material on the grey snake shoes is very rigid and uncomfortable compared to the soft black leather. Also, I would most likely have to buy a size up if I wanted to keep them. If it was just a size issue, I would have returned these and ordered a size up but the material was very uncomfortable. I have plantar fascitis and cannot wear shoes with little support. For Vionics (which I mostly adore), the arch support is almost non existent. There is some support but you can easily push it down with your fingers. This means that when you are actually wearing the shoes, it is not providing you with any support at all. For the stiff material and lack of arch support, I give this 2 stars. I might as well buy flats at PayLess for much cheaper. I would get the same result.\n\n14) [1★] Don’t Buy — Don’t waste 100 plus dollars for this shoe. Vionic needs to step up their game foe this flat. Although pretty, it offers minimal support and showed significant wear in heel and bottom of shoeing just 4 wears to work. Also, the leather on the heel peeled off . Use better quality materials Vionic.\n\n15) [1★] NOT a wide fit shoe — Lovely, well crafted shoe. Glad I didn't order any more Vionic ballet flats though, as these are not wide enough for a wide toe box. Toes cannot fan. They are scrunched up in a small rounded cavity with no room. Would not at all recommend for someone with wide feet. 1 star.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabılar çok dar geliyor.",
+        "yorum_numaralari": [
+          1,
+          4,
+          11,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Ayakkabılar çabuk bozuluyor ve kötü kokuyor.",
+        "yorum_numaralari": [
+          2,
+          10,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kötü malzeme ve az destek sunuyor.",
+        "yorum_numaralari": [
+          12,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Numara uyumsuzluğu var, büyük geliyor.",
+        "yorum_numaralari": [
+          5,
+          6,
+          9
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Yetersiz arch desteği var.",
+        "yorum_numaralari": [
+          7,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "İlk günden itibaren kalitesiz işçilik.",
+        "yorum_numaralari": [
+          10,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

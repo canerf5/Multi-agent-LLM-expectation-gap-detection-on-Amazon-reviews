@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok, müşteriler ise ürünün standart bedene göre küçük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ürün küçük geliyor, kalıp standart bedene uymuyor (ör. 2XL ve L olarak alınan beden daha küçük geldi, ceket çok küçük).",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: \"Kalıp küçüktür; bir beden büyük almanız önerilir.\" Ayrıca beden tablosunu ekle ve tablonun ceket ve pantolon ölçülerini ayrı ayrı göstermesini sağla."
+    }
+  ]
+}

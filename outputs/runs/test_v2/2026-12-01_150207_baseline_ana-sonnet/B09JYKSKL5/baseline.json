@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        7,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "Moderate coverage and support"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        12
+      ],
+      "sayfa_iddiasi": "Soft and stretchy"
+    }
+  ],
+  "ana_risk": "Sayfa \"Moderate coverage and support\" ve \"Soft and stretchy\" vaat ederken müşteriler üstte büst desteği olmadığını, altın bacak/bel kısmında ise esnekliğin yetersiz olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Moderate coverage and support",
+      "musteri_deneyimi": "Yorum 1, 5, 7, 10, 15: Büst desteği yok, D/DD ve 36D bedenlerde göğüs yerinde durmuyor; büyük göğüslü kadınlar için uygun değil.",
+      "islem": "değiştir",
+      "duzeltme": "\"Moderate coverage and support\" ifadesini kaldırıp yerine \"Büst desteği sınırlıdır; C kup ve altı için uygundur, D kup ve üzeri için önerilmez\" notu yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Soft and stretchy",
+      "musteri_deneyimi": "Yorum 4, 12: Alt kısmın bacak bölgesindeki elastik yeterince esnemiyor, vücuda oturmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Soft and stretchy\" ifadesini düzelt; alt kısmın bacak ve bel elastiğinin sınırlı esnediğini belirt ve bacak/bel ölçülerini içeren detaylı beden tablosu ekle."
+    }
+  ]
+}

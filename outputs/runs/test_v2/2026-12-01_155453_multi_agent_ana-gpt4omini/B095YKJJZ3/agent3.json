@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "High-stitch density, so it lasts longer"
+    }
+  ],
+  "ana_risk": "Dayanıklılık iddiası var, ancak fermuarın birkaç kullanımda bozulduğu belirtiliyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "High-stitch density, so it lasts longer",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Fermuar bir kaç kullanımda bozuldu",
+      "islem": "değiştir",
+      "duzeltme": "Fermuarın dayanıklılığı hakkında daha net bilgi verin; 'Fermuar yüksek dikiş yoğunluğu ile daha dayanıklıdır' ifadesini gözden geçirin."
+    }
+  ]
+}

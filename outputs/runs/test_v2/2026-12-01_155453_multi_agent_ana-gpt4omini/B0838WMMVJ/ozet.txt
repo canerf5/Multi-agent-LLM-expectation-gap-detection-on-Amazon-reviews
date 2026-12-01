@@ -1,0 +1,16 @@
+ASIN:         B0838WMMVJ
+gap_var:      Evet
+gap_tipleri:  Görsel, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 3, 6, 9 | sayfa iddiası: 'Unique Design Makes This Blouse Shirt Always In Style And Standing Out In Crowded'
+  - Kalite: yorum 2, 7, 12 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 10 | sayfa iddiası: '60% Polyester, 35% Rayon, 5% Spandex'
+ana_risk:     Sayfada malzeme kalitesi ile ilgili somut bir iddia var, ancak müşteriler ucuz hissettiğini ve çabuk yıprandığını belirtiyor.
+öneriler:
+  - [Görsel | değiştir] Ürün fotoğrafının gerçek ürünü yansıtması için yeni ve gerçekçi fotoğraflar ekleyin.
+      sayfa: 'Unique Design Makes This Blouse Shirt Always In Style And Standing Out In Crowded' | müşteri: Yorum 3, 6, 9: Ürün fotoğraftaki gibi değil, çekici değil.
+  - [Kalite | ekle] Ürün sayfasına dikiş kalitesi hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 7, 12: Dikişler ilk kullanımda açıldı.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha fazla bilgi verin ve dayanıklılık konusunda uyarılar ekleyin.
+      sayfa: '60% Polyester, 35% Rayon, 5% Spandex' | müşteri: Yorum 2, 10: Ucuz hissettiriyor, çabuk yıpranıyor.

@@ -1,0 +1,10 @@
+ASIN:         B00ZT0BF6E
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'SIZING: Size 4-6: Height - 39"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs. Size 12-14: Height - 52”-60” / Weight – 70-90 Lbs. Size A: Height - 60”-63” / Weight – 90-110 Lbs. Size B: Height - 63”-66” / Weight – 90-125 Lbs.'
+ana_risk:     Beden ile ilgili iddialar var, ancak müşteriler ürünün küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin daha net ve doğru bir şekilde belirtildiği bir açıklama ekleyin; örneğin, 'Bu ürün normalden küçük kalıp yapısına sahiptir, bir beden büyük almanız önerilir.'
+      sayfa: 'SIZING: Size 4-6: Height - 39"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs. Size 12-14: Height - 52”-60” / Weight – 70-90 Lbs. Size A: Height - 60”-63” / Weight – 90-110 Lbs. Size B: Height - 63”-66” / Weight – 90-125 Lbs.' | müşteri: Yorum 1, 2: Çok küçük geliyor.

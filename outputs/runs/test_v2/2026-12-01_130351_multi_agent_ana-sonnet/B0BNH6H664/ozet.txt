@@ -1,0 +1,13 @@
+ASIN:         B0BNH6H664
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 5 | sayfa iddiası: 'This flower dress is made of high-quality fabric to provide you with comfortable wearing experience.'
+ana_risk:     Sayfada elbise boyuna dair bilgi yok, müşteriler elbiseyi beklenenden çok uzun bulurken; sayfa ayrıca kumaşı yüksek kaliteli olarak tanıtıyor ancak müşteriler ürünü kalitesiz ve ucuz buluyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden tablosuna her beden için elbise boyu (toplam uzunluk) ölçüsünü ekle ve açıklamaya 'elbise uzun kesimdir, boyu uzun gelebilir' uyarısı yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Elbise çok uzun, boy beklenenden fazla.
+  - [Kalite | değiştir] 'High-quality fabric' gibi genel ifadeyi kaldırıp yerine kumaşın somut özelliklerini (Full Polyester, floral dokulu şifon, astarlı) ve gerçekçi bir ürün tanımı yaz.
+      sayfa: 'This flower dress is made of high-quality fabric to provide you with comfortable wearing experience.' | müşteri: Yorum 3, 5: Ürün genel olarak kalitesiz ve ucuz yapılmış hissi veriyor.

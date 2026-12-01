@@ -1,0 +1,120 @@
+{
+  "tag": "agent2:B07PYYWLMT",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5379,
+    "output_tokens": 868,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0121895,
+  "sure_sn": 6.606,
+  "created": "2026-12-01T11:38:00+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Uncomfortable — Sorry but had to return these. Not very comfortable and looked weird\n\n2) [2★] Tread wearing out after 3 months old! — I really like these sandals, comfy and great price BUT...I just got these in March and the tread on the sole is already wearing out. I am an older woman with both knees, both hips and a shoulder replaced. I need tread on the bottoms of my shoes so I don't fall when walking on wet cement! Too bad the tread is wearing out, I only wear them when swimming in my pool and when gardening. They should last longer than 3 months! Very comfortable and fit well, tread should be deeper!\n\n3) [2★] A full size too small; footbed uncomfortable — I wear 7.5B and got the 8 which fit like a 7B. If the footbed were comfortable, I would try the size 9, but there is a hard lump that is meant as an arch cushion, and it did not feel good to me.\n\n4) [1★] Horrible sizing. — I am a true size 9 in every shoe including birkenstock. However the size 9s are too exact. No room for toes. So I get a size 10 on amazon. Huge. Sad that they dont come in half sizes. The sizing is way off for this.\n\n5) [2★] Narrow and weird fit — I have similar style shoes in a Birkenstock. This one is narrow long and weird shaped under your foot. I have a high arch and white feet was hoping that this was much more similar to a Birkenstock. It is neither comfortable like one or fits well like one. The only thing it has going for it what is the color was pretty accurate.\n\n6) [1★] very narrow — The shoe is very narrow and the area where the toes go are very pointed.\n\n7) [2★] Little wide — These are ok. I thought they were Birkenstock’s, but they are not. Not as comfortable as the Birkenstock’s, but not bad. They are a little roomy. I am 8 1/2 - 9. I ordered 9.\n\n8) [1★] Cheap Shoe — I thought this was a shoe that I once bought in the OuterBanks. The shoe is very cheaply made and although it fits my foot, its a totally weird fit. I won't wear it out. To be kept in the garage for running out to the mailbox.\n\n9) [2★] Shaped poorly for bigger feet — The color is really true to the pictures and the matching buckles look great. However, authentic Birkenstocks have a square toe box which adds to the style of the sandal. The toebox on these sandals slopes down into the right which makes the sandal look like half of it’s been chopped off where your toes are. It’s not a pretty sight. Sadly I’ve returned mine.\n\n10) [2★] Wouldn’t recommend — I had high hopes for these shoes and bought them based on the fact that they were advertised as having a supportive footbed. They turned out to be disappointing. As other reviews have mentioned, the foot bed contours are in the wrong places. For example there is a raised section at the ball of the foot instead of the arch that is honestly kind of uncomfortable. The sizing is also off. I typically wear a 6.5 or 7. I bought the 7 and my toe is touching the raised front edge, which is also pretty uncomfortable. This is specifically an issue on the left shoe, which makes me think the two are slightly different sizes. I have never worn an 8 in my life, but I think I would need to size up for them to fit better in the length. Lastly, they are pretty wide and the buckles can only be loosened to make them wider, not tightened. Overall these shoes will be fine for around the house, but I wouldn’t have purchased them if I had the opportunity to try them on prior to purchasing.\n\n11) [1★] Weird Sizing..disappointed nothing fits! — I'm disappointed in the sizing! I bought another Cushionaire leather sandal and sized up one size. I ordered these in one size up bit way too big. Then ordered the next size down...too small. Wish they offered half sizing or get their sizing more consistent throughout the brand!\n\n12) [1★] How to return for a refund — They were not comfortable will return would like a refund. Please advise.\n\n13) [2★] Narrow!!!!!! — They are very narrow!!!! And not true to size!!!\n\n14) [2★] Not great — The shape of these shoes is ridiculous. The front is too long and oddly shaped. Because they are flexible, the front of the shoe often clips the steps or stairs and flexes downward and can cause you to fall. They also make a squishing noise in the area of your instep as you walk.\n\n15) [2★] Does what I need it to do, but not very comfortable — Not very comfortable, but it’s not a big deal since I just needed something I can slip on when I need to take the dogs out to potty.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabı dar, burun kısmı sivri ve dar kalıp",
+        "yorum_numaralari": [
+          5,
+          6,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Burun kısmı Birkenstock'un kare burnuna benzemiyor, şekli kötü ve ön kısım uzun/garip biçimli",
+        "yorum_numaralari": [
+          9,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Numara tutarsız, yarım numara yok; bir numara küçük ya da büyük geliyor",
+        "yorum_numaralari": [
+          4,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Bir numara küçük geliyor",
+        "yorum_numaralari": [
+          3
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Bir miktar geniş/bol geliyor",
+        "yorum_numaralari": [
+          7
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Tabanın içi (footbed) rahatsız ediyor; kemer desteği sert/yanlış yerde, topuk önü yerine yükselti var",
+        "yorum_numaralari": [
+          3,
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Taban deseni 3 ayda aşınıyor",
+        "yorum_numaralari": [
+          2
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Ucuz yapılmış, garip oturuyor; ayak altında sıkışma sesi",
+        "yorum_numaralari": [
+          8,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Garip oturuş, rahat değil",
+        "yorum_numaralari": [
+          1,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "İade ve geri ödeme nasıl yapılır sorusu",
+        "yorum_numaralari": [
+          12
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "satıcı/iade"
+      }
+    ]
+  }
+}

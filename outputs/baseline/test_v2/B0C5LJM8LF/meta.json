@@ -1,0 +1,21 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'All our Smiley Face Slippers go through rigorous inspection '",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'All our Smiley Face Slippers go through rigorous inspection '",
+    "tek konu kuralı: yorum 1 hem Kalite hem Dayanıklılık için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'All our Smiley Face Slippers go through rigorous inspection '",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'All our Smiley Face Slippers go through rigorous inspection '"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 1 hem Kalite hem Dayanıklılık için sayılmış",
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "parent_asin": "B0C5LJM8LF",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 13,
+  "sure_duvar_sn": 11.947,
+  "time": "2026-12-01T15:17:45+00:00"
+}

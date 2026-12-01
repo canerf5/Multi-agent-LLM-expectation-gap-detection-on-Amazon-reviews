@@ -1,0 +1,80 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Topuklu/bot dar ve sivri burunlu, ayağı ve baldırı sıkıyor; rahatsız, uzun süre yürünemiyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Bot baldır/uyluk kısmında hiç esnemiyor, çok dar; PVC malzeme nefes aldırmıyor",
+      "yorum_numaralari": [
+        3,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün kullanılmış/yıpranmış ve içi aşınmış olarak geldi, yeni değil",
+      "yorum_numaralari": [
+        5,
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": null,
+      "ozet": "Paketten sadece tek bot çıktı (eksik ürün gönderimi)",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ayakkabının ön kısmı yere değmiyor, garip duruyor",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Çok ucuz görünüyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok küçük kalıp, sadece çok ince bacaklara uyuyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğraftaki gibi kemik/balen detayı yok, fotoğrafla uyuşmuyor",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Görsel",
+      "iddia": "Floral Loose Maxi Dress Lily Floral",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Loose",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Short Sleeve Scoop Neck Floral Loose Maxi Dress",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Lily Floral S",
+      "iddia_turu": "somut"
+    }
+  ]
+}

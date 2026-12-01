@@ -1,0 +1,84 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        6,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        8,
+        9,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        8,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Waterproof microfiber leather upper"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesine dair somut iddialarda bulunuyor ancak müşteriler, ürünün kalitesiz yapısı ve dayanıklılığı ile ilgili ciddi sorunlar yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 6, 12: Beden dar; daha geniş alınmalı.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp dar; geniş 'W' seçeneği önerilir."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 8, 9, 11, 13: Kalite sorunları; dikişler ve yapıştırmalar zayıf.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında daha net bilgi verilmeli."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 8, 10, 13: Ürün kısa sürede bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Dayanıklılık hakkında bilgi eklenmeli; uzun süreli kullanımda sorun yaşanabilir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Waterproof microfiber leather upper",
+      "musteri_deneyimi": "Yorum 1, 13, 14: Su geçirmezlik iddiası doğru değil.",
+      "islem": "değiştir",
+      "duzeltme": "Su geçirmezlik iddiası gözden geçirilmeli; gerçek performansı belirtilmeli."
+    }
+  ]
+}

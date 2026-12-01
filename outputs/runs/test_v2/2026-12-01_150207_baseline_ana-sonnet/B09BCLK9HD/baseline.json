@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "Open boot design: With widened top and back opening, these designs prevent the shaft from slipping down"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "TPR outsole brings good wear resistance and durability"
+    }
+  ],
+  "ana_risk": "Sayfa \"these designs prevent the shaft from slipping down\" diye vaat ederken müşteriler konçun diz üstünde durmadığını, aşağı kayıp katlandığını bildiriyor; ayrıca \"TPR outsole brings good wear resistance and durability\" iddiasına rağmen topuk ilk giyişte kopuyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Open boot design: With widened top and back opening, these designs prevent the shaft from slipping down",
+      "musteri_deneyimi": "Yorum 1, 2, 5: Çizmeler diz üstünde durmuyor, yürürken aşağı kayıyor ve üst kısım katlanıyor; yorum 1'de dizde bitiyor, kalın uyluklarda yüksek gelmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"prevent the shaft from slipping down\" ifadesini kaldır; yerine konçun yürürken aşağı kayabileceği, üst kısmın katlanabileceği ve kalın uyluklarda diz hizasında kalabileceği notunu ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "TPR outsole brings good wear resistance and durability",
+      "musteri_deneyimi": "Yorum 6, 8: Topuk ucu ilk giyişte koptu, bir saat giyimden sonra topuk kırıldı.",
+      "islem": "kaldır",
+      "duzeltme": "\"good wear resistance and durability\" ifadesini sayfadan kaldır; topuğun yoğun veya uzun süreli kullanımda dayanıklılığına dair garanti verilmeyen, hafif kullanıma uygun olduğunu belirten bir not ekle."
+    }
+  ]
+}

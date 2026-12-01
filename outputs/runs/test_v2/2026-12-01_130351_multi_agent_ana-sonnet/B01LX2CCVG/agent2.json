@@ -1,0 +1,75 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün beden etiketine göre çok küçük, dar geliyor; en az 1-2 beden büyük almak gerekiyor",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden olduğundan çok büyük geliyor (M alındı, 2XL gibi), şekilsiz",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Gelen ürünün rengi fotoğraftakinden farklı (açık pembe, kahverengi görünüyordu)",
+      "yorum_numaralari": [
+        3,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğraftaki gibi arkası uzun/asimetrik etek ucu yok; ürün fotoğraftakinden kısa ve ön ile arka aynı uzunlukta",
+      "yorum_numaralari": [
+        4,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş beklenenden farklı: ince, tişört gibi pamuklu, fotoğraftaki gibi bol/ipeksi değil",
+      "yorum_numaralari": [
+        2,
+        5,
+        12,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş statik yapıyor ve rahatsız edici",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "İlk yıkamada boncuklanma, şekil kaybı ve kötü görünüm; siyah olan üç yıkama dayandı",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

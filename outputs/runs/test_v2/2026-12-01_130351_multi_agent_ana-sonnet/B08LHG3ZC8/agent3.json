@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        9,
+        10,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12)."
+    }
+  ],
+  "ana_risk": "Sayfa ayakkabı numarasına göre beden seçimi vaat ederken müşteriler seçtikleri bedenin, küçük beden bile olsa, çok büyük, bol ve uzun geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12).",
+      "musteri_deneyimi": "Yorum 1, 6, 8, 9, 10, 14, 15: Seçilen beden çok büyük, bol ve uzun geliyor; küçük beden bile kendi numarasına göre kocaman, erkek çorabı gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Numara tablosunun yanına şu uyarıyı ekle: kalıp çok bol ve uzun, küçük beden bile büyük geliyor; numara aralığına göre küçük beden tercih edilmeli. Tablo bu geri bildirime göre düzeltilmeli."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 11: Çoraplar çok ince, kullanışsız bulunuyor.",
+      "islem": "ekle",
+      "duzeltme": "Açıklamaya kumaş kalınlığı bilgisini ekle ve çorapların ince yapıda olduğunu açıkça belirt."
+    }
+  ]
+}

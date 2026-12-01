@@ -1,0 +1,42 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Renk",
+      "ozet": "Renk fotoğraftakinden farklı",
+      "yorum_numaralari": [
+        1,
+        3,
+        4,
+        8,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün kalitesi düşük, çabuk bozuluyor",
+      "yorum_numaralari": [
+        2,
+        6,
+        7,
+        10,
+        13,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Gerçek deri değil, plastik gibi",
+      "yorum_numaralari": [
+        5,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

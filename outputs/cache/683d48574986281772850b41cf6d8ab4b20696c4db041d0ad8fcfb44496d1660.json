@@ -1,0 +1,108 @@
+{
+  "tag": "agent1:B0C96SM2W9",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4411,
+    "output_tokens": 1091,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3551,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0129851,
+  "sure_sn": 8.187,
+  "created": "2026-12-01T11:35:35+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: GLANOUDUN Steel Toe Shoes for Men Lightweight Safety Work Shoe,Breathable Comfortable Tennis Working Footwear,Indestructible Steel Toe Sneakers,Men's Industry & Construction Work Shoes\n\nFİYAT: $35.99\n\nÖZELLİKLER:\n• Imported\n• Polyurethane sole\n• ANTI-SMASHING:steel toe shoes chose the European standard steel toe cap ,meets (exceeds) EN ISO 20345 standard. The upgraded steel toe cap offers improved impact-resistant and compression-resistant and widened it by 2mm, making it more comfortable to wear.\n• ANTI-PUNCTURE:Safety work shoes for men use updated thickened kevlar midsole.The anti-puncture effect of the shoes reached 1400N,and it is more lightweight and soft.this structure can protect your feet from being pierced by nails, steel bars and other sharp objects.\n• SHOCK ABSORPTION: The work shoes use Air cushioned outsole with high elasticity to enhance shock absorption, dispersing weight, provides all-day maximum comfort without sacrificing support.\n• LIGHTWEIGHT BREATNABLE:The mesh upper helps feet breathable and cool down.This insole has a sweat-absorbent breathable function, keeping the feet dry and fresh all the time.Ultra-light wearing experience, lighter than common safety shoes, reducing your fatigue after a day of work.\n• WORKPLACE:GLANOUDUN steel toe shoes idea for those working on power industry, construction, auto-manufacturing, machine, roofing and warehouse. And it can be used in daily life or as casual atheletic shoes.\n\nAÇIKLAMA: Are you still worried about getting stabbed on the bottom of your feet and your toes hit by heavy objects at work?GLANOUDUN work shoes solve this problem for you.GLANOUDUN steel toe shoes use European standard widened steel toe, thickened Kevlar stab-proof midsole,Increase the comfort of the shoes while ensuring the protection function.High-quality mesh fabric increases the breathability of the shoes, relieving the stuffiness brought about by the day's work.The work shoes compared to traditional work shoes, more fashionable and light, can also be used as a daily travel sneakers.\n\nDETAYLAR:\n- Item model number: 0207\n- Department: mens\n- Date First Available: November 27, 2022",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Malzeme",
+        "iddia": "Polyurethane sole",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "steel toe shoes chose the European standard steel toe cap ,meets (exceeds) EN ISO 20345 standard.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "The upgraded steel toe cap offers improved impact-resistant and compression-resistant and widened it by 2mm, making it more comfortable to wear.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Safety work shoes for men use updated thickened kevlar midsole.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "The anti-puncture effect of the shoes reached 1400N,and it is more lightweight and soft.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "this structure can protect your feet from being pierced by nails, steel bars and other sharp objects.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "The work shoes use Air cushioned outsole with high elasticity to enhance shock absorption, dispersing weight, provides all-day maximum comfort without sacrificing support.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "The mesh upper helps feet breathable and cool down.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "This insole has a sweat-absorbent breathable function, keeping the feet dry and fresh all the time.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Ultra-light wearing experience, lighter than common safety shoes, reducing your fatigue after a day of work.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "GLANOUDUN steel toe shoes idea for those working on power industry, construction, auto-manufacturing, machine, roofing and warehouse.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "And it can be used in daily life or as casual atheletic shoes.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "GLANOUDUN steel toe shoes use European standard widened steel toe, thickened Kevlar stab-proof midsole,Increase the comfort of the shoes while ensuring the protection function.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "High-quality mesh fabric increases the breathability of the shoes, relieving the stuffiness brought about by the day's work.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "High-quality mesh fabric",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "The work shoes compared to traditional work shoes, more fashionable and light, can also be used as a daily travel sneakers.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "Indestructible Steel Toe Sneakers",
+        "iddia_turu": "genel"
+      }
+    ]
+  }
+}

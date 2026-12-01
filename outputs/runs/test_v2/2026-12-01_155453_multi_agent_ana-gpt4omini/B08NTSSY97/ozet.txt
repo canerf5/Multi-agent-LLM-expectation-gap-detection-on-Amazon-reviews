@@ -1,0 +1,16 @@
+ASIN:         B08NTSSY97
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5 | sayfa iddiası: 'Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18).'
+  - Görsel: yorum 4, 6 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 10, 14 | sayfa iddiası: 'Skin-friendly fabric,breathable and soft'
+ana_risk:     Ürün sayfasında belirtilen beden seçenekleri ile müşterilerin yaşadığı beden uyumsuzluğu var; ayrıca kumaş kalitesi iddiası ile ilgili şikayetler mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir'.
+      sayfa: 'Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18).' | müşteri: Yorum 1, 5: Küçük beden büyük geliyor.
+  - [Görsel | ekle] Ürün görselinin gerçek üründen farklı olabileceğine dair uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6: Ürün fotoğraftaki gibi değil.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi ile ilgili şikayetler var'.
+      sayfa: 'Skin-friendly fabric,breathable and soft' | müşteri: Yorum 10, 14: Kumaş kalitesi düşük.

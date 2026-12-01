@@ -1,0 +1,67 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6,
+        10,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, rahat bir oturuş vaat ediyor ancak birçok müşteri ayakkabıların dar ve rahatsız olduğunu belirtiyor; ayrıca kalite ve malzeme sorunları da yaşanıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size.",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 8, 10: Dar ve küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp dar; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 10, 11, 12, 13: Kalite sorunları var; dikişler rahatsız ediyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalite ile ilgili sorunları belirtin; dikişlerin rahatsız edici olabileceği uyarısını ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 10, 11, 12: Malzeme kalitesi düşük; iç kısımlar rahatsız ediyor.",
+      "islem": "ekle",
+      "duzeltme": "Kullanılan malzeme hakkında bilgi ekleyin; iç kısımların rahatsız edici olabileceğini belirtin."
+    }
+  ]
+}

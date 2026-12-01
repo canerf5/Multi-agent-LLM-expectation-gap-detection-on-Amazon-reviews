@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "50% Wool, 50% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "SIZE NOTICE: Asian sizes are 1-2 sizes smaller than EU or US. Please refer to the detailed size chart on the left",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Classic pea coat, regular fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Fully lined warm, comfortable coats for autumn and winter",
+      "iddia_turu": "genel"
+    }
+  ]
+}

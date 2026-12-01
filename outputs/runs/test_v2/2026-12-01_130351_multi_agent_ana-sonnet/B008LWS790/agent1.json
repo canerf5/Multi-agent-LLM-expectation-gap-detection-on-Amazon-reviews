@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "65% Polyester, 35% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Stain release and moisture wicking",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Regular fit is designed to fit close to the body while remaining comfortable and classic",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Two-tone work shirt in traditional Dickies style with a generous fit across the shoulder",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Two-tone work shirt in traditional Dickies style",
+      "iddia_turu": "somut"
+    }
+  ]
+}

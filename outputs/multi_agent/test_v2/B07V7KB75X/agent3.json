@@ -1,0 +1,52 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        9,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "Shaft measures approximately Ankle from arch"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        8,
+        10,
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "100% Synthetic"
+    }
+  ],
+  "ana_risk": "Beden/Kalıp iddiası var, ancak müşteriler ayakkabıların çok büyük geldiğini belirtiyor; Malzeme iddiası var ama ayakkabılar sert ve rahatsız olarak şikayet ediliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Shaft measures approximately Ankle from arch",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5, 6, 9, 11, 15: Çok büyük geliyor",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerini gözden geçirerek daha doğru bilgi verin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Synthetic",
+      "musteri_deneyimi": "Yorum 3, 8, 10, 12, 14: Çok rahatsız, ayakkabılar sert",
+      "islem": "değiştir",
+      "duzeltme": "Kullanılan malzemenin yumuşaklığı hakkında bilgi ekleyin."
+    }
+  ]
+}

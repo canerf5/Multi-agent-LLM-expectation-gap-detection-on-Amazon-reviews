@@ -1,0 +1,71 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Burun kısmı dar, ayakkabı genel olarak dar geliyor",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Botlar ayağı acıtıyor, su toplatıyor, rahatsız",
+      "yorum_numaralari": [
+        1,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğraftaki süet görünümlü bot yerine pürüzsüz, kauçuk/plastik görünümlü, neredeyse siyah bot geldi",
+      "yorum_numaralari": [
+        4,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Malzeme plastik hissi veriyor, beklenen kalitede değil",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ayakkabılar defolu/ikinci el kalite gibi, sağ ve sol ayakkabının tabanı (shank) farklı",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban düz, tırtıksız ve buz/karda kayıyor; yürüyüş için uygun değil",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Satıcı iadeyi kabul etmedi, kötü müşteri hizmeti",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

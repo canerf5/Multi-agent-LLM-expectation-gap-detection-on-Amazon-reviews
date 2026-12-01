@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "This flower dress is made of high-quality fabric to provide you with comfortable wearing experience."
+    }
+  ],
+  "ana_risk": "Sayfada elbise boyuna dair bilgi yok, müşteriler elbiseyi beklenenden çok uzun bulurken; sayfa ayrıca kumaşı yüksek kaliteli olarak tanıtıyor ancak müşteriler ürünü kalitesiz ve ucuz buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4: Elbise çok uzun, boy beklenenden fazla.",
+      "islem": "ekle",
+      "duzeltme": "Beden tablosuna her beden için elbise boyu (toplam uzunluk) ölçüsünü ekle ve açıklamaya 'elbise uzun kesimdir, boyu uzun gelebilir' uyarısı yaz."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "This flower dress is made of high-quality fabric to provide you with comfortable wearing experience.",
+      "musteri_deneyimi": "Yorum 3, 5: Ürün genel olarak kalitesiz ve ucuz yapılmış hissi veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "'High-quality fabric' gibi genel ifadeyi kaldırıp yerine kumaşın somut özelliklerini (Full Polyester, floral dokulu şifon, astarlı) ve gerçekçi bir ürün tanımı yaz."
+    }
+  ]
+}

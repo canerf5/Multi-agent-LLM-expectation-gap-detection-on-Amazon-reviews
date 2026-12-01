@@ -1,0 +1,10 @@
+ASIN:         B09M7J9C3Y
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada yıkama sonrası çekme davranışı hakkında bilgi yok; müşteriler ilk yıkamada ürünün ciddi şekilde küçüldüğünü bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya yıkama sonrası çekme uyarısı ekle: ürün ilk yıkamada belirgin şekilde çekebilir; bir veya iki beden büyük almanız önerilir. Yıkama talimatını (soğuk su, düşük ısıda kurutma) belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5: Ürün ilk yıkamada ciddi şekilde çekiyor (5T'den yaklaşık 2T'ye küçüldü, gömlek 'hiçbir şey' kalmadı).

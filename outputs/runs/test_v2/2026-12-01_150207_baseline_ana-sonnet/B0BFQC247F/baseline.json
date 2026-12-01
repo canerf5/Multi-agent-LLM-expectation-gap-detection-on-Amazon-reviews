@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        8,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "The durable rubber outsole with anti-skid traction preventing slips and falls."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        12
+      ],
+      "sayfa_iddiasi": "Padded wiht high-density memory foam and cushioning EVA insole. Slip on them to relax your feet and you'll feel like walking on pillows."
+    }
+  ],
+  "ana_risk": "Sayfa memory foam tabanla \"you'll feel like walking on pillows\" vaat ederken müşteriler tabanın destek vermediğini ve çakıl/beton gibi hissettirdiğini, ayrıca terliklerin kısa sürede söküldüğünü ve dar geldiğini söylüyor; bedenle ilgili sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 8, 9, 11: Terlikler dar ve beklenenden küçük/sıkı geliyor; numara 13-14 bile küçük kaldı.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp uyarısı ekle: terlikler dar kalıplı, normal ayak genişliğine sıkı geliyor; geniş ayaklar ve büyük numaralar için bir beden büyük alınması önerilir. Beden tablosu ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "The durable rubber outsole with anti-skid traction preventing slips and falls.",
+      "musteri_deneyimi": "Yorum 4, 10, 15: Terlikler bir ay ile birkaç ay içinde dikişlerinden sökülüyor ve parçalanıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Durable' ifadesini kaldır veya yumuşat; sadece kauçuk tabanın kaymaz özelliğini belirt, dikiş/üst kısmın uzun ömürlü olduğu izlenimini verme."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Padded wiht high-density memory foam and cushioning EVA insole. Slip on them to relax your feet and you'll feel like walking on pillows.",
+      "musteri_deneyimi": "Yorum 3, 12: Taban destek vermiyor, çakıl veya beton üzerinde yürümek gibi hissettiriyor, içi tüylenmiş.",
+      "islem": "değiştir",
+      "duzeltme": "'you'll feel like walking on pillows' ifadesini kaldır; taban dolgusunun kalınlığı ve yumuşaklığı hakkında gerçekçi bilgi yaz, tabanın ince ve az destekli olabileceğini belirt."
+    }
+  ]
+}

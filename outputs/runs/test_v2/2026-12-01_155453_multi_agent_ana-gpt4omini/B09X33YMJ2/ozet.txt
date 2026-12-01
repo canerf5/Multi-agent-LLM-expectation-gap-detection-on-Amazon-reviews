@@ -1,0 +1,13 @@
+ASIN:         B09X33YMJ2
+gap_var:      Evet
+gap_tipleri:  Görsel, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 4, 6 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 7, 8, 9 | sayfa iddiası: 'plus size 2 piece outfits for women'
+ana_risk:     Sayfada 'plus size 2 piece outfits for women' iddiası var, ancak müşteriler bedenlerin doğru olmadığını ve çok küçük geldiğini belirtiyor; ayrıca ürün fotoğraflardaki gibi görünmüyor.
+öneriler:
+  - [Görsel | ekle] Ürünün gerçek görünümünü yansıtan fotoğraflar eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6: Ürün fotoğraflardaki gibi görünmüyor.
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük geldiği bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu eklenmeli.
+      sayfa: 'plus size 2 piece outfits for women' | müşteri: Yorum 7, 8, 9: Bedenler doğru değil, çok küçük geldi.

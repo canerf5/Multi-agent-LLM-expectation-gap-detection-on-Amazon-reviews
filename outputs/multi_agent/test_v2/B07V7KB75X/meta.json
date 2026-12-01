@@ -1,0 +1,16 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B07V7KB75X",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [
+    "beklenti 10: iddia sayfada birebir geçmiyor: 'Platform height: 1.25\" (approx). Heel measures approximately'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 11.445,
+  "time": "2026-12-01T12:57:25+00:00"
+}

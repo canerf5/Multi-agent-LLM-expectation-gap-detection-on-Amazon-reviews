@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Manufactured with a lightweight and opaque four way stretch fabric"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Designed and manufactured in Turkey, LOS OJOS High Waisted Yoga Pants for Women bring together the deluxe materials with perfect craftsmanship"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün hafif ve opak bir kumaşla üretildiğini iddia ediyor; ancak müşteriler kumaşın ince olduğunu ve şeffaf olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Manufactured with a lightweight and opaque four way stretch fabric",
+      "musteri_deneyimi": "Yorum 1, 4, 5: Kumaş çok ince, şeffaf ve nefes almaz.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince ve şeffaf olduğu bilgisi eklenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Designed and manufactured in Turkey, LOS OJOS High Waisted Yoga Pants for Women bring together the deluxe materials with perfect craftsmanship",
+      "musteri_deneyimi": "Yorum 2, 3: Ürün kalitesi düşük, dikişler hatalı.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesinin kontrol edildiğine dair bilgi eklenmeli."
+    }
+  ]
+}

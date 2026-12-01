@@ -1,0 +1,13 @@
+ASIN:         B01G1HYSI0
+gap_var:      Evet
+gap_tipleri:  Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2, 4 | sayfa iddiası: 'Oo-La-La This Black and Pink Bunny Set is Strictly Evening Wear'
+  - Malzeme: yorum 1, 2, 4 | sayfa iddiası: 'Polyester Material'
+ana_risk:     Kalite ve malzeme ile ilgili iddialar var, ancak müşteriler ürünün kalitesiz olduğunu ve malzemenin dayanıklı olmadığını belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Ürün kalitesinin artırıldığına dair bilgi ekleyin.
+      sayfa: 'Oo-La-La This Black and Pink Bunny Set is Strictly Evening Wear' | müşteri: Yorum 1, 2, 4: Kalite çok düşük, parçalar hasarlı veya eksik geliyor.
+  - [Malzeme | değiştir] Polyester malzemenin kalitesi hakkında daha net bilgi verin.
+      sayfa: 'Polyester Material' | müşteri: Yorum 1, 2, 4: Polyester kalitesiz ve dayanıklı değil.

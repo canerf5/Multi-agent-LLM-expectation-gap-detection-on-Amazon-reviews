@@ -1,0 +1,54 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden çok küçük geliyor, belirtilen yaşa/bedene göre kalıp dar; beden tablosu yanıltıcı",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Mayo sadece 2 kez giyildikten sonra dağıldı",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Üst ve şort çok küçük, kapsama az, arka kısım dar kesim",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Pakette alt parça eksik geldi",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok ince, ıslanınca şeffaflaşıyor ve rahatsız edici",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

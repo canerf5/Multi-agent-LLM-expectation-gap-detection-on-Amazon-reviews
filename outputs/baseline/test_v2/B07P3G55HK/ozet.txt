@@ -1,0 +1,16 @@
+ASIN:         B07P3G55HK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5, 8, 9 | sayfa iddiası: 'Shaft measures approximately knee-high from arch'
+  - Kalite: yorum 2, 6, 7 | sayfa iddiası: 'Crafted in premium buffalo leather'
+  - Malzeme: yorum 4, 8 | sayfa iddiası: '100% Leather'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri ayakkabıların rahat olmadığını ve kalıp olarak beklenenden büyük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'kalıp dar, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'Shaft measures approximately knee-high from arch' | müşteri: Yorum 1, 3, 5, 8, 9: Beden kalıbı doğru değil, büyük geliyor.
+  - [Kalite | değiştir] Kalite kontrol süreçleri hakkında bilgi ekle; 'ürünlerimizde kalite kontrol yapılmaktadır' notu ekle.
+      sayfa: 'Crafted in premium buffalo leather' | müşteri: Yorum 2, 6, 7: Kalite beklentiyi karşılamıyor, bazı dikişler tamamlanmamış.
+  - [Malzeme | değiştir] Kullanılan malzeme hakkında daha fazla bilgi ver; 'kullanılan deri türü ve kalitesi hakkında bilgi ekle'.
+      sayfa: '100% Leather' | müşteri: Yorum 4, 8: Deri kalitesi beklenenden düşük, rahatsız ediyor.

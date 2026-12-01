@@ -1,0 +1,15 @@
+ASIN:         B08FXDQ75J
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 9, 12, 15 | sayfa iddiası: 'The bedroom slippers women may be a little tight when you wear it at first time. But the house slippers for women will stretch after wearing for several days.'
+  - Malzeme: yorum 3, 4, 5, 6, 10, 14 | sayfa iddiası: 'High density memory foam of the bedroom slippers women open toe cushions your every step with ultimate supportive comfort.'
+ana_risk:     Sayfa yüksek yoğunluklu hafızalı köpükle üstün konfor ve kısa süre sonra esneyen hafif dar bir kalıp vaat ediyor, ancak müşteriler tabanda yastıklama olmadığını, tabanın sert ve düz olduğunu, terliğin de küçük ve dar geldiğini bildiriyor.
+öneriler:
+  - [Malzeme | kaldır] Hafızalı köpük ve 'ultimate supportive comfort' ifadesini sayfadan kaldır; taban için yalnızca doğrulanabilir bilgiyi yaz (ör. taban ince ve düz yapıdadır, yastıklaması sınırlıdır).
+      sayfa: 'High density memory foam of the bedroom slippers women open toe cushions your every step with ultimate supportive comfort.' | müşteri: Yorum 3, 4, 5, 6, 10, 14: Tabanda yastıklama/hafızalı köpük yok, taban sert ve düz, konforsuz.
+  - [Malzeme | değiştir] Üst kısmın tüylü yapısı için 'kullanım sırasında tüy dökebilir' uyarısını ekle.
+      sayfa: 'Our fuzzy slippers women are made up of plush fuzzy upper with cross band design' | müşteri: Yorum 2, 13: Tüy döküyor, her yere tüycükler bırakıyor.
+  - [Beden/Kalıp | değiştir] 'Biraz dar olabilir, birkaç günde esner' ifadesini 'Kalıp küçük ve dar, bir numara büyük alın' notuyla değiştir; beden tablosunun yanına aynı uyarıyı ekle.
+      sayfa: 'The bedroom slippers women may be a little tight when you wear it at first time. But the house slippers for women will stretch after wearing for several days.' | müşteri: Yorum 1, 9, 12, 15: Terlik küçük ve dar geliyor, bir numara büyük alınması gerekiyor.

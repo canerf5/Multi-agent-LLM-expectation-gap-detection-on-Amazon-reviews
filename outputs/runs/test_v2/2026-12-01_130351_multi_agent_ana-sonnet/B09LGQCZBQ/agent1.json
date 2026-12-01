@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber Sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Reebok is an inspirational athletic lifestyle company that has always lived at the intersection of sport and style.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Their fitness heritage gives them credibility in the sports space while their foundation in Classics gives them a foothold in lifestyle.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "No matter who you are, where you came from, how you move, or what you look like – everyone deserves to move freely.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

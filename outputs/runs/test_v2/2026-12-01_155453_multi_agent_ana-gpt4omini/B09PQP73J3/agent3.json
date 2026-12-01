@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "This summer tops is a little loose"
+    }
+  ],
+  "ana_risk": "Sayfa, 'bu yaz bluz biraz bol' iddiasında bulunuyor, ancak müşteriler bluzun oturuşunun kadın gömleği gibi olmadığını ve kısa geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This summer tops is a little loose",
+      "musteri_deneyimi": "Yorum 2, 3: Kadın gömleği gibi oturmuyor ve kısa geldi, beklediğim gibi değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında 'Bu yaz bluz biraz bol' ifadesini 'Bu yaz bluz, normalden biraz daha kısa ve kadın gömleği gibi oturmuyor' şeklinde değiştirin."
+    }
+  ]
+}

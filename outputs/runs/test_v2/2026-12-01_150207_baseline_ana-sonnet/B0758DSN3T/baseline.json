@@ -1,0 +1,76 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "If your size is just somewhere between two yards, the greater one will be more suitable for you"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "sayfa_iddiasi": "Wine"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "Fully lined to keep warm and comfort, slim fit and lightweight fashion vest for women"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa başlıkta 'Wine' rengini vaat ederken müşteriler ürünün şarap rengi değil parlak kırmızı geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "If your size is just somewhere between two yards, the greater one will be more suitable for you",
+      "musteri_deneyimi": "Yorum 3, 5, 8: Göğüs bölgesi dar geliyor, fermuar kapanmıyor ve daha büyük beden alınması gerektiği belirtiliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıbın göğüs bölgesinde dar olduğunu belirt ve 'Göğüs ölçüsü geniş olanlar ile ara bedende olanlar için bir beden büyük almanız önerilir' notunu ekle."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "Wine",
+      "musteri_deneyimi": "Yorum 1, 6: Renk yanlış geldi; ürün şarap rengi değil, parlak kırmızı.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki 'Wine' ifadesini gerçek ürün rengine (parlak kırmızı) göre düzelt ve ürün görsellerini gerçek renkle değiştir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Fully lined to keep warm and comfort, slim fit and lightweight fashion vest for women",
+      "musteri_deneyimi": "Yorum 7, 9: Kumaş çok ince, ışığa tutulunca içi görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Keep warm' vurgusunu kaldır; kumaşın ince olduğunu, kışlık tek başına kullanımdan çok katmanlı kullanıma uygun olduğunu belirt ve kumaş kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4: Dikiş iplikleri sarkıyor ya da eksik, koltuk altı kumaşı sökülüyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya dikiş ve kenar işçiliğinin ekonomik segmentte olduğunu, dikişlerde sarkan iplik veya sökülme görülebildiğini belirten bir not ekle."
+    }
+  ]
+}

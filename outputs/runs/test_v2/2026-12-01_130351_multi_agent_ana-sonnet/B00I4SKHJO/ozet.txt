@@ -1,0 +1,13 @@
+ASIN:         B00I4SKHJO
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 6, 7, 10, 11, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 5, 8, 9, 15 | sayfa iddiası: 'All Terrain Grip outsole provides a specific lug pattern for ideal traction'
+ana_risk:     Sayfa 'All Terrain Grip outsole provides a specific lug pattern for ideal traction' diyor, ancak müşteriler tabanda kar ve buz biriktiğini, botun kaygan olduğunu ve botun küçük geldiğini, sayfada kalıp uyarısı olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp uyarısı ekle: 'Kalıp küçük; bir beden veya daha fazla büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 6, 7, 10, 11, 13: Bot beklenenden küçük geliyor, ayağı sokmak zor, 1 numara ve üstü büyük almak gerekiyor
+  - [Malzeme | değiştir] 'Ideal traction' ifadesini kaldırıp yerine karlı ve buzlu zeminde taban desenine kar ve buz birikebileceğini, kaygan zeminde dikkatli yürümek gerektiğini belirten bir not yaz.
+      sayfa: 'All Terrain Grip outsole provides a specific lug pattern for ideal traction' | müşteri: Yorum 4, 5, 8, 9, 15: Tabanda kar ve buz birikiyor, yürümek kaygan ve tehlikeli, ayak bileği burkulacak gibi oluyor

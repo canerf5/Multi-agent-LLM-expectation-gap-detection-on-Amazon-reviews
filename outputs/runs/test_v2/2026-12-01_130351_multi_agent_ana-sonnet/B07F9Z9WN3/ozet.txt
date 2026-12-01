@@ -1,0 +1,16 @@
+ASIN:         B07F9Z9WN3
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 6, 7, 8 | sayfa iddiası: "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry."
+  - Kalite: yorum 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 4, 12 | sayfa iddiası: 'Wide elastic waistband with external drawcord offers a personalized fit and increases the range of waist line,no rolling up or down when you wear this jogger pants.'
+ana_risk:     Sayfa nefes alan pamuklu kumaş vaat ederken müşteriler etikette %54-58 polyester çıktığını ve kumaşın nefes almadığını söylüyor.
+öneriler:
+  - [Malzeme | değiştir] 'Soft cotton / breathable cotton' ifadesini kaldır; kumaşı etiketteki gerçek içerikle (polyester ağırlıklı karışım) yaz ve her renk için lif oranlarını etikete uygun güncelle; 'nefes alır, teri uzaklaştırır' iddiasını çıkar.
+      sayfa: "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry." | müşteri: Yorum 2, 6, 7, 8: Kumaş içeriği ilandaki pamuk oranıyla uyuşmuyor, etikette %54-58 polyester çıkıyor ve kumaş nefes almıyor.
+  - [Kalite | ekle] Sayfaya dikişlerin ve kalça/arka bölgenin yakın çekim fotoğraflarını ekle; müşterilerin yeni üründe delik ve onarılmış dikiş bildirdiğini belirten bir 'teslim alınca dikişleri ve kumaşı kontrol edin' notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 13, 14: Yeni üründe kıç bölgesinde delik ve kötü onarılmış dikiş var.
+  - [Beden/Kalıp | değiştir] 'Personalized fit' ve bel genişliği iddiasını yumuşat; kalıp notu ekle: 'Bel dar, bacaklar bol kesimdir; beden seçerken bel ve bacak genişliğini dikkate alın.'
+      sayfa: 'Wide elastic waistband with external drawcord offers a personalized fit and increases the range of waist line,no rolling up or down when you wear this jogger pants.' | müşteri: Yorum 4, 12: Belde dar, bacaklarda paraşüt gibi bol; kalıp garip duruyor.

@@ -1,0 +1,13 @@
+ASIN:         B08M7DX56Y
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6 | sayfa iddiası: 'Relaxed seat and thigh, sits at the waist'
+  - Malzeme: yorum 5, 7 | sayfa iddiası: '59% Cotton, 39% Polyester, 2% Spandex'
+ana_risk:     Sayfa "Relaxed seat and thigh, sits at the waist" diyerek rahat bir kalıp vaat ediyor, ancak müşteriler belin dar geldiğini, kalça ve uyluk bölgesinde yer olmadığını söylüyor; ayrıca kumaşın geleneksel Carhartt ürünlerinden farklı olduğunu belirtiyorlar.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Relaxed" ifadesini kaldırın veya yumuşatın; kalıp notu ekleyin: "Bel ve kalça/uyluk bölgesi dar gelebilir, diğer markalarda giydiğiniz bedenden bir beden büyük almanız önerilir."
+      sayfa: 'Relaxed seat and thigh, sits at the waist' | müşteri: Yorum 2, 6: Bel çevresi dar geliyor, kalça ve uyluk bölgesinde yer yok; "relaxed" kalıp beklentisi karşılanmıyor.
+  - [Malzeme | değiştir] Kumaş açıklamasına bu modelin esnek (stretch) karışımlı kumaştan yapıldığını ve klasik Carhartt pantolonlardan farklı hissettirebileceğini yazın; kumaş ağırlığı ve doku bilgisini ekleyin.
+      sayfa: '59% Cotton, 39% Polyester, 2% Spandex' | müşteri: Yorum 5, 7: Kumaş ve kalite, mağazadan alınan veya geleneksel Carhartt pantolonlardan farklı geliyor.

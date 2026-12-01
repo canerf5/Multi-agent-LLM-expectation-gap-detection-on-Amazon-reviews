@@ -1,0 +1,43 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok küçük geliyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kar altında kayma ve kar birikmesi sorunu var",
+      "yorum_numaralari": [
+        4,
+        5,
+        8,
+        9,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Dikişler ve tasarım hatası var",
+      "yorum_numaralari": [
+        12,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

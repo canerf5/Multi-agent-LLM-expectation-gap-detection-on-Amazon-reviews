@@ -1,0 +1,10 @@
+ASIN:         B09Q34KWHG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5 | sayfa iddiası: 'ELASTIC WAISTBAND: High elastic waistband with belt loop provides a personized fit'
+ana_risk:     Sayfa "High elastic waistband with belt loop provides a personized fit" diyerek kişiye özel uyum vaat ediyor, ancak müşteriler kalıbı garip buluyor: paça/bacak boyu fazla uzun, kasık çok aşağıda ve uyluk bölgesi çok bol.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Personized fit" ifadesini kaldırıp yerine kalıbın geniş ve uzun kesim olduğunu, kasığın düşük, uyluk bölgesinin bol olduğunu ve boyu kısa olanlar için fazla uzun gelebileceğini belirten bir kalıp notu yaz; beden tablosuna iç bacak boyu ve kasık yüksekliği ölçülerini ekle.
+      sayfa: 'ELASTIC WAISTBAND: High elastic waistband with belt loop provides a personized fit' | müşteri: Yorum 1, 2, 4, 5: Kalıp garip oturuyor; erkek kalıbı gibi, çok uzun, kasık çok aşağıda, uyluk bölgesi çok bol. Yorum 1 ve 3 pantolonu fazla uzun buldu.

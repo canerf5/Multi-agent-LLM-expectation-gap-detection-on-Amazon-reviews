@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "May feel snug at first due to the memory foam; allow the insole to compress a bit and they should fit better. If you wear a half size such as a men’s 8.5, 9.5, 10.5, 11.5, 12.5, etc., please get the next size up."
+    }
+  ],
+  "ana_risk": "Sayfa ilk başta biraz dar hissedilebileceğini ve yarım numara için bir üst numara alınmasını söylüyor, ancak müşteriler terliklerin ciddi şekilde dar/küçük olduğunu, bir üst numarada bile ayağın zor girdiğini ve genişliğin çok dar kaldığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "May feel snug at first due to the memory foam; allow the insole to compress a bit and they should fit better.",
+      "musteri_deneyimi": "Yorum 1, 2: Terlikler çok küçük ve özellikle genişlik açısından aşırı dar; 11-12 bedende ayak zor girdi, 13 numara ayak için bile dar kaldı.",
+      "islem": "değiştir",
+      "duzeltme": "'Biraz dar hissedebilir' ifadesini kaldırıp yerine 'Kalıp küçük ve dardır; özellikle genişlik dardır. Normal numaranızdan bir beden büyük alın, geniş ayaklar için uygun olmayabilir' uyarısını yaz; bedenin dar kalıbını gösteren bir beden/genişlik notu ekle."
+    }
+  ]
+}

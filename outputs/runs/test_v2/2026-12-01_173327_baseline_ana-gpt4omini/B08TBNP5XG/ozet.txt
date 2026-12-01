@@ -1,0 +1,10 @@
+ASIN:         B08TBNP5XG
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalitesiz olduğu yönündeki şikayetlerle çelişiyor; sayfada bu konuda bilgi yok.
+öneriler:
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekleyin; 'Kalite düşük, dikkatli inceleyin' gibi bir uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Kalite çok düşük, ucuz görünüyor.

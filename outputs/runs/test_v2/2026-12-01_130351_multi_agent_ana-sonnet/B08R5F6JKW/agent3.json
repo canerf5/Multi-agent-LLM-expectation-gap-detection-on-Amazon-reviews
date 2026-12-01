@@ -1,0 +1,37 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Wear these ultra-comfortable compression shorts anytime you need maximum support and stability to power through the day."
+    }
+  ],
+  "ana_risk": "Sayfa şortu 'ultra-comfortable' ve 'maximum support and stability' diye sunuyor; müşteriler ise XXL'in bile çok dar olduğunu ve üst kısmın bel/karın bölgesinde aşağı kıvrılıp yerinde durmadığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Wear these ultra-comfortable compression shorts anytime you need maximum support and stability to power through the day.",
+      "musteri_deneyimi": "Yorum 1, 3: Beden küçük geliyor, XXL bile çok dar; giyilmesi zor ve dolaşımı kesiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Ultra-comfortable' ifadesini kaldırıp yerine kalıp uyarısı yaz: 'Kalıp dardır, beden küçük gelebilir; bir beden büyük almanız önerilir.' Beden tablosunu ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Wear these ultra-comfortable compression shorts anytime you need maximum support and stability to power through the day.",
+      "musteri_deneyimi": "Yorum 2, 4, 5: Üst kısım aşağı kıvrılıyor/yuvarlanıyor, bel ve karın bölgesinde yerinde durmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Maximum support and stability' ifadesini yumuşat ve sayfaya not ekle: 'Bel kısmı hareket sırasında aşağı kıvrılabilir veya kayabilir; kalıp ve beden seçimini buna göre yapın.'"
+    }
+  ]
+}

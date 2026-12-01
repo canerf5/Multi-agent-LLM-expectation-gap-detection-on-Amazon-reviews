@@ -1,0 +1,13 @@
+ASIN:         B01G87QMQ4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Size S-4XL'
+  - Malzeme: yorum 3, 4 | sayfa iddiası: 'Material: 95% cotton + 5% Spandex, breathable fabric, comfortable and healthy for skin'
+ana_risk:     Sayfa "Size S-4XL" beden aralığını vaat ederken müşteriler elbisenin çok küçük geldiğini, yetişkine değil çocuk/genç bedenine uyduğunu söylüyor; ayrıca sayfa pamuklu, nefes alan kumaş vaat ederken müşteriler kumaşı ince, içi gösteren ve sert buluyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Size S-4XL" ifadesinin yanına kalıp uyarısı ekle: "Kalıp dar, elbise küçük gelebilir; bir beden büyük almanız önerilir." Beden tablosunu ürün görsellerinde net ve görünür tut.
+      sayfa: 'Size S-4XL' | müşteri: Yorum 1, 2: Elbise çok küçük geliyor, kalıp dar; yetişkine değil çocuk/genç bedenine uyuyor.
+  - [Malzeme | değiştir] "comfortable and healthy for skin" gibi konfor vurgusunu kaldır; kumaşın ince ve hafif dokulu olduğunu, açık renklerde içi gösterebileceğini yaz ve kumaş kalınlığı ile astar bilgisini ekle.
+      sayfa: 'Material: 95% cotton + 5% Spandex, breathable fabric, comfortable and healthy for skin' | müşteri: Yorum 3, 4: Kumaş çok ince, içi gösteriyor, sert ve kaba; ucuz çarşaf kumaşı gibi.

@@ -1,0 +1,24 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'You get what you pay for. Cheap soles and poor quality mater'",
+    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [3]",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Cheap soles and poor quality materials.'",
+    "tek konu kuralı: yorum 1 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 3 hem Kalite hem Malzeme için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'You get what you pay for. Cheap soles and poor quality mater'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Cheap soles and poor quality materials.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'You get what you pay for. Cheap soles and poor quality mater'",
+    "tek konu kuralı: yorum 1 hem Beden/Kalıp hem Kalite için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'You get what you pay for. Cheap soles and poor quality mater'"
+  ],
+  "parent_asin": "B01DTAKSQ8",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 4,
+  "sure_duvar_sn": 12.595,
+  "time": "2026-12-01T14:39:13+00:00"
+}

@@ -1,0 +1,65 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Renk",
+      "ozet": "Renk fotoğraftakinden farklı geldi.",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok dar ve rahatsız.",
+      "yorum_numaralari": [
+        2,
+        5,
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kalite düşük, ucuz hissettiriyor.",
+      "yorum_numaralari": [
+        6,
+        9,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kısa sürede straplar koptu.",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "İlk günden itibaren rahatsız edici.",
+      "yorum_numaralari": [
+        4,
+        7,
+        8,
+        12,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Açıklamada yeterli bilgi yok.",
+      "yorum_numaralari": [],
+      "ilgili": false,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

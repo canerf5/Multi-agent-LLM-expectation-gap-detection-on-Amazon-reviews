@@ -1,0 +1,10 @@
+ASIN:         B07MQ3S4HS
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 3 | sayfa iddiası: 'Soft hand-feel, moderate thickness, neither too thick nor too thin.'
+ana_risk:     Sayfa kumaşın "moderate thickness, neither too thick nor too thin" olduğunu vaat ediyor, ancak müşteriler cep kısmının kalın ve hantal olduğunu, bunun da kötü durduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] "neither too thick nor too thin" ifadesini cepleri de kapsayacak şekilde düzelt. Sayfaya "Cepler ana gövdeyle aynı kalın kumaştan yapılmıştır, hacimli görünebilir" uyarısını ekle. Cep alanını gösteren yakın çekim görsel ekle."
+      sayfa: 'Soft hand-feel, moderate thickness, neither too thick nor too thin.' | müşteri: Yorum 1, 3: Cepler kalın kumaştan yapılmış, hantal ve rahatsız; ürün üzerinde kötü ve garip duruyor.

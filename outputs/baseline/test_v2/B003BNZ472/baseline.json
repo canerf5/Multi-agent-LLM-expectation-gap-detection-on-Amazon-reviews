@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, beden ve kalıp uyumu hakkında bilgi vermiyor; müşteriler yanlış beden ve rahatsızlık sorunları yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1: Bedenler tutarsız, 36 beden 34 veya 32 gibi geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Bedenlerin tutarsızlığı hakkında bilgi ekleyin; örneğin, 'Bedenler standart ölçülerden farklılık gösterebilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Bandın boyutu normalden küçük, arka kısımdaki kancalar cilde batıyor.",
+      "islem": "ekle",
+      "duzeltme": "Kullanıcıların rahatlık deneyimlerini artırmak için 'Bandın boyutu normalden küçük olabilir; rahat bir oturuş için bir beden büyük almanız önerilir.' ifadesini ekleyin."
+    }
+  ]
+}

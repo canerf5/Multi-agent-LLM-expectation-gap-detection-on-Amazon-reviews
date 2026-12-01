@@ -1,0 +1,10 @@
+ASIN:         B00JL5WCKQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 8 | sayfa iddiası: 'This means that no matter what path you take, Dunham fits.'
+ana_risk:     Sayfa yalnızca genel bir uyum vaadi veriyor ("Dunham fits") ve kalıp uyarısı içermiyor; müşteriler ayakkabının 2-3 beden kadar büyük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel 'Dunham fits' uyum vaadini kaldırıp yerine kalıp notu yaz: 'Bu model bazı müşterilerce büyük bulunmuştur; normal ölçünüzden daha küçük beden seçmeniz veya mağazada denemeniz önerilir.' Ayrıca ayak uzunluğuna göre beden tablosu ekle.
+      sayfa: 'This means that no matter what path you take, Dunham fits.' | müşteri: Yorum 2, 6, 8: Ayakkabı çok büyük/uzun geliyor (2-3 beden büyük, 'enormous', 'about 2 sizes too long'); birden fazla beden denenip iade edilmiş.

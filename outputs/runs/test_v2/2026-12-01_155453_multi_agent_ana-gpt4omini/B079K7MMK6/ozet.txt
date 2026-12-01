@@ -1,0 +1,13 @@
+ASIN:         B079K7MMK6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 8, 11, 13 | sayfa iddiası: 'S: Dress Length 31.49", Dress Bust 35.43", Dress Waist 29.13"-33.07", Top Length 15.74", Top Bust 40.94", Top Shoulder and Sleeve 25.19" /// M: Dress Length 33.85", Dress Bust 37", Dress Waist 31.49"-35.43", Top Length 16.14", Top Bust 42.91", Top Shoulder and Sleeve 25.59" /// L: Dress Length 36.22", Dress Bust 38.58", Dress Waist 33.85"-37.79", Top Length 16.53", Top Bust 44.88", Top Shoulder and Sleeve 25.98"'
+  - Malzeme: yorum 4, 10, 12 | sayfa iddiası: '100% Polyester'
+ana_risk:     Ürün sayfasında 100% Polyester iddiası var, ancak müşteriler kumaşın ince ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerini gözden geçirerek daha doğru bilgi verin.
+      sayfa: 'S: Dress Length 31.49", Dress Bust 35.43", Dress Waist 29.13"-33.07", Top Length 15.74", Top Bust 40.94", Top Shoulder and Sleeve 25.19" /// M: Dress Length 33.85", Dress Bust 37", Dress Waist 31.49"-35.43", Top Length 16.14", Top Bust 42.91", Top Shoulder and Sleeve 25.59" /// L: Dress Length 36.22", Dress Bust 38.58", Dress Waist 33.85"-37.79", Top Length 16.53", Top Bust 44.88", Top Shoulder and Sleeve 25.98"' | müşteri: Yorum 1, 5, 8, 11, 13: Çok küçük geliyor, beden uyumsuzluğu var.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; ince kumaş uyarısı ekleyin.
+      sayfa: '100% Polyester' | müşteri: Yorum 4, 10, 12: Kumaş ince ve kalitesiz.

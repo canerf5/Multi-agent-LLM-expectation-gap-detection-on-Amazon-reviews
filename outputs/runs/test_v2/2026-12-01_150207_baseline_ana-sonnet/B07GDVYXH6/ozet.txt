@@ -1,0 +1,16 @@
+ASIN:         B07GDVYXH6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 7, 9 | sayfa iddiası: 'True to USA Size Chart'
+  - Malzeme: yorum 1, 4, 10 | sayfa iddiası: 'Flexible Fabric No Rub'
+  - Dayanıklılık: yorum 3, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa 'True to USA Size Chart' ve 'Flexible Fabric No Rub' diyor, ancak müşteriler ürünün küçük ve sıkı geldiğini, yan kısımların sert, kaşındırıcı ve esnemez olduğunu, ayrıca dikişlerin aylar içinde söküldüğünü bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'True to USA Size Chart' ifadesini kaldırıp 'Kalıp dar; bir beden büyük almanız önerilir' notu ekle ve beden tablosunu görünür yap.
+      sayfa: 'True to USA Size Chart' | müşteri: Yorum 6, 7, 9: En büyük beden bile sıkıyor, sipariş edilen large küçük geldi, alışılmış beden küçük kaldı.
+  - [Malzeme | değiştir] 'Flexible Fabric No Rub' ifadesini düzelt; yan bant/elastik kısmının ön kumaşa göre daha az esnek olabileceğini belirt ve yan bantların malzemesini ve esnekliğini açıkça yaz.
+      sayfa: 'Flexible Fabric No Rub' | müşteri: Yorum 1, 4, 10: Yan kenarlardaki elastik sert, kaşındırıcı ve esnemiyor; kumaş yumuşak değil.
+  - [Dayanıklılık | ekle] Sayfaya dikiş ve elastik dayanımı ile yıkama/bakım uyarısı ekle; dikişlerin ve elastiğin zamanla gevşeyebileceğini belirten bakım notu yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 8: Dikişler söküldü, elastik gevşedi, ürünler ilk giyimde veya birkaç ay içinde dağıldı.

@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "COMFORTABLE HIGH-QUALITY MATERIAL - The BEARPAW Elle Youth's 7-inch suede boot is an essential piece to add to cold weather footwear collection."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "DURABLE OUTSOLE FOR INDOOR & OUTDOOR USE: The BEARPAW Elle Youth's durable Lightweight blown rubber outsole makes this boot the perfect indoor/outdoor choice."
+    }
+  ],
+  "ana_risk": "Sayfa, yüksek kaliteli malzeme iddiasında bulunuyor; ancak müşteriler kalitenin düşük olduğunu ve iç kısmın lumpy hale geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "COMFORTABLE HIGH-QUALITY MATERIAL - The BEARPAW Elle Youth's 7-inch suede boot is an essential piece to add to cold weather footwear collection.",
+      "musteri_deneyimi": "Yorum 1: Dikişler hemen bozuldu.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrolü hakkında bilgi ekleyin; 'Ürünlerimiz sıkı kalite kontrol süreçlerinden geçmektedir.' gibi bir ifade ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "DURABLE OUTSOLE FOR INDOOR & OUTDOOR USE: The BEARPAW Elle Youth's durable Lightweight blown rubber outsole makes this boot the perfect indoor/outdoor choice.",
+      "musteri_deneyimi": "Yorum 2: İç kısımlar lumpy hale geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün dayanıklılığı hakkında daha fazla bilgi ekleyin; 'Ürünlerimiz, uzun süreli kullanım için tasarlanmıştır.' gibi bir ifade ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"These women's shoes offer a relaxed fit and we recommend ord\"",
+    "tek konu kuralı: yorum 10 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 10 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 11 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 12 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 6 hem Kalite hem Malzeme için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"These women's shoes offer a relaxed fit and we recommend ord\""
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"These women's shoes offer a relaxed fit and we recommend ord\"",
+    "tek konu kuralı: yorum 10 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 10 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 11 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 12 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 6 hem Kalite hem Malzeme için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"These women's shoes offer a relaxed fit and we recommend ord\""
+  ],
+  "parent_asin": "B0BSZ74WW4",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 18.468,
+  "time": "2026-12-01T15:11:19+00:00"
+}

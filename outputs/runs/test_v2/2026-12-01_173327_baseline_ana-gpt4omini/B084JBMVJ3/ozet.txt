@@ -1,0 +1,16 @@
+ASIN:         B084JBMVJ3
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 6 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 7 | sayfa iddiası: 'Fabric: 90% Cotton, 10% Lycra.'
+ana_risk:     Beden, kalite ve malzeme ile ilgili sorunlar var; sayfada bu konularda bilgi yok.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında 'pantolonlar küçük geliyor; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 6: Pantolonlar çok küçük geldi.
+  - [Kalite | ekle] Kalite hakkında 'ürünlerin kalitesi önceki modellerle aynı değil' uyarısı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5: Kalite düşmüş, çabuk yıpranıyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında 'kumaşın kalitesi önceki modellerle aynı değil' ifadesini güncelleyin.
+      sayfa: 'Fabric: 90% Cotton, 10% Lycra.' | müşteri: Yorum 2, 7: Kumaş kalitesi değişmiş.

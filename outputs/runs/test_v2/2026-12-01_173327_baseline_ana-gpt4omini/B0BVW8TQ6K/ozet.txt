@@ -1,0 +1,13 @@
+ASIN:         B0BVW8TQ6K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4, 5 | sayfa iddiası: 'It is recommended to choose ONE size up if runs too smal.'
+  - Malzeme: yorum 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalıp iddiası var, ancak müşteriler ürünün çok küçük ve dar olduğunu belirtiyor; malzeme ile ilgili de olumsuz yorumlar var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden hakkında daha net bilgi ver; 'kalıp dar; bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'It is recommended to choose ONE size up if runs too smal.' | müşteri: Yorum 1, 3, 4, 5: Ürün çok küçük ve dar geliyor.
+  - [Malzeme | ekle] Kumaşın kalitesi hakkında bilgi ekle; 'kumaşın ince ve rahatsız edici olabileceği notunu ekle'.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4: Kumaşın kalitesi düşük ve rahatsız.

@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        9
+      ],
+      "sayfa_iddiasi": "True to size"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "Crafted with a synthetic, croc-embossed upper"
+    }
+  ],
+  "ana_risk": "Sayfa \"True to size\" diyerek bedenin tam oturacağını vaat ediyor, ancak müşteriler ayakkabıyı beklenenden küçük bulup bir beden büyük sipariş edilmesi gerektiğini söylüyor; ayrıca \"Crafted with a synthetic, croc-embossed upper\" ifadesine rağmen gelen ürün fotoğraftaki timsah/yılan desenine sahip değil.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "True to size",
+      "musteri_deneyimi": "Yorum 3, 9: Ayakkabı beklenenden küçük geliyor, normal bedenden bir beden büyük sipariş edilmesi gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"True to size\" ifadesini kaldırıp \"Kalıp küçük geliyor; normal bedeninizden bir beden büyük sipariş etmeniz önerilir\" notunu ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Crafted with a synthetic, croc-embossed upper",
+      "musteri_deneyimi": "Yorum 5, 10: Gelen ayakkabıda fotoğraftaki yılan/timsah deseni yok, düz parlak siyah-beyaz ve dokusu/şekli fotoğraftan farklı.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün fotoğraflarını gerçek ürünün düz parlak siyah-beyaz yüzeyini ve dokusunu gösterecek şekilde güncelle; desen farklı olabiliyorsa bunu açıklamaya yaz, yoksa croc-embossed ifadesini düzelt."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B09LHZ7P46
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2, 3, 4, 5, 10, 14 | sayfa iddiası: 'DESIGNED FOR DURABILITY: All the seams in this hooded onesie are lock stitched for extra strength and provide enough allowance to prevent any tearing.'
+  - Dayanıklılık: yorum 2, 5, 6, 8, 10, 13 | sayfa iddiası: 'DESIGNED FOR DURABILITY: All the seams in this hooded onesie are lock stitched for extra strength and provide enough allowance to prevent any tearing.'
+ana_risk:     Sayfa, ürünün dayanıklılığı ve kalitesi konusunda güçlü bir iddia sunuyor; ancak müşteriler, ürünün dikişlerinin ve fermuarının kalitesiz olduğunu ve kısa süre içinde hasar gördüğünü belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Ürünün dayanıklılığı hakkında daha gerçekçi bir ifade ekleyin; örneğin, 'Dikişlerin kalitesi değişkenlik gösterebilir.'
+      sayfa: 'DESIGNED FOR DURABILITY: All the seams in this hooded onesie are lock stitched for extra strength and provide enough allowance to prevent any tearing.' | müşteri: Yorum 1, 2, 3, 4, 5, 10, 14: Ürün dikişleri ve fermuarı kalitesiz, çabuk yıpranıyor.
+  - [Dayanıklılık | değiştir] Ürünün dayanıklılığı hakkında daha gerçekçi bir ifade ekleyin; örneğin, 'Dikişlerin kalitesi değişkenlik gösterebilir.'
+      sayfa: 'DESIGNED FOR DURABILITY: All the seams in this hooded onesie are lock stitched for extra strength and provide enough allowance to prevent any tearing.' | müşteri: Yorum 2, 5, 6, 8, 10, 13: Ürün kısa sürede yıpranıyor ve dikişleri açılıyor.

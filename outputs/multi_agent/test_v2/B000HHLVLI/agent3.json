@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Tough enough to reuse, economical enough to throw away"
+    }
+  ],
+  "ana_risk": "Dayanıklılık iddiası var, ancak ürün birkaç kullanımda bozuldu.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Tough enough to reuse, economical enough to throw away",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün birkaç kullanımda bozuldu.",
+      "islem": "değiştir",
+      "duzeltme": "Dayanıklılık ile ilgili daha net bilgi ver; ürünün dayanıklılığı hakkında detay ekle."
+    }
+  ]
+}

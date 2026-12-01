@@ -1,0 +1,19 @@
+ASIN:         B09DP6HDB7
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 5 | sayfa iddiası: 'Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.'
+  - Beden/Kalıp: yorum 2, 9, 12 | sayfa iddiası: 'stretchy well'
+  - Görsel: yorum 7, 10 | sayfa iddiası: 'Sexy low cut square neckline'
+  - Kalite: yorum 3, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "95% Cotton + 5% Spandex, comfy against the skin, soft and breathable" vaat ederken müşteriler kumaşın pamuk değil, mayo/plastik hissi veren sentetik bir kumaş olduğunu söylüyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaş bileşimini gerçek içerikle doğrulayıp güncelle; doğrulanamıyorsa "95% Cotton", "soft and breathable" ifadelerini kaldır ve kumaşın sıkı, mayo benzeri sentetik hissi olduğunu belirt.
+      sayfa: 'Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.' | müşteri: Yorum 1, 5: Kumaş mayo/plastik gibi hissettiriyor, pamuk içermiyor gibi, sıkı spandeks hissi veriyor.
+  - [Beden/Kalıp | değiştir] "stretchy well" ifadesini kaldır; kalıp dar, bir veya daha fazla beden büyük alın notu ve kollar için beden/ölçü tablosu ekle.
+      sayfa: 'stretchy well' | müşteri: Yorum 2, 9, 12: Ürün çok küçük geliyor, XS gibi oturuyor, esneklik çok az, kollar dar.
+  - [Görsel | değiştir] Gerçek ürünü gösteren fotoğraflar koy, yaka derinliği ifadesini gerçeğe göre düzelt ve kumaş dokusunu gösteren yakın çekim ekle.
+      sayfa: 'Sexy low cut square neckline' | müşteri: Yorum 7, 10: Yaka fotoğraftaki gibi düşük kare yaka değil, daha çok U yaka ve yüksek; malzeme fotoğraftaki gibi görünmüyor.
+  - [Kalite | ekle] Kumaşın kalın/ince olduğunu ve yoruma göre tek başına değil, üstte veya altta katman olarak kullanıma uygun olabileceğini sayfaya ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 11: Kalite iyi değil, ucuz görünüyor ve hissettiriyor, tek başına giyilmez.

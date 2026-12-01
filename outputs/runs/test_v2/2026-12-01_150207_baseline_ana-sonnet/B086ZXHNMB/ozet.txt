@@ -1,0 +1,16 @@
+ASIN:         B086ZXHNMB
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 9, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Görsel: yorum 2, 3, 6, 12, 14 | sayfa iddiası: 'Womens Kiss Leopard Lip T-Shirt Summer Sleeveless Round Neck Graphic Tees Tops'
+  - Malzeme: yorum 7, 8 | sayfa iddiası: 'Material: soft material; Lightweight, soft and breathable.'
+ana_risk:     Sayfa beden/kalıp konusunda bilgi vermezken müşteriler ürünün 1-2 beden küçük geldiğini, baskının fotoğraftaki gibi olmadığını ve kumaşın 'soft and breathable' denmesine rağmen sert ve nefes almaz olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıbın küçük olduğunu belirten bir uyarı ve beden tablosu ekle: 'Kalıp küçüktür; bir veya iki beden büyük sipariş etmeniz önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5, 9, 10, 11: Ürün küçük geliyor; 1-2 beden küçük diyenler var, 2XL'in large gibi, XL'in medium gibi oturduğu belirtiliyor.
+  - [Görsel | değiştir] Ürün fotoğraflarını gerçek ürünü yansıtacak şekilde değiştir; baskının ütüyle yapıştırılan transfer baskı olduğunu açıkça belirt ve gerçek baskının yakın çekim fotoğrafını ekle.
+      sayfa: 'Womens Kiss Leopard Lip T-Shirt Summer Sleeveless Round Neck Graphic Tees Tops' | müşteri: Yorum 2, 3, 6, 12, 14: Baskı fotoğraftaki gibi değil; ütüyle yapıştırma (iron-on) transfer gibi, plastik hissi veren ve ucuz görünen bir baskı; yıpranmış (distressed) görünüm yok.
+  - [Malzeme | değiştir] 'soft and breathable' ifadesini kaldır; kumaş türü ve oranını (pamuk/polyester vb.) ve kumaşın hissini gerçeğe uygun şekilde yaz.
+      sayfa: 'Material: soft material; Lightweight, soft and breathable.' | müşteri: Yorum 7, 8: Kumaş nefes almıyor, tipik tişört kumaşı değil; çok sert, sayfada yazdığı gibi yumuşak değil.

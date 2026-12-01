@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "80% Nylon, 20% Elastane",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "features a stunning tropical flora print against a chic chevron ikat stripe background",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Consult our fit guide by clicking “Size Chart” above to determine which size will fit you best",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Removable adjustable straps, a high back cut, molded cups, and moderate rear coverage offer support options",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "This Trina Turk, one-piece bathing suit oozes sophistication, with a straight bandeau cut that hits just off the shoulder to create a flattering frame at the top",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "DESIGNER SUMMER SWIMWEAR",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "ONE-PIECE CUT — The classic and sleek one-piece cut covers any worry spots while enhancing your natural curves",
+      "iddia_turu": "genel"
+    }
+  ]
+}

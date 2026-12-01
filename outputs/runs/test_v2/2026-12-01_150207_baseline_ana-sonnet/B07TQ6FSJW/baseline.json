@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Contempt Demi combines youthful designs with performance benefits at an affordable price."
+    }
+  ],
+  "ana_risk": "Sayfa 'Contempt Demi combines youthful designs with performance benefits at an affordable price.' diyerek genel bir performans vaadi verirken, müşteriler bağcık deliklerinin/bağcık tutucularının ilk günlerde ya da birkaç kullanımda koptuğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Contempt Demi combines youthful designs with performance benefits at an affordable price.",
+      "musteri_deneyimi": "Yorum 1, 2: Bağcık delikleri yaklaşık 5 kullanımda yırtıldı, bağcık tutan şeritler ilk gün koptu.",
+      "islem": "değiştir",
+      "duzeltme": "'Performance benefits' ifadesini kaldırıp yerine ayakkabının bağcık delikleri ve bağcık tutucu bölgesinin dayanıklılığı hakkında gerçekçi bir not koy; müşteriler bu bölgelerin kısa sürede koptuğunu bildirdiği için bu bölgenin malzemesini ve yoğun kullanımda dikkat edilmesi gerekenleri sayfada belirt."
+    }
+  ]
+}

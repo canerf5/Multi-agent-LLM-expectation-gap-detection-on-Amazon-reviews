@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "long-lasting shape and breathability"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        8,
+        4
+      ],
+      "sayfa_iddiasi": "Tag-free, relaxed fit"
+    }
+  ],
+  "ana_risk": "Sayfada '100% Cotton' iddiası var, ancak müşteriler kumaşın ince ve kalitesiz olduğunu belirtiyor; ayrıca 'long-lasting shape and breathability' iddiası var ama dikişlerin kalitesiz olduğu şikayet ediliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Kumaş ince ve kalitesiz; Yorum 4, 5.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha net bilgi ver."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "long-lasting shape and breathability",
+      "musteri_deneyimi": "Malzeme kalitesi çok kötü; Yorum 3. Dikişler çok küçük, her zaman katlanıyor; Yorum 7.",
+      "islem": "değiştir",
+      "duzeltme": "Dikişlerin kalitesi hakkında daha net bilgi ver."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Tag-free, relaxed fit",
+      "musteri_deneyimi": "Shirtler küçük geldi, bir beden büyük alınmalı; Yorum 8. Ürün yıkandıktan sonra iki beden küçüldü; Yorum 4.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi ver."
+    }
+  ]
+}

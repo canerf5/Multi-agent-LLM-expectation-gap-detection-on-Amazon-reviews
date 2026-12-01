@@ -1,0 +1,13 @@
+ASIN:         B08951XZPK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 11 | sayfa iddiası: 'SLIM FIT: The ultra-light boxer briefs have a form fitting design'
+  - Malzeme: yorum 4, 12 | sayfa iddiası: '77% Nylon, 14% Elastane, 9% Polyester'
+ana_risk:     Sayfa, 'SLIM FIT' iddiasıyla bedeni küçük gelen ürünler sunuyor; kumaş kalitesi de '77% Nylon, 14% Elastane, 9% Polyester' iddiasına rağmen kötü olarak değerlendiriliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün bedeni hakkında daha net bilgi verin; 'normal bedenden bir beden büyük almanız önerilir' ifadesini ekleyin.
+      sayfa: 'SLIM FIT: The ultra-light boxer briefs have a form fitting design' | müşteri: Yorum 2, 11: Ürün bedeni beklenenden küçük geldi.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha fazla bilgi ekleyin; 'kumaşın kalitesi ile ilgili şikayetler var' uyarısını ekleyin.
+      sayfa: '77% Nylon, 14% Elastane, 9% Polyester' | müşteri: Yorum 4, 12: Kumaş kalitesi kötü, rahatsız edici.

@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Thermoplastic Elastomers sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "flexible Matlite uppers",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "we recommend ordering a size up to the next largest whole size",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "perforation patterns that mimic the flexibility of a knit fabric",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "the plush LiteRide foam footbed delivers support and cushioning where your feet need it most",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "offering the ultimate in breathability and flexibility",
+      "iddia_turu": "genel"
+    }
+  ]
+}

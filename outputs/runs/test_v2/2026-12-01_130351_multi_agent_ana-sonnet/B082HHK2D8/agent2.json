@@ -1,0 +1,46 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün beden tablosuna göre çok küçük geliyor, çocuk/genç kız bedeni gibi; belirtilen bedenden küçük",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün kot pantolona hiç benzemiyor; cepler çizilmiş/sahte veya yarım cep gibi",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Yüksek bel diye satılmasına rağmen bel çok düşük kesim",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Cepler çok zayıf/ince",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B06ZZCSW1P
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: "Step into comfort with these men's Columbia sportswear cotton-blend performance socks."
+  - Kalite: yorum 2, 4 | sayfa iddiası: "Step into comfort with these men's Columbia sportswear cotton-blend performance socks."
+ana_risk:     Sayfa, ürünün kalıbı ve konforu hakkında bilgi veriyor, ancak müşteriler kalıbın dar olduğunu ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: "Step into comfort with these men's Columbia sportswear cotton-blend performance socks." | müşteri: Yorum 1, 3: Kalıbı dar; 10 numara için küçük geliyor.
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha net bilgi verin; delik açılma riski var.
+      sayfa: "Step into comfort with these men's Columbia sportswear cotton-blend performance socks." | müşteri: Yorum 2, 4: Kalite düşük; iki ay içinde delik açıldı.

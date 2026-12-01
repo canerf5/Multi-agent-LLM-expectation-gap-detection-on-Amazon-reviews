@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok, müşteriler ise ürünün etiket bedeninden 1-2 beden küçük geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 5, 6, 9: Ürün beden etiketinden 1-2 beden küçük geliyor; üst dar ve kısa, pantolon kısa.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp dar/küçük; üst dar ve kısa, pantolon kısa kalabilir. 1-2 beden büyük almanız önerilir.' Beden tablosunu da ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 10: Ürün ucuz yapılmış gibi, genel kalitesi düşük bulunuyor.",
+      "islem": "ekle",
+      "duzeltme": "Gerçek ürün fotoğraflarını (dikiş ve kumaş yakın çekimi) ekle; kumaş kalınlığı ve işçilik bilgisini açıkça yaz ki müşteri beklentisi gerçekçi olsun."
+    }
+  ]
+}

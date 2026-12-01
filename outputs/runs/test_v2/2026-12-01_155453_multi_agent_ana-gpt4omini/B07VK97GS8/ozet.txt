@@ -1,0 +1,13 @@
+ASIN:         B07VK97GS8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'True to size, please refer to our size chart for best fit.'
+  - Malzeme: yorum 4 | sayfa iddiası: 'vegan leather surfaces'
+ana_risk:     Sayfada 'True to size' iddiası var, ancak müşteriler bedenin beklenenden büyük olduğunu belirtiyor; ayrıca 'vegan leather surfaces' iddiası var ama ürünün kalitesiz ve ince göründüğü şikayeti mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin büyük geldiğine dair uyarı ekleyin; 'Bedeninizin büyük olabileceğini göz önünde bulundurun.'
+      sayfa: 'True to size, please refer to our size chart for best fit.' | müşteri: Yorum 1, 3: Bedenin beklenenden büyük olması.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Ürün vegan deri yüzeylere sahiptir, bu nedenle ince görünebilir.'
+      sayfa: 'vegan leather surfaces' | müşteri: Yorum 4: Ürünün kalitesiz ve ince görünmesi.

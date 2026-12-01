@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "Relaxed modern contouring featuring anatimical arch support and heel cupping"
+    }
+  ],
+  "ana_risk": "Sayfa \"100% Leather\" diyerek deri bir ürün vaat ederken müşteriler tokaların/bantların bir ay içinde, hatta birkaç kullanımda koptuğunu ve sandaletin dar geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 8, 10, 11: Bant/strap bir aydan kısa sürede, hatta 3 kullanımda koptu veya sandaletten ayrıldı.",
+      "islem": "değiştir",
+      "duzeltme": "\"100% Leather\" ifadesini hangi parçaların (bant, taban) deri olduğunu belirtecek şekilde netleştir ve bant bağlantısının dayanıklılığı/kullanım ömrü konusunda gerçekçi bir not ekle; bantların erken kopabildiği yorumlarda geçtiği için dayanıklılık vurgusu yapma."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Relaxed modern contouring featuring anatimical arch support and heel cupping",
+      "musteri_deneyimi": "Yorum 1, 5: Sandalet ve bantlar dar/sıkı geliyor, rahatsız ediyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıbın dar olduğu ve bantların sıkı oturduğu notunu ekle; geniş ayaklılar için bir beden büyük veya denemeden önce ölçü kontrolü önerisi yaz."
+    }
+  ]
+}

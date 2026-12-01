@@ -1,0 +1,62 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden çok küçük geliyor, kalıp küçük (bir beden büyük alınmasına rağmen çocuk bedeni gibi)",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş gerçek denim gibi değil, spandex/streç ve ince; ucuz ve ince kumaş, streç malzeme istenmiyor",
+      "yorum_numaralari": [
+        3,
+        5,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftakinden farklı; kenardaki yıpratma (fray) fazla mükemmel/yapay, fotoğraftaki gibi değil",
+      "yorum_numaralari": [
+        4,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Şortta düğme yok, giyilemiyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Diğer renklerle aynı beden olmasına rağmen bu şort çok farklı ve kötü oturuyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Gün içinde esneyip gevşiyor ve sarkıyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

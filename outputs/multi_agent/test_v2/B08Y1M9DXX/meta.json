@@ -1,0 +1,21 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 2 hem Malzeme hem Kalite için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B08Y1M9DXX",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 5,
+  "agent1_uyarilari": [
+    "beklenti 3: iddia sayfada birebir geçmiyor: \"Loose fit women's lace top,elegant and sexy.\""
+  ],
+  "agent2_uyarilari": [
+    "yorum 2 birden fazla ilgili grupta (grup 1 ve 2)",
+    "yorum 3 birden fazla ilgili grupta (grup 1 ve 4)"
+  ],
+  "sure_duvar_sn": 16.224,
+  "time": "2026-12-01T13:12:53+00:00"
+}

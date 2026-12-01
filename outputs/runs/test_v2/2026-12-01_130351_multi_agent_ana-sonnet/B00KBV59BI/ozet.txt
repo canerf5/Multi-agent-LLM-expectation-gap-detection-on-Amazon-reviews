@@ -1,0 +1,10 @@
+ASIN:         B00KBV59BI
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'INGEAR Ladies Rash Guard Made in USA (Large, Black)'
+ana_risk:     Sayfa ürünü Large beden olarak sunarken müşteriler ürünün çok küçük geldiğini, 1-2 beden büyük sipariş edilse bile dar kaldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Başlıktaki 'Large' beden ifadesinin yanına kalıp uyarısı ekle: 'Kalıp dardır ve küçük gelir; normal bedeninizden 1-2 beden büyük almanız önerilir.'
+      sayfa: 'INGEAR Ladies Rash Guard Made in USA (Large, Black)' | müşteri: Yorum 1, 2, 3: Ürün çok küçük geliyor; normal bedenden 1-2 beden büyük sipariş edilse bile dar ve küçük kalıyor

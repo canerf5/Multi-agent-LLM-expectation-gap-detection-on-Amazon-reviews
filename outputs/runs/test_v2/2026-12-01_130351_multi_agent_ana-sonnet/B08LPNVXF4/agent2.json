@@ -1,0 +1,113 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün büyük/bol geliyor, slim fit değil, bir iki beden büyük",
+      "yorum_numaralari": [
+        1,
+        5,
+        7,
+        9,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kol altı oturuşu rahatsız; kollar kalkınca parça yukarı kalkıyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Genel olarak doğru yerlerde oturmuyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni üründe iplikler sarkıyor, dağılmış halde geldi, topaklı/biçimsiz/çirkin görünüyor",
+      "yorum_numaralari": [
+        2,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel kalite kötü, ucuz yapılmış",
+      "yorum_numaralari": [
+        10,
+        11,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş zayıf, ucuz ve incecik; omuzda yırtıldı",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "İlk yıkamadan sonra çekiyor/şekil bozuluyor",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Beyaz yerine krem renkte geldi, renk fotoğraftakinden farklı",
+      "yorum_numaralari": [
+        9,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Omuz kısımları kirli görünüyor, fotoğraflardaki gibi değil; manken üzerinde iğnelerle sabitlenmiş gibi duruyor",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Hasarlı paket ve kirli gelen ürün, iade edildi",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Yıkama talimatları İngilizce değil; elde yıkama bilgisi küçük yazıyla verilmiş",
+      "yorum_numaralari": [
+        8,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

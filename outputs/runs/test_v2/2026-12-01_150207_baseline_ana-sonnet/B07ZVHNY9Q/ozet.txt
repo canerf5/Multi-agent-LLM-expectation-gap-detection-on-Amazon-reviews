@@ -1,0 +1,10 @@
+ASIN:         B07ZVHNY9Q
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 4 | sayfa iddiası: 'quality craftsmanship'
+ana_risk:     Sayfa "quality craftsmanship" gibi genel bir kalite dili kullanırken müşteriler ayakkabıların birkaç ay içinde tabanından ayrıldığını ve soyulduğunu bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "quality craftsmanship" ifadesini kaldırıp yerine ürünün gerçek kullanım koşullarını belirt: günlük okul kullanımı için uygunluğu ve taban ile üst kısım birleşiminin sınırlarını yaz; dayanıklılık beklentisini abartan genel kalite ifadelerini çıkar.
+      sayfa: 'quality craftsmanship' | müşteri: Yorum 1, 2, 4: Ayakkabılar 2-3 kullanımda veya 2 ay içinde tabandan ayrıldı, söküldü ve soyuldu.

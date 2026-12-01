@@ -1,0 +1,10 @@
+ASIN:         B00EUA0AB0
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabıların etiketteki numaradan yaklaşık bir buçuk beden küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp uyarısı ekle: 'Kalıp küçük; bir veya bir buçuk beden büyük almanız önerilir.' Ayrıca beden tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4: Ayakkabılar çok küçük geliyor; yorum 1'e göre etiketteki numaradan bir buçuk beden küçük, yorum 3'te 8.5 alan müşteri 7.5 ayağa uyacağını düşünüyor.

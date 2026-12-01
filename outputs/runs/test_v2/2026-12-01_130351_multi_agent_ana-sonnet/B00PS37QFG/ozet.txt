@@ -1,0 +1,10 @@
+ASIN:         B00PS37QFG
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'Double-knit fabric on back wings for smoothing'
+ana_risk:     Sayfa sırt kanatlarında 'Double-knit fabric on back wings for smoothing' iddiasını sunarken, müşteriler kumaşın çok ince olduğunu, dolgu/destek sağlamadığını ve göğüs ucunu kapatmadığını söylüyor.
+öneriler:
+  - [Malzeme | değiştir] Sutyenin dolgusuz (unlined) olduğunu ve kumaşın ince olduğunu açıkça belirt; göğüs ucunu kapatmayabileceği uyarısını ürün açıklamasına ekle; double-knit ifadesini yalnızca sırt kanatlarıyla sınırla.
+      sayfa: 'Double-knit fabric on back wings for smoothing' | müşteri: Yorum 1, 2: Kumaş çok ince, dolgu/destek yok; göğüs ucunu kapatmıyor

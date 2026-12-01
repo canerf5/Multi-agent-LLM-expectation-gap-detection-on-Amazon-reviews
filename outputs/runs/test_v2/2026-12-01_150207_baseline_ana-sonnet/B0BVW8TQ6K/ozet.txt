@@ -1,0 +1,10 @@
+ASIN:         B0BVW8TQ6K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4, 5 | sayfa iddiası: 'casual loose fit'
+ana_risk:     Sayfa "casual loose fit" vaat ederken müşteriler ürünün çok dar ve çok kısa geldiğini, 1-2 beden küçük kaldığını ve esnemediğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "casual loose fit" ifadesini kaldırıp yerine "Kalıp dar ve kısa; esnemez. Normal bedeninizden en az bir beden büyük almanız önerilir" notunu yaz; beden tablosuna uzunluk ölçülerini ekle.
+      sayfa: 'casual loose fit' | müşteri: Yorum 1, 3, 4, 5: Ürün çok dar ve çok kısa geliyor, göbeği örtmüyor; XL/XXL bile küçük kalıyor ve esnemiyor.

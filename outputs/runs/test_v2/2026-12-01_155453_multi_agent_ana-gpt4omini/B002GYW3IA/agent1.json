@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Cups: 86% Nylon, 14% Spandex; Lace: 90.5% Nylon, 9.5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Lace detail and soft fabric give a feminine feel without sacrificing comfort.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Lace detailing with luxurious soft fabric give this wirefree bra a feminine feel without sacrificing comfort.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Bump pads in the cups provide the perfect amount of lift.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Bump pads in the cups provide lift for enhanced cleavage.",
+      "iddia_turu": "somut"
+    }
+  ]
+}

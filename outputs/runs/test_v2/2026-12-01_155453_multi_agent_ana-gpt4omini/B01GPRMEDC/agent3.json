@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "100% Rayon"
+    }
+  ],
+  "ana_risk": "Sayfa, kumaşın %100 Rayon olduğunu iddia ediyor, ancak şikayetler kumaşın şeffaf olduğunu belirtiyor; sayfada bu konuda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Rayon",
+      "musteri_deneyimi": "Yorum 2, 4: Kumaş şeffaf ve altına kayma yok.",
+      "islem": "ekle",
+      "duzeltme": "Kumaşın şeffaf olduğu bilgisini ekleyin ve altına kayma yapmadığına dair bilgi verin."
+    }
+  ]
+}

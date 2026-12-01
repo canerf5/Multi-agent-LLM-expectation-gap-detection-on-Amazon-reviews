@@ -1,0 +1,92 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Geniş (wide) numara olmasına rağmen ayakkabı çok dar geliyor, ayak sığmıyor",
+      "yorum_numaralari": [
+        3,
+        4,
+        8,
+        9,
+        10,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı fazla büyük/bol geliyor (ön kısım ve genel bolluk)",
+      "yorum_numaralari": [
+        7,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bilek kayışı en küçük velcro ayarında bile çok bol kalıyor",
+      "yorum_numaralari": [
+        2,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ayak parmak bölgesi pürüzlü/sert, parmakları kesip su toplatacak gibi",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz vinil görünümü, genel düşük kalite",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "İşçilik kusurları: deri buruşuk, tabanlık pedleri düzensiz, dikişler eşit değil, kenar pürüzlü, velcro üzerinde pembe iz; eski ürünlere göre kalite düşük",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Sol ayakkabıda kayışlardan biri olması gerekenden uzun, üretim hatası gibi; ayakkabı ayaktan kayıyor",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Tasarım fazla yoğun ve ağır görünüyor, tarzına uymadı",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Büyük bir marka değil",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

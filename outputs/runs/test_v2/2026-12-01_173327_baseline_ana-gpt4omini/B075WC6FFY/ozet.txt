@@ -1,0 +1,16 @@
+ASIN:         B075WC6FFY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 6, 10, 15 | sayfa iddiası: 'Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L'
+  - Kalite: yorum 1, 5, 7, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 11, 12, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'one size' iddiasında bulunuyor ancak birçok müşteri ürünün kalıbının dar olduğunu ve beklenenden kısa olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında kalıp hakkında daha net bilgi verin; 'kalıp dar, bir beden büyük almanız önerilir' gibi bir not ekleyin.
+      sayfa: 'Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L' | müşteri: Yorum 2, 4, 6, 10, 15: Ürün kalıbı dar ve beklenenden kısa.
+  - [Kalite | ekle] Ürün sayfasına kalite kontrol bilgisi ekleyin; 'Ürünlerimiz kalite kontrolünden geçmektedir' gibi bir ifade ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5, 7, 14: Ürün kalitesi düşük, dikişleri kötü yapılmış.
+  - [Malzeme | ekle] Kumaşın kalitesi hakkında bilgi ekleyin; 'Kumaşın kalitesi ve dokusu hakkında daha fazla bilgi verin'.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 11, 12, 13: Kumaş beklenenden kalitesiz ve sert.

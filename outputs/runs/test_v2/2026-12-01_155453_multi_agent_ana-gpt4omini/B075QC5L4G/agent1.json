@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Ultra-soft plush & warm fabric",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Shoulder: 18\" Chest: 53\" Length: 51\" Sleeve Length: 21\"",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Bathrobe includes a collar two side pockets and a waist tie closure.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Avoid using bleach, fabric softeners and dryer sheets. Bleach breaks down the fabric fibers. Softeners and dryer sheets reduce absorbency.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Perfect for traveling or as a gift for friends & family; Great to use while lounging around at home using after a bath or shower after spa sauna and more",
+      "iddia_turu": "genel"
+    }
+  ]
+}

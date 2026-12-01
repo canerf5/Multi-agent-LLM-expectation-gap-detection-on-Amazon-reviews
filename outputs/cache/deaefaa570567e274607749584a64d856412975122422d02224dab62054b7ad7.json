@@ -1,0 +1,105 @@
+{
+  "tag": "agent2:B09LHZ7P46",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5079,
+    "output_tokens": 692,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0098295,
+  "sure_sn": 6.285,
+  "created": "2026-12-01T11:47:14+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] There is a hole in my butt — I wore it for 1 hour and someone found a hole in the BUTT of the onesie!! That sucks cuz I already washed it and it had a hole!!!!Will not order agin\n\n2) [1★] Total waste of money — Washed once and worn twice and they are coming apart at every seam! Very cheap piece of garbage. Poorly made!\n\n3) [1★] this item cane with a hole in it and i didn't realize until i wore it one time — the fact it gad a hole in the crotch and didn't notice until the next morning when i took it off!!! now i can't return it and i feel should get a credit\n\n4) [1★] Poorly made — Returning item because the zipper is very long and itchy.\n\n5) [1★] Fell Apa — It started falling apart with little holes all over it. It was either poor quality or just a reject product.\n\n6) [2★] Seams split — Very soft! Seams of the onesie split after the first wash. The balls on the ties fell off. Poorly made. I rarely make a poor review, but I would not buy again.\n\n7) [2★] SUPER CUTE - 5 open seams — Onesie is super cute! I ordered a Large and am 5'6\", 160 lb. Fit great. However, there were 5 open seams, one in each pocket one on the shoulder, one in the crotch area and one on the inside thigh. Too many for me to sew especially at this price $40. However, I was able to return it easily enough and reorder the same item. This time it only had 2 open seams, one in the pocket and one under the arm. The return inside Kohl's could not have been simpler and Kohl's give you a 25% coupon for your next purchase in the next 7 days.\n\n8) [1★] Not great quality — I ordered this two days ago. It's a little larger on me than expected but not unreasonably so. The main problem is that it is getting huge holes after just one wear. The zipper seam is ripping, as well as just random spots on the fleece getting holes. We have COVID, so I'm literally just puttering around in them. Not taxing the fabric in any way & it still just isn't holding up well.\n\n9) [2★] Runs very small — Really soft, but way smaller than described. I am returning it.\n\n10) [1★] LOW QUALITY - DO NOT PURCHASE — This onesie is cute and fits well, however it was not worth the purchase. I had only wore it for two hours and the zipper came off both sides and I am unable to reattach it. The product had no reinforcement on the zipper ends to prevent it from detaching, and now the entire onesie is worthless as it won't close. It is only good for throwing in the trash after only one use. I do NOT recommend this product.\n\n11) [1★] Not made for short plus size women — I am short. But wanted a plus size onesie. This is not the product. Gave it to my bf who is 6’2 and weights 230. It fits him fine. Which is hella annoying.\n\n12) [2★] Weird fit — This onesie runs really big. I love the pattern and the softness of the material, but that was about it. The material was too thick and the fit was really odd and definitely not flattering. In the end, I had to return it.\n\n13) [2★] Disappointed at the splitting seams — Ordered the grey snowflake onesie in an extra small. Just received last week. I’m 5’3, 125 pounds and the fit it loose/baggy. Very soft and comfy but the seams fell apart after a couple of wears. Unfortunately not worth the money\n\n14) [2★] Clearly made poorly but soft and cute — Very cute very soft but it hot a hole in crotch area after 2 wears! Not at all ok for the price\n\n15) [1★] Zipper is beyond cheap — Zipper broke after one wear. I would like a prompt refund. The zipper is defective and completely broke off on the second time zipping up. I am highly disappointed.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Kalite",
+        "ozet": "Ürün yeni geldiğinde delikli veya dikişleri açık/defolu çıkıyor (kalçada, kasıkta delik; açık dikişler)",
+        "yorum_numaralari": [
+          1,
+          3,
+          7
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Dikişler birkaç yıkama/kullanım sonrası söküldü veya ayrıldı",
+        "yorum_numaralari": [
+          2,
+          6,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Kumaşta kısa süre kullanımdan sonra delikler oluştu, ürün parçalanıyor",
+        "yorum_numaralari": [
+          5,
+          8,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Fermuar bir iki kullanımda koptu veya çıktı",
+        "yorum_numaralari": [
+          10,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Fermuar çok uzun ve kaşındırıyor",
+        "yorum_numaralari": [
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Beden çok küçük geliyor / küçük kalıp",
+        "yorum_numaralari": [
+          9,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Beden büyük/bol geliyor",
+        "yorum_numaralari": [
+          12,
+          13,
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş fazla kalın",
+        "yorum_numaralari": [
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

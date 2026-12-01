@@ -1,0 +1,72 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        11,
+        12,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "Material: 100% High Quality Polyester, this blazer is made of soft velvet fabric which lets you gentle and unique"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4,
+        6,
+        7,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "Stylish design suit jacket. Soft, comfortable and breathable, the fashion velvet slim fit one button design suit jacket blazer is a must-have cloth for any fashion conscious men"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        8,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 'yüksek kaliteli polyester' iddiasında bulunuyor; ancak müşteriler malzemenin ucuz ve ince olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: 100% High Quality Polyester, this blazer is made of soft velvet fabric which lets you gentle and unique",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 7, 11, 12, 13, 15: Malzeme ucuz ve ince görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzemenin kalitesi hakkında daha net bilgi ver; 'kalite standartlarına uygun değil' gibi bir not ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Stylish design suit jacket. Soft, comfortable and breathable, the fashion velvet slim fit one button design suit jacket blazer is a must-have cloth for any fashion conscious men",
+      "musteri_deneyimi": "Yorum 1, 4, 6, 7, 11, 12: Kalite çok düşük, dikişler kötü.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrolü yapıldığına dair bilgi ekle; 'Ürünlerimiz kalite kontrolünden geçmektedir' gibi."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 8, 10, 15: Kalıp çok dar ve uyumsuz.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında bilgi ekle; 'Kalıp dar, bir beden büyük almanız önerilir' gibi."
+    }
+  ]
+}

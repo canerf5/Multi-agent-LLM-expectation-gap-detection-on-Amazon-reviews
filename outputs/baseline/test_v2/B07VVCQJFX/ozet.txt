@@ -1,0 +1,19 @@
+ASIN:         B07VVCQJFX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 8, 10 | sayfa iddiası: 'bilgi yok'
+  - Renk: yorum 1, 5, 12, 13, 14 | sayfa iddiası: 'The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.'
+  - Görsel: yorum 1, 5, 11, 13 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 9, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve renk iddiaları var, ancak müşteriler ürünün beklediklerinden çok farklı olduğunu belirtiyor; özellikle beden ve renk uyumsuzluğu sıkça dile getiriliyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına beden ölçüleri hakkında daha net bilgi ekleyin; 'Beden ölçüleri standartlardan farklıdır, 2 beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 8, 10: Beden ölçüleri yanlış, normal bedeni 2 beden büyük sipariş vermek gerekiyor.
+  - [Renk | değiştir] Renk açıklamasını güncelleyin; 'Renkler, fotoğraftakiyle tam olarak uyuşmayabilir, lütfen dikkat edin.'
+      sayfa: 'The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.' | müşteri: Yorum 1, 5, 12, 13, 14: Renk, fotoğraftakiyle uyuşmuyor; beklenenden çok farklı bir renk geliyor.
+  - [Görsel | ekle] Ürün sayfasına gerçek ürün fotoğraflarını ekleyin veya mevcut fotoğrafların yanıltıcı olabileceğine dair bir uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5, 11, 13: Ürün fotoğrafları yanıltıcı, gerçek ürün görselden çok farklı.
+  - [Kalite | ekle] Ürün sayfasına kalite kontrol bilgisi ekleyin; 'Ürünlerimiz kalite kontrolünden geçmektedir, ancak bazı kullanıcılar dikiş ve fermuar sorunları bildirmiştir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 9, 15: Ürün kalitesi düşük, dikişler ve fermuar sorunlu.

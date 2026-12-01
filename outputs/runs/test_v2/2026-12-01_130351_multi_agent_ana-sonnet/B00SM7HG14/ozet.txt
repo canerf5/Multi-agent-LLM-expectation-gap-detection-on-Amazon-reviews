@@ -1,0 +1,10 @@
+ASIN:         B00SM7HG14
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Relaxed fit'
+ana_risk:     Sayfa "Relaxed fit" vaat ederken müşteriler ürünün beklenenden büyük geldiğini ve koltuk altının aşırı bol olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Relaxed fit" ifadesinin yanına kalıp uyarısı ekle: "Kalıp beklenenden büyük; koltuk altı çok bol. Normal bedeninizden daha küçük beden almanız önerilir." Büyük bedenler (2XLT, 3XL) için bu uyarıyı ayrıca vurgula.
+      sayfa: 'Relaxed fit' | müşteri: Yorum 1, 3: Ürün beklenenden büyük geliyor; koltuk altı aşırı bol, 2XLT ve 3XL bedenlerde belirgin.

@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "Rubber sole"
+    }
+  ],
+  "ana_risk": "Sayfada 'Rubber sole' iddiası var, ancak kullanıcılar ayakkabının numarasının büyük geldiğini ve malzemenin sert olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4: Numara büyük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Ürün numara tablosu ekleyin; 'Bedeninizden bir numara küçük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Rubber sole",
+      "musteri_deneyimi": "Yorum 3: Sole sert ve esnek değil.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Sole esnek değil, serttir.' ifadesini ekleyin."
+    }
+  ]
+}

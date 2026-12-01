@@ -1,0 +1,64 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün küçük geliyor, bir beden büyük sipariş edilmesi gerekiyor",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden tutarsız: kapüşon ve kollar 2XL, göğüs XL, bel ise L gibi; kalıp bedene uymuyor",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Fermuar ilk kullanımda bozuldu/koptu, tasarımı kötü",
+      "yorum_numaralari": [
+        4,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Fermuar birkaç kullanım veya 1-2 ay içinde bozuldu; dişler kilitlenmiyor, kapanmıyor",
+      "yorum_numaralari": [
+        5,
+        6,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Bileklerdeki cırt cırt tutmuyor, sürekli açılıyor",
+      "yorum_numaralari": [
+        2,
+        9,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Cırt cırt ilk ay içinde aşındı",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

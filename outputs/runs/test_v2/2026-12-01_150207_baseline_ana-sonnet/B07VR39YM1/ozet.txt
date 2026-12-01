@@ -1,0 +1,16 @@
+ASIN:         B07VR39YM1
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 8 | sayfa iddiası: 'Length: 29.5'
+  - Görsel: yorum 3, 6, 11, 13, 15 | sayfa iddiası: 'vintage african floral print with vibrant colors combination'
+  - Malzeme: yorum 4, 5, 7, 10, 12 | sayfa iddiası: 'Super soft,stretchy,breathable and skin-touch,very comfortable to wear.'
+ana_risk:     Sayfa 'Super soft,stretchy,breathable and skin-touch,very comfortable to wear.' diyerek kaliteli bir kumaş vaat ederken müşteriler kumaşı ucuz, ince ve parlak bulduğunu, elbisenin fotoğraftan ve beklenen Afrika kumaşından farklı göründüğünü ve çok kısa geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına elbisenin kısa geldiği, uzun boylu veya geniş kalçalı müşterilerin dikkat etmesi gerektiği uyarısı ekle ve model boyunu/giydiği bedeni belirt.
+      sayfa: 'Length: 29.5' | müşteri: Yorum 1, 2, 8: Elbise çok kısa geliyor; uzun boylu ve geniş kalçalı kişilerde eğilince açıkta bırakıyor.
+  - [Görsel | değiştir] Ürünün gerçek fotoğraflarını kullan; desenin baskı olduğunu, gerçek Afrika kumaşı olmadığını ve elbisenin duruşunun akışkan/esnek olduğunu açıkça yaz.
+      sayfa: 'vintage african floral print with vibrant colors combination' | müşteri: Yorum 3, 6, 11, 13, 15: Gelen elbise fotoğraftaki gibi görünmüyor, şekli ve kumaşı farklı, gerçek Afrika kumaşı değil.
+  - [Malzeme | değiştir] Kumaşın ince, parlak ve mayo kumaşına benzer esnek polyester olduğunu belirt; kumaş kalınlığı bilgisini ekle.
+      sayfa: 'Super soft,stretchy,breathable and skin-touch,very comfortable to wear.' | müşteri: Yorum 4, 5, 7, 10, 12: Kumaş ucuz, ince ve parlak mayo kumaşı gibi.

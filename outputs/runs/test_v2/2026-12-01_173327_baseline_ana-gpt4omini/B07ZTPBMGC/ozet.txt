@@ -1,0 +1,16 @@
+ASIN:         B07ZTPBMGC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 7 | sayfa iddiası: "YOUR NEW FAVORITE WOMEN'S SNEAKERS: Super soft and fashion-frayed slip-on, Malibu is made with nautral materials, making womens shoes very light and comfortable."
+  - Malzeme: yorum 2, 9, 10, 11, 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 9, 15 | sayfa iddiası: 'The innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.'
+ana_risk:     Sayfa, ürünün rahat ve destekleyici olduğu iddiasında bulunuyor; ancak müşteriler, ayakkabıların destekleyici olmadığını ve kalitesiz malzemeden yapıldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp geniş; bir beden büyük almanız önerilir.
+      sayfa: "YOUR NEW FAVORITE WOMEN'S SNEAKERS: Super soft and fashion-frayed slip-on, Malibu is made with nautral materials, making womens shoes very light and comfortable." | müşteri: Yorum 1, 7: Ayakkabılar çok geniş ve küçük geliyor.
+  - [Malzeme | ekle] Kullanılan malzeme kalitesini artırın ve daha iyi destek sağlayacak bir iç taban ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 9, 10, 11, 13, 14: Malzeme kalitesiz ve destekleyici değil.
+  - [Kalite | değiştir] Ürün kalitesini artırın ve dayanıklılık testleri yapıldığını belirtin.
+      sayfa: 'The innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.' | müşteri: Yorum 2, 9, 15: Kalite düşük, ayakkabılar kısa sürede bozuluyor.

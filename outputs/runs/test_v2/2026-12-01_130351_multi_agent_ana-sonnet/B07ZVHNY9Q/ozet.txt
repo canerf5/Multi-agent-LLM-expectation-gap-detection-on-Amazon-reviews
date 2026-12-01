@@ -1,0 +1,10 @@
+ASIN:         B07ZVHNY9Q
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler ayakkabının kısa sürede bozulduğunu, tabanın ayrıldığını ve malzemenin soyulduğunu yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya dayanıklılık uyarısı ekle: taban ve burun birleşimi ile dış malzemenin yoğun kullanımda ayrılma ve soyulma yaptığı bildirildiği için günlük yoğun kullanım/oyun için uygunluğu hakkında net bir not ve kullanım ömrü beklentisi yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4: Ayakkabı kısa süre kullanımdan sonra bozuluyor; taban ayrılıyor, burun kısmı tabandan sökülüyor, malzeme soyuluyor.

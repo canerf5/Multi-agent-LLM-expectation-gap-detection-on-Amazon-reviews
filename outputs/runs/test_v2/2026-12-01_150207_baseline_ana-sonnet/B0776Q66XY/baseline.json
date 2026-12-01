@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "PLEASE CHOOSE YOUR SIZE IN FOLLOWING: BUST (S)35.04 inches (M)36.62 inches (L)38.98 inches (XL)42.13 inches"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca büst ölçü tablosu veriyor (\"PLEASE CHOOSE YOUR SIZE IN FOLLOWING: BUST (S)35.04 inches (M)36.62 inches (L)38.98 inches (XL)42.13 inches\"), ancak müşteriler elbisenin büyük beden alınsa bile dar geldiğini, özellikle büst ve alt etek kısmında sıkıştırdığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "PLEASE CHOOSE YOUR SIZE IN FOLLOWING: BUST (S)35.04 inches (M)36.62 inches (L)38.98 inches (XL)42.13 inches",
+      "musteri_deneyimi": "Yorum 1, 3, 4: Büyük beden sipariş edilmesine rağmen elbise küçük geldi; büst bölgesinde sıkı, alt etek kısmında (nakış bölgesi) dar.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosuna büst dışında etek ucu genişliği ölçüsünü de ekle ve kalıp uyarısı yaz: 'Büst bölgesi ve nakışlı etek kısmı dar kalıptadır; normal bedeninizden bir beden büyük almanız önerilir.'"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B0874S9YCB
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 11, 12, 13 | sayfa iddiası: 'Size Guide Below – To find your best fit, refer to the size guide in the product description below.'
+  - Malzeme: yorum 1, 4, 5, 9, 11 | sayfa iddiası: 'The high-quality cotton allows for the perfect balance of style, comfort, and breathability.'
+  - Kalite: yorum 1, 5, 7, 10, 11, 15 | sayfa iddiası: 'High Quality Details – Discover the beauty, exquisite comfort, and elegant details of Victorian-style nightwear with The 1 for U.'
+ana_risk:     Sayfa, yüksek kaliteli pamuk iddiasında bulunuyor ancak müşteriler kumaşın kalitesiz olduğunu ve rahatsız edici olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının büyük geldiğine dair uyarı ekleyin; 'Beden kalıbı büyük, bir beden küçük almanız önerilir'.
+      sayfa: 'Size Guide Below – To find your best fit, refer to the size guide in the product description below.' | müşteri: Yorum 1, 3, 11, 12, 13: Beden kalıbı çok büyük veya yanlış geliyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaşın yumuşaklığı kullanıcı deneyimlerine göre değişebilir'.
+      sayfa: 'The high-quality cotton allows for the perfect balance of style, comfort, and breathability.' | müşteri: Yorum 1, 4, 5, 9, 11: Kumaş kalitesi düşük, rahatsız edici ve sert.
+  - [Kalite | değiştir] Kalite kontrolü hakkında bilgi ekleyin; 'Ürünlerimizde kalite kontrolü yapılmaktadır, ancak bazı kullanıcılar farklı deneyimler yaşayabilir'.
+      sayfa: 'High Quality Details – Discover the beauty, exquisite comfort, and elegant details of Victorian-style nightwear with The 1 for U.' | müşteri: Yorum 1, 5, 7, 10, 11, 15: Ürün kalitesi düşük, dikişler kötü, kumaş kalitesiz.

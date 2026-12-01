@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        5,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "please read the description carefully and refer to the size chart in the main picture before your order."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "They're not real jeans but looks exactly like a pair of skinny jeans."
+    }
+  ],
+  "ana_risk": "Sayfa müşterilerden beden tablosuna göre sipariş vermelerini isterken, müşteriler ürünün tablodaki bedenden belirgin şekilde küçük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "please read the description carefully and refer to the size chart in the main picture before your order.",
+      "musteri_deneyimi": "Yorum 2, 3, 5, 7, 8: Ürün beden tablosuna göre çok küçük geliyor, çocuk/genç kız bedeni gibi; belirtilen bedenden küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosu yönlendirmesinin yanına kalıp uyarısı ekle: 'Ürün beden tablosundaki bedenden küçük geliyor; daha büyük beden seçmeniz önerilir.'"
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "They're not real jeans but looks exactly like a pair of skinny jeans.",
+      "musteri_deneyimi": "Yorum 1, 4: Ürün kot pantolona hiç benzemiyor; cepler çizilmiş/sahte veya yarım cep gibi.",
+      "islem": "değiştir",
+      "duzeltme": "'looks exactly like' ifadesini kaldır; yerine ceplerin çizilmiş/sahte veya yarım cep olabileceğini ve ürünün gerçek kot görünümünde olmadığını açıkça yaz, cepleri gösteren yakın çekim görsel ekle."
+    }
+  ]
+}

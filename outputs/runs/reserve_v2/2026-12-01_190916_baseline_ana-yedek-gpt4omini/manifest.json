@@ -1,0 +1,91 @@
+{
+  "run_id": "2026-12-01_190916_baseline_ana-yedek-gpt4omini",
+  "sistem": "baseline",
+  "split": "reserve_v2",
+  "not": "ana yedek gpt4omini",
+  "tamamlandi": true,
+  "hata": null,
+  "baslangic": "2026-12-01T16:09:16+00:00",
+  "bitis": "2026-12-01T16:09:29+00:00",
+  "urunler_istenen": [
+    "B0BLVSW8KS",
+    "B00MDU0XCA"
+  ],
+  "urunler_tamamlanan": [
+    "B0BLVSW8KS",
+    "B00MDU0XCA"
+  ],
+  "hatali_urunler": [],
+  "model": "gpt-4o-mini-2024-07-18",
+  "profil": "gpt4omini",
+  "provider": "openai",
+  "temperature": 0,
+  "effort": null,
+  "model_verified": true,
+  "git_commit": "267a675fb7da2e4e4aa9c7ad6bef79d9efed412e",
+  "kod_degisikligi_var": true,
+  "hash": {
+    "prompts": {
+      "baseline": "243ff2d54474b48e24d2f65d7879a9e2cd02b1bb2831df6508a404228b97ba46"
+    },
+    "prompt_toplam": "afcd0444d25e31961f2cf9bffad164bd2983b49e01e99a8334c853f01a18e7ff",
+    "kurallar": "0c9fa3b8e58baeb91eb6415c0827928ba7ca874b4d6f6303f37f59a5f3d9f340",
+    "semalar": "c802162a81c135ac8d2d7b4bb256dae440d5367199c5f2e54c7d06f63770de3a",
+    "config": "4c23d8905d4bfd4d91c04e2b7279d0fc44ad11b05ab147fac14ff87df0cdcfc0"
+  },
+  "config": {
+    "category": "Clothing_Shoes_and_Jewelry",
+    "max_reviews": null,
+    "min_reviews": 10,
+    "min_negative": 3,
+    "negative_max_rating": 2,
+    "min_words": 5,
+    "max_neg_per_product": 15,
+    "include_categories": [
+      "Clothing",
+      "Shoes",
+      "Boot Shop",
+      "Sport Specific Clothing"
+    ],
+    "exclude_categories": [
+      "Jewelry",
+      "Watches",
+      "Accessories",
+      "Handbags & Wallets",
+      "Luggage & Travel Gear",
+      "Shoe, Jewelry & Watch Accessories",
+      "Costumes & Accessories"
+    ],
+    "dedupe_reviews": true,
+    "n_reserve": 10,
+    "n_products": 200,
+    "n_gold": 40,
+    "n_dev": 5,
+    "seed": 42,
+    "model": "gpt-4o-mini-2024-07-18",
+    "model_verified": true,
+    "temperature": 0,
+    "price_input_per_1m": 0.15,
+    "price_output_per_1m": 0.6,
+    "llm_timeout": 120,
+    "llm_retries": 3,
+    "bootstrap_n": 1000,
+    "bootstrap_seed": 42,
+    "llm_profile": "gpt4omini",
+    "llm_profiles": {
+      "gpt4omini": {},
+      "sonnet": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "model_verified": true,
+        "effort": "medium",
+        "max_tokens": 16000,
+        "price_input_per_1m": 2.0,
+        "price_output_per_1m": 10.0,
+        "price_cache_write_per_1m": 2.5,
+        "price_cache_read_per_1m": 0.1
+      }
+    },
+    "provider": "openai"
+  }
+}

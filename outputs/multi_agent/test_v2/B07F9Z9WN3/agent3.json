@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        6,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "ELASTIC WAISTBAND WITH DRAWSTRING - Wide elastic waistband with external drawcord offers a personalized fit and increases the range of waist line,no rolling up or down when you wear this jogger pants."
+    }
+  ],
+  "ana_risk": "Sayfada belirtilen kumaş içeriği doğru değil, ayrıca bel kısmı çok sıkı ve oturuşu rahatsız.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry.",
+      "musteri_deneyimi": "Yorum 2, 6, 7, 8: Ürün açıklamasında belirtilen kumaş içeriği doğru değil.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş içeriği hakkında doğru bilgi verin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "ELASTIC WAISTBAND WITH DRAWSTRING - Wide elastic waistband with external drawcord offers a personalized fit and increases the range of waist line,no rolling up or down when you wear this jogger pants.",
+      "musteri_deneyimi": "Yorum 4, 9, 12: Bel kısmı çok sıkı, oturuşu rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Bel kısmının daha esnek olduğu bilgisini ekleyin."
+    }
+  ]
+}

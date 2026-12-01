@@ -1,0 +1,13 @@
+ASIN:         B0BKTJDRM6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 6, 9, 12 | sayfa iddiası: 'suitable for all body types, from petite to curvy'
+  - Malzeme: yorum 7, 10 | sayfa iddiası: 'Thermal soft, cozy, super thick fleece lined leggings for women for cold weather.'
+ana_risk:     Sayfa "suitable for all body types, from petite to curvy" diyor, ancak müşteriler en büyük bedeni (2X/4X) sipariş etmelerine rağmen legginglerin 1-2 beden küçük geldiğini ve giyilemediğini belirtiyor; ayrıca "super thick fleece lined" iddiasına rağmen iç astarın kalın ve pofuduk olmadığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "suitable for all body types, from petite to curvy" ifadesini kaldırıp yerine "Kalıp dar/küçük geliyor; en az bir beden, tercihen 1-2 beden büyük sipariş edin" uyarısını yaz ve beden tablosunu görünür şekilde ekle.
+      sayfa: 'suitable for all body types, from petite to curvy' | müşteri: Yorum 1, 2, 3, 4, 6, 9, 12: Ürün 1-2 beden küçük geliyor; 2X/4X sipariş edenler bile giyemedi veya dizin üstüne çekemedi.
+  - [Malzeme | değiştir] "super thick" ifadesini kaldır veya düzelt, astar kalınlığını gerçeğe uygun belirt ve görselleri gerçek iç astarı gösterecek şekilde güncelle.
+      sayfa: 'Thermal soft, cozy, super thick fleece lined leggings for women for cold weather.' | müşteri: Yorum 7, 10: İç astar görseldeki gibi kalın ve pofuduk değil, fotoğraftakinden çok farklı.

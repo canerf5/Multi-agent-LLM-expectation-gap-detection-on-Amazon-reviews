@@ -1,0 +1,61 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı beklenenden küçük geliyor, normal numaradan 1 numara küçük oturuyor",
+      "yorum_numaralari": [
+        1,
+        6,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Deri ucuz ve kalitesiz; plastik gibi, keskin kokulu",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "İç kısım pürüzlü/sert, ayakta kısa sürede su toplamasına (kabarcık) yol açıyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Bot yanlış dikilmiş gibi, yanlarından aşırı sıkıyor ve çok rahatsız; bozuk üretim partisi şüphesi",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ayakları çok acıtıyor, rahatsız (konfor şikayeti)",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Botu giymek çok zaman alıyor ve zor giyiliyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

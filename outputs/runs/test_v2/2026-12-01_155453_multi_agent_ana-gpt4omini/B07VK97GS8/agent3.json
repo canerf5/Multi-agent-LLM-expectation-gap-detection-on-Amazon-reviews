@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "True to size, please refer to our size chart for best fit."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4
+      ],
+      "sayfa_iddiasi": "vegan leather surfaces"
+    }
+  ],
+  "ana_risk": "Sayfada 'True to size' iddiası var, ancak müşteriler bedenin beklenenden büyük olduğunu belirtiyor; ayrıca 'vegan leather surfaces' iddiası var ama ürünün kalitesiz ve ince göründüğü şikayeti mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "True to size, please refer to our size chart for best fit.",
+      "musteri_deneyimi": "Yorum 1, 3: Bedenin beklenenden büyük olması.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenin büyük geldiğine dair uyarı ekleyin; 'Bedeninizin büyük olabileceğini göz önünde bulundurun.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "vegan leather surfaces",
+      "musteri_deneyimi": "Yorum 4: Ürünün kalitesiz ve ince görünmesi.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'Ürün vegan deri yüzeylere sahiptir, bu nedenle ince görünebilir.'"
+    }
+  ]
+}

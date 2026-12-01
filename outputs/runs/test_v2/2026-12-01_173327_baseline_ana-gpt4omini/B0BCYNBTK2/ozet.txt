@@ -1,0 +1,13 @@
+ASIN:         B0BCYNBTK2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: "Comfortable Fabric: Skirted leggings for women winter or autumn. These women's athletic skirt with pants are made of 90% Polyester and 10% Spandex fabric. Non-see through, quick-dry and 4-way stretchy features ensure comfortable during sports."
+ana_risk:     Beden kalıbı ile ilgili bilgi yok, ancak müşteriler büyük geldiğini belirtiyor; ayrıca malzeme kalitesi ile ilgili şikayetler var.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden kalıbı hakkında bilgi ekleyin; 'Beden kalıbı normalden büyük, bir beden küçük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Beden büyük geldi.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Malzeme kalitesi yüksek değil, dikkatli kullanılması önerilir.'
+      sayfa: "Comfortable Fabric: Skirted leggings for women winter or autumn. These women's athletic skirt with pants are made of 90% Polyester and 10% Spandex fabric. Non-see through, quick-dry and 4-way stretchy features ensure comfortable during sports." | müşteri: Yorum 2, 3: Malzeme kalitesi düşük ve kötü kokuyor.

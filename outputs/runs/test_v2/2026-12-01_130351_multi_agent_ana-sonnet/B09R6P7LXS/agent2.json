@@ -1,0 +1,65 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Dizlerin içindeki plastik/kauçuk gibi yapışkan takviye astarı rahatsız edici ve rahatsız hissettiriyor",
+      "yorum_numaralari": [
+        2,
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Birkaç ay içinde dizlerde delik açılıyor veya diz takviyesi sökülüyor",
+      "yorum_numaralari": [
+        3,
+        6,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Belirtilen bedene göre çok küçük/dar geliyor, 1-2 beden büyük almak gerekiyor",
+      "yorum_numaralari": [
+        5,
+        7,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş yumuşak değil, dizlerde rahatsız; kot benzeri doku hoşa gitmiyor",
+      "yorum_numaralari": [
+        1,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok ince",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Yıkanıp ambalajı atıldığı için iade edilemiyor, iade edememe şikayeti",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

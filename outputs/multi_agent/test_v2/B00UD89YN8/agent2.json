@@ -1,0 +1,51 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Kalite",
+      "ozet": "Kalite çok kötü, çabuk bozuluyor.",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kötü malzeme kullanımı, çabuk yıpranıyor.",
+      "yorum_numaralari": [
+        5,
+        6,
+        7,
+        8,
+        12,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Ürünün deri olmadığı belirtilmemiş.",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün görseldeki gibi değil, bekleneni karşılamıyor.",
+      "yorum_numaralari": [
+        11,
+        15
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

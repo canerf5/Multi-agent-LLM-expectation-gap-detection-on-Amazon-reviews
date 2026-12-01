@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Polyester & Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Family swimsuit is made of high quality smooth fabric, stretchy, comfortable and durable, soft shell.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Note: SWIMSUITS ARE SOLD SEPARATELY.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Try to coordinate or match swimsuits for the toddler girl or girl, not only they love it, but also it helps you quickly find them in a crowd and keep you all together. Usually works.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

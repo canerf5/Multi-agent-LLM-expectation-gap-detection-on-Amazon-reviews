@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Make of soft and stretchy comfortable fabric material",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size Recommendation: Please refer to size chart which we provide image (not amazon's)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Please note that the pattern of each garment may be different due to process problems,and there may be color differences due to different screen resolutions",
+      "iddia_turu": "genel"
+    }
+  ]
+}

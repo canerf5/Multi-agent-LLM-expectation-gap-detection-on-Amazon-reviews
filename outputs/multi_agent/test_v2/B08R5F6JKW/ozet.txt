@@ -1,0 +1,10 @@
+ASIN:         B08R5F6JKW
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 4 | sayfa iddiası: '88% Polyester, 12% Lycra Spandex'
+ana_risk:     Sayfa, ürünün malzeme kalitesi ve kayma yapmaması konusunda iddialarda bulunuyor; ancak müşteriler ürünün rahat olmadığını ve kayma yaptığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Ürün kayma yapmaması için daha iyi bir malzeme kullanıldığına dair bilgi ekleyin.
+      sayfa: '88% Polyester, 12% Lycra Spandex' | müşteri: Yorum 2, 4: Ürün rahat değil ve kayma yapıyor.

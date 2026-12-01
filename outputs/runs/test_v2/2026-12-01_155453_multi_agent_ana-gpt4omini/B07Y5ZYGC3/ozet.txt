@@ -1,0 +1,13 @@
+ASIN:         B07Y5ZYGC3
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 5, 7, 8, 13 | sayfa iddiası: "Please Measure Baby's Feet to Match the Shoes Length."
+  - Malzeme: yorum 2, 4, 9, 14, 15 | sayfa iddiası: 'specific sparkly leather'
+ana_risk:     Sayfada 'Ayakkabının uzunluğunu eşleştirmek için bebeğinizin ayaklarını ölçün' iddiası var, ancak müşteriler ayakkabıların çok büyük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin daha net belirtilmesi; 'Bebeğinizin ayak ölçüsünü alarak bir beden küçük almanız önerilir.' ifadesi eklenmeli.
+      sayfa: "Please Measure Baby's Feet to Match the Shoes Length." | müşteri: Yorum 1, 2, 3, 5, 7, 8, 13: Çok büyük geldi.
+  - [Malzeme | değiştir] Malzeme açıklamasına 'Dikkat: Glitter, kullanıldıkça dökülebilir.' uyarısı eklenmeli.
+      sayfa: 'specific sparkly leather' | müşteri: Yorum 2, 4, 9, 14, 15: Glitter her yere dökülüyor.

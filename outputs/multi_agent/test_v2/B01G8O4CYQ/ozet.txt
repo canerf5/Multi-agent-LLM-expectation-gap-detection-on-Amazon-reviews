@@ -1,0 +1,13 @@
+ASIN:         B01G8O4CYQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 6 | sayfa iddiası: 'Size: S,M,L,XL. Detail Size information reference product description. Please order 1-2 size up.'
+  - Malzeme: yorum 3, 4 | sayfa iddiası: 'made out of soft fabric, lightweight, smooth and comfortable'
+ana_risk:     Sayfa, kumaşın yumuşak ve hafif olduğunu iddia ediyor; ancak müşteriler kumaş kalitesinin kötü olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında 'Bir beden büyük almanız önerilir' ifadesini ekleyin.
+      sayfa: 'Size: S,M,L,XL. Detail Size information reference product description. Please order 1-2 size up.' | müşteri: Yorum 1, 6: Küçük ve kısa geldi.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi ile ilgili şikayetler var' notunu ekleyin.
+      sayfa: 'made out of soft fabric, lightweight, smooth and comfortable' | müşteri: Yorum 3, 4: Kumaş kalitesi kötü.

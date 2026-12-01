@@ -1,0 +1,16 @@
+ASIN:         B0BG2BPH9M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 7 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 5, 6 | sayfa iddiası: '95% Polyester, 5% Spandex'
+  - Görsel: yorum 2, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, kumaşın %95 polyester ve %5 spandeks olduğunu iddia ediyor, ancak müşteriler kumaşın ince ve dayanıklı olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında 'garip ve beklenenden küçük' olduğu bilgisini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 7: Ürün kalıbı garip, beklenenden küçük.
+  - [Malzeme | değiştir] Kumaşın ince olduğu ve dayanıklı olmadığı bilgisini düzeltin.
+      sayfa: '95% Polyester, 5% Spandex' | müşteri: Yorum 5, 6: Kumaş ince ve dayanıklı değil.
+  - [Görsel | ekle] Ürünün fotoğraftaki görünümünden farklı olduğu bilgisini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 14: Ürün fotoğraftaki gibi görünmüyor.

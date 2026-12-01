@@ -1,0 +1,13 @@
+ASIN:         B07BLYLRBW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 6, 7, 8 | sayfa iddiası: 'Covered elastic waist stretches for non-binding fit.'
+  - Kalite: yorum 3, 9, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "Covered elastic waist stretches for non-binding fit." diyerek rahat bir kalıp vaat ederken müşteriler ürünün etiketteki bedenden büyük ve çok bol geldiğini, beden tablosunun yanlış olduğunu belirtiyor; ayrıca kasık dikişlerinde delik ve sökülme şikayeti var, sayfada dikiş kalitesi konusunda bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu gerçek ölçülere göre düzelt ve sayfaya "Kalıp bol; etiketteki bedenden büyük geliyor, bir beden küçük almanız önerilir" uyarısını ekle.
+      sayfa: 'Covered elastic waist stretches for non-binding fit.' | müşteri: Yorum 1, 2, 6, 7, 8: Ürün etiketteki bedenden büyük ve bol (baggy) geliyor, beden tablosu yanlış.
+  - [Kalite | ekle] Kasık ve iç dikiş bölgesinin yakın çekim fotoğrafını ekle ve dikiş yerlerinde delik/sökülme şikayeti olabileceğini belirten bir not ile gelen ürünü kontrol etme uyarısı yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 9, 10: Kasık bölgesinde dikiş yerinde delik oluşuyor, dikişler kötü ve sökülüyor, ürün ucuz yapılmış.

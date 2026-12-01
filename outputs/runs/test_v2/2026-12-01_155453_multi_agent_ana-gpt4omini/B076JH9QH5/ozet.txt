@@ -1,0 +1,10 @@
+ASIN:         B076JH9QH5
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 3, 4 | sayfa iddiası: 'Cow Suede'
+ana_risk:     Sayfa, 'Cow Suede' malzeme iddiasında bulunuyor ancak müşteriler yapay malzeme kullanıldığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme açıklamasında 'Gerçek yün değil, yapay malzeme kullanılmış' ifadesini ekleyin.
+      sayfa: 'Cow Suede' | müşteri: Yorum 2, 3, 4: Gerçek yün değil, yapay malzeme kullanılmış.

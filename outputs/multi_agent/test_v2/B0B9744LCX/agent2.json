@@ -1,0 +1,27 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden ölçüsü yanlış, çok küçük geliyor.",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kalite düşük, dikişler ve kumaş kalitesi kötü.",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "Flexible and non-constricting, our baby shoes promote good balance and unrestricted growth while providing protection."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "Ultra soft, flexible leather upper with full suede non-slip sole for added durability."
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabıların iyi bir denge sağladığını ve büyüyen ayakları desteklediğini iddia ediyor; ancak müşteriler ayakkabıların yürümekte zorlandıklarını ve tabanın çabuk aşındığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Flexible and non-constricting, our baby shoes promote good balance and unrestricted growth while providing protection.",
+      "musteri_deneyimi": "Yorum 2: Ayakkabılar yürümek için uygun değil, yan tarafa kayıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ayakkabıların kalıbının yürümeye uygun olmadığına dair bir uyarı ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Ultra soft, flexible leather upper with full suede non-slip sole for added durability.",
+      "musteri_deneyimi": "Yorum 3: Oğlum 2 günde tabanı aşındırdı.",
+      "islem": "değiştir",
+      "duzeltme": "Dayanıklılık konusunda daha net bilgi verin; 'Bazı kullanıcılar tabanın çabuk aşındığını bildirmiştir.'"
+    }
+  ]
+}

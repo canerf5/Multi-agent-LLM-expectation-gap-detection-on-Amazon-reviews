@@ -1,0 +1,14 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Materials: 65% Polyester, 30% Soft Fabric, 5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fabric has some stretch; Please refer to the size measurement below",
+      "iddia_turu": "somut"
+    }
+  ]
+}

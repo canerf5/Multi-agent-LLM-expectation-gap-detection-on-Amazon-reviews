@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Material: 10% Spandex and 90% Polyester.It is a very soft fabric with great elasticity."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa kumaşı \"very soft fabric with great elasticity\" diye tanıtırken müşteriler kumaşı ince ve şeffaf buluyor (özellikle beyaz renk içini gösteriyor), ayrıca boya çıkması konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: 10% Spandex and 90% Polyester.It is a very soft fabric with great elasticity.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 7, 8, 9, 14, 15: Kumaş ince ve şeffaf, özellikle beyaz renk içini gösteriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş açıklamasına \"kumaş ince yapıdadır ve şeffaflık yapabilir; özellikle beyaz renk içini gösterebilir, uygun bir iç çamaşırı veya astar ile giyilmesi önerilir\" notunu ekle ve yalnızca \"very soft\" vurgusuyla yetinme."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 10, 11: Kumaştaki boya lavaboyu, tezgahı ve tırnakları lekeliyor, aşırı boya çıkıyor.",
+      "islem": "ekle",
+      "duzeltme": "Bakım bölümüne \"ilk yıkamada çok boya çıkabilir; diğer çamaşırlardan ayrı yıkayın ve yıkama sırasında lavabo, tezgah gibi yüzeylerle temasından kaçının\" uyarısını ekle."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı küçük geliyor, kalıp numaraya göre dar; bir beden büyük alınmalı",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz yapılmış, kalitesiz ve zayıf işçilik; ucuz görünüm",
+      "yorum_numaralari": [
+        2,
+        3,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tüylü kısım oyuncak ayı kumaşı gibi; tabanda ayak desteği ve esneklik yok, rahatsız",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni üründe leke, ağır plastik kokusu ve içteki dikişlerin rahatsız edici olması",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ayakkabılar daha önce giyilmiş gibi göründü, kullanılmış ürün gönderilmiş",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    }
+  ]
+}

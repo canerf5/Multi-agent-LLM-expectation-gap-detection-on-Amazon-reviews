@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "linen cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "this shirt is small than regular, please take one size up according to your usual size",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "High Quality Fabric: Lightweight and soft fabric, gives you more comfort",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Fashion Design: This guayabera shirts fearturing short sleeve, button down closure, turn-down collar, solid color, tradition style, modern stylish, fashion, lel you look gentlement and handsome.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Classic and Stylish Looking: The linen casual business slim fit button down shirts for men have the exquisite craft, lightly tapered through the waist for a tailored look.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Occasion: The mens casual cotton shirts is suitable for all occasions especially casual outings, beach and vacation activities.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

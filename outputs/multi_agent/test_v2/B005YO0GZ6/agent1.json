@@ -1,0 +1,19 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Fabric content varies by color. Please select color above to see fabric content.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Inseam: 29\", Front rise: 9\", Leg opening: 14.5\"",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Tummy-slimming panel, distinctive stretch fabric delivers a slim, flattering silhouette.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

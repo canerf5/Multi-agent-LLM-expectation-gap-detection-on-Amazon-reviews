@@ -1,0 +1,13 @@
+ASIN:         B0C2PFNZTP
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 4, 8, 9, 11, 13 | sayfa iddiası: '95%polyester,5%spandex.'
+  - Beden/Kalıp: yorum 6, 12 | sayfa iddiası: 'Sizes from S-2XL.'
+ana_risk:     Sayfa, %95 polyester ve %5 spandex malzeme iddiasında bulunuyor; ancak müşteriler kumaşın ince ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi ver; 'Kumaş ince ve kalitesiz' ifadesini ekle.
+      sayfa: '95%polyester,5%spandex.' | müşteri: Yorum 1, 2, 4, 8, 9, 11, 13: Kumaş ince ve kalitesiz.
+  - [Beden/Kalıp | değiştir] Beden tablosu ekleyin ve 'Ürün kalıbı standart bedenlerden küçük gelebilir' uyarısını ekleyin.
+      sayfa: 'Sizes from S-2XL.' | müşteri: Yorum 6, 12: Ürün beklenenden küçük veya uygun değil.

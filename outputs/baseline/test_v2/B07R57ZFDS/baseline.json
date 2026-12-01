@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        5,
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "Loose fitting hollow out deep v neck blouses are very sexy, can enhance your face shape and elongate the neck line, they can get you a lot compliments."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "Material: 65%Rayon+35%Polyester. Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable."
+    }
+  ],
+  "ana_risk": "Sayfa, bedeni büyük gösteriyor; ancak müşteriler, ürünün beklenenden çok daha küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Loose fitting hollow out deep v neck blouses are very sexy, can enhance your face shape and elongate the neck line, they can get you a lot compliments.",
+      "musteri_deneyimi": "Yorum 1, 4, 5, 6, 9: Ürün kalıbı beklenenden çok daha küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalıbının dar olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: 65%Rayon+35%Polyester. Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable.",
+      "musteri_deneyimi": "Yorum 3, 5, 10: Malzeme kalitesi düşük, plastik gibi hissettiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzemenin ince ve düşük kaliteli olduğu bilgisi eklenmeli."
+    }
+  ]
+}

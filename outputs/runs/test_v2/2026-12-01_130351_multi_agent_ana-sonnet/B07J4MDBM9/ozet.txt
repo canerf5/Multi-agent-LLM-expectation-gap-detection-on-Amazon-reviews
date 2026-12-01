@@ -1,0 +1,13 @@
+ASIN:         B07J4MDBM9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5, 7, 12 | sayfa iddiası: 'Knee above'
+  - Malzeme: yorum 2, 9 | sayfa iddiası: 'soft material'
+ana_risk:     Sayfa eteğin "Knee above" (diz üstü) olduğunu vaat ediyor, ancak müşteriler eteğin diz altına veya bilek boyuna inecek kadar uzun geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Knee above" ifadesini kaldırıp gerçek etek boyunu yaz. Uyarı notu ekle: "Etek uzun kesimdir, diz altına veya bilek boyuna inebilir." Beden tablosuna her beden için etek boyu ölçüsünü ekle.
+      sayfa: 'Knee above' | müşteri: Yorum 1, 3, 5, 7, 12: Etek beklenenden çok uzun geliyor, diz altına veya bilek boyuna iniyor.
+  - [Malzeme | değiştir] "soft material" ifadesini kumaşın gerçek özelliğini anlatan bir ifadeyle değiştir: "Kumaş kalın ve ağırdır, sıcak tutar." Kumaş kalınlığı ve ağırlık bilgisini ekle.
+      sayfa: 'soft material' | müşteri: Yorum 2, 9: Kumaş kalın, ağır ve sıcak tutuyor.

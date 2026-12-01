@@ -1,0 +1,135 @@
+{
+  "tag": "agent2:B086PGB7G8",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5113,
+    "output_tokens": 1100,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0139775,
+  "sure_sn": 10.135,
+  "created": "2026-12-01T11:24:57+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] Don't buy. — It is ugly on. Torso comes down way too long snd tightens at the thigh causing unsightly bulges. This was definitely a mistake in the Speedo design dept. Yucky !\n\n2) [2★] Too stretchy straps — Fit weird. Straps too long. Not flattering on me. Returned.\n\n3) [1★] One Star — The panel down the front of this suit was really unattractive on me.\n\n4) [1★] Returns Not Free — Didn't fit right, returned it within the appropriate time frame, was still charged $15 for the whole transaction. Not happy.\n\n5) [1★] Poor craftsmanship. Watch out for Made in China! — Nice style POOR quality. One leg opening 1 1/2 inches bigger than other. I will not buy another clothing item from CHINA! Returned\n\n6) [2★] Bathing Suit Cut Small — I can normally wear a size 14 bathing suit, but decided to buy the next size up (16) to ensure full coverage. When I tried the bathing suit on, I could barely get it up. It was tight which was surprising because, normally swim wear has a lot of give in the elastic material. I love the Speedo Brand and have several of them, but this suit did not fit. Needless to say, I had to send this back. I buy a lot of merchandise from Amazon, but swim wear wont be on my list going forward. Thank you Amazon for your prompt credit for my return!\n\n7) [2★] Two Stars — don't buy this suit unless you tend to look like an old lady!\n\n8) [1★] The padding malfunction in breast cup — Loved this suit. Fit well, looked good. Then I washed it and hung dry, to take out the chlorine, on the 3rd week I've had the suit. Now the breast pads are totally askew, folded over, moved around within the cup area. My only recourse is to cut the material, reposition and sew it back up, by hand? A $50 suit, ruined. Don't buy this if you swim a lot.\n\n9) [2★] Two Stars — Cute but pulls too much over the shoulders\n\n10) [2★] For short torsos — It’s been many years since I’ve purchased a Speedo and now I remember why I quit- they seem to think everyone is about 4’8”. At 5’10”, I need the torso to be several more inches long or the straps adjustable. I couldnt even stand straight once I forced the straps over my shoulders. It’s ridiculous. I can’t remember the last time I tried on a swimsuit with such a short torso. I know I’m taller than average, but I’m not crazy tall! No way this fits an average height woman. And now I have to pay for the return?! 😠\n\n11) [1★] One Star — Scratchy fabric and the straps cut in at the underarms even though the suit fits everywhere else.\n\n12) [1★] I do not like it and would like to return it — The suit pictured is the one I ordered. However, the one delivered had a flat front and shirred sides. I do not like it and would like to return it.\n\n13) [2★] Just didn't like it and couldn't get it on — Just didn't like it and couldn't get it on. Upped the size from my dress size 2x and no way I was going to get this on. Barely got it over my knees. This was the 1st time I've bought any kind of clothing online. Never again!\n\n14) [2★] No support — The material used to make this suit felt really strange. It was almost like a jersey material! It was not at ALL supportive and did nothing to flatter my chest. Wanted to use this for lap swimming, but honestly, was afraid the ladies would pop out the second I kicked off from the wall. Not flattering, ill-fitting, sent back.\n\n15) [2★] Nice style with unattractive features — After reading several reviews, I decided to buy one size larger than I am currently wearing & had to return because it was to large. I did not exchange because the hydro bra is two foam cups that are placed between the fabric. They were awkward & unattractive.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Gövde/torso çok kısa geliyor, askılar omuzlarda çekiyor ve dik durmayı engelliyor",
+        "yorum_numaralari": [
+          9,
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Bir veya iki beden büyük alınmasına rağmen çok dar/küçük geliyor, giyilemiyor",
+        "yorum_numaralari": [
+          6,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Gövde çok uzun geliyor ve uyluk kısmında sıkıp şişkinlik yapıyor",
+        "yorum_numaralari": [
+          1
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Askılar çok uzun ve fazla esnek, oturuş garip",
+        "yorum_numaralari": [
+          2
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Bir beden büyük alınınca çok büyük geldi",
+        "yorum_numaralari": [
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş tahriş edici/kaşındırıcı ve askılar koltuk altına batıyor",
+        "yorum_numaralari": [
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş garip, jersey gibi ve destek vermiyor",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "İşçilik hatası: bacak açıklıklarından biri diğerinden 3-4 cm geniş",
+        "yorum_numaralari": [
+          5
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Yıkamadan sonra göğüs pedleri kayıp kıvrıldı, 3 haftada bozuldu",
+        "yorum_numaralari": [
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Görsel",
+        "ozet": "Gelen ürün fotoğraftakinden farklı: düz ön ve büzgülü yanlar",
+        "yorum_numaralari": [
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Ön paneli ve genel görünümü çirkin/yaşlı gösterdi, bedene yakışmadı, pedler çirkin bulundu",
+        "yorum_numaralari": [
+          3,
+          7,
+          15
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kişisel zevk"
+      },
+      {
+        "tip": null,
+        "ozet": "İade ücretsiz değil, iade için ücret kesildi",
+        "yorum_numaralari": [
+          4
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "satıcı/iade"
+      }
+    ]
+  }
+}

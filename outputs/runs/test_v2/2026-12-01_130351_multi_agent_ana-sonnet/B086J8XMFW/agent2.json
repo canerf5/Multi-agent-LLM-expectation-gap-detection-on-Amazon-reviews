@@ -1,0 +1,91 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı küçük geliyor, 1/2 ile 2 numara arası dar ve kısa",
+      "yorum_numaralari": [
+        6,
+        7,
+        8,
+        9,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı çok büyük geldi, neredeyse 2 inç fazla",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı oturmuyor, numara tutmuyor (yön belirtilmemiş)",
+      "yorum_numaralari": [
+        2,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Farklı renkte ürün gönderildi",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün sahte gibi görünüyor ve hissettiriyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tabanlık düz, ayak desteği/kemer desteği yok, ayakkabı gibi hissettirmiyor",
+      "yorum_numaralari": [
+        10,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "2 haftadan kısa sürede yırtıldı",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Stili beğenilmedi, beklentiyi karşılamadı",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Yanlış ürün/erkek bedeni sipariş edildi, iade zahmetliydi",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

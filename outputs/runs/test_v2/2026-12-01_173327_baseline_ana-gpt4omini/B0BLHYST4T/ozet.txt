@@ -1,0 +1,13 @@
+ASIN:         B0BLHYST4T
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 3 | sayfa iddiası: 'This soft fitted knit cardigan sweaters are made out of high quality material (Viscose and Nylone blend).'
+  - Beden/Kalıp: yorum 4 | sayfa iddiası: 'Runs True To Size'
+ana_risk:     Sayfa, yüksek kaliteli malzeme iddiasında bulunuyor ancak müşteriler ucuz ve kalitesiz buluyor; ayrıca beden kalıbı da beklenenden küçük geliyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver; 'yüksek kaliteli' ifadesini gözden geçir.
+      sayfa: 'This soft fitted knit cardigan sweaters are made out of high quality material (Viscose and Nylone blend).' | müşteri: Yorum 1, 3: Çok ucuz malzeme, kalitesiz görünüyor.
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında daha net bilgi ver; 'normal bedene uygun' ifadesini gözden geçir.
+      sayfa: 'Runs True To Size' | müşteri: Yorum 4: Beden çok küçük, çocuk için yapılmış gibi.

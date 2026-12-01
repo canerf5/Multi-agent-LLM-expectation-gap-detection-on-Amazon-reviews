@@ -1,0 +1,77 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        14
+      ],
+      "sayfa_iddiasi": "Size S Waist: Could cover approx.59cm-90cm /23.5\"-36\" Size:M Waist: Could cover approx.70cm-104cm /28\"-41\" Size:L Waist:Could cover approx.79cm-117cm /31\"-46\" Size:XL Waist:could cover approx.89cm-127cm/35\"-50\""
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        6,
+        11
+      ],
+      "sayfa_iddiasi": "Two layers and three tiered ORGANDY with plenty of gathers to hold the dress's shape,plus one Layer of lining to prevent scratching gentle sensitive skin"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        10
+      ],
+      "sayfa_iddiasi": "Two layers and three tiered ORGANDY with plenty of gathers to hold the dress's shape,plus one Layer of lining to prevent scratching gentle sensitive skin"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        8,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"plenty of gathers to hold the dress's shape\" diyerek hacim vaat ederken müşteriler eteğin hacim katmadığını, düz bir iç etek gibi durduğunu ve bedenin çok büyük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size S Waist: Could cover approx.59cm-90cm /23.5\"-36\" Size:M Waist: Could cover approx.70cm-104cm /28\"-41\" Size:L Waist:Could cover approx.79cm-117cm /31\"-46\" Size:XL Waist:could cover approx.89cm-127cm/35\"-50\"",
+      "musteri_deneyimi": "Yorum 5, 14: Beden çok büyük geldi, giymek için daraltmak gerekti.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosuna kalıbın büyük geldiği notunu ekle; belin dar olduğu kullanıcıların bir beden küçük almasının önerildiğini belirt ve belin geniş aralık kapsadığını net yaz.}"
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Two layers and three tiered ORGANDY with plenty of gathers to hold the dress's shape,plus one Layer of lining to prevent scratching gentle sensitive skin",
+      "musteri_deneyimi": "Yorum 3, 6, 11: Fotoğraftaki kadar kabarık değil, elbiseye hacim katmıyor; Yorum 6: düzgün kabarıklık için iki adet giymek gerekti.",
+      "islem": "değiştir",
+      "duzeltme": "\"plenty of gathers to hold the dress's shape\" ifadesini gerçekçi hacim beklentisiyle değiştir; tek etekle sınırlı hacim sağladığını, daha dolgun görünüm için iki adet giyilmesi gerekebileceğini belirt ve gerçek ürün fotoğrafı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Two layers and three tiered ORGANDY with plenty of gathers to hold the dress's shape,plus one Layer of lining to prevent scratching gentle sensitive skin",
+      "musteri_deneyimi": "Yorum 2, 10: Kumaş çok sert, ipek benzeri sert iki kat olduğu için kabarıp dağınık görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Organze katmanların sert ve dik bir yapıda olduğunu açıkça belirt; kumaş sertliği ve katmanların nasıl durduğuna dair açıklama ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 8, 13: Malzeme ucuz hissettiriyor, buruşuk poşette geldi ve astarda 3 inçlik delik vardı.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün katlanmış poşetle gönderildiği için buruşuk gelebileceği bilgisini ve ütüleme/düzeltme talimatını ekle; astar dahil kumaş yapısının detaylarını yaz."
+    }
+  ]
+}

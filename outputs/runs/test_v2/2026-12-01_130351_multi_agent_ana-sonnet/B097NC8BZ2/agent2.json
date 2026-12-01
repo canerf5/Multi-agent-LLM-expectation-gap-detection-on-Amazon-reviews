@@ -1,0 +1,68 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş yeterince yumuşak değil, sert/kaba; ayrıca bir yorumda ilk yıkamada tüylenme (pilling) var",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Fermuar boyunca dikiş delikleri oluşmuş, dikiş işçiliği kötü",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Fermuar 3 aylık kullanımdan sonra bozuldu",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Fermuar daha ilk kullanımdan önce, paketten çıkarılıp yıkandıktan sonra bozuk çıktı",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün lekeli ve giyilmiş (kullanılmış) olarak gelmiş",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": null,
+      "ozet": "Çift yönlü fermuar istiyor; çenedeki düğmeyi açmak bebeği uyandırıyor (tasarım tercihi)",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "12-18 ay beden 13 aylık bebeğe çok küçük geliyor",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada bu konuda bilgi yok, ancak kullanıcılar ürünün kalitesinin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 6: Kalitesi çok kötü, 3 günde parçalanmaya başladı; Kalitesiz, 4 ayda parmak uçlarında delikler oluştu.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya ürün kalitesi hakkında bilgi ekleyin; 'Ürün kalitesi bazı kullanıcılar tarafından düşük olarak değerlendirilmiştir.' yazın."
+    }
+  ]
+}

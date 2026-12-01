@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "The perfect fit mid rise denim shorts for any wardrobe."
+    }
+  ],
+  "ana_risk": "Sayfa, 'mükemmel uyum' iddiasında bulunuyor ancak müşteriler şortların büyük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The perfect fit mid rise denim shorts for any wardrobe.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Şortlar çok büyük, kalıp uyumsuz.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp hakkında 'normalden büyük' uyarısı ekle."
+    }
+  ]
+}

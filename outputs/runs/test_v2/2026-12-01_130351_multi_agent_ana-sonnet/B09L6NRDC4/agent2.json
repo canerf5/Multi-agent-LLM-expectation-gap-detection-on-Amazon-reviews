@@ -1,0 +1,82 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp küçük geliyor, beden tablosundan ve normal ölçülerden daha dar; büyük bedenlere olmuyor, göğüs kısmı yetmiyor",
+      "yorum_numaralari": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Elbise çok kısa, uzun boylu kişilerde uygunsuz duruyor",
+      "yorum_numaralari": [
+        2,
+        5,
+        10,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp kutu gibi duruyor, oturuş kötü",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Dikişler düzgün atılmamış, kumaş glitterlı bordo",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "İlk giyişte dikişler sökülmeye ve iplikler çıkmaya başladı, ucuz yapılmış",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün yeni değil, parfüm kokuyor ve çekmeleri var (kullanılmış ürün gönderilmiş)",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": null,
+      "ozet": "Elbise ipek böceği bulaşmış şekilde geldi, kötü depolanmış olabilir",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    },
+    {
+      "tip": null,
+      "ozet": "Bel kısmı hamile gibi gösteriyor, kişisel beğeni",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

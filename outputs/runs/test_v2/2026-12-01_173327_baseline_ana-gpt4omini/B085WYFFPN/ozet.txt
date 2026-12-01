@@ -1,0 +1,10 @@
+ASIN:         B085WYFFPN
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 3, 4 | sayfa iddiası: 'Durable: Full grain leather upper'
+ana_risk:     Kalite iddiası var, ancak müşteriler ürünün kalitesiz olduğunu ve defolu geldiğini belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha net bilgi ver; 'Ürün kalitesi son yıllarda düşüş göstermektedir' notunu ekle.
+      sayfa: 'Durable: Full grain leather upper' | müşteri: Yorum 1, 3, 4: Ürün kalitesiz, dikişler kötü ve fermuar arızalı.

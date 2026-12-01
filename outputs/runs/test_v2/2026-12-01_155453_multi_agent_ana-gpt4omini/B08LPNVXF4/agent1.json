@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "89% Cotton +11% Polyamind",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "The fabric is light and made of 89% cotton + 11% polyamind, which makes the knitted polo sweater keep good softness and breathability while avoiding the deformation of the sweater due to improper washing or drying.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "avoiding the deformation of the sweater due to improper washing or drying",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Please read the SIZE CHART we provide before you place an order.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Fashionable mens high neck sweater, versatile solid color long sleeves sweater, casual business style, multi-color options",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Some of the goods may have a bit smell please wash the sweater before wear.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

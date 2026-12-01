@@ -1,0 +1,13 @@
+ASIN:         B07F1DLLQH
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5, 7 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 6 | sayfa iddiası: 'The fabric is soft, breathable, cool and comfortable'
+ana_risk:     Sayfa kumaşı yumuşak, nefes alan ve serin olarak tanıtırken müşteriler kumaşı kaygan, ucuz görünümlü ve nefes almayan polyester olarak yaşıyor; ayrıca sayfada beden/kalıp bilgisi yok ve ürün 1-2 beden küçük geliyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasına kalıp uyarısı ekle: 'Kalıp küçük gelmektedir; bir veya iki beden büyük alınması önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 7: Beden küçük geliyor, kalıp 1-2 beden küçük kalıyor.
+  - [Malzeme | değiştir] 'Soft, breathable, cool and comfortable' ifadesini kaldırıp yerine kumaşın %100 polyester olduğunu, yüzeyinin kaygan ve parlak bir dokuda olduğunu ve pamuk/keten gibi nefes almadığını açıkça yaz.
+      sayfa: 'The fabric is soft, breathable, cool and comfortable' | müşteri: Yorum 1, 6: Polyester kumaş kaygan, ucuz görünümlü ve nefes almıyor.

@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Material :83% Polyester, 15% viscose, 2% Spandex for outer, Refined Fabric for Year Round Use.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Viscose,Polyester,Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size Chart & Garment Care: Pls check the size table on 2nd picture; Always hang on when you do not wear it.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Blazer: Single Breasted, Two Buttons, Notch Lapel, Fully Lined, Dual Side Vent.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Pants: Flat Front Trousers, Lined to the Knee, Zip Fly, Unfinshied hem pants & Tailor-Ready.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Occasion: Suitable for Wedding, Date, Party, Graduation, Prom, Business, Work and other Formal Occasions.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

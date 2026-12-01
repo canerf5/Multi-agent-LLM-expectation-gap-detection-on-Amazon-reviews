@@ -1,0 +1,42 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı dar kalıplı; ayağa geçirmek çok zor, çocuğun ayağına girmiyor veya dar geliyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Çiftin iki ayakkabısı da aynı ayak içindi ve biri 6, diğeri 5 numaraydı (yanlış/hatalı ürün gönderimi)",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Etikette 4M toddler 4-8 yaş yazıyor ama gelen ürün bebek/infant boyutunda, çok küçük",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban kumaş olduğu için kaygan; yeni yürümeye başlayan çocuk kayıp düşüyor, kauçuk taban olmalı",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        7,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "Sophistication with down-to-earth appeal mean that these shoes are made to be lived in."
+    }
+  ],
+  "ana_risk": "Sayfada ayakkabının burun/genişlik kalıbı hakkında bilgi yok ve sayfa \"these shoes are made to be lived in\" diyor; müşteriler botun burnunun ve genel kalıbının dar geldiğini, taban ve topuğun kısa sürede ayrıldığını ya da çipleştiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 6, 8, 10, 12, 15: burun kısmı ve genel genişlik dar geliyor, bazıları gerçek bedenden küçük hissettiğini söylüyor; bir yorumda geniş (wide) seçenek denenebileceği belirtiliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: \"Burun kısmı ve genel genişlik dar kalıptır; ayağı geniş veya normal olanlar bir beden büyük almalı ya da geniş (wide) seçeneğine bakmalı.\" Bunun yanında burun genişliği ölçüsünü de yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Sophistication with down-to-earth appeal mean that these shoes are made to be lived in.",
+      "musteri_deneyimi": "Yorum 4, 7, 11, 14: taban birkaç ayda ayrıldı veya yarıldı, topuk kolayca çipleşti ve içindeki beyaz plastik göründü; bot bir ay civarı kullanımda yıpranmış göründü.",
+      "islem": "değiştir",
+      "duzeltme": "\"Made to be lived in\" ifadesini sayfadan çıkar. Yerine taban ve topuk malzemesini açıkça yaz (topuğun plastik/yapay malzemeden olduğunu belirt) ve yoğun yürüyüşte taban ile topuğun hızlı aşınabileceği, topuğun çipleşebileceği uyarısını ekle."
+    }
+  ]
+}

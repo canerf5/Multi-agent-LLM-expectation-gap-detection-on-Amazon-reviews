@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "[ Size and Fitting ] - Adjustable Wrist Closure and Neoprene cuff Design allow the best fitting from individuals."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "[ 5MM Gel Padding with Silicon Printing on Palm ] - Durable, safe, comfortable and protected."
+    }
+  ],
+  "ana_risk": "Sayfa, 'en iyi uyum' ve 'dayanıklı' iddialarında bulunuyor; ancak müşteriler, ürünün kalıbının yanlış olduğunu ve dayanıklılığının yetersiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "[ Size and Fitting ] - Adjustable Wrist Closure and Neoprene cuff Design allow the best fitting from individuals.",
+      "musteri_deneyimi": "Yorum 3, 4: Çok küçük geldi; X-Large etiketli ama Medium gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Kalıp dar; bir beden büyük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "[ 5MM Gel Padding with Silicon Printing on Palm ] - Durable, safe, comfortable and protected.",
+      "musteri_deneyimi": "Yorum 1, 2: Dayanıklılığı yetersiz; ilk kullanımda yırtıldı.",
+      "islem": "değiştir",
+      "duzeltme": "Dayanıklılık hakkında daha net bilgi ver; 'Ürün, normal kullanımda yıpranma gösterebilir' uyarısı ekle."
+    }
+  ]
+}

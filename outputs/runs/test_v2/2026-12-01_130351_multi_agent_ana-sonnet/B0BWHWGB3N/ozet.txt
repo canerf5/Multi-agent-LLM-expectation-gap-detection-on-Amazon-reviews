@@ -1,0 +1,10 @@
+ASIN:         B0BWHWGB3N
+gap_var:      Evet
+gap_tipleri:  Görsel
+seviye:       Orta
+gerekçeler:
+  - Görsel: yorum 1, 3 | sayfa iddiası: 'chic floral design'
+ana_risk:     Sayfa "chic floral design" vaat ederken müşteriler desenin fotoğraftakinden farklı, gerçekte daha yoğun ve karmaşık göründüğünü yaşıyor.
+öneriler:
+  - [Görsel | değiştir] Ürün fotoğraflarını gerçek ürünün desenini birebir yansıtan görsellerle değiştir; deseni yakından gösteren bir detay fotoğrafı ekle ve açıklamaya "desen gerçekte fotoğraftakinden daha yoğun görünebilir" notunu yaz.
+      sayfa: 'chic floral design' | müşteri: Yorum 1, 3: Desen fotoğraftakinden farklı; gerçekte daha yoğun/karmaşık görünüyor

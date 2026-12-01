@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        7,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, kumaşın %95 pamuk ve %5 spandeks olduğunu iddia ediyor, ancak müşteriler kumaşın kalitesinin kötü olduğunu ve plastik gibi hissettirdiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.",
+      "musteri_deneyimi": "Yorum 1, 5, 6, 10, 11: Kumaşın kalitesi kötü, plastik gibi hissediliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesinin düşük olduğunu belirtin; 'Kumaşın kalitesi kötü, plastik gibi hissediliyor.' ifadesini ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4, 7, 9, 12: Bedenler çok küçük, beklenenden dar.",
+      "islem": "ekle",
+      "duzeltme": "Bedenlerin küçük olduğu ve beklenenden dar geldiği bilgisini ekleyin."
+    }
+  ]
+}

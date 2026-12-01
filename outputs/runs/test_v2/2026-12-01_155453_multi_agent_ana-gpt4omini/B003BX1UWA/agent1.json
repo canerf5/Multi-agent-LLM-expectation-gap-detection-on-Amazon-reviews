@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Synthetic",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Manmade sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Heel measures approximately 2\"",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Platform measures approximately 1.25 inches",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Sensuous, sexy and wild, Pleaser is one of the world's leading brands of sexy footwear.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "From everyday edgy to very extreme fun, Pleaser shoes combine all the sex appeal you've come to expect from high heels with an undeniable amount of cuteness and originality.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "The wide array of styles by Pleaser allows you to express your inner wild-child and let your imagination run wild!",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Discover the ultra sexy, show-stealing Pleaser shoes that are legendary among fashionistas, performers and sexy footwear enthusiasts around the world!",
+      "iddia_turu": "genel"
+    }
+  ]
+}

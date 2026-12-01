@@ -1,0 +1,13 @@
+ASIN:         B08LVQWZTC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'The fabrics have elastic, you can stretch 5 cm or 1.96 inch space.'
+  - Malzeme: yorum 1 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, elbisenin esnek kumaş yapısını vurgularken, müşteriler kalıbın uygun olmadığını ve elbisenin kötü bir kokuya sahip olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi ver; 'kalıp dar, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'The fabrics have elastic, you can stretch 5 cm or 1.96 inch space.' | müşteri: Yorum 2, 3: Kalıp uygun değil, garip kesim var.
+  - [Malzeme | ekle] Elbisenin kokusunun giderilmesi için havalandırılması gerektiği bilgisini ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Elbise kötü kokuyor.

@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "If your feet is wider than normal, please choose one size up"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "HIGH QUALITY"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca ayağı normalden geniş olanlara 'If your feet is wider than normal, please choose one size up' derken müşteriler terliğin genel olarak küçük ve dar geldiğini, ayrıca 'HIGH QUALITY' vaadine rağmen ucuz ve kalitesiz durduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "If your feet is wider than normal, please choose one size up",
+      "musteri_deneyimi": "Yorum 5, 8: Ayakkabı küçük geliyor, kalıp numaraya göre dar; bir beden büyük alınması gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Uyarıyı yalnızca geniş ayaklarla sınırlama; 'Kalıp dar ve numaraya göre küçük geliyor; geniş ayak şartı aramadan bir beden büyük almanız önerilir' diye değiştir ve beden seçim notunu başlık yanına koy."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "HIGH QUALITY",
+      "musteri_deneyimi": "Yorum 2, 3, 7: Ürün ucuz yapılmış, işçiliği zayıf ve kalitesiz görünüyor.",
+      "islem": "kaldır",
+      "duzeltme": "Doğrulanamayan 'HIGH QUALITY' ifadesini sayfadan kaldır; yerine ürünün gerçek özelliklerini (faux fur üst, EVA taban) açık ve abartısız yaz."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B071WW77CD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 11, 12 | sayfa iddiası: 'Mush topsole cushions and forms to your foot for amazing comfort'
+  - Malzeme: yorum 3, 9 | sayfa iddiası: 'Rubber sole'
+  - Dayanıklılık: yorum 13, 15 | sayfa iddiası: 'stands up to abuse'
+ana_risk:     Sayfa "stands up to abuse" diyerek dayanıklılık vaat ederken müşteriler bir sezon dolmadan kayışın koptuğunu ve ürünün bozulduğunu bildiriyor; ayrıca tabanın kaygan olduğunu ve ayak kemeri desteğinin olmadığını söylüyor.
+öneriler:
+  - [Dayanıklılık | kaldır] "stands up to abuse" ifadesini sayfadan kaldır; kayış bağlantısının normal günlük kullanım için tasarlandığını belirt ve ağır kullanım vaadi verme.
+      sayfa: 'stands up to abuse' | müşteri: Yorum 13, 15: Kayış birkaç haftalık normal kullanımda koptu, ürün bir yaz bile dayanmadan bozuldu.
+  - [Malzeme | ekle] Taban açıklamasına zemin tutuşu hakkında not ekle: taban pürüzsüz zeminlerde (parke, halı) kaygan olabilir; ıslak veya düz zeminlerde dikkatli kullanılması önerilir.
+      sayfa: 'Rubber sole' | müşteri: Yorum 3, 9: Taban parkede, halıda ve zeminde çok kaygan; tutuş yok, insan kayıyor.
+  - [Beden/Kalıp | değiştir] Konfor ifadesine kemer desteği bilgisini ekle: taban yumuşak ama belirgin kemer desteği sunmuyor, yüksek kemeri veya plantar fasiiti olanlara uygun olmayabilir; kalıp küçük gelebilir, bir beden büyük alınması önerilir.
+      sayfa: 'Mush topsole cushions and forms to your foot for amazing comfort' | müşteri: Yorum 4, 11, 12: Kemer desteği yok, yüksek kemerli veya plantar fasiit sorunu olanlar için yetersiz; yorum 11'e göre kalıp küçük.

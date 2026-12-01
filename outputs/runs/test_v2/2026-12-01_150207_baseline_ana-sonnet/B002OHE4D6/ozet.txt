@@ -1,0 +1,13 @@
+ASIN:         B002OHE4D6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 8, 9, 10 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 6, 11, 12, 13, 15 | sayfa iddiası: 'Lightweight, durable rubber outsole'
+ana_risk:     Sayfa "Lightweight, durable rubber outsole" diyerek dayanıklılık vaat ederken müşteriler tabanın kopmasını/dağılmasını, derinin çatlamasını ve tabanlığın hızla bozulmasını yaşıyor; ayrıca sayfada kalıbın büyük geldiğine dair bilgi yok.
+öneriler:
+  - [Beden/Kalıp | ekle] Başlık altına kalıp uyarısı ekle: "Kalıp büyük geliyor; birçok müşteri normal numarasından yarım beden küçük almayı veya önce denemeyi öneriyor." Ayrıca ayak girişi ve topuk tutuşu hakkında bilgi ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5, 8, 9, 10: Ayakkabı numarasına göre çok büyük geliyor, topuk dışarı kayıyor, yarım beden küçük sipariş verilse bile büyük kalıyor.
+  - [Dayanıklılık | değiştir] "durable rubber outsole" ve "long-lasting comfort" gibi kesin dayanıklılık ifadelerini kaldır veya yumuşat; taban/tabanlık malzemesini ve bakım/kullanım ömrü bilgisini açıkça yaz, tabanlık jelinin dayanıklılığı konusunda gerçekçi bir not ekle.
+      sayfa: 'Lightweight, durable rubber outsole' | müşteri: Yorum 11, 15: Taban az kullanımla ayrıldı veya parçalanarak döküldü; Yorum 6, 12, 13: Deri 4-6 ayda çatlıyor, renk soluyor, dikişler sökülüyor, tabanlık jeli birkaç haftada akıyor.

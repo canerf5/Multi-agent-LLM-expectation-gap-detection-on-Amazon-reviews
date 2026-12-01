@@ -1,0 +1,13 @@
+ASIN:         B082HHK2D8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 5, 7, 8 | sayfa iddiası: 'please read the description carefully and refer to the size chart in the main picture before your order.'
+  - Görsel: yorum 1, 4 | sayfa iddiası: "They're not real jeans but looks exactly like a pair of skinny jeans."
+ana_risk:     Sayfa müşterilerden beden tablosuna göre sipariş vermelerini isterken, müşteriler ürünün tablodaki bedenden belirgin şekilde küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosu yönlendirmesinin yanına kalıp uyarısı ekle: 'Ürün beden tablosundaki bedenden küçük geliyor; daha büyük beden seçmeniz önerilir.'
+      sayfa: 'please read the description carefully and refer to the size chart in the main picture before your order.' | müşteri: Yorum 2, 3, 5, 7, 8: Ürün beden tablosuna göre çok küçük geliyor, çocuk/genç kız bedeni gibi; belirtilen bedenden küçük.
+  - [Görsel | değiştir] 'looks exactly like' ifadesini kaldır; yerine ceplerin çizilmiş/sahte veya yarım cep olabileceğini ve ürünün gerçek kot görünümünde olmadığını açıkça yaz, cepleri gösteren yakın çekim görsel ekle.
+      sayfa: "They're not real jeans but looks exactly like a pair of skinny jeans." | müşteri: Yorum 1, 4: Ürün kot pantolona hiç benzemiyor; cepler çizilmiş/sahte veya yarım cep gibi.

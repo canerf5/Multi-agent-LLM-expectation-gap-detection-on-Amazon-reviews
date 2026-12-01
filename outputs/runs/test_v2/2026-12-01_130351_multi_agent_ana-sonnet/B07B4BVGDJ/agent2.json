@@ -1,0 +1,15 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün beden tablosuna rağmen çok küçük ve kısa geliyor; çocuk/genç bedeni gibi, bir ya da birkaç beden küçük",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

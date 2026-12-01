@@ -1,0 +1,17 @@
+ASIN:         B07JGDY48S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 9, 2, 3, 6, 12, 4, 5, 8, 11 | sayfa iddiası: 'Length:75cm/29.5", over knee high stretchable socks fit most of people.'
+  - Malzeme: yorum 7, 10 | sayfa iddiası: 'Step on foot design, extended length, anti-slip,extra stretch yarn giving it better elasticity.'
+ana_risk:     Sayfa "fit most of people" ve diz üstü uzunluk vaat ederken müşteriler ürünün kısa kaldığını, bazılarında çok bol, bazılarında çok dar geldiğini yaşıyor; ayrıca "better elasticity" vaadine rağmen kumaş yeterince esnemiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "fit most of people" ifadesini kaldır; yerine "Dar kalıp; yalnızca ince bacaklara uygundur, normal uyluk ölçüsünde dar gelebilir" uyarısını yaz.
+      sayfa: 'Length:75cm/29.5", over knee high stretchable socks fit most of people.' | müşteri: Yorum 4, 5, 8, 11: Çok dar/küçük geliyor; yalnızca çok ince bacaklara veya çocuklara uyuyor, normal uyluğa olmuyor.
+  - [Beden/Kalıp | değiştir] Beden bölümüne "Bazı kullanıcılarda bol ve sarkık durabilir, ayak kısmı uzun gelebilir" notu ekle; bacak ölçüsüne göre uyum bilgisi yaz.
+      sayfa: 'Length:75cm/29.5", over knee high stretchable socks fit most of people.' | müşteri: Yorum 2, 3, 6, 12: Çok bol ve sarkık duruyor, bacakta durmuyor, ayak kısmı çok uzun/bol.
+  - [Beden/Kalıp | değiştir] "over knee high" ifadesini düzelt; "Boy kullanıcıya göre dize kadar gelebilir, diz üstü uzunluk garanti değildir" notunu ekle.
+      sayfa: 'Length:75cm/29.5", over knee high stretchable socks fit most of people.' | müşteri: Yorum 1, 9: Boy beklenenden kısa; diz üstü olması gerekirken dize kadar geliyor.
+  - [Malzeme | değiştir] "better elasticity" vaadini kaldır veya yumuşat; "Esneme sınırlıdır, bilekte şişme ve aşağı kıvrılma olabilir" uyarısını ekle.
+      sayfa: 'Step on foot design, extended length, anti-slip,extra stretch yarn giving it better elasticity.' | müşteri: Yorum 7, 10: Kumaş yeterince elastik değil, bacağı sarmıyor, bilekte şişiyor ve aşağı doğru kıvrılıyor.

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kaliteyle ilgili bu konuda bilgi yok; müşteriler ayakkabının kaliteli olmadığını ve iyi yapılmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4: Ayakkabı kalitesiz ve iyi yapılmamış bulunuyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına işçilik ve yapım detaylarını (üst kısmın ve taban birleşiminin yapımı, 100% leather üst malzemenin kullanıldığı bölümler) açıkça ekle; fiyat segmentine uygun beklenti oluşturacak kısa bir not yaz."
+    }
+  ]
+}

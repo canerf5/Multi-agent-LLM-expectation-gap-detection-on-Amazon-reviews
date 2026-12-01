@@ -1,0 +1,105 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kollar kısa geliyor; bedeni büyütmek kol boyunu uzatmıyor, kol bileğin 5-6 inç üstünde kalıyor",
+      "yorum_numaralari": [
+        3,
+        8,
+        9,
+        11,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş tüy/pamuk bırakıyor, yıkamada topaklanıyor ve her yeri tüy kaplıyor",
+      "yorum_numaralari": [
+        2,
+        5,
+        6,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "İlk iki ay içinde ceplerin bornozdan sökülmesi",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Aynı beden etiketli ikinci bornoz ilkinden farklı geldi; kollar, boy ve genişlik küçük (tutarsız beden)",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bornoz çok uzun, boy yerden yaklaşık bir inç yukarıda; kemer ilikleri tuhaf yerde",
+      "yorum_numaralari": [
+        13,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş önceki alıma göre daha ince ve ucuz hissettiriyor, ince battaniye poları gibi",
+      "yorum_numaralari": [
+        7,
+        8,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş statik elektrik yapıyor",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel kalitesiz, ucuz ürün",
+      "yorum_numaralari": [
+        4,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Amazon'un ilan edilen %10 indirimi uygulamaması ve müşteri hizmetleri sorunu",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Noel hediyesi için ürünün tekrar gönderilmesi talebi",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

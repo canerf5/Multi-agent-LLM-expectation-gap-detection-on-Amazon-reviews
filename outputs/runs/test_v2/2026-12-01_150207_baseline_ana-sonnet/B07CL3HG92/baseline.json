@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "If your feet is wider than normal, please choose one size up"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        7
+      ],
+      "sayfa_iddiasi": "HIGH QUALITY: The soles of these slippers are very wear-resistant and have a certain antiskid effect. There won’t be fur shedding in this slippers"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca geniş ayaklar için 'choose one size up' uyarısı veriyor, oysa müşteriler terliklerin genel olarak küçük geldiğini ve kalitesiz/özensiz yapıldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "If your feet is wider than normal, please choose one size up",
+      "musteri_deneyimi": "Yorum 5, 8: Terlikler beden olarak küçük geliyor; 7 numara küçük geldi, 8,5 alan kişiye 6 gibi oturdu.",
+      "islem": "değiştir",
+      "duzeltme": "Uyarıyı yalnızca geniş ayaklarla sınırlama; 'Kalıp küçük geliyor, tüm müşterilere bir beden büyük almanız önerilir' notunu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "HIGH QUALITY: The soles of these slippers are very wear-resistant and have a certain antiskid effect. There won’t be fur shedding in this slippers",
+      "musteri_deneyimi": "Yorum 2, 7: Terlikler ince/dayanıksız hissettiriyor, 'flimsy' ve özensiz yapılmış, yüksek kalite beklentisini karşılamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'HIGH QUALITY' başlığını kaldır veya yumuşat; yerine taban yapısı ve malzeme kalınlığı gibi doğrulanabilir bilgileri yaz, abartılı kalite ifadelerini çıkar."
+    }
+  ]
+}

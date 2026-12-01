@@ -1,0 +1,74 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor, normal bedenden 1-2 beden büyük alınmalı",
+      "yorum_numaralari": [
+        4,
+        8,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Üst kısım omuzlardan düşüyor, omuzda durmuyor",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kol boyu kısa, kollara dar geliyor",
+      "yorum_numaralari": [
+        1,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Destek/sıkıştırma sağlamıyor, göğüsleri ve kolları desteklemiyor",
+      "yorum_numaralari": [
+        5,
+        6,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkama ve kullanımdan sonra küf/rutubet oluşuyor",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Dikişler ilk kullanımda söküldü, kötü işçilik",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Uymadı, iade etti (genel beğenmeme/uymama)",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

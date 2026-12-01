@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "The leather is coming apart from the sole"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesinin yüksek olduğunu vaat ediyor; ancak müşteriler, ürünün kalitesiz olduğunu ve dayanıklılığının düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Kalite düşük, beklenenden kötü",
+      "islem": "ekle",
+      "duzeltme": "Kalite ile ilgili daha net bilgi ver; 'Ürünlerimiz yüksek kalite standartlarına uygun olarak üretilmektedir' gibi bir ifade ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "The leather is coming apart from the sole",
+      "musteri_deneyimi": "Yorum 1, 2: Deri, tabandan ayrılıyor; dayanıklılık sorunları var",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün dayanıklılığı hakkında bilgi ekle; 'Ürünümüz yüksek kaliteli malzemelerle üretilmiştir' gibi bir ifade ekle."
+    }
+  ]
+}

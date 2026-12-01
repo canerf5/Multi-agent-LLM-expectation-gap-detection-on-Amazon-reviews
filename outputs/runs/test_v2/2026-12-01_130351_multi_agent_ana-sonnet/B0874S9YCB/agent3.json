@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4,
+        11,
+        9,
+        13,
+        5
+      ],
+      "sayfa_iddiasi": "Our styles are made with the ideal weight of 100% cotton - not too shear and not too heavy - allowing for comfort and breathability."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        14
+      ],
+      "sayfa_iddiasi": "To find your best fit, refer to the size guide in the product description below."
+    }
+  ],
+  "ana_risk": "Sayfa pamuğun ağırlığının ideal olduğunu, 'çok ince de çok ağır da değil' ve rahat olduğunu vaat ederken müşteriler kumaşı ağır, kalın, sert ve kaşındırıcı buluyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Our styles are made with the ideal weight of 100% cotton - not too shear and not too heavy - allowing for comfort and breathability.",
+      "musteri_deneyimi": "Yorum 9, 13, 5: kumaş ağır, kalın ve sert, hafif/ince pamuk beklentisi karşılanmıyor. Yorum 1, 4, 11: kumaş kaşındırıyor, sert ve pürüzlü, yıkamayla yumuşamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Not too sheer and not too heavy' ve 'ideal weight' ifadesini kaldırıp kumaşın ağır/kalın dokulu ve sert hissedebileceğini, yıkamayla belirgin şekilde yumuşamayabileceğini ve hassas ciltte kaşındırabileceğini açıkça yaz; kumaş ağırlığı bilgisini ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "To find your best fit, refer to the size guide in the product description below.",
+      "musteri_deneyimi": "Yorum 3, 14: bel kısmı belirtilen bedene göre küçük/dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Genel beden rehberi yönlendirmesini, bel ölçüsünü içeren beden tablosu ve 'bel kısmı dar geliyor; arada kalırsanız bir beden büyük alın' notuyla değiştir."
+    }
+  ]
+}

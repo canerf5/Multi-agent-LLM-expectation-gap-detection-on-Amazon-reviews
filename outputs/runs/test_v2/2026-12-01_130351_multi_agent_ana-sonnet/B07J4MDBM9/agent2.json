@@ -1,0 +1,56 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Etek beklenenden/tanımdan çok uzun geliyor, diz altı veya bilek boyuna iniyor",
+      "yorum_numaralari": [
+        1,
+        3,
+        5,
+        7,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Etek belirtilen ölçülere ve beden etiketine göre çok büyük/bol geliyor, kalem etek gibi oturmuyor",
+      "yorum_numaralari": [
+        4,
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş kalın, ağır ve sıcak tutuyor",
+      "yorum_numaralari": [
+        2,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş şeffaf, içi gösteriyor",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Bel lastiği dikişin içine kıvrılıyor, bel bandı rahatsız edici",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

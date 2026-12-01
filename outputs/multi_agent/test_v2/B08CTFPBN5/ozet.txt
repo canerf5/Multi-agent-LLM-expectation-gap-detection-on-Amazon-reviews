@@ -1,0 +1,16 @@
+ASIN:         B08CTFPBN5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 10, 13, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 5, 7, 9, 12 | sayfa iddiası: 'Sherpa Fleece'
+  - Dayanıklılık: yorum 8 | sayfa iddiası: "Sole is joined to the upper via sewn side seams (not glued on), greatly improving the durability of the slipper; they're also machine washable so simply throw them in the wash and they'll come out as good as new."
+ana_risk:     Sayfa, malzeme kalitesi hakkında bilgi veriyor ancak kullanıcılar destek eksikliği yaşıyor; beden kalıbı da büyük geliyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden seçiminde bir beden küçük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Bedenleri büyük geliyor ve rahat oturmuyor; Yorum 3, 4, 10, 13, 15.
+  - [Malzeme | değiştir] Ürün açıklamasında destekleyici malzeme bilgisi ekleyin.
+      sayfa: 'Sherpa Fleece' | müşteri: Ayakkabılarda hiç destek yok; Yorum 5, 7, 9, 12.
+  - [Dayanıklılık | değiştir] Ürün açıklamasında zamanla genişleme ve destek kaybı hakkında bilgi verin.
+      sayfa: "Sole is joined to the upper via sewn side seams (not glued on), greatly improving the durability of the slipper; they're also machine washable so simply throw them in the wash and they'll come out as good as new." | müşteri: Zamanla ayakkabılar genişliyor ve destek kayboluyor; Yorum 8.

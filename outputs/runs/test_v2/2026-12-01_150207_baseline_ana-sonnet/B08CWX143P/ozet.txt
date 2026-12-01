@@ -1,0 +1,13 @@
+ASIN:         B08CWX143P
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'Manufactured with a lightweight and opaque four way stretch fabric'
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'LOS OJOS High Waisted Yoga Pants for Women bring together the deluxe materials with perfect craftsmanship'
+ana_risk:     Sayfa 'opaque' kumaş ve 'perfect craftsmanship' vaat ederken müşteriler pantolonun şeffaf ve çok ince olduğunu, ayrıca dikiş/üretim hatalarıyla geldiğini bildiriyor.
+öneriler:
+  - [Malzeme | değiştir] 'opaque' ifadesini sayfadan kaldırıp yerine kumaşın ince olduğunu ve egzersiz sırasında şeffaflaşabileceğini belirten bir uyarı yaz; kumaş kalınlığı bilgisini ekle.}
+      sayfa: 'Manufactured with a lightweight and opaque four way stretch fabric' | müşteri: Yorum 1, 4: Kumaş çok ince ve şeffaf, squat testini geçmiyor.
+  - [Kalite | kaldır] 'perfect craftsmanship' ve 'deluxe materials' ifadelerini sayfadan kaldır; yerine doğrulanabilir üretim bilgisi (ör. Türkiye'de üretildi) bırak.
+      sayfa: 'LOS OJOS High Waisted Yoga Pants for Women bring together the deluxe materials with perfect craftsmanship' | müşteri: Yorum 2, 3: Ürünler yanlış dikilmiş, dikişte delik var, kalite kontrol yok.

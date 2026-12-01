@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "Ultra-light wearing experience, lighter than common safety shoes, reducing your fatigue after a day of work."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabıların hafifliği ve konforu hakkında iddialarda bulunuyor, ancak müşteriler ayakkabıların büyük geldiğini ve konforunun kısa sürede azaldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Ultra-light wearing experience, lighter than common safety shoes, reducing your fatigue after a day of work.",
+      "musteri_deneyimi": "Yorum 1: Yarım beden büyük geliyor ve uzun süreli kullanımda rahatsızlık veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Beden ölçüleri standart kalıptan biraz büyük olabilir, bir beden küçük almanız önerilir.'"
+    }
+  ]
+}

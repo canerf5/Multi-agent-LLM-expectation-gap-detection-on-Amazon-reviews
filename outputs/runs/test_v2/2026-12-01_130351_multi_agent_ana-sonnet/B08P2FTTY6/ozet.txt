@@ -1,0 +1,10 @@
+ASIN:         B08P2FTTY6
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler ayakkabının kısa sürede üstten yırtıldığını, topuğun çöktüğünü ve taban dişlerinin söküldüğünü yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya dayanıklılık uyarısı ekle: üst kısım, topuk arkası ve taban dişlerinin kısa sürede aşınıp yırtılabildiği, yoğun patika kullanımında dayanıklılık beklentisinin buna göre ayarlanması gerektiği belirtilsin; kullanım ömrü bilgisi eklensin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4: Ayakkabı birkaç gün/hafta/ay içinde parçalanıyor; üst kısım yırtılıyor, topuk arkası aşınıp çöküyor, taban dişleri sökülüyor, üstte delik açılıyor.

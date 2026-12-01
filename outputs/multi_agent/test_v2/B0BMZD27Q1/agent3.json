@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        11
+      ],
+      "sayfa_iddiasi": "90% Polyester, 10% Elastane"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        7,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, kumaşın %90 polyester ve %10 elastan olduğunu iddia ediyor; ancak müşteriler kumaşın çok ince ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "90% Polyester, 10% Elastane",
+      "musteri_deneyimi": "Kumaş çok ince ve kalitesiz; Yorum 2, 4, 11.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince olduğunu belirtin; 'Kumaş ince ve kalitesiz' uyarısını ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Çok küçük ve dar geliyor; Yorum 1, 3, 12.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbının dar olduğunu belirtin; 'Bir beden büyük almanız önerilir' notunu ekleyin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yanlış renk gönderildi; Yorum 7, 10, 13.",
+      "islem": "ekle",
+      "duzeltme": "Yanlış renk gönderimi hakkında uyarı ekleyin; 'Renk farklılıkları olabilir' notunu ekleyin."
+    }
+  ]
+}

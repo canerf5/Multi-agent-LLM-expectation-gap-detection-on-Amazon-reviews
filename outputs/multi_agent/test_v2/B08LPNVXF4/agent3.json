@@ -1,0 +1,82 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık",
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "Please read the SIZE CHART we provide before you place an order."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        8,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "89% Cotton +11% Polyamind"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        9,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, kumaşın %89 pamuk ve %11 polyamid olduğunu belirtirken, müşteriler kumaşın çok zayıf ve kalitesiz olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please read the SIZE CHART we provide before you place an order.",
+      "musteri_deneyimi": "Yorum 1, 4, 5, 7, 9, 10, 15: Ürün beden olarak çok büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun daha net ve anlaşılır bir şekilde sunulması."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 8, 12, 13: Ürün açıldığında hemen parçalanmaya başladı.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün dayanıklılığı hakkında bilgi ekleyin; 'Ürün açıldığında dikkatli kullanılmalıdır.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "89% Cotton +11% Polyamind",
+      "musteri_deneyimi": "Yorum 8, 10: Kumaş çok zayıf ve kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaşın kalitesi standartların altındadır.'"
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9, 14: Ürün rengi fotoğraftakinden farklı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün renkleri hakkında daha net bilgi ekleyin; 'Ürün renkleri fotoğraftakilerle tam olarak örtüşmeyebilir.'"
+    }
+  ]
+}

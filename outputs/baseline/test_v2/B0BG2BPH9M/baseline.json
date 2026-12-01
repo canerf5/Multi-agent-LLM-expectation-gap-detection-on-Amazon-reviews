@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        7,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "Loose casual and fashionable shape, adapt to all kinds of body."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        6,
+        8,
+        14
+      ],
+      "sayfa_iddiasi": "High Quality Workmanship"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        7,
+        15
+      ],
+      "sayfa_iddiasi": "soft and warm, providing you with a soft skin feel and a warm wearing sensation."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün bedeni ve kalıbı ile ilgili uyumlu bir iddia sunuyor; ancak müşteriler, ürünün kalıbının garip olduğunu ve beklenenden küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Loose casual and fashionable shape, adapt to all kinds of body.",
+      "musteri_deneyimi": "Yorum 3, 7, 9, 11: Ürün garip bir şekilde oturuyor ve beklenenden küçük.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp ve beden hakkında daha net bilgi ver; 'kalıp dar; bir beden büyük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "High Quality Workmanship",
+      "musteri_deneyimi": "Yorum 4, 6, 8, 14: Ürünün kalitesi beklenenden düşük; dikiş hataları ve hasarlı parçalar var.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrolü hakkında bilgi ekle; 'Ürün, yüksek kaliteli işçilikle üretilmiştir' ifadesini gözden geçir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "soft and warm, providing you with a soft skin feel and a warm wearing sensation.",
+      "musteri_deneyimi": "Yorum 5, 7, 15: Malzeme ince ve dayanıklı değil; beklenenden daha hafif.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalınlığı hakkında bilgi ekle; 'Bu ürün hafif ve ince bir yapıya sahiptir' notunu ekle."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        6,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Covered elastic waist stretches for non-binding fit."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"Covered elastic waist stretches for non-binding fit.\" diyerek rahat bir kalıp vaat ederken müşteriler ürünün etiketteki bedenden büyük ve çok bol geldiğini, beden tablosunun yanlış olduğunu belirtiyor; ayrıca kasık dikişlerinde delik ve sökülme şikayeti var, sayfada dikiş kalitesi konusunda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Covered elastic waist stretches for non-binding fit.",
+      "musteri_deneyimi": "Yorum 1, 2, 6, 7, 8: Ürün etiketteki bedenden büyük ve bol (baggy) geliyor, beden tablosu yanlış.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu gerçek ölçülere göre düzelt ve sayfaya \"Kalıp bol; etiketteki bedenden büyük geliyor, bir beden küçük almanız önerilir\" uyarısını ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 9, 10: Kasık bölgesinde dikiş yerinde delik oluşuyor, dikişler kötü ve sökülüyor, ürün ucuz yapılmış.",
+      "islem": "ekle",
+      "duzeltme": "Kasık ve iç dikiş bölgesinin yakın çekim fotoğrafını ekle ve dikiş yerlerinde delik/sökülme şikayeti olabileceğini belirten bir not ile gelen ürünü kontrol etme uyarısı yaz."
+    }
+  ]
+}

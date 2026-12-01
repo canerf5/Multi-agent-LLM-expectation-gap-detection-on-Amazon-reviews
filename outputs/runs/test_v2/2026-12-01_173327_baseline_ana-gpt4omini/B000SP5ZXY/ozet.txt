@@ -1,0 +1,16 @@
+ASIN:         B000SP5ZXY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 4 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün konforlu olduğu iddiasında bulunuyor; ancak müşteriler ayakkabıların rahatsız olduğunu ve kalitesiz malzemeden yapıldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında bilgi ekleyin; 'Ayakkabılar farklı kalıplarda olabilir, dikkatli seçim yapın.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Ayakkabılar birbirinden farklı oturuyor.
+  - [Kalite | ekle] Kalite hakkında bilgi ekleyin; 'Ürünlerin zamanla ses çıkarabileceği ve dayanıklılığının sınırlı olabileceği belirtilmelidir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4: Ayakkabılar zamanla ses çıkarıyor ve kalitesi düşük.
+  - [Malzeme | ekle] Malzeme hakkında bilgi ekleyin; 'Ürün, bazı kullanıcılar için rahatsız edici olabilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Ürün malzemesi rahatsız edici ve sert.

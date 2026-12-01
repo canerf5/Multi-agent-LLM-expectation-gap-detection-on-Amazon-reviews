@@ -1,0 +1,64 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Our cozy and cool crewneck sweater is crafted in soft organic cotton and will keep your little guy warm all season long.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Features a sophisticated herringbone stitch in an easy pullover silhouette with faux suede elbow patches.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rib trim at the collar, cuffs, and hem.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Organic Cotton, exclusive of trims. Garment is 100% GOTS-Certified Organic.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Faux suede elbow patches.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "It's a sweater he'll love for years to come.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Machine washable.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "beautiful, high quality clothing can be affordable to all without sacrificing the well-being of our people and our planet",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Features a sophisticated herringbone stitch in an easy pullover silhouette with faux suede elbow patches.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Pull On closure",
+      "iddia_turu": "somut"
+    }
+  ]
+}

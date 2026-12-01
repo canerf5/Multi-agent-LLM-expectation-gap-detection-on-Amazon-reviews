@@ -1,0 +1,36 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "Sequins flip for toddler sizes"
+    }
+  ],
+  "ana_risk": "Sayfa \"Sequins flip for toddler sizes\" diye vaat ediyor, ancak müşteriler gelen üründeki payetlerin hiç çevrilmediğini, sabit payetli sıradan bir kazak olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Sequins flip for toddler sizes",
+      "musteri_deneyimi": "Yorum 1-11: Payetler çevrilmiyor, ürün flip sequin değil; 4T ve 5T bedenlerde de aynı sorun yaşandı (Yorum 6), payetler sabit dikilmiş ve mat (Yorum 8, 10).",
+      "islem": "kaldır",
+      "duzeltme": "\"Sequins flip for toddler sizes\" maddesini özelliklerden kaldır; ürün başlığı, açıklama ve görsellerin gerçekte gönderilen sabit (çevrilmeyen) payetli modeli yansıttığından emin ol, flip payet gösteren görselleri çıkar."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B085B1LQ3K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'Slim Fit: This distressed skinny jeans shows your cool and fashion style, and it suit for many occasons like working, traveling, formal, school, hip hop, dating, hiking casual, party, street, vacation, shopping, outdoor activities,etc.'
+  - Malzeme: yorum 1, 2, 4 | sayfa iddiası: 'MATERIAL:Denim, Cotton. High quality fabric, Soft to touch and comfortable for everyday wear'
+ana_risk:     Sayfa, 'yüksek kaliteli kumaş' iddiasında bulunuyor; ancak müşteriler malzeme kalitesinden ve kokusundan şikayet ediyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'kalıp dar, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'Slim Fit: This distressed skinny jeans shows your cool and fashion style, and it suit for many occasons like working, traveling, formal, school, hip hop, dating, hiking casual, party, street, vacation, shopping, outdoor activities,etc.' | müşteri: Yorum 3, 5: Pantolonlar çok küçük veya büyük geliyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver; 'malzeme kalitesi düşük, bazı kullanıcılar kötü koku bildirdi' notu ekle.
+      sayfa: 'MATERIAL:Denim, Cotton. High quality fabric, Soft to touch and comfortable for everyday wear' | müşteri: Yorum 1, 2, 4: Malzeme kalitesi kötü, kokuyor ve fotoğraftaki gibi değil.

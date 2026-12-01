@@ -1,0 +1,10 @@
+ASIN:         B0B49Q72KZ
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 2, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalite/işçilik konusunda bilgi yok, müşteriler ise ürünü ucuz, kötü işçilikli ve fiyatını karşılamayan buluyor.
+öneriler:
+  - [Kalite | ekle] Sayfaya üst malzeme türü, dikiş/birleşim yapısı ve işçilik düzeyi hakkında gerçekçi bir açıklama ekle; ürünün ekonomik fiyat segmentinde olduğunu belirterek müşterinin beklentisini baştan doğru kur.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 6: Ürün ucuz ve kötü işçilikle yapılmış, genel kalitesi düşük, fiyatını karşılamıyor.

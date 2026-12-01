@@ -1,0 +1,13 @@
+ASIN:         B07CN23598
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: '7" Inseam'
+  - Kalite: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 7" inseam iddiasında bulunuyor ancak müşteriler bu şortların kalıbının uygun olmadığını ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi ver; 'bel halkaları standart ölçülerde değil, büyük bel halkaları için uygun değil' notu ekle.
+      sayfa: '7" Inseam' | müşteri: Yorum 2: Kalıp uygun değil, bel halkaları çok büyük.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekle; 'kalite kontrolü yapılmıştır, ancak bazı kullanıcılar dikiş ve malzeme kalitesinden memnun kalmamış olabilir' notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Ürün kalitesiz, iyi yapılmamış.

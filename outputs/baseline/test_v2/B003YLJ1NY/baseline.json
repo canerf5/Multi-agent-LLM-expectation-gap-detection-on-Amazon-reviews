@@ -1,0 +1,57 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "The contoured ankle and high Spanish cut round toe boot comes with fixed elastic laces."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "Made with super soft premium leather, these boots offer elegance and traditional styling of a custom made boot."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve kalıp ile ilgili sorunlar var; sayfada uygun beden bilgisi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The contoured ankle and high Spanish cut round toe boot comes with fixed elastic laces.",
+      "musteri_deneyimi": "Yorum 1, 2: Bacak kısmı dar, kalıp uygun değil.",
+      "islem": "ekle",
+      "duzeltme": "Beden ölçüleri ve kalıp bilgisi ekleyin; 'Bacak kısmı dar, kalıp uygun değil' notunu belirtin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Made with super soft premium leather, these boots offer elegance and traditional styling of a custom made boot.",
+      "musteri_deneyimi": "Yorum 3: Fermuar kalitesiz, işlevsel değil.",
+      "islem": "değiştir",
+      "duzeltme": "Fermuar kalitesi hakkında uyarı ekleyin; 'Fermuarlar işlevsel değil, dikkatli olun'."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4: Beden ölçüleri hakkında bilgi yok.",
+      "islem": "ekle",
+      "duzeltme": "Beden ölçüleri için bir tablo ekleyin."
+    }
+  ]
+}

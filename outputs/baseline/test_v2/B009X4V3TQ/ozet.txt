@@ -1,0 +1,13 @@
+ASIN:         B009X4V3TQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'Flexible and non-constricting, our baby shoes promote good balance and unrestricted growth while providing protection.'
+  - Dayanıklılık: yorum 3 | sayfa iddiası: 'Ultra soft, flexible leather upper with full suede non-slip sole for added durability.'
+ana_risk:     Sayfa, ayakkabıların iyi bir denge sağladığını ve büyüyen ayakları desteklediğini iddia ediyor; ancak müşteriler ayakkabıların yürümekte zorlandıklarını ve tabanın çabuk aşındığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ayakkabıların kalıbının yürümeye uygun olmadığına dair bir uyarı ekleyin.
+      sayfa: 'Flexible and non-constricting, our baby shoes promote good balance and unrestricted growth while providing protection.' | müşteri: Yorum 2: Ayakkabılar yürümek için uygun değil, yan tarafa kayıyor.
+  - [Dayanıklılık | değiştir] Dayanıklılık konusunda daha net bilgi verin; 'Bazı kullanıcılar tabanın çabuk aşındığını bildirmiştir.'
+      sayfa: 'Ultra soft, flexible leather upper with full suede non-slip sole for added durability.' | müşteri: Yorum 3: Oğlum 2 günde tabanı aşındırdı.

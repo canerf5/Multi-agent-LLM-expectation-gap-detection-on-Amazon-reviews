@@ -1,0 +1,13 @@
+ASIN:         B07HH9G3VM
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 3, 9, 12, 13, 15 | sayfa iddiası: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.'
+  - Beden/Kalıp: yorum 7, 8, 4, 11 | sayfa iddiası: 'Our consistent sizing takes the guesswork out of shopping'
+ana_risk:     Sayfa "consistent sizing" ve "long-lasting" vaat ederken müşteriler tek yıkamadan sonra bile gömleğin ciddi şekilde çekmesinden ve bedenin/yakanın çok dar veya küçük gelmesinden şikayet ediyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "long-lasting" ifadesini kaldırın veya yumuşatın; sayfaya yıkama sonrası çekme uyarısı ekleyin: "Yıkama ve kurutma sonrası çekebilir; bir beden büyük almanız önerilir." Bakım talimatına çekmeyi azaltmak için yıkama/kurutma ayrıntılarını ekleyin."
+      sayfa: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.' | müşteri: Yorum 1, 3, 9, 12, 13, 15: Gömlekler ilk yıkamadan sonra veya birkaç yıkamada bir beden kadar çekiyor, bazıları da soluyor.
+  - [Beden/Kalıp | değiştir] "consistent sizing" ifadesini kaldırın; kalıbın dar olduğunu belirten not ekleyin: "Kalıp dar ve yaka yüksek oturur; bir beden büyük alın." Beden tablosuna gövde uzunluğu ve yaka ölçüsü ekleyin."
+      sayfa: 'Our consistent sizing takes the guesswork out of shopping' | müşteri: Yorum 4, 7, 8, 11: Gömlekler ve yaka dar/küçük geliyor, yaka açıklığı küçük ve yüksek oturuyor; Yorum 15 de beklenenden dar buluyor.

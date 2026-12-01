@@ -1,0 +1,16 @@
+ASIN:         B07PRC8SCP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 8, 12, 13 | sayfa iddiası: 'Loose design comes with short sleeve to keep you cool on a hot summer day.'
+  - Malzeme: yorum 3, 14 | sayfa iddiası: 'you don’t need to worry about seeing through which designed with lining inside.'
+  - Kalite: yorum 4, 5, 6, 7, 10, 15 | sayfa iddiası: 'Super lightweight and easy to wear, great to match with your sandals, roman shoes, wearing it with your hat and enjoy this summer vocation.'
+ana_risk:     Sayfa, ürünün bol ve rahat bir tasarıma sahip olduğunu vaat ediyor; ancak müşteriler, ürünün çok büyük ve rahatsız edici olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'kalıp büyük, bir beden küçük almanız önerilir' gibi bir not ekle.
+      sayfa: 'Loose design comes with short sleeve to keep you cool on a hot summer day.' | müşteri: Yorum 1, 2, 8, 12, 13: Ürün çok büyük ve rahatsız edici.
+  - [Malzeme | değiştir] Ürünün kumaş içeriği hakkında doğru bilgi ver; 'kumaş polyester, astar yok' şeklinde düzelt.
+      sayfa: 'you don’t need to worry about seeing through which designed with lining inside.' | müşteri: Yorum 3, 14: Ürün açıklamada belirtilen kumaşla uyuşmuyor, astar yok.
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha net bilgi ver; 'dikiş kalitesi değişkenlik gösterebilir' gibi bir uyarı ekle.
+      sayfa: 'Super lightweight and easy to wear, great to match with your sandals, roman shoes, wearing it with your hat and enjoy this summer vocation.' | müşteri: Yorum 4, 5, 6, 7, 10, 15: Ürün kalitesi düşük, dikişler kötü.

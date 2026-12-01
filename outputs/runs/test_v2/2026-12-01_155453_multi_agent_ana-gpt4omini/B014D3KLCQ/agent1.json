@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "96% Polyester, 2% Other Fibers, 1% Spandex, 1% Nylon",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Cool Comfort fabric wicks away moisture so your feet stay cool and dry all day.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Cushioned foot bottom make these socks a sure bet for everyday wear, from work, play, gym, sports, and beyond.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft socks for all day comfort",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Reinforced heel and toe for added durability and sock longevity",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Comfort Toe seams are our smoothest seams yet",
+      "iddia_turu": "genel"
+    }
+  ]
+}

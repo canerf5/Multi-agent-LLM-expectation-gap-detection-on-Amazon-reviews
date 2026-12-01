@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Tough enough to reuse, economical enough to throw away"
+    }
+  ],
+  "ana_risk": "Sayfa 'Tough enough to reuse, economical enough to throw away' diyerek yeniden kullanılabilir dayanıklılık vaat ederken müşteriler ürünün birkaç kullanımda, kol altından da dahil, yırtıldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Tough enough to reuse, economical enough to throw away",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün birkaç kullanımda yırtıldı/bozuldu, kol altından yırtılma yaşandı.",
+      "islem": "değiştir",
+      "duzeltme": "'Tough enough to reuse' ifadesini kaldırıp yerine ürünün birkaç kullanımda yırtılabildiğini, özellikle kol altı bölgesinin zorlandığını belirten bir uyarı yaz; ürünü hafif kullanım ve sınırlı tekrar kullanım için uygun diye tanımla."
+    }
+  ]
+}

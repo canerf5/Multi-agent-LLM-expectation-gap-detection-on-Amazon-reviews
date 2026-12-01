@@ -1,0 +1,19 @@
+ASIN:         B07GTHR2YB
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 6, 12 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 2, 8, 9, 11, 13 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 1, 2, 8, 10, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 13, 14 | sayfa iddiası: 'Waterproof microfiber leather upper'
+ana_risk:     Sayfa, ürünün kalitesine dair somut iddialarda bulunuyor ancak müşteriler, ürünün kalitesiz yapısı ve dayanıklılığı ile ilgili ciddi sorunlar yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; geniş 'W' seçeneği önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6, 12: Beden dar; daha geniş alınmalı.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha net bilgi verilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 8, 9, 11, 13: Kalite sorunları; dikişler ve yapıştırmalar zayıf.
+  - [Dayanıklılık | ekle] Dayanıklılık hakkında bilgi eklenmeli; uzun süreli kullanımda sorun yaşanabilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 8, 10, 13: Ürün kısa sürede bozuluyor.
+  - [Malzeme | değiştir] Su geçirmezlik iddiası gözden geçirilmeli; gerçek performansı belirtilmeli.
+      sayfa: 'Waterproof microfiber leather upper' | müşteri: Yorum 1, 13, 14: Su geçirmezlik iddiası doğru değil.

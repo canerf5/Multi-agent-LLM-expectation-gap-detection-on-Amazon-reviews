@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Mesh",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Thermoplastic Polyurethane sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Breathable Mesh Vamp: Lightweight, Soft, Comfortable, Wash Resistance, Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Breathable Mesh Vamp: Lightweight, Soft, Comfortable, Wash Resistance, Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Protect Your Ankle: Slip-on Ankle Design Allows You Easily Put On/off.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Shoes's Tongue and Heels Protect Your Feet from Hurt Provide More Comfort.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Slip-Resistance and Durable:Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Slip-Resistance and Durable:Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Applications:Better for Working/Casual/Gym/Athletic/Walking/Running/Indoor/Sports/Outdoor/Travel/Exercise/Workout and Any Occasion.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Multi-Color Choose:Black/Red/Pink/Orange/Navy Blue/Yellow/Purple/Rose Red/White/Fluorescent Green/Dark Grey and So On.",
+      "iddia_turu": "somut"
+    }
+  ]
+}

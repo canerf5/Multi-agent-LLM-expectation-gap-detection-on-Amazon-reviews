@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Set includes 2-long sleeve cotton tops paired with light weight fleece pajama pants"
+    }
+  ],
+  "ana_risk": "Sayfa setin hafif polar pijama pantolonu içerdiğini vaat ederken, müşteriler ürünün polar değil ince pamuklu kumaştan yapıldığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Set includes 2-long sleeve cotton tops paired with light weight fleece pajama pants",
+      "musteri_deneyimi": "Yorum 2, 4: Açıklamada polar yazmasına rağmen ürün polar değil, ince pamuklu kumaştan yapılmış.",
+      "islem": "değiştir",
+      "duzeltme": "Polar pantolon ifadesini gerçek kumaşa göre düzelt: pantolonun ince pamuklu kumaştan yapıldığını yaz ve 'fleece' ifadesini başlık ile açıklamadan kaldır ya da gerçek kumaş bileşimiyle değiştir."
+    }
+  ]
+}

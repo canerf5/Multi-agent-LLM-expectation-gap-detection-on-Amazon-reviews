@@ -1,0 +1,5 @@
+ASIN:         B08YF55L1P
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

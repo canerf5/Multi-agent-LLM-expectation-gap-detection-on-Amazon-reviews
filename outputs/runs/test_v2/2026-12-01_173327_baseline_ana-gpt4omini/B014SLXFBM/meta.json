@@ -1,0 +1,17 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 1 hem Beden/Kalıp hem Kalite için sayılmış",
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 1 hem Beden/Kalıp hem Kalite için sayılmış"
+  ],
+  "parent_asin": "B014SLXFBM",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 6,
+  "sure_duvar_sn": 8.486,
+  "time": "2026-12-01T14:41:42+00:00"
+}

@@ -1,0 +1,13 @@
+ASIN:         B00NNJJ5SS
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 6, 9, 11 | sayfa iddiası: "Its a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy"
+  - Beden/Kalıp: yorum 3, 4, 7, 13, 14 | sayfa iddiası: 'in general, Asia will be small than the US'
+ana_risk:     Sayfa genel olarak 'sheer chiffon', 'not cheap feeling' ve 'Asia will be small than the US' diyor; müşteriler kumaşın aşırı ince ve şeffaf olduğunu, daha büyük beden alınsa bile ürünün küçük geldiğini yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] 'Not cheap feeling' ifadesini kaldırıp yerine 'Kumaş çok ince ve şeffaftır; altına atlet/cami giymeniz önerilir' notunu yaz.
+      sayfa: "Its a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy" | müşteri: Yorum 2, 6, 9, 11: Kumaş çok ince ve şeffaf, altına atlet/cami giymek gerekiyor
+  - [Beden/Kalıp | değiştir] Genel Asya-ABD uyarısını 'Kalıp küçük dar; normal bedeninizden daha büyük beden (bir beden büyük) almanız önerilir' şeklinde net bir kalıp uyarısıyla değiştir ve beden tablosunun yanına koy.
+      sayfa: 'in general, Asia will be small than the US' | müşteri: Yorum 3, 4, 7, 13, 14: Ürün küçük geliyor, daha büyük beden alınmasına rağmen küçük kalıyor

@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        4,
+        6,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        5,
+        7,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, doğru beden ve kalıp bilgisi vermiyor; müşteriler ürünün büyük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3, 4, 6, 11: Bedenler büyük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün bedenleri hakkında 'Bedenler büyük geliyor; bir beden küçük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 10: Kalite sorunları var; ürün çabuk bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında 'Kalite sorunları yaşanabilir; dikkatli kullanım önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 7, 8, 9: Ürün dayanıklılığı düşük; çabuk bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün dayanıklılığı hakkında 'Ürün, yoğun kullanıma uygun olmayabilir' notu ekleyin."
+    }
+  ]
+}

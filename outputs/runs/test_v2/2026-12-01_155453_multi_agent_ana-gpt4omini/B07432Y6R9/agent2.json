@@ -1,0 +1,55 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok küçük geldi, bir beden büyük almama rağmen hala dar.",
+      "yorum_numaralari": [
+        1,
+        4,
+        6,
+        10,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Zipper kalitesi kötü, hemen bozuldu.",
+      "yorum_numaralari": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11,
+        12,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftaki gibi değil, rengi soluk.",
+      "yorum_numaralari": [
+        6,
+        8,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kalite çok kötü, dikişler ve parçalar sorunlu.",
+      "yorum_numaralari": [
+        9,
+        12,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

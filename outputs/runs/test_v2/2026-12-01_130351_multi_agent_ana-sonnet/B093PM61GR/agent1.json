@@ -1,0 +1,64 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "95% Polyester, 5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "This mini dress is made of high-quality comfortable polyester fiber and polyurethane fiber fabric.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "This mini dress is made of high-quality comfortable polyester fiber and polyurethane fiber fabric.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Skin-friendly, and breathable.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "This cute dress is loose and elegant, you can easily dress up and down on any occasion.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Ruffle v neck sleeveless pompom embroidery dress.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Bohemian Style: Short mexican dress is simple and elegant, with a chic floral embroidered, flowy ruffle hem, and perfect length, a good addition to your wardrobe.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Eye-Catching: Embroidered dress, v neck & crewneck better show your neck, pompom ruffled sleeveless/long sleeve the combination of cuteness and individuality is full of charm and makes you shine.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Floral embroidery women's shift dress paired with high heels makes you elegant.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "This womens dress can as a casual dress, party cocktail dress, wedding guest dress, beach vacation dress, or dinner dress.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

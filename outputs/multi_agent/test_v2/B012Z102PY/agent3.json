@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "100% Polyester"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, %100 polyester malzeme iddiasında bulunuyor ancak müşteriler kumaşın kötü koktuğunu ve lastik bandının kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Polyester",
+      "musteri_deneyimi": "Yorum 3, 4: Lastik bandı rahatsız edici ve kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha net bilgi verin; lastik bandının kalitesiz olduğu belirtiliyor."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 5: Beden küçük geldi ve kalıp kötü.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbı hakkında bilgi ekleyin; kalıbın dar olduğu belirtiliyor."
+    }
+  ]
+}

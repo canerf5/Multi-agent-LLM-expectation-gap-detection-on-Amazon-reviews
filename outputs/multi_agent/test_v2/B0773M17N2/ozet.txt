@@ -1,0 +1,10 @@
+ASIN:         B0773M17N2
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'Material: 92% Polyester 8% Spandex, It is thin stretchy soft and comfortable to wear all the year around.'
+ana_risk:     Kumaş ince olduğu iddia ediliyor, ancak müşteriler kumaşın çok ince olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın ince olduğunu belirtin; 'Kumaş ince, ancak şeffaf değil' ifadesini ekleyin.
+      sayfa: 'Material: 92% Polyester 8% Spandex, It is thin stretchy soft and comfortable to wear all the year around.' | müşteri: Yorum 1, 4: Kumaş çok ince.

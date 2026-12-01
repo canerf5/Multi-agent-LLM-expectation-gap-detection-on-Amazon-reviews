@@ -1,0 +1,13 @@
+ASIN:         B001AS8VOS
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'Each pair is ASTM F2892-11 EH Rated and is great for those with foot or ankle problems.'
+  - Dayanıklılık: yorum 2, 5 | sayfa iddiası: 'Ariat excels in advanced technologies to deliver products that outperform in various conditions.'
+ana_risk:     Kalite ve dayanıklılık iddiaları var, ancak müşteriler ürünün kısa sürede bozulduğunu ve dayanıklılığının yetersiz olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Ürün sayfasında kalite kontrolü ve dayanıklılık garantisi hakkında bilgi ver.
+      sayfa: 'Each pair is ASTM F2892-11 EH Rated and is great for those with foot or ankle problems.' | müşteri: Yorum 1, 4: Dikişler ve metal parçalar kısa sürede bozuluyor.
+  - [Dayanıklılık | değiştir] Ürün sayfasında dayanıklılık testleri ve garanti süresi hakkında bilgi ekle.
+      sayfa: 'Ariat excels in advanced technologies to deliver products that outperform in various conditions.' | müşteri: Yorum 2, 5: Ürün bir yıldan az sürede bozuluyor.

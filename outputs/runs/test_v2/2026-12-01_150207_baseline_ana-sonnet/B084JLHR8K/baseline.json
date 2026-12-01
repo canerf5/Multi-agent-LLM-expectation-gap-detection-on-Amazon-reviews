@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        8,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp ve genişlik konusunda bilgi yok; müşteriler (özellikle geniş/wide numara siparişi verenler) ayakkabının çok dar ve beklenenden küçük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 8, 9, 12: Ayakkabı çok dar ve küçük geliyor; wide (geniş) numara sipariş edenler bile ayaklarını sığdıramadı veya wide'ın geniş olmadığını belirtti.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: model dar kalıplı, wide genişlik seçeneği bile dar geliyor; geniş ayaklılar için bir üst genişlik (extra wide) veya daha büyük beden seçilmesi önerilir. Ayrıca ayakkabı iç ölçü (uzunluk ve genişlik) tablosu ekle."
+    }
+  ]
+}

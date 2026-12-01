@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "Breathable Mesh Vamp: Lightweight, Soft, Comfortable, Wash Resistance, Breathable and Durable Air Mesh Upper Allow the Foot to Breathe."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        5,
+        8,
+        14
+      ],
+      "sayfa_iddiasi": "Slip-Resistance and Durable:Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates."
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok ve müşteriler ayakkabıların çok büyük geldiğini söylüyor; ayrıca sayfa 'Soft' ve 'Maximum Durability' derken müşteriler sert bir taban/kumaş ve kısa sürede sökülen parçalar yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 10, 15: Ayakkabılar çok büyük ve uzun geliyor, bedene uygun değil; Yorum 2 tam beden veya yarım beden küçük sipariş edilmesi gerektiğini belirtiyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp büyük geliyor; tam beden veya yarım beden küçük sipariş etmeniz önerilir.' Ayrıca ayak boyuna göre beden tablosu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Breathable Mesh Vamp: Lightweight, Soft, Comfortable, Wash Resistance, Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.",
+      "musteri_deneyimi": "Yorum 3, 7: Malzeme yumuşak değil, sert kabuk gibi; taban sert plastik gibi ve iç taban çok ince, yastıklama yok.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft' ve 'Comfortable' gibi öznel ifadeleri kaldır veya yumuşat; taban ve iç tabanın gerçek sertliğini ve kalınlığını, yastıklama özelliğinin olup olmadığını (ör. memory foam yok) açıkça yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Slip-Resistance and Durable:Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.",
+      "musteri_deneyimi": "Yorum 5, 8, 14: Topuk iç kısmı sökülüyor, 5 antrenman ve 1 maçta parçalanıyor, taban dişi (tred) kullanım sırasında gevşiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Maximum Durability' ifadesini kaldır veya değiştir; ürünün hafif günlük kullanım için uygun olduğunu belirt ve yoğun spor kullanımında topuk ile taban bağlantısında aşınma bildirildiğini not et."
+    }
+  ]
+}

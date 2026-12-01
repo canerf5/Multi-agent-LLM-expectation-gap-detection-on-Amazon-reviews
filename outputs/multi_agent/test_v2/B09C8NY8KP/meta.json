@@ -1,0 +1,19 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [6]",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'About Size: S: |Waist: 26.7”|Length: 37.7” |Hip:40.9” | M: |'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'About Size: S: |Waist: 26.7”|Length: 37.7” |Hip:40.9” | M: |'"
+  ],
+  "parent_asin": "B09C8NY8KP",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 6,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 28.463,
+  "time": "2026-12-01T14:09:58+00:00"
+}

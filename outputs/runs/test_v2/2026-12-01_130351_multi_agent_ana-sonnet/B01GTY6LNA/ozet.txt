@@ -1,0 +1,13 @@
+ASIN:         B01GTY6LNA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5, 6 | sayfa iddiası: 'NOTE:This is Asia size,We are 1 or 2 sizes smaller than European and American people.'
+  - Malzeme: yorum 1, 7 | sayfa iddiası: 'Material:Cotton blend'
+ana_risk:     Sayfa Asya bedeni olduğunu ve 1-2 beden küçük çıktığını belirtirken müşteriler large aldıkları halde ürünün small gibi geldiğini, ayrıca kumaşın ince ve elastansız olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Notu belirgin hale getirip şu şekilde güncelle: 'Kalıp küçük; normal bedeninizden en az bir beden büyük alın.' Notu ürün başlığının yanına ve beden seçiminin üstüne de ekle.
+      sayfa: 'NOTE:This is Asia size,We are 1 or 2 sizes smaller than European and American people.' | müşteri: Yorum 4, 5, 6: Large beden alınmasına rağmen ürün small gibi küçük geliyor.
+  - [Malzeme | değiştir] 'Cotton blend' ifadesini kumaş detayıyla güncelle: kumaşın ince olduğunu, elastan içermediğini (esnemediğini) yaz ve kumaş kalınlığı ile karışım oranı bilgisini ekle.
+      sayfa: 'Material:Cotton blend' | müşteri: Yorum 1, 7: Kumaş ince, elastan içermiyor ve ucuz hissettiriyor.

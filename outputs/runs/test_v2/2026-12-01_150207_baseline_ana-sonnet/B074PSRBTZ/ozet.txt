@@ -1,0 +1,10 @@
+ASIN:         B074PSRBTZ
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3 | sayfa iddiası: 'Contemporary styling and superb quality unite in the G collection'
+ana_risk:     Sayfa "Contemporary styling and superb quality unite in the G collection" diyerek üstün kalite vaat ediyor, ancak müşteriler çorapların kısa sürede sökülüp delindiğini ve ipliklerin çözüldüğünü bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "superb quality" ifadesini kaldır; yerine dayanıklılık beklentisini gerçekçi anlatan bir ifade yaz (ör. günlük kullanım için tasarlandığı ve uzun ömür garantisi verilmediği). Sayfaya, yorumlarda geçen kısa kullanımda delik ve iplik çözülmesi şikayetlerine dair bir bakım notu ekle.
+      sayfa: 'Contemporary styling and superb quality unite in the G collection' | müşteri: Yorum 2, 3: Çoraplar iplik çözülerek dağılıyor; 3 paketten 2 çiftte sadece 3 kullanımdan sonra delik oluştu.

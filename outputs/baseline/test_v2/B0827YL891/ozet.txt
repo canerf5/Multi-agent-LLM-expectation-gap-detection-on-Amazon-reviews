@@ -1,0 +1,13 @@
+ASIN:         B0827YL891
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 7, 8 | sayfa iddiası: 'Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion.'
+  - Malzeme: yorum 3, 6, 5 | sayfa iddiası: 'Denim'
+ana_risk:     Sayfa, 'slim fit stretchy skinny short jeans' iddiasında bulunuyor, ancak müşteriler bu şortların kalıbının çok küçük olduğunu ve malzemenin gerçek denim gibi olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında 'normal bedene göre küçük kalıp' uyarısı ekle.
+      sayfa: 'Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion.' | müşteri: Yorum 2, 7, 8: Çok küçük geliyor.
+  - [Malzeme | değiştir] Malzeme açıklamasına 'gerçek denim değil, esnek bir kumaş' notu ekle.
+      sayfa: 'Denim' | müşteri: Yorum 3, 6, 5: Gerçek denim gibi değil, ince ve ucuz bir malzeme.

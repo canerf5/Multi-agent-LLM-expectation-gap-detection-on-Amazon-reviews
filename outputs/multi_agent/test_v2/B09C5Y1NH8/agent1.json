@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Mainly made of Rayon.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft and comfortable, a soft-skin care & stretch well fabric.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size from 14W-50W.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "A plain t shirts for women feature side twist knot, plus size, off shoulder design, trendy and cute.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "This women causal top is suitable for any occasion, home, work, vacation, dating, exercise, beach, back to school, leisure, going out, daily wear, fall, winter, spring etc.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

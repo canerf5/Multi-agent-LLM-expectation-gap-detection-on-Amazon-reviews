@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "crafted from high performance poly/cotton abrasion-resistant fabric",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "designed to deliver comfortability during the most demanding situations",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "carefully tailored using Polyester and Cotton fabric combined to reduce shrinking and wrinkling",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "designed to withstand daily use",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "double-reinforced seat and major seams bar-tacking complete its high-grade construction",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "self-adjusting tunnel waistband provides a reliable fit that stays secure on the move",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "roomy cargo pockets incorporate internal secondary pockets sized for AR magazines",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "TacTec System compatibility allows you to easily customize your tactical kit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "a Teflon fabric treatment repels stains, moisture, and soil",
+      "iddia_turu": "somut"
+    }
+  ]
+}

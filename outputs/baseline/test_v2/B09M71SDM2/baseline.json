@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        9
+      ],
+      "sayfa_iddiasi": "The thigh high boots are so waterproof and warm , which is easy to take care of."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        6,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve kalıp ile ilgili sorunlar var; sayfada bu konuda bilgi yok, ancak yorumlar dar kalıp ve rahatlık eksikliğinden bahsediyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 9: Beden kalıbı dar; geniş ayaklar için bir beden büyük alınması öneriliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'Dar kalıp; geniş ayaklar için bir beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 6, 10: Ürün kalitesi düşük; bazıları kullanılmış geldi ve beklenenden farklıydı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'Ürünler yeni olmalı; kullanılmış veya hasarlı ürün gönderimi yapılmamalıdır' uyarısı ekleyin."
+    }
+  ]
+}

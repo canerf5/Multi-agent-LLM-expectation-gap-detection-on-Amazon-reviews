@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Officially Licensed Grateful Dead Adult Unisex Knit Sweater"
+    }
+  ],
+  "ana_risk": "Sayfa ürünü 'Officially Licensed Grateful Dead Adult Unisex Knit Sweater' olarak tanıtıyor ancak müşteriler kalıbın birkaç beden dar geldiğini yaşıyor (Large XXS gibi, 3XL XL gibi oturuyor).",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Officially Licensed Grateful Dead Adult Unisex Knit Sweater",
+      "musteri_deneyimi": "Yorum 2, 3: Kalıp normalden birkaç numara dar geliyor; Large XXS gibi, 3XL XL gibi oturuyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden bilgisine kalıp uyarısı ekle: 'Kalıp dardır, birkaç beden küçük oturur; normal bedeninizden daha büyük beden almanız önerilir.' Ayrıca beden ölçü tablosu ekle."
+    }
+  ]
+}

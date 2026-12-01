@@ -1,0 +1,26 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Görsel: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Iconic zg hiker boot in premium waterproof leather or suede '",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Waterproof construction.'",
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 4 hem Görsel hem Malzeme için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Iconic zg hiker boot in premium waterproof leather or suede '",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Waterproof construction.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Görsel: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Iconic zg hiker boot in premium waterproof leather or suede '",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Waterproof construction.'",
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 4 hem Görsel hem Malzeme için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Iconic zg hiker boot in premium waterproof leather or suede '",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Waterproof construction.'"
+  ],
+  "parent_asin": "B07RCKP3RQ",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 10,
+  "sure_duvar_sn": 16.665,
+  "time": "2026-12-01T15:40:11+00:00"
+}

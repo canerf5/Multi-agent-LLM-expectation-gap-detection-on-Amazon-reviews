@@ -1,0 +1,19 @@
+ASIN:         B087746MYV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 9, 10, 11, 13 | sayfa iddiası: 'Size Chart:1inch=2.54cm S: Length 67cm/26.38"; Bust 94cm/37.01"; Waist 92cm/36.22" M: Length 68cm/26.77"; Bust 98cm/38.58"; Waist 96cm/37.80" L: Length 69cm/27.17"; Bust 102cm/40.16"; Waist 100cm/39.37" XL: Length 70cm/27.56"; Bust 106cm/41.73"; Waist 104cm/40.94" Size Could Be 0.5-1inch Difference Due To Manual Measurment,Please Check'
+  - Görsel: yorum 1, 2, 4, 7, 8, 12, 14 | sayfa iddiası: 'Mom Shirt for Women Short Sleeve Letter Printed Graphic Mama Gifts Tee Shirts'
+  - Kalite: yorum 5, 6, 11 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 12, 14 | sayfa iddiası: "Material :Cotton Blend,It's comfortable to wear."
+ana_risk:     Sayfa, 'Cotton Blend, It's comfortable to wear.' iddiasında bulunuyor, ancak müşteriler ürünün kalitesiz ve rahatsız olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ve kalıp hakkında daha net bilgi ver; 'kalıp dar, bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'Size Chart:1inch=2.54cm S: Length 67cm/26.38"; Bust 94cm/37.01"; Waist 92cm/36.22" M: Length 68cm/26.77"; Bust 98cm/38.58"; Waist 96cm/37.80" L: Length 69cm/27.17"; Bust 102cm/40.16"; Waist 100cm/39.37" XL: Length 70cm/27.56"; Bust 106cm/41.73"; Waist 104cm/40.94" Size Could Be 0.5-1inch Difference Due To Manual Measurment,Please Check' | müşteri: Yorum 1, 3, 9, 10, 11, 13: Bedenler küçük geliyor ve kalıp beklenenden farklı.
+  - [Görsel | değiştir] Ürün görselinin gerçek rengi ve dokusu hakkında daha net bilgi ver; 'görseldeki gibi heather dokulu değil, düz bir kumaş' notunu ekle.
+      sayfa: 'Mom Shirt for Women Short Sleeve Letter Printed Graphic Mama Gifts Tee Shirts' | müşteri: Yorum 1, 2, 4, 7, 8, 12, 14: Ürün görseldeki gibi değil, beklenenden farklı bir renk ve doku var.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekle; 'baskı kalitesi değişkenlik gösterebilir, dikkatli yıkanması önerilir' notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 6, 11: Ürün kalitesi düşük, dikişler ve baskı kalitesiz.
+  - [Malzeme | değiştir] Kumaşın dokusu hakkında daha net bilgi ver; 'kumaş sert, yumuşak bir doku beklemeyin' notunu ekle.
+      sayfa: "Material :Cotton Blend,It's comfortable to wear." | müşteri: Yorum 2, 12, 14: Kumaş beklenenden farklı, sert ve rahatsız.

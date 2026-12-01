@@ -1,0 +1,12 @@
+ASIN:         B06XDJKQ4M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5, 6, 7 | sayfa iddiası: 'Pre shrunk for a great fit'
+ana_risk:     Sayfa "Pre shrunk for a great fit" ve Womens departmanı ile yetişkin kadın bedeni vaat ediyor, ancak müşteriler ürünün çocuk/genç bedeninde, dar ve çok kısa (crop gibi) geldiğini ve 1-2 beden küçük kaldığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Pre shrunk for a great fit" ifadesini kaldırıp yerine kalıp uyarısı yaz: "Kalıp dar ve kısa; bir beden büyük alın. Beden tablosu çocuk/genç ölçülerine göre olabilir." Beden tablosunu gerçek ürün ölçüleriyle güncelle.
+      sayfa: 'Pre shrunk for a great fit' | müşteri: Yorum 2, 3, 4, 7: ürün küçük, dar ve kısa geliyor; Yorum 1, 5, 6: çocuk/genç bedeni gibi, yetişkin beden tablosuyla uyumsuz.
+  - [Beden/Kalıp | ekle] Ürün uzunluğunu ve göğüs genişliğini gösteren ölçü tablosu ekle; ürünün kısa/crop boyda olduğunu ve genç/çocuk bedenine yakın olduğunu belirt; görsellere vücut üzerinde boy gösteren fotoğraf ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6: boy kısa, crop top gibi duruyor; ürün çocuk bedeni (11-13 yaş) gibi geliyor.

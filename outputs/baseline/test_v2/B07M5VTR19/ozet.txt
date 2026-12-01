@@ -1,0 +1,13 @@
+ASIN:         B07M5VTR19
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2, 3 | sayfa iddiası: 'QUALITY & COMFORT: Our relaxed shorts are made with quality, comfort & value in mind.'
+  - Beden/Kalıp: yorum 4 | sayfa iddiası: 'If you like loose fit/relaxed fit,please buy one size up.'
+ana_risk:     Kalite iddiası var, ancak ürünün dikişleri ve butonlarıyla ilgili sorunlar yaşanıyor; ayrıca beden kalıbı da küçük geliyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrolü artırılmalı ve ürün açıklamasında dikişlerin dayanıklılığı hakkında bilgi verilmeli.
+      sayfa: 'QUALITY & COMFORT: Our relaxed shorts are made with quality, comfort & value in mind.' | müşteri: Yorum 1, 2, 3: Ürün dikişleri zayıf, butonlar hemen kopuyor ve renk soluyor.
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında daha net bilgi verilmeli; 'kalıp dar, bir beden büyük almanız önerilir' notu eklenmeli.
+      sayfa: 'If you like loose fit/relaxed fit,please buy one size up.' | müşteri: Yorum 4: Beden kalıbı küçük, 38 beden giyenler için 2 inç küçük geliyor.

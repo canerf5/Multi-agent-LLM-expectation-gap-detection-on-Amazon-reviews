@@ -1,0 +1,16 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B09ZJ76HW6",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 7,
+  "agent1_uyarilari": [
+    "beklenti 2: iddia sayfada birebir geçmiyor: 'Size& Color: 5-9 US, Please refer to the size chart below ca'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 11.879,
+  "time": "2026-12-01T13:26:38+00:00"
+}

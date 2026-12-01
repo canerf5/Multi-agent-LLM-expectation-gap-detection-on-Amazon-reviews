@@ -1,0 +1,24 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Terlikler 7 numara kadın bedeni olması gerekirken çok büyük geldi; iki ayağın boyutu birbirinden farklıydı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "İç astar ve manşetin sayfada belirtildiği gibi gerçek kuzu yünü/koyun postu olmadığı, sentetik ve plastik gibi yapay malzeme olduğu",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

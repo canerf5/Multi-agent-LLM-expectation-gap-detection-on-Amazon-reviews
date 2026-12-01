@@ -1,0 +1,34 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor; sipariş edilen beden (2XL, bir beden büyük) olması gerekenden küçük kalıyor, giyilemiyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Yeleğin tamamı ısınmıyor, yalnızca ense ve sırtın üst kısmı ısınıyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Etiketteki beden (5XL) sipariş edilen 2XL ile uyuşmuyor, bedenler tutarsız",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

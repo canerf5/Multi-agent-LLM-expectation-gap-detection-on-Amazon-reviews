@@ -1,0 +1,10 @@
+ASIN:         B082HHK2D8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 6, 8 | sayfa iddiası: 'The elastic waistband provides you a comfortable fit and holds up waist area well.'
+ana_risk:     Beden ölçüsü iddiası var, ancak birçok yorum bedenin çok küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüsüyle ilgili daha net bilgi ver; 'Beden ölçüsü normalden küçük, bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'The elastic waistband provides you a comfortable fit and holds up waist area well.' | müşteri: Yorum 2, 5, 6, 8: Beden ölçüsü çok küçük geliyor.

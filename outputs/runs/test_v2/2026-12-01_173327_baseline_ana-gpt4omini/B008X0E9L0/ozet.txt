@@ -1,0 +1,13 @@
+ASIN:         B008X0E9L0
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 5, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalıbı hakkında bilgi vermiyor; müşteriler ise kalıbın dar olduğunu belirtiyor. Ayrıca, kalite ile ilgili şikayetler var.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6: Kalıbı dar ve bel kısmı sıkı geliyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha net bilgi verin; dikişlerin dayanıklılığı ve kumaş kalitesi hakkında açıklama ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5, 6: Kalite düşük; dikişler ve kumaş kalitesi sorunlu.

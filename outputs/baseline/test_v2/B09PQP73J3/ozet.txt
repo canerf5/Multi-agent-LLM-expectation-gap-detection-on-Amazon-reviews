@@ -1,0 +1,13 @@
+ASIN:         B09PQP73J3
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'This summer tops is a little loose,V neck and has 3/4 bell sleeve shirts!'
+  - Malzeme: yorum 1 | sayfa iddiası: 'Featuring a soft and light weight material on the blouse.'
+ana_risk:     Sayfa, ürünün bedeninin kadınlar için uygun olduğunu iddia ediyor, ancak müşteriler bu konuda şikayet ediyor; ayrıca malzemenin kalitesiz göründüğü belirtiliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında kalıp ve beden uyumu hakkında daha net bilgi ver; 'kalıp geniş, bir beden büyük almanız önerilir' gibi.
+      sayfa: 'This summer tops is a little loose,V neck and has 3/4 bell sleeve shirts!' | müşteri: Yorum 2, 3: Ürün kadın gömleği gibi oturmuyor, kısa kalıyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver; 'malzeme hafif ama kaliteli değil' gibi bir not ekle.
+      sayfa: 'Featuring a soft and light weight material on the blouse.' | müşteri: Yorum 1: Malzeme ucuz görünüyor.

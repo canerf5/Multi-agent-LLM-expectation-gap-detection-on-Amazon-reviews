@@ -1,0 +1,16 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [3]",
+    "gap_var = true ama oneriler boş",
+    "şu gap tipleri için öneri yok: ['Malzeme']"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B00SM7HG14",
+  "split": "test_v2",
+  "run_id": "2026-12-01_150207_baseline_ana-sonnet",
+  "n_reviews": 3,
+  "sure_duvar_sn": 3.175,
+  "time": "2026-12-01T12:36:08+00:00"
+}

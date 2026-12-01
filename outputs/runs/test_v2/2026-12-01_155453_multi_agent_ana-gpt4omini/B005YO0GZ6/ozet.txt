@@ -1,0 +1,10 @@
+ASIN:         B005YO0GZ6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Inseam: 29", Front rise: 9", Leg opening: 14.5"'
+ana_risk:     Beden ölçüsü ile ilgili somut bir iddia var, ancak müşteriler beden ölçüsünün yanlış olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüsü hakkında daha net bilgi ver; 'Beden ölçüsü standartlara uygun değildir, bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'Inseam: 29", Front rise: 9", Leg opening: 14.5"' | müşteri: Yorum 2, 3: Beden ölçüsü yanlış

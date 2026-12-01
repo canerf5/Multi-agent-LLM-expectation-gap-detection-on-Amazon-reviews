@@ -1,0 +1,10 @@
+ASIN:         B0B49Q72KZ
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 2, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada üretim kalitesi veya işçilik konusunda bilgi yok; müşteriler ayakkabıların ucuz ve kötü yapılmış olduğunu, daha giyilmeden dağıldığını söylüyor.
+öneriler:
+  - [Kalite | ekle] Sayfaya üretim ve işçilik bilgisi ekle: üst kısmın ve tabanın birleştirme/dikiş yöntemini ve kullanılan malzemeleri belirt. Ayrıca ürünün fiyat segmentine uygun, orta kalite bir ürün olduğunu ve yorumlarda ucuz işçilik ile dağılma şikayetlerinin geçtiğini belirten bir not koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 6: Ayakkabılar kötü ve ucuz yapılmış, daha giyilmeden dağılıyor; fiyatı karşılamıyor.

@@ -1,0 +1,13 @@
+ASIN:         B08BXQJBHH
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'Brushed fleece fabric is durable, incredibly warm & insanely comfortable.'
+ana_risk:     Sayfa, bedenin doğru ölçüde olduğunu iddia etmiyor ancak müşteriler bedenin yanlış olduğunu belirtiyor; ayrıca kalite ile ilgili ciddi şikayetler var.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasında bedenin küçük geldiğine dair uyarı ekleyin; 'Beden kalıbı normalden küçük.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Beden yanlış, büyük geldi.
+  - [Kalite | değiştir] Ürün sayfasında kalite ile ilgili daha net bilgi verin; dayanıklılık hakkında bilgi ekleyin.
+      sayfa: 'Brushed fleece fabric is durable, incredibly warm & insanely comfortable.' | müşteri: Yorum 2, 3: Kalite çok düşük, dikişler zayıf.

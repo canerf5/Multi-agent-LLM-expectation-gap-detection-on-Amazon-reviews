@@ -1,0 +1,19 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B0BWHWGB3N",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 3,
+  "agent1_uyarilari": [
+    "beklenti 6: iddia sayfada birebir geçmiyor: 'There maybe 0.4-0.8 inch deviation in different sizes.'",
+    "beklenti 7: iddia sayfada birebir geçmiyor: 'Square Collar and Lantern sleeves bring a retro style.'",
+    "beklenti 9: iddia sayfada birebir geçmiyor: 'Sexy open back with adjustable self-tie bowknot.'",
+    "beklenti 13: iddia sayfada birebir geçmiyor: 'A Chic Basic Style Can Create Many Possible Stylish Combinat'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 10.694,
+  "time": "2026-12-01T13:45:57+00:00"
+}

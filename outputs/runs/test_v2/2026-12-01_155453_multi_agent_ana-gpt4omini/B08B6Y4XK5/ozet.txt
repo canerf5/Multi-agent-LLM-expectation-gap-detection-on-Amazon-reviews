@@ -1,0 +1,10 @@
+ASIN:         B08B6Y4XK5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'Size 2T pajama set comes with size 3/4 slipper, size 3T comes with size 5/6 slipper, size 4T comes with size 7/8 slipper, size 5T comes with a size 9/10 slipper, and size 6 pajama set comes with size 11/12 slipper.'
+ana_risk:     Sayfada belirtilen beden kalıbı ile müşterilerin yaşadığı beden uyumsuzluğu var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir'.
+      sayfa: 'Size 2T pajama set comes with size 3/4 slipper, size 3T comes with size 5/6 slipper, size 4T comes with size 7/8 slipper, size 5T comes with a size 9/10 slipper, and size 6 pajama set comes with size 11/12 slipper.' | müşteri: Yorum 1, 2, 3: Çok küçük geldi.

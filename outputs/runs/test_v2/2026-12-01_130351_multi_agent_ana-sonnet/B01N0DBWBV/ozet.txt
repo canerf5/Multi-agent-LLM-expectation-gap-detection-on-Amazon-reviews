@@ -1,0 +1,13 @@
+ASIN:         B01N0DBWBV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Designed to fit comfortably in your ear or worn around your neck'
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'Premium wireless Bluetooth earphones.'
+ana_risk:     Sayfa kulaklığın kulakta rahat oturacak şekilde tasarlandığını ve premium kablosuz kulaklık olduğunu vaat ederken müşteriler kulaklık uçlarının kulağa oturmayıp düştüğünü, Bluetooth bağlantısının ise kısa menzilde bile kesilip yeniden eşleşmediğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Fit comfortably" ifadesini kaldırıp yerine kulaklık uçlarının her kulak yapısına tam oturmayabileceğini ve hareket sırasında düşebileceğini belirten bir uyarı yaz; kulak yapısına göre oturuş konusunda not ekle.
+      sayfa: 'Designed to fit comfortably in your ear or worn around your neck' | müşteri: Yorum 2, 3: Kulaklık uçları kulağa oturmuyor, güvenli bir kalıp sağlamıyor ve kolayca düşüyor
+  - [Kalite | değiştir] "Premium" ifadesini kaldır; bağlantı menzilinin sınırlı olduğunu ve kopmalarda cihazın yeniden eşleştirilmesi gerekebileceğini belirten bir kullanım notu ve eşleştirme adımlarını sayfaya ekle.
+      sayfa: 'Premium wireless Bluetooth earphones.' | müşteri: Yorum 1, 4: Bluetooth bağlantısı zayıf; menzil kısa, müzik sürekli kesiliyor, bağlantı kopunca yeniden eşleşmiyor

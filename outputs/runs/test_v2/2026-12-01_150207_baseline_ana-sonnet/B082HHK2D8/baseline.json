@@ -1,0 +1,39 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Shaping Petite Fit, Classic Skinny Legging"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "They're not real jeans but looks exactly like a pair of skinny jeans."
+    }
+  ],
+  "ana_risk": "Sayfa 'Shaping Petite Fit, Classic Skinny Legging' diyerek standart kadın bedeni ima ederken müşteriler ürünün çok küçük, çocuk/genç bedeni gibi geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Shaping Petite Fit, Classic Skinny Legging",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 5, 7, 8: Ürün beden etiketinden çok küçük geliyor; büyük beden (L) bile dar, 10-12 beden giyenlere olmuyor, çocuk/genç bedeni gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıbın küçük geldiği uyarısını ekle: 'Kalıp dardır, normal bedeninizden bir beden büyük alın'; beden tablosunu başlığın yanında ve açıklamada belirgin göster."
+    }
+  ]
+}

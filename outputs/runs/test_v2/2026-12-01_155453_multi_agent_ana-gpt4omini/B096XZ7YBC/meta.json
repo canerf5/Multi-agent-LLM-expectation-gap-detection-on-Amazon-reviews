@@ -1,0 +1,17 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B096XZ7YBC",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 3,
+  "agent1_uyarilari": [
+    "beklenti 4: iddia sayfada birebir geçmiyor: 'Happy fall yall cute letter print shirt, funny leopard pumpk'",
+    "beklenti 5: iddia sayfada birebir geçmiyor: 'Perfect for casual sports or work wear, good choice to match'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 8.52,
+  "time": "2026-12-01T14:18:33+00:00"
+}

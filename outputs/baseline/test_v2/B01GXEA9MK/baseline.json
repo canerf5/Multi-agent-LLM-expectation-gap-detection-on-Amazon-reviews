@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "HIGH FIT offers you actual COMPRESSION socks with ANATOMIC KINESIOLOGY-TAPE DESIGN & GRADUATED compression."
+    }
+  ],
+  "ana_risk": "Sayfa, doğru beden bilgisi veriyor ancak müşteriler ürünün kalıbının dar olduğunu ve belirtilen bedenin uygun olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "HIGH FIT offers you actual COMPRESSION socks with ANATOMIC KINESIOLOGY-TAPE DESIGN & GRADUATED compression.",
+      "musteri_deneyimi": "Yorum 2, 3, 4: Ürün kalıbı dar; XL beden etiketine rağmen M beden gibi geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalıbının dar olduğu ve XL bedenin aslında M beden gibi hissettirdiği bilgisi eklenmeli."
+    }
+  ]
+}

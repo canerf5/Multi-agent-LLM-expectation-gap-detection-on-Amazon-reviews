@@ -1,0 +1,19 @@
+ASIN:         B071WW77CD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 11 | sayfa iddiası: 'best for: All-day wear'
+  - Malzeme: yorum 9, 10, 14 | sayfa iddiası: '100% Synthetic'
+  - Kalite: yorum 6, 9, 15 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 3, 9, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında 'tüm gün giyilebilir' iddiası var, ancak birçok müşteri ayakkabıların rahatsız olduğunu ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında 'tüm gün giyilebilir' ifadesini kaldır.
+      sayfa: 'best for: All-day wear' | müşteri: Yorum 2, 5, 11: Çok dar ve rahatsız, tüm gün giyilemeyecek kadar kötü.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver.
+      sayfa: '100% Synthetic' | müşteri: Yorum 9, 10, 14: Kalitesiz malzeme, ayakları karartıyor.
+  - [Kalite | ekle] Kalite ile ilgili bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 9, 15: Kalite çok düşük, dayanıklılığı yok.
+  - [Dayanıklılık | ekle] Kayganlık konusunda uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 9, 13: Kaygan taban, tehlikeli.

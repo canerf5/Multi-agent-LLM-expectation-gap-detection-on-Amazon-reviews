@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "quality craftsmanship"
+    }
+  ],
+  "ana_risk": "Sayfa \"quality craftsmanship\" gibi genel bir kalite dili kullanırken müşteriler ayakkabıların birkaç ay içinde tabanından ayrıldığını ve soyulduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "quality craftsmanship",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Ayakkabılar 2-3 kullanımda veya 2 ay içinde tabandan ayrıldı, söküldü ve soyuldu.",
+      "islem": "değiştir",
+      "duzeltme": "\"quality craftsmanship\" ifadesini kaldırıp yerine ürünün gerçek kullanım koşullarını belirt: günlük okul kullanımı için uygunluğu ve taban ile üst kısım birleşiminin sınırlarını yaz; dayanıklılık beklentisini abartan genel kalite ifadelerini çıkar."
+    }
+  ]
+}

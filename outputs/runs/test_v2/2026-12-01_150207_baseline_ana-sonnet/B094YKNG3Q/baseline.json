@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "Available in whole and half sizes in two widths"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "The orthotic insole provides arch and heel support thanks to awardwinning Orthaheel technology, but its easily removed to allow for custom orthotics."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        14
+      ],
+      "sayfa_iddiasi": "a leather or printed suede upper gives the Spark Minna a fashionable durability"
+    }
+  ],
+  "ana_risk": "Sayfa \"The orthotic insole provides arch and heel support thanks to awardwinning Orthaheel technology, but its easily removed to allow for custom orthotics.\" diyerek ortopedik destek vaat ederken müşteriler kemer desteğinin yetersiz olduğunu, ayrıca ayakkabının (geniş seçenekte bile) dar ve alçak burunlu geldiğini ve kısa sürede yıprandığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Available in whole and half sizes in two widths",
+      "musteri_deneyimi": "Yorum 1, 4, 11, 15: Ayakkabı dar, burun kısmı alçak ve sıkışık; geniş ayaklı müşteriler parmaklarının yayılamadığını söylüyor, biri yarım beden büyük ve C/D geniş numaraya geçmek zorunda kaldı.",
+      "islem": "değiştir",
+      "duzeltme": "Genişlik seçeneklerinin yanına şu notu ekle: \"Burun kısmı dar ve alçak; geniş ayaklar için yarım beden büyük ve geniş (wide) model önerilir.\" Ayrıca burun kutusu yüksekliği/genişliği bilgisini ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "The orthotic insole provides arch and heel support thanks to awardwinning Orthaheel technology, but its easily removed to allow for custom orthotics.",
+      "musteri_deneyimi": "Yorum 7, 12, 13: Kemer desteği yetersiz, topuğa fazla geride; parmakla bastırınca destek çöküyor. Yorum 13'te ayrıca yılan desenli malzeme sert ve rahatsız edici bulundu.",
+      "islem": "değiştir",
+      "duzeltme": "Destek iddiasını yumuşat; plantar fasiit gibi yüksek destek ihtiyacı olanlar için kemer desteğinin hafif/orta düzeyde olduğunu ve yılan desenli malzemenin sert olabileceğini belirten bir not ekle, takma tabanın özel ortopedik tabanla değiştirilebileceğini vurgula."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "a leather or printed suede upper gives the Spark Minna a fashionable durability",
+      "musteri_deneyimi": "Yorum 2, 14: Topuklar birkaç ay hafif kullanımda aşındı, yanda delik oluştu, topuktaki deri soyuldu, 4 kullanımda belirgin aşınma görüldü.",
+      "islem": "kaldır",
+      "duzeltme": "\"fashionable durability\" ifadesini sayfadan kaldır; yerine topuk ve taban aşınmasına dair kullanım ömrü ve bakım bilgisini ekle."
+    }
+  ]
+}

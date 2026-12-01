@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18)."
+    }
+  ],
+  "ana_risk": "Sayfa 'US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18).' diyerek beden aralığı vaat ediyor, ancak müşteriler elbisenin beklenenden küçük ve dar geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18).",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Elbise küçük/dar geliyor; XL sipariş eden göğüs ve kolda sıkılık yaşadı, diğerleri de elbisenin küçük kaldığını söyledi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına 'Kalıp dar/küçük geliyor; bir beden büyük sipariş etmeniz önerilir' notu ekle."
+    }
+  ]
+}

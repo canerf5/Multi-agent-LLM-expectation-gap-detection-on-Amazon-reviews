@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Reinforced front and back seam, for durability"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "sayfa_iddiasi": "Fitted, with soft flare at bottom"
+    }
+  ],
+  "ana_risk": "Sayfa \"Reinforced front and back seam, for durability\" diyerek dayanıklılık vaat ederken müşteriler pantolonun birkaç ay veya birkaç yıkamada delindiğini ya da dağıldığını, ayrıca \"Fitted, with soft flare at bottom\" ifadesine rağmen beden olarak çok küçük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Reinforced front and back seam, for durability",
+      "musteri_deneyimi": "Yorum 2, 4, 5: Birkaç ay veya birkaç yıkama sonrası pantolonda delik oluşuyor, aşınma belirtileri görülüyor ve ürün dağılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Reinforced front and back seam, for durability\" ifadesini kaldırıp yerine kullanıcı deneyimine uygun, abartısız bir bakım notu yaz: soğuk suda yıkayın, hafif deterjan kullanın, düşük ısıda kurutun veya asarak kurutun; birkaç ay ya da birkaç yıkama sonrası aşınma ve delik bildiren yorumlar olduğu için dayanıklılık vaadini yumuşat."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Fitted, with soft flare at bottom",
+      "musteri_deneyimi": "Yorum 1, 6: Pantolon çok küçük/dar geliyor, kullanılamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp açıklamasına \"Beden küçük kesiyor; bir beden büyük almanız önerilir\" notunu ekle ve beden tablosunu sayfaya koy."
+    }
+  ]
+}

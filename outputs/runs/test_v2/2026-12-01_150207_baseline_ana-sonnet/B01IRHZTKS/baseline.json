@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        8,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "Silhouette is specially cut for your curves"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Lightweight and luxuriously soft"
+    }
+  ],
+  "ana_risk": "Sayfa \"Silhouette is specially cut for your curves\" diyerek kalıbı övüyor, ancak müşteriler ürünün küçük geldiğini ve 2X bedende bile dar olduğunu belirtiyor; ayrıca \"Lightweight and luxuriously soft\" ifadesine karşın kumaşı çok ince buluyorlar.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Silhouette is specially cut for your curves",
+      "musteri_deneyimi": "Yorum 3, 8, 9, 11: Ürün küçük geliyor; normalden büyük beden alanlar bile kol ve göğüs kısmını dar bulmuş, 2 beden büyük alan da dar kaldığını söylemiş.",
+      "islem": "değiştir",
+      "duzeltme": "Bu ifadeyi kalıp uyarısıyla değiştir: \"Kalıp dar; kol ve göğüs kısmı dar gelebilir, bir beden büyük almanız önerilir.\" Beden tablosu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Lightweight and luxuriously soft",
+      "musteri_deneyimi": "Yorum 2, 4, 5: Kumaş çok ince, \"ince kâğıt gibi\" hissettiriyor ve vücuda yapışıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Luxuriously soft\" ifadesini kaldırıp kumaşın ince ve hafif olduğunu açıkça yaz; kumaş kalınlığı/ağırlığı bilgisini ekle."
+    }
+  ]
+}

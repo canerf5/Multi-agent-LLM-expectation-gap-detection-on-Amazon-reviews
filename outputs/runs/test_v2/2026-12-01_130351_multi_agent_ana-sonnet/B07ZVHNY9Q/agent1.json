@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "synthetic-and-rubber",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Inspired by vintage athletic wear. Retro looks, with classic stylings.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Radiate sophistication and style without sacrificing performance.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Be bold and provocative. Remain vintage, but never conventional.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "These boots are recess-ready.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "The perfect winter sneaker for a kid's urban lifestyle.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "We continue to enrich the athletic experience by improving comfort and performance with Italian design, quality craftsmanship and refined materials.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "weaving fabrics with impeccable quality, true innovation and extraordinary beauty",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "There is no feeling quite as luxurious as that of playing in Fila",
+      "iddia_turu": "genel"
+    }
+  ]
+}

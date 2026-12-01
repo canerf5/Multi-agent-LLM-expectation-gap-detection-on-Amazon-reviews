@@ -1,0 +1,10 @@
+ASIN:         B014EC0OJG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'Designed to be worn with bare feet, but if you would prefer to wear it with socks, consider ordering a half size up'
+ana_risk:     Sayfa, ayakkabının kalıbının dar olduğunu belirtirken, müşteriler ayakkabının dar ve rahatsız olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Designed to be worn with bare feet, but if you would prefer to wear it with socks, consider ordering a half size up' | müşteri: Yorum 1, 2, 3: Ayakkabı dar ve rahatsız; kalıp dar geliyor.

@@ -1,0 +1,10 @@
+ASIN:         B08P2FTTY6
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3, 4 | sayfa iddiası: 'Comfortable Lightweight 5MM Drop Trail Running Shoes'
+ana_risk:     Sayfa dayanıklılık konusunda yalnızca genel 'Comfortable Lightweight' dili kullanırken müşteriler ayakkabının birkaç ay, 15 yürüyüş veya yaklaşık beş kullanımda arkasının, tabanının ve üst kısmının aşındığını/yırtıldığını yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya hafif yapının üst kumaşı, topuk içi ve taban tırtılında yoğun yürüyüş/sırt çantası kullanımında erken aşınma yaşanabildiğine dair bir dayanıklılık notu ve beklenen kullanım ömrü bilgisi ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4: Topuk arkası 2,5 ayda aşındı, taban tırtılı 15 yürüyüşte soyuldu ve topuk içi kumaşı aşındı, üst kısımda yaklaşık beş kullanımda delik oluştu.

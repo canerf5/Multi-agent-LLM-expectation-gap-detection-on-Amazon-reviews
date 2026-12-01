@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 'bilgi yok' iddiasında bulunuyor, ancak müşteriler emblem ilk yıkamada eridi ve setin yırtık olarak geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Emblem ilk yıkamada eridi ve çatladı; Set yırtık olarak geldi; Yorum 2, 6.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesiz olduğu ve yırtık olarak geldiği bilgisini ekleyin."
+    }
+  ]
+}

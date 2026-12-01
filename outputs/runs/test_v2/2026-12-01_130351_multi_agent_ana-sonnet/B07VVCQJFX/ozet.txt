@@ -1,0 +1,16 @@
+ASIN:         B07VVCQJFX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 8, 10, 14 | sayfa iddiası: 'bilgi yok'
+  - Renk: yorum 1, 5 | sayfa iddiası: 'The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.'
+  - Malzeme: yorum 11, 12 | sayfa iddiası: 'Polysester+cotton, warm enough, super soft and comfy, sleeveless, short vest, lightweight, breathable and comfortable'
+ana_risk:     Sayfa 'gerçek gri leopar rengi, sarı kahverengi değil' ve 'warm enough' diye vaat ediyor, oysa müşteriler farklı bir renk geldiğini, yeleğin aşırı kabarık olduğunu ve sıcak tutmadığını söylüyor; beden/kalıp konusunda ise sayfada bilgi yok ve ürün 1-2 beden küçük geliyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasının başına kalıp uyarısı ekle: 'Kalıp dardır, normalde giydiğiniz bedenden bir beden büyük almanız önerilir.' Ölçü tablosunu bu uyarıyla uyumlu hale getir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 8, 10, 14: Ölçü tablosuna rağmen beden 1-2 beden küçük geliyor, kalça ve vücuda uymuyor.
+  - [Renk | değiştir] 'Gerçek gri leopar rengi, sarı kahverengi değil' ifadesini kaldırıp yerine gerçek ürünün rengini yansıtan bir renk açıklaması yaz. Fotoğrafları gerçek ürün rengiyle güncelle ve 'ekran ayarlarına göre renk tonu farklılık gösterebilir' notunu ekle.
+      sayfa: 'The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.' | müşteri: Yorum 1, 5: Gelen renk ürün fotoğrafındakinden farklı (farklı renk, pembe vb.).
+  - [Malzeme | değiştir] 'warm enough' ve 'lightweight' ifadelerini kaldır. Yerine sherpa dolgunun kabarık durduğunu ve sıcak tutma seviyesinin sınırlı olduğunu belirten bir not yaz. Kumaş kalınlığı ve kabarıklık bilgisini ekle.
+      sayfa: 'Polysester+cotton, warm enough, super soft and comfy, sleeveless, short vest, lightweight, breathable and comfortable' | müşteri: Yorum 11, 12: Yelek çok kabarık duruyor ve sıcak tutmuyor.

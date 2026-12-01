@@ -1,0 +1,13 @@
+ASIN:         B0B2JT1P2S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'this shirt is small than regular, please take one size up according to your usual size.'
+  - Malzeme: yorum 1 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün küçük kalıp olduğunu belirtirken, müşteriler 3X bedenin aslında küçük olduğunu bildiriyor; ayrıca ürünün polyester malzemeden yapıldığına dair bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosuna, 'Bu ürün normalden küçük kalıp; bir beden büyük almanız önerilir.' ifadesi eklenmeli.
+      sayfa: 'this shirt is small than regular, please take one size up according to your usual size.' | müşteri: Yorum 2, 4: 3X beden küçük geldi.
+  - [Malzeme | ekle] Sayfaya, 'Ürün polyester ve pamuk karışımından yapılmıştır.' bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Ürün polyesterden yapılmış, sayfada bu bilgi yok.

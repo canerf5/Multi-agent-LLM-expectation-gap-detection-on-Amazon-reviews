@@ -1,0 +1,19 @@
+ASIN:         B07GDVYXH6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 9 | sayfa iddiası: 'PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart'
+  - Malzeme: yorum 1, 4, 10 | sayfa iddiası: 'Flexible Fabric No Rub'
+  - Dayanıklılık: yorum 3, 8 | sayfa iddiası: 'Super Soft Brilliant Color Popping Prints Wash After Wash'
+  - Kalite: yorum 2, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa 'PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart' diyerek bedenlerin standart olduğunu vaat ediyor, ancak müşteriler ürünün küçük geldiğini ve en büyük bedenin bile sıktığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'True to USA Size Chart' ifadesini kaldırıp kalıp uyarısı yaz: 'Kalıp dardır; bir beden büyük almanız önerilir.' Beden tablosunu ekle.
+      sayfa: 'PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart' | müşteri: Yorum 6, 9: Beden küçük geliyor, normal bedene göre dar; en büyük beden bile sıkıyor.
+  - [Malzeme | değiştir] 'Flexible Fabric No Rub' ifadesini kaldır veya değiştir; bel ve bacak kenarlarındaki elastik bandın yapısını ve sertlik düzeyini açıkça belirt, hassas ciltler için tahriş uyarısı ekle.
+      sayfa: 'Flexible Fabric No Rub' | müşteri: Yorum 1, 4, 10: Kenarlardaki elastik bant esnemiyor, sert, kaba ve tahriş edici.
+  - [Dayanıklılık | değiştir] 'Wash After Wash' dayanıklılık vaadini kaldır; yıkama bakım talimatını (soğuk yıkama, nazik program) ve ürünün kısa sürede dikiş sökülmesi/elastik bozulması yaşanabildiğini belirten gerçekçi kullanım notunu ekle.
+      sayfa: 'Super Soft Brilliant Color Popping Prints Wash After Wash' | müşteri: Yorum 3, 8: Kısa sürede dikişler söküldü, elastik bozuldu, ürün parçalandı.
+  - [Kalite | ekle] Dikiş ve bant işçiliğini gösteren yakın çekim gerçek ürün fotoğrafları ekle ve ürünün fiyat segmentine uygun, ekonomik seviye bir ürün olduğunu belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 7: Genel olarak ucuz ve kötü işçilik, düzgün yapılmamış.

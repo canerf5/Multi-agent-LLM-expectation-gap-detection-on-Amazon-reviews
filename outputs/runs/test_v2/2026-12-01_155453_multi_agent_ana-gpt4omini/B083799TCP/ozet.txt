@@ -1,0 +1,10 @@
+ASIN:         B083799TCP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, nefes alabilir deri astar iddiasında bulunuyor ancak müşteriler kalıbın çok dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının dar olduğu bilgisi eklenmeli; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Çok küçük geliyor

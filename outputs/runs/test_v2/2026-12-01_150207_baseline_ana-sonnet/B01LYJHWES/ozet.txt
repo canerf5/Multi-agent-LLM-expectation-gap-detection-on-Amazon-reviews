@@ -1,0 +1,13 @@
+ASIN:         B01LYJHWES
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 6, 7, 8, 10, 13 | sayfa iddiası: 'Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10.'
+  - Malzeme: yorum 5, 9 | sayfa iddiası: 'Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm'
+ana_risk:     Sayfa her çiftin 5–10 numara ayakkabıya hassas biçimde uyduğunu vaat ederken müşteriler çorapların çok dar/küçük olduğunu, ayağa ve topuğa geçmediğini ve çiftler arasında ölçü tutarsızlığı olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Fit shoe sizes from 5 to 10' ifadesini kaldırıp kalıbın dar olduğunu, ağzın/ayak bileği bölümünün sıkı olduğunu, büyük ayaklar (ör. 8-9 numara) için uymayabileceğini ve çiftler arasında ölçü farkı olabileceğini belirten bir uyarı yaz; çorapların çocuk/küçük ayak ölçüsüne yakın olduğunu not et.
+      sayfa: 'Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10.' | müşteri: Yorum 1, 2, 3, 4, 7, 8, 10: çoraplar çok küçük/dar, ayak bileği ve topuktan geçmiyor; Yorum 6, 13: çiftler arasında ölçü tutarsız, bazı çiftler hiç giyilemiyor; Yorum 8: 8-9 numara ayağa uymuyor.
+  - [Malzeme | değiştir] 'Super Thick' ifadesini kaldır; çorapların orta/ince kalınlıkta olduğunu belirt ve kumaş kalınlığı bilgisini ekle.
+      sayfa: 'Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm' | müşteri: Yorum 5, 9: çoraplar kalın değil, yün çorap için çok ince.

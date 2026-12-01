@@ -1,0 +1,13 @@
+ASIN:         B08LHG3ZC8
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 3, 4, 11 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 1, 6, 8, 9, 10, 14, 15 | sayfa iddiası: "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12)."
+ana_risk:     Sayfa ayakkabı numarasına göre beden seçimi vaat ederken müşteriler seçtikleri bedenin, küçük beden bile olsa, çok büyük, bol ve uzun geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Numara tablosunun yanına şu uyarıyı ekle: kalıp çok bol ve uzun, küçük beden bile büyük geliyor; numara aralığına göre küçük beden tercih edilmeli. Tablo bu geri bildirime göre düzeltilmeli.
+      sayfa: "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12)." | müşteri: Yorum 1, 6, 8, 9, 10, 14, 15: Seçilen beden çok büyük, bol ve uzun geliyor; küçük beden bile kendi numarasına göre kocaman, erkek çorabı gibi.
+  - [Malzeme | ekle] Açıklamaya kumaş kalınlığı bilgisini ekle ve çorapların ince yapıda olduğunu açıkça belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 11: Çoraplar çok ince, kullanışsız bulunuyor.

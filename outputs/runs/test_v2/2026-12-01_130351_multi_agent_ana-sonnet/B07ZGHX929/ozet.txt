@@ -1,0 +1,19 @@
+ASIN:         B07ZGHX929
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 7, 11 | sayfa iddiası: 'Regular fit'
+  - Malzeme: yorum 3, 5, 12 | sayfa iddiası: 'Synthetic sole'
+  - Dayanıklılık: yorum 4, 6, 9 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "Regular fit" vaat ederken müşteriler ayakkabının dar geldiğini ve ayağı sıktığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Regular fit" ifadesini "Kalıp dar geliyor; ayağı geniş olanlar için bir beden büyük almanız önerilir" uyarısıyla değiştir.
+      sayfa: 'Regular fit' | müşteri: Yorum 7, 11: Ayakkabı dar geliyor, ayağı sıkıyor.
+  - [Malzeme | değiştir] Taban açıklamasına tabanın sert ve düz olduğunu, ayak desteği ile havalandırmasının bulunmadığını ekle; konforla ilgili bir ima varsa kaldır.
+      sayfa: 'Synthetic sole' | müşteri: Yorum 3, 5, 12: Taban sert, desteksiz ve düz; havalandırma yok, ayağı ağrıtıyor.
+  - [Dayanıklılık | ekle] Sayfaya, ayakkabının yoğun günlük kullanıma uygun olmayabileceğini ve dikiş ile burun-taban birleşiminin kısa sürede ayrılabildiğini belirten bir kullanım notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6, 9: Kısa kullanımda dikişler ayrıldı, burun kısmı tabandan ayrıldı, birkaç ayda atılacak hale geldi.
+  - [Kalite | ekle] Sayfaya ürünün üretim yeri, markası ve orijinallik bilgisini ekle; gerçek ürün fotoğraflarıyla işçilik ve malzeme yakın çekimleri koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 8: Genel olarak ucuz ve kötü kalite, taklit gibi.

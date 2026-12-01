@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Müşteriler ürünün fotoğraftaki gibi durmadığını (fotoğraftakinden farklı görünüm ve duruş) bildiriyor, ancak sayfada bu konuda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün fotoğraftakine benzemiyor; fotoğraftaki gibi oturmuyor, omuzlar ve koltuk altı bol duruyor, fotoğraftaki görünüm ürünün tüm bedenlerde böyle durmadığını gösteriyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün fotoğrafına 'Fotoğraftaki görünüm manken üzerinde tutturularak sabitlenmiştir; ürün daha bol ve omuzlar daha düşük durur' notunu ekle ve ürünün düz/giyilmiş halini gösteren ek görseller koy."
+    }
+  ]
+}

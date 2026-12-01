@@ -1,0 +1,10 @@
+ASIN:         B003BNZ472
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: "Beneath the fabric's surface is hidden features that smooth and support."
+ana_risk:     Sayfa yalnızca genel bir destek ve şekillendirme dili kullanırken müşteriler beden etiketinden bir veya daha fazla beden küçük, bant ve kapların dar geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel destek ve şekillendirme ifadesinin yanına kalıp uyarısı ekle: 'Kalıp küçük geliyor; bant dar ve kap bir beden küçük oturabilir, bir beden büyük almanız önerilir.' Beden tablosunda bant ve kap ölçülerini de belirt.
+      sayfa: "Beneath the fabric's surface is hidden features that smooth and support." | müşteri: Yorum 1, 3: Beden tutarsız ve küçük geliyor; bant ve kap etiketten bir ya da daha fazla beden küçük (36 numara 34 veya 32 gibi, kap bir beden küçük, bant standarttan dar).

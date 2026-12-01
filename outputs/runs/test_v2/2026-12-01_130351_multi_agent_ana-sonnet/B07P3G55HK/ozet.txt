@@ -1,0 +1,13 @@
+ASIN:         B07P3G55HK
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 3, 8 | sayfa iddiası: 'Comfort Features: Ortholite Footbed, Cushion Soft technology, Durable Rubber outsole, Smooth Textile Linings, comfortable heel Height'
+  - Beden/Kalıp: yorum 6, 7 | sayfa iddiası: 'Wide calf Boot Dimensions: shaft Width 8.26 inches, Shaft Circumference 16.53 inches, Shaft height 14.96 inches'
+ana_risk:     Sayfa rahatlık özellikleri vaat ederken müşteriler botun gövdesinin sert ve katı olduğunu, yürümeyi zorlaştırdığını yaşıyor; ayrıca geniş baldır ölçüleri verilmesine rağmen konç bacakta boşluk bırakacak kadar geniş geliyor.
+öneriler:
+  - [Malzeme | değiştir] Rahatlık özellikleri listesine gövde (şaft) için not ekle: deri gövde sert ve katı bir yapıda, ilk kullanımda yürüyüşte rahatsız edebilir; 'comfortable' vurgusunu taban/iç taban ile sınırla.
+      sayfa: 'Comfort Features: Ortholite Footbed, Cushion Soft technology, Durable Rubber outsole, Smooth Textile Linings, comfortable heel Height' | müşteri: Yorum 1, 3, 8: Bot gövdesi (şaft) sert ve katı, rahatsız edici, yürümeyi zorlaştırıyor.
+  - [Beden/Kalıp | değiştir] Ölçülerin yanına uyarı ekle: konç baldır bölgesinde bol geliyor, ince baldırlı kullanıcılar bacakta boşluk hissedebilir; mevcut ölçüleri kendi baldır çevrenizle karşılaştırmanız önerilir.
+      sayfa: 'Wide calf Boot Dimensions: shaft Width 8.26 inches, Shaft Circumference 16.53 inches, Shaft height 14.96 inches' | müşteri: Yorum 6, 7: Konç/baldır kısmı çok geniş, bacakta boşluk bırakıyor veya bol geliyor.

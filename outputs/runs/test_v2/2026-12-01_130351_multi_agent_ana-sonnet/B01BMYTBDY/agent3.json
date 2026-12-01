@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "10.5\"/27 cm Top to Bottom, 2.5\"/6.5 cm Inseam (Model is 5'5 and Wearing a Size Small)"
+    }
+  ],
+  "ana_risk": "Sayfa, modelin Small beden giydiğini belirterek standart bir beden vaat ediyor; müşteriler ise en küçük bedenin bile çok bol geldiğini ve her yerinden sarktığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "10.5\"/27 cm Top to Bottom, 2.5\"/6.5 cm Inseam (Model is 5'5 and Wearing a Size Small)",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Beden büyük geliyor; en küçük beden bile üzerinde sarkıyor, küçük beden 5-6 numara gibi, her yerinden bol.",
+      "islem": "değiştir",
+      "duzeltme": "Model bilgisinin yanına kalıp uyarısı ekle: 'Kalıp bol geliyor; en küçük beden bile sarkabilir, normal bedeninizden daha küçük bir beden almanız önerilir.' Bu not, modelin Small bedenle ilgili ifadesinin yanında yer almalı."
+    }
+  ]
+}

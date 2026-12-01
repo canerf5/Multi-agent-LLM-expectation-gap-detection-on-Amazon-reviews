@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 1 hem Görsel hem Eksik Bilgi için sayılmış",
+    "tek konu kuralı: yorum 4 hem Görsel hem Eksik Bilgi için sayılmış",
+    "tek konu kuralı: yorum 6 hem Görsel hem Eksik Bilgi için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 1 hem Görsel hem Eksik Bilgi için sayılmış",
+    "tek konu kuralı: yorum 4 hem Görsel hem Eksik Bilgi için sayılmış",
+    "tek konu kuralı: yorum 6 hem Görsel hem Eksik Bilgi için sayılmış"
+  ],
+  "parent_asin": "B079VWRQRQ",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 11,
+  "sure_duvar_sn": 12.494,
+  "time": "2026-12-01T15:18:01+00:00"
+}

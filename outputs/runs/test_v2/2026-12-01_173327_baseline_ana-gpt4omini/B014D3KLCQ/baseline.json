@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "EXCELLENT FIT – made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "SOFT AND COMFORTABLE – Soft socks for all day comfort"
+    }
+  ],
+  "ana_risk": "Sayfa, 'mükemmel uyum' ve 'yumuşaklık' vaat ediyor; ancak müşteriler kalıbın küçük olduğunu ve rahat olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "EXCELLENT FIT – made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot.",
+      "musteri_deneyimi": "Yorum 3, 4: Çok küçük geliyor ve bacakta çok sıkı duruyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden bilgisi ekleyin; 'Kalıp dar, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "SOFT AND COMFORTABLE – Soft socks for all day comfort",
+      "musteri_deneyimi": "Yorum 1, 2: Çok ince ve rahat değil.",
+      "islem": "değiştir",
+      "duzeltme": "Yumuşaklık ve kalınlık hakkında daha net bilgi verin; 'Bu çoraplar ince yapıda, sıcak tutmayabilir.'"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+ASIN:         B0B8BZVHRP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13 | sayfa iddiası: 'Fit most standard and wide foot sizes.'
+  - Dayanıklılık: yorum 4, 7 | sayfa iddiası: "We now offer you a classic, durable slide slipper designed to keep your little girls' toes comfy and warm."
+ana_risk:     Sayfa "Fit most standard and wide foot sizes." diyerek standart ve geniş ayaklara uyduğunu vaat ediyor, ancak müşteriler terliklerin 1-2 beden küçük geldiğini ve dar olduğunu bildiriyor; ayrıca "durable" vaadine rağmen yün kısa sürede tüylenip dağılıyor ve ürün uzun dayanmıyor.
+öneriler:
+  - [Beden/Kalıp | kaldır] "Fit most standard and wide foot sizes" ifadesini kaldır; yerine "Kalıp küçük gelir, bir beden büyük sipariş etmeniz önerilir" uyarısı ekle.
+      sayfa: 'Fit most standard and wide foot sizes.' | müşteri: Yorum 1, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13: Terlikler beden tablosuna göre küçük ve dar geliyor, 1-2 beden küçük kalıyor, bazı çocuklar için ayağı sıkıyor.
+  - [Beden/Kalıp | değiştir] Beden bilgisine, her numara için ayak uzunluğunu gösteren bir beden tablosu ve "bir beden büyük alın" notu ekle.
+      sayfa: "Available in 3 colors, 5 women's sizes, 4 girls sizes." | müşteri: Yorum 2, 5, 10, 12: Belirtilen numaralar gerçek ayak ölçüsüne uymuyor; numara 3 giyen çocuğa 4/5 numara bile dar geldi.
+  - [Dayanıklılık | değiştir] "durable" ifadesini kaldır veya yumuşat; örgü dış yüzeyin kullanımla tüylenebileceğine dair bir bakım/kullanım notu ekle.
+      sayfa: "We now offer you a classic, durable slide slipper designed to keep your little girls' toes comfy and warm." | müşteri: Yorum 4, 7: Örgü iplik bir gün içinde tüylenip 5 günde ağ gibi dökülüyor; terlikler uzun dayanmadı.

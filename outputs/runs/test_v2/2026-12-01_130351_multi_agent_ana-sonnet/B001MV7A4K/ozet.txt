@@ -1,0 +1,16 @@
+ASIN:         B001MV7A4K
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 3, 8, 10, 11, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 4, 7, 12 | sayfa iddiası: 'the padded collar and insole offer superior comfort'
+  - Beden/Kalıp: yorum 1, 5 | sayfa iddiası: 'The upper features a sporty cut'
+ana_risk:     Sayfa "the padded collar and insole offer superior comfort" diyerek üstün konfor vaat ediyor, ancak müşteriler tabanı sert, plastik gibi ve yetersiz yastıklı bulup ayaklarının ağrıdığını söylüyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürün açıklamasına, tabanın kullanımda topuk bölgesinde deriden ayrılabildiğine dair bir uyarı ekle ve müşteri yorumlarına dayanan taban dayanıklılığı bilgisini şeffaf biçimde belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 8, 10, 11, 13: Taban birkaç gün ile birkaç ay içinde topuktan veya deriden ayrılıyor, sökülüyor.
+  - [Malzeme | değiştir] "superior comfort" ifadesini kaldırıp yerine taban ve ara tabanın sert ve az esnek bir yapıda olduğunu, yastıklamanın sınırlı olduğunu belirten gerçekçi bir açıklama yaz.
+      sayfa: 'the padded collar and insole offer superior comfort' | müşteri: Yorum 2, 4, 7, 12: Taban ve ara taban sert, plastik gibi, esnemiyor, yastıklama yetersiz; ayaklar ağrıyor.
+  - [Beden/Kalıp | değiştir] "sporty cut" ifadesinin yanına kalıp notu ekle: "Kalıp dar, burun kısmı sıkabilir; eski modellere göre daha dar geldiği için bir beden büyük veya daha geniş seçenek düşünün."
+      sayfa: 'The upper features a sporty cut' | müşteri: Yorum 1, 5: Ayakkabı eski modellere göre daha dar geliyor, burun kısmı sıkıyor.

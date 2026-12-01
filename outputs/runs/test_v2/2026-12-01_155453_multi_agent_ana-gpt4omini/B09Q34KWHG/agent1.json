@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "90% Polyester, 10% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size runs large, please check the size chart and condsider ordering one size down.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Ripstop fabric for increasing a long-lasting durability and keeping comfort for your outdoor activities and casual daily wear",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "4-WAY STRETCH: Breathable ,4-way stretch fabric for enhanced movement and comfort",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "QUICK DRY :Water repellent finish dries quickly",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "ELASTIC WAISTBAND: High elastic waistband with belt loop provides a personized fit",
+      "iddia_turu": "genel"
+    }
+  ]
+}

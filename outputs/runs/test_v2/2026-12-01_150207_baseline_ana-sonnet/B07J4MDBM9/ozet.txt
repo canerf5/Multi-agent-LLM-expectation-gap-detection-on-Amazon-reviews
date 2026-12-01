@@ -1,0 +1,13 @@
+ASIN:         B07J4MDBM9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 3, 7, 4, 10, 11, 12 | sayfa iddiası: 'High elastic fabric, Knee above, pull on style, solid color, basic work skirt.'
+  - Malzeme: yorum 2, 9 | sayfa iddiası: 'High quality and soft material provide a comfortable wearing, waist band ensure a perfect fit.'
+ana_risk:     Sayfa 'Knee above' (diz üstü) boyu ve ölçülere uygun kalıp vaat ederken müşteriler etekin diz altına/baldıra kadar uzun geldiğini ve bedenin ölçü tablosuna uymayıp büyük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Knee above' ifadesini kaldırıp gerçek etek boyunu beden bazında gösteren bir ölçü tablosu ekle; boyun diz altına gelebildiğini ve kalıbın büyük geldiğini, bu yüzden bir beden küçük alınmasının düşünülebileceğini not et.
+      sayfa: 'High elastic fabric, Knee above, pull on style, solid color, basic work skirt.' | müşteri: Yorum 1, 3, 5, 7: etek tarif edilenden çok daha uzun, diz altı/baldıra kadar iniyor. Yorum 4, 10, 11, 12: ölçülere uymuyor, beden olarak büyük geliyor.
+  - [Malzeme | değiştir] 'High quality and soft material' genel ifadesini kumaşın kalın ve ağır olduğunu belirten bir açıklamayla değiştir; kumaş kalınlığı ve kompozisyon bilgisini ekle.
+      sayfa: 'High quality and soft material provide a comfortable wearing, waist band ensure a perfect fit.' | müşteri: Yorum 2, 9: kumaş kalın/ağır ve sıcak tutuyor.

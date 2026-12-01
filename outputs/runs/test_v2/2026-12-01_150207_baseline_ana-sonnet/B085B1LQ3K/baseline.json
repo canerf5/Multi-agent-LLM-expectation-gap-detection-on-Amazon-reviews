@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada ürünün fotoğraflardaki görünümüyle ilgili bir bilgi yok; müşteriler ise gelen ürünün fotoğraftakine benzemediğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4: Ürün fotoğraflardaki gibi gelmedi; logolar fotoğraftakine göre çok küçük, ürün fotoğraftakinden farklı görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya gerçek ürünün yakın çekim fotoğraflarını ekle; logo/yama boyutunu ve yırtık detaylarını gerçek ölçüleriyle göster, ürünün fotoğraflardan biraz farklı görünebileceğini belirten bir not yaz."
+    }
+  ]
+}

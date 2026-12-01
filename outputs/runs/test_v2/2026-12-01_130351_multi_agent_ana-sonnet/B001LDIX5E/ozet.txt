@@ -1,0 +1,16 @@
+ASIN:         B001LDIX5E
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 4, 6, 13 | sayfa iddiası: 'Abzorb foam cushioning in the heel and toe, moisture-wicking Lightning Dry fabric, Rollbar rear-foot control technology, and the Walking Strike Path in the outsole all help to provide comfort and stability.'
+  - Beden/Kalıp: yorum 3, 7, 8, 15, 9, 10 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 11, 12 | sayfa iddiası: 'ABZORB provides a superior blend of cushioning and compression set features with Dupont Engage and Isoprene rubber for the ultimate ride'
+ana_risk:     Sayfa Abzorb köpük, Rollbar ve Lightning Dry ile konfor ve denge vaat ederken müşteriler ayakkabının rahatsız olduğunu, ayakları ağrıttığını ve yeterli destek vermediğini yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] 'Comfort and stability' vaadini yumuşat; taban/iç yapı hakkında 'kemer desteği sınırlıdır, içte Rollbar bar hissi verebilir, bazı kullanıcılar rahatsızlık ve ayak ağrısı bildirmiştir' notu ekle.
+      sayfa: 'Abzorb foam cushioning in the heel and toe, moisture-wicking Lightning Dry fabric, Rollbar rear-foot control technology, and the Walking Strike Path in the outsole all help to provide comfort and stability.' | müşteri: Yorum 2, 4, 6, 13: Rahatsız, ayakları ağrıtıyor; konfor düşük, kemer desteği yetersiz, içinde bar hissi var.
+  - [Beden/Kalıp | ekle] Kalıp uyarısı ekle: 'Kalıp önceki modellerden farklıdır; bazı kullanıcılara küçük, bazılarına büyük gelmiştir, ayak üstünde sürtme bildirilmiştir. Numara seçerken önceki modelle kıyaslamayın, ölçü tablosuna bakın.' Ayrıca ölçü tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 7: Aynı numara önceki modellere göre küçük geliyor. Yorum 8, 15: Aynı numara çok büyük geliyor, ayak içinde kayıyor. Yorum 9, 10: Kalıp oturmuyor, ayak üstünü sürtüp yaralıyor.
+  - [Dayanıklılık | değiştir] 'Superior' ve 'ultimate ride' gibi uzun ömür izlenimi veren ifadeleri kaldırıp sadece taban malzemesinin özelliklerini yaz; taban yapıştırma ve kullanım ömrüne dair bakım/kullanım notu ekle.
+      sayfa: 'ABZORB provides a superior blend of cushioning and compression set features with Dupont Engage and Isoprene rubber for the ultimate ride' | müşteri: Yorum 11, 12: Kısa kullanımda ayakkabı dağıldı, tabanlar yapışmaktan çıktı.

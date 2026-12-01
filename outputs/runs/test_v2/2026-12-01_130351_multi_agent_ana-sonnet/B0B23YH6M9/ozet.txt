@@ -1,0 +1,13 @@
+ASIN:         B0B23YH6M9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 6 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 4 | sayfa iddiası: '65% Cotton, 35% Polyester'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok, müşteriler ürünün beden tablosuna göre çok büyük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasına kalıp uyarısı ekle: 'Kalıp bol; beden tablosuna göre bir veya birkaç beden küçük almanız önerilir.' Beden tablosunun yanına da aynı notu koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5, 6: Ürün beden tablosuna göre çok büyük geliyor, bir veya birkaç beden küçük almak gerekiyor.
+  - [Malzeme | değiştir] Kumaş içeriğinin yanına kumaşın dokusunu ve ağırlığını açıkla: 'kumaş ağırca yapıdadır ve vücuda yapışabilir' notunu ekle; varsa kumaş ağırlığı bilgisini ekle.
+      sayfa: '65% Cotton, 35% Polyester' | müşteri: Yorum 2, 4: Kumaş beklenenden ağır ve vücuda yapışıyor.

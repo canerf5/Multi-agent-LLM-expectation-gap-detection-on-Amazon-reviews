@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Görsel için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B082HHK2D8",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 8,
+  "agent1_uyarilari": [
+    "beklenti 7: iddia sayfada birebir geçmiyor: 'These leggings are not real jeans, just look like jeans, but'"
+  ],
+  "agent2_uyarilari": [
+    "yorum 4 birden fazla ilgili grupta (grup 1 ve 2)"
+  ],
+  "sure_duvar_sn": 15.157,
+  "time": "2026-12-01T13:12:13+00:00"
+}

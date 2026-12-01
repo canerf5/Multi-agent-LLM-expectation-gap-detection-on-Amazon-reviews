@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabıların kalıbı ve kalitesi hakkında bilgi vermiyor; ancak müşteriler, ayakkabıların büyük geldiğini ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3: Ayakkabılar 2 beden büyük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ayakkabıların kalıbının büyük olduğu ve bir beden küçük alınması gerektiği bilgisi eklenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4: Kalite düşük, malzeme rahatsız edici.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında bilgi eklenmeli; malzemenin yumuşak olduğu ve bazı kullanıcılar için rahatsızlık verebileceği belirtilmeli."
+    }
+  ]
+}

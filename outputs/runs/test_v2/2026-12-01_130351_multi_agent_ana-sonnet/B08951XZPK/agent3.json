@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        7,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "SLIM FIT: The ultra-light boxer briefs have a form fitting design"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        12
+      ],
+      "sayfa_iddiasi": "made from soft, moisture wicking fabric which is ideal for layering"
+    }
+  ],
+  "ana_risk": "Sayfa kumaşın yumuşak ve nem çekici olduğunu vaat ederken müşteriler kumaşın ve pouch bölümünün sert, pürüzlü, plastik gibi olduğunu, kaşındırdığını ve nem çekmediğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "made from soft, moisture wicking fabric which is ideal for layering",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 8, 12: Kumaş ve Ballpark pouch/iç kanat kısmı sert, pürüzlü, plastik gibi; kaşındırıyor ve nem çekmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft, moisture wicking' ifadesini kaldırıp kumaşın polyester/naylon içerikli sentetik yapısını belirt; pouch ve iç kanat bölümlerinin kumaşının farklı ve daha sert hissedebileceğini, hassas ciltte kaşıntı yapabileceğini açıkça yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SLIM FIT: The ultra-light boxer briefs have a form fitting design",
+      "musteri_deneyimi": "Yorum 7, 11, 13: Aynı beden olmasına rağmen ürün 1-2 beden küçük ve fazla sıkı geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Slim fit ifadesinin yanına 'Kalıp dar; normalden 1-2 beden küçük gelebilir, bir beden büyük almanız önerilir' uyarısını ekle ve bu yönde bir beden tablosu koy."
+    }
+  ]
+}

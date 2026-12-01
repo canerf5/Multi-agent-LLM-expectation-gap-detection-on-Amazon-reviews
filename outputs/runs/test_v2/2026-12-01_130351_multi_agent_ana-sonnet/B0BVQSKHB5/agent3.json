@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Appropriate Height:31.5in/80cm(2-3 Years), 35.4in/90cm(3-4 Years), 39.4in/100cm(5-6 Years), US 43in/110cm (6-7 Years), US 47in/120cm(7-8 Years), US 51in/130cm(8-9 Years), US 55in/140cm(9-10 Years)"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "Super Soft,Skin friendly, lightweight dress for girls"
+    }
+  ],
+  "ana_risk": "Sayfa belirli boy aralıklarına göre beden önerisi vaat ederken müşteriler elbisenin çok büyük geldiğini, omuzların geniş olduğunu ve 2T-3T bedenin küçük çocuğa oturmadığını belirtiyor; ayrıca sayfa 'Super Soft' derken müşteriler kumaşı ucuz hissiyatlı, parlak ve yumuşak olmayan polyester olarak tanımlıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Appropriate Height:31.5in/80cm(2-3 Years), 35.4in/90cm(3-4 Years), 39.4in/100cm(5-6 Years), US 43in/110cm (6-7 Years), US 47in/120cm(7-8 Years), US 51in/130cm(8-9 Years), US 55in/140cm(9-10 Years)",
+      "musteri_deneyimi": "Yorum 1, 4: Ürün çok büyük geliyor; 2T-3T beden küçük çocuğa oturmuyor, omuzlar geniş, üst kısım oturmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden/boy tablosunun yanına kalıp uyarısı ekle: 'Kalıp büyük geliyor, omuzlar ve üst kısım geniş oturuyor; çocuğunuz için bir beden küçük almanız önerilir.' Tablodaki boy-beden eşleşmesini bu uyarıyla uyumlu hale getir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Super Soft,Skin friendly, lightweight dress for girls",
+      "musteri_deneyimi": "Yorum 3, 5: Kumaş ucuz görünümlü ve hissiyatlı, parlak polyester; yumuşak değil.",
+      "islem": "değiştir",
+      "duzeltme": "'Super Soft' ifadesini kaldırıp kumaşı gerçeğe uygun tanımla: 'Polyester+Spandex karışımı, hafif parlak yüzeyli kumaş.' Ürün fotoğraflarına kumaşın yakın çekim görselini ekle."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada dayanıklılık konusunda bilgi yok; müşteriler ayakkabının kısa süre kullanımda bozulduğunu (dilin yırtılması, tabanın günler içinde ayrılması) bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 6: Bir iki saatlik kullanımdan sonra dil yırtıldı; taban birkaç gün içinde ayrıldı ve yeniden yapıştırmak gerekti.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün hafif/günlük kullanıma uygun olduğunu, yoğun veya ağır kullanım için tasarlanmadığını belirten bir uyarı ekle; taban ve dil bağlantısının yapım/yapıştırma bilgisini sayfaya yaz."
+    }
+  ]
+}

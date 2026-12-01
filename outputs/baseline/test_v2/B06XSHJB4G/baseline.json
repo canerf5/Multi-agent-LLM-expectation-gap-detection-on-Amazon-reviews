@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Comfortable and high quality"
+    }
+  ],
+  "ana_risk": "Sayfa, 'yüksek kaliteli' iddiasında bulunuyor ancak müşteriler ürünün kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Comfortable and high quality",
+      "musteri_deneyimi": "Yorum 1, 4: Kalite düşük, bir ay içinde parçalanmaya başladı.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili iddiayı gözden geçirerek daha gerçekçi bir ifade ekleyin."
+    }
+  ]
+}

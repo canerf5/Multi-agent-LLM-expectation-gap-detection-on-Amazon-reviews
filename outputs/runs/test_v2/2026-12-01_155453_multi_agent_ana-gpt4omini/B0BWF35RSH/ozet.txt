@@ -1,0 +1,16 @@
+ASIN:         B0BWF35RSH
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp, Eksik Bilgi
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 5, 12 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 2, 6, 14 | sayfa iddiası: 'bilgi yok'
+  - Eksik Bilgi: yorum 3, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa dayanıklılık ve beden kalıbı hakkında bilgi vermiyor, ancak müşteriler dikişlerin açıldığını ve bedenin küçüldüğünü bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürünün dayanıklılığı hakkında bilgi ekleyin; 'İki yıkamadan sonra dikişler açılabilir' uyarısı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 12: İki yıkamadan sonra dikişler açıldı.
+  - [Beden/Kalıp | ekle] Beden kalıbı hakkında bilgi ekleyin; 'Yıkama sonrası beden küçülmesi olabilir' uyarısı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6, 14: Yıkadıktan sonra beden küçüldü.
+  - [Eksik Bilgi | ekle] Ürün açıklamasına gerçek malzeme bilgilerini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 9: Açıklamada gerçek ürün bilgisi yoktu.

@@ -1,0 +1,13 @@
+ASIN:         B078GFRZXQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'THE FIT RUNS A BIT LARGE AFTER WE UPDATED THE BOOT DESIGN.'
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: "Heat-resistant insulation prevents radiated body heat from escaping, and returns up to 90% of your body's warmth."
+ana_risk:     Beden ölçüleri büyük geliyor, oysa sayfada bedenin biraz büyük olduğu iddia ediliyor; ayrıca ürün kısa sürede yıpranıyor, sayfada dayanıklılık ile ilgili olumlu bir iddia var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüleri hakkında daha net bilgi ver; 'Beden ölçüleri büyük geliyor, bir beden küçük almanız önerilir' notunu ekle.
+      sayfa: 'THE FIT RUNS A BIT LARGE AFTER WE UPDATED THE BOOT DESIGN.' | müşteri: Yorum 2, 3: Beden ölçüleri yanlış, büyük geliyor.
+  - [Dayanıklılık | değiştir] Dayanıklılık hakkında daha net bilgi ver; 'Ürün kısa sürede yıpranıyor, dikkatli kullanılması önerilir' notunu ekle.
+      sayfa: "Heat-resistant insulation prevents radiated body heat from escaping, and returns up to 90% of your body's warmth." | müşteri: Yorum 1, 4: Ürün kısa sürede yıpranıyor ve deliniyor.

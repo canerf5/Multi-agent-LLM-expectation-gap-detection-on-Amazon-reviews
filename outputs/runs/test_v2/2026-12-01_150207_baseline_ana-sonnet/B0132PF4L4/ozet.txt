@@ -1,0 +1,16 @@
+ASIN:         B0132PF4L4
+gap_var:      Evet
+gap_tipleri:  Renk, Dayanıklılık, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Renk: yorum 1, 4, 8, 9 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 6, 7, 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 5, 10 | sayfa iddiası: 'PU Leather embroidered Upper'
+ana_risk:     Sayfa 'PU Leather embroidered Upper' diyerek malzeme vaat ediyor, ancak müşteriler botların plastik kokulu, karton gibi sert ve gerçek deri olmayan bir malzemeden yapıldığını belirtiyor; ayrıca renk ve topuk/taban dayanıklılığı konusunda sayfada bilgi yok.
+öneriler:
+  - [Renk | ekle] Renk seçeneklerinin gerçek rengini yansıtan fotoğraflar ekle ve tan renginin kırmızımsı/turuncu tonda olabileceğini belirten bir not yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 8, 9: Tan/kahverengi gösterilen bot gerçekte turuncu, kırmızımsı veya rusty orange renkte geliyor.
+  - [Dayanıklılık | ekle] Sayfaya topuk ve taban yapıştırma/bağlantı yapısı ile kullanım amacı bilgisini ekle; yoğun kullanımda topuk ve tabanın ayrılabildiğine dair uyarıyı belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 7, 13, 14: Topuk birkaç gün veya iki kullanımda düştü, taban sökülüp ayrıldı.
+  - [Malzeme | değiştir] Malzemeyi 'sentetik PU, gerçek deri değildir; nefes almaz, sert ve plastik hissi/kokusu olabilir' şeklinde açıkça belirt.
+      sayfa: 'PU Leather embroidered Upper' | müşteri: Yorum 5, 10: Gerçek deri değil, plastik kokuyor, ayaklar terliyor; karton gibi sert hissediliyor.

@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "54% Cotton, 38% Polyester, 8% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "shaped from smooth, stretch fabric",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Available in three lengths: short, regular, and tall",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Model is 5'11\" and wearing size Small, Regular",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "creates a put-together look that's equally lounge-worthy",
+      "iddia_turu": "genel"
+    }
+  ]
+}

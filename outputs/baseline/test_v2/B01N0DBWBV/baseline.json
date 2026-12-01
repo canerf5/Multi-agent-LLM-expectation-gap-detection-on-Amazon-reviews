@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Active Battery Life: 6+ Hours."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "designed to fit comfortably in your ear or worn around your neck"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında 6 saatlik pil ömrü iddiası var, ancak kullanıcılar 1-2 saatten fazla dayanmadığını belirtiyor; ayrıca konforlu oturuş iddiası da kullanıcılar tarafından desteklenmiyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Active Battery Life: 6+ Hours.",
+      "musteri_deneyimi": "Yorum 1, 4: Pil ömrü 1-2 saatten fazla gitmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Pil ömrü hakkında daha net bilgi ver; 'Gerçek kullanımda 1-2 saat dayanıyor' notunu ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "designed to fit comfortably in your ear or worn around your neck",
+      "musteri_deneyimi": "Yorum 3: Uygun bir oturuş sağlamıyor, sürekli düşüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Uygun oturuş hakkında daha net bilgi ver; 'Bazı kullanıcılar için uygun oturuş sağlamayabilir' notunu ekle."
+    }
+  ]
+}

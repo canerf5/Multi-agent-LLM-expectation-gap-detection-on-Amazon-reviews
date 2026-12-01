@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Indestructible Steel Toe Sneakers"
+    }
+  ],
+  "ana_risk": "Sayfa \"Indestructible Steel Toe Sneakers\" diyor, ancak müşteriler tabanın birkaç haftada dağıldığını (tabanlık parçalanması) ve ayakkabının kısa sürede yıprandığını/yırtıldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Indestructible Steel Toe Sneakers",
+      "musteri_deneyimi": "Yorum 2, 3: Tabanlık iki hafta içinde parçalandı; birkaç kullanımdan sonra konfor azaldı, sol ayakkabı alttan yırtılmaya başladı.",
+      "islem": "kaldır",
+      "duzeltme": "Başlıktaki \"Indestructible\" ifadesini kaldır; yerine tabanlığın ve taban dikişinin uzun süreli kullanımda aşınabileceğini belirten gerçekçi bir ifade ekle, tabanlık değiştirilebilir olduğunu belirt."
+    }
+  ]
+}

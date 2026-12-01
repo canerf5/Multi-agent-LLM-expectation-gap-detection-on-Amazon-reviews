@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Because of the different measurement methods, the data will have a deviation about 1-3cm, The size char is only reference."
+    }
+  ],
+  "ana_risk": "Sayfa beden tablosundaki sapmanın yalnızca yaklaşık 1-3 cm olduğunu söylerken müşteriler 3 beden büyük sipariş etmelerine rağmen elbisenin çok küçük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Because of the different measurement methods, the data will have a deviation about 1-3cm, The size char is only reference.",
+      "musteri_deneyimi": "Yorum 2, 4: Elbise çok küçük geliyor; 3 beden büyük sipariş verilmesine rağmen küçük kaldı, yanlış beden gönderildi.",
+      "islem": "değiştir",
+      "duzeltme": "1-3 cm sapma ifadesini kaldır; yerine 'Kalıp küçük geliyor, beden tablosuna güvenmeyip birkaç beden büyük sipariş vermeniz veya ölçülerinizi göndererek özel ölçü seçmeniz önerilir' uyarısını yaz."
+    }
+  ]
+}

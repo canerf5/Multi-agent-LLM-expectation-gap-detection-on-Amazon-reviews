@@ -1,0 +1,30 @@
+ASIN:         B0BLVSW8KS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 12, 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 5 | sayfa iddiası: '✔ Thick fur lining and top fur keep your feet warm in cold weather ,featuring 200g thermolite insulation rated to -25F.'
+  - Kalite: yorum 3, 7, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok, oysa müşteriler botların bir beden ya da daha fazla büyük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıbın büyük olduğunu belirten bir uyarı ekle: 'Kalıp büyük; normal ayakkabı numaranızdan bir ila bir buçuk beden küçük sipariş etmeniz önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 12, 13, 14: Botlar büyük geliyor; normal numaradan bir ila bir buçuk beden küçük sipariş etmek gerekiyor.
+  - [Malzeme | değiştir] '-25F' sıcaklık derecesi iddiasını kaldır veya yumuşat; hangi koşullarda ne kadar sıcak tuttuğunu belirt ve kalın çorap kullanımı önerisini ekle.
+      sayfa: '✔ Thick fur lining and top fur keep your feet warm in cold weather ,featuring 200g thermolite insulation rated to -25F.' | müşteri: Yorum 2, 5: Botlar ayakları sıcak tutmadı, kalın çorap gerekti, ayaklar üşüdü.
+  - [Kalite | ekle] Gerçek ürün fotoğraflarını (burun içi astar, dikişler, taban) ekle ve iç astar yapısı ile işçilik detaylarını açıkla.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 7, 9: Ürün ucuz yapılmış, iç astar burun kısmında kıvrılıp bunuyor, kalitesiz üretim.
+
+ASIN:         B00MDU0XCA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 7, 8, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 11, 15 | sayfa iddiası: '100% Synthetic'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok, oysa birçok müşteri ayakkabının küçük ve dar geldiğini yaşıyor; ayrıca ayakkabı sert ve katı bulunuyor, sayfada ise yalnızca '100% Synthetic' yazıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp küçük ve dar; bir beden büyük sipariş etmeniz önerilir.' Yarım numara olmadığını da belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5, 7, 8, 13: Ayakkabı küçük ve dar geliyor, ayağa girmiyor; müşteriler en az bir beden büyük sipariş etmeyi öneriyor.
+  - [Malzeme | değiştir] '100% Synthetic' ifadesinin yanına malzemenin sert/katı yapıda olduğunu ve uzun süre giyimde rahatsız edebileceğini belirten bir not ekle; üst malzemenin esnekliği hakkında bilgi ver.
+      sayfa: '100% Synthetic' | müşteri: Yorum 11, 15: Ayakkabı çok sert ve katı, giymesi zor ve ayakları acıtıyor.

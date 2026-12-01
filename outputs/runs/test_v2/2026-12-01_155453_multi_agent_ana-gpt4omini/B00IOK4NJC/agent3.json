@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Cole Haan's innovative Grand.OS technology keeps you comfortable from desk to dinner"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Cole Haan's innovative Grand.OS technology keeps you comfortable from desk to dinner' iddiasında bulunuyor, ancak müşteriler kalite beklentisinin karşılanmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Cole Haan's innovative Grand.OS technology keeps you comfortable from desk to dinner",
+      "musteri_deneyimi": "Kalite beklentiyi karşılamıyor; Yorum 2, 3",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili daha net bilgi verin; ürünün dayanıklılığı ve konforu hakkında detay ekleyin."
+    }
+  ]
+}

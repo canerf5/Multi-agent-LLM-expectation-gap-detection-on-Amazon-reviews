@@ -1,0 +1,5 @@
+ASIN:         B08C1G4PNY
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

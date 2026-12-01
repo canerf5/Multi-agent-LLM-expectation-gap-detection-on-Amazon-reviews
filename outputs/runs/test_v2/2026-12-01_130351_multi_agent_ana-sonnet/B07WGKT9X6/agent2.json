@@ -1,0 +1,32 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok ince ve dayanıksız hissettiriyor; giyilince esneyip şeffaf/beyaz çizgili görünüyor, kışlık değil",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden tablosu ABD ölçüleriyle uyumsuz; üç beden büyük alınmasına rağmen çok küçük geliyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün kot görünümlü jegging değil, düz tayt; reklam yanıltıcı, giyilince kot deseni kayboluyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

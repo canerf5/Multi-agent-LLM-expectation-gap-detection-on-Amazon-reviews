@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp ve genişlik konusunda bilgi yok; müşteriler ayakkabının burun kısmında dar geldiğini ve ayağı sıkıp acıttığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 5, 7: Ayakkabı burun bölgesinde çok dar; ayağı sıkıyor, kesiyor ve su toplamasına yol açıyor. Normal genişlikte ayağı olanlar bile şikayetçi.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalıp uyarısı ekle: 'Kalıp burun bölgesinde dardır; geniş veya normal-geniş ayaklar için bir beden büyük alınması önerilir.' Ayrıca ayakkabının genişlik bilgisini ve bir beden tablosunu ekle."
+    }
+  ]
+}

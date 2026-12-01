@@ -1,0 +1,77 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık",
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        11
+      ],
+      "sayfa_iddiasi": "We manufacture our tees to be the best super soft high quality shirts."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        7,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        12
+      ],
+      "sayfa_iddiasi": "the fitted tees are slim fit so order a larger shirt if you're between sizes"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6,
+        13
+      ],
+      "sayfa_iddiasi": "Poly/Cotton Blend"
+    }
+  ],
+  "ana_risk": "Sayfa, yüksek kaliteli tişörtler vaat ediyor ancak müşteriler dikişlerin çarpık olduğunu ve kumaşın kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "We manufacture our tees to be the best super soft high quality shirts.",
+      "musteri_deneyimi": "Yorum 1, 11: Dikişler çarpık ve yan dikişler dönmüş.",
+      "islem": "değiştir",
+      "duzeltme": "Dikişlerin kalitesi hakkında daha net bilgi verin ve kontrol süreçlerini açıklayın."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability.",
+      "musteri_deneyimi": "Yorum 2, 7, 14, 15: Yıkama sonrası grafikler bozuldu.",
+      "islem": "değiştir",
+      "duzeltme": "Yıkama talimatlarını net bir şekilde belirtin ve grafiklerin dayanıklılığı hakkında bilgi ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "the fitted tees are slim fit so order a larger shirt if you're between sizes",
+      "musteri_deneyimi": "Yorum 4, 12: Beden küçük geldi, beklenenden daha dar.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçüleri hakkında daha net bilgi verin ve beden tablosu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Poly/Cotton Blend",
+      "musteri_deneyimi": "Yorum 6, 13: Kumaş kalitesi düşük, ince ve şeffaf.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha detaylı bilgi verin ve ince kumaş uyarısı ekleyin."
+    }
+  ]
+}

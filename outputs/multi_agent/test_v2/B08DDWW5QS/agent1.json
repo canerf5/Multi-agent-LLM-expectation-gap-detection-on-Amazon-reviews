@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "75% Cotton, 23% Polyester, 1% Nylon, 1% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft Breathable Cotton",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Durable Reinforced Heel & Toe",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "rugged durability",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Stain Resister Foot Bottom",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Dickies delivers the right work socks for every worker at every job.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Dickies delivers the most complete work sock solution – covering more consumer needs with more products, in more categories than any other Work line.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Dickies Work Socks are built with purpose to deliver superior comfort and performance on and off the job.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        15
+      ],
+      "sayfa_iddiasi": "Our hooded sweatshirt is made of superbly textured faux fur fabric, which is soft and warm, providing you with a soft skin feel and a warm wearing sensation."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "Loose casual and fashionable shape, adapt to all kinds of body."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "High Quality Workmanship"
+    }
+  ],
+  "ana_risk": "Sayfa kumaşı yumuşak, sıcak tutan faux fur olarak vaat ederken müşteriler kumaşın ince ve hafif olduğunu, sıcak tutmadığını ve fotoğrafta kalın göründüğünü söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Our hooded sweatshirt is made of superbly textured faux fur fabric, which is soft and warm, providing you with a soft skin feel and a warm wearing sensation.",
+      "musteri_deneyimi": "Yorum 7, 15: Kumaş ince ve hafif, sıcak tutmuyor; fotoğrafta kalın ve bol görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft and warm' ifadesini kaldırıp kumaşın ince ve hafif olduğunu belirt; kumaş kalınlığı bilgisini ekle, mevsim için sıcak tutma konusunda gerçekçi bir uyarı yaz (ince yapıdadır, tek başına çok sıcak tutmaz)."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Loose casual and fashionable shape, adapt to all kinds of body.",
+      "musteri_deneyimi": "Yorum 1, 3: Kapüşonun boyun kısmı yok, bağcıklar boyunda duruyor; oturuş rahatsız edici ve garip.",
+      "islem": "değiştir",
+      "duzeltme": "'Adapt to all kinds of body' ifadesini kaldır; kapüşonun boyun kısmının olmadığını, bağcıkların boyun hizasında durduğunu açıkla ve kapüşon yakasını gösteren yakın çekim görsel ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "High Quality Workmanship",
+      "musteri_deneyimi": "Yorum 6, 8: Yeni ürün cebinde delik ile geldi.",
+      "islem": "kaldır",
+      "duzeltme": "'High Quality Workmanship' genel ifadesini sayfadan kaldır; yerine cep ve dikiş detaylarını gösteren yakın çekim görseller ekle."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Rubber"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca kauçuk malzemeden söz ederken müşteriler çok güçlü kauçuk/plastik kokusu yaşıyor; ayrıca sayfada dayanıklılık konusunda bilgi yok ve bot kısa sürede çatlıyor veya yırtılıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Rubber",
+      "musteri_deneyimi": "Yorum 2, 4: Kauçuk/plastik kokusu çok güçlü, dolabı ve odayı kaplıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Rubber\" ifadesini, ürünün kauçuk malzemeden yapıldığını ve ilk kullanımda güçlü kauçuk/plastik kokusu olabileceğini belirten bir notla değiştir."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5: Bot birkaç hafta/ay içinde, yaklaşık 20 kullanımdan az sürede çatlıyor, yırtılıyor veya ikiye ayrılıyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya dayanıklılık uyarısı ekle: kauçuk yapı sık kullanımda kısa sürede çatlayabilir veya yırtılabilir. Bakım ve saklama önerilerini de ekle."
+    }
+  ]
+}

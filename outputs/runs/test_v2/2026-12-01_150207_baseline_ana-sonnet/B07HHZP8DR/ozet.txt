@@ -1,0 +1,10 @@
+ASIN:         B07HHZP8DR
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün beden tablosuna göre beklenenden çok küçük ve dar geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya beden tablosu ve kalıp uyarısı ekle: 'Kalıp çok dar ve küçük geliyor; normal bedeninizden en az bir beden büyük sipariş etmeniz önerilir.' Tabloya göğüs, karın ve boy ölçülerini ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Ürün beklenenden çok küçük geliyor; XL göğüs ve karında dar ve kısa kaldı, bir beden büyük alınan ürün bile olmadı, beden tablosuna güvenilmedi.

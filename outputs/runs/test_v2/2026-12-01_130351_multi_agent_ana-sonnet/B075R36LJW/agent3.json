@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "X-Large"
+    }
+  ],
+  "ana_risk": "Sayfa X-Large beden vaat ediyor, ancak müşteriler XL bedenin çok küçük geldiğini ve kalıbın junior/genç bedeni gibi olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "X-Large",
+      "musteri_deneyimi": "Yorum 1, 4: XL beden çok küçük geliyor, kalıp junior/genç bedeni gibi",
+      "islem": "değiştir",
+      "duzeltme": "X-Large ifadesinin yanına kalıp uyarısı ekle: 'Kalıp küçük; bedenin junior/genç bedeni gibi oturduğu belirtiliyor, bir beden büyük alınması önerilir.'"
+    }
+  ]
+}

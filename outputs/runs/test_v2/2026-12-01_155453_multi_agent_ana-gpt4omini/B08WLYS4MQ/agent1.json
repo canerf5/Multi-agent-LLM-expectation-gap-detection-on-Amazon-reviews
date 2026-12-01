@@ -1,0 +1,59 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "50% cotton / 50% polyester long-sleeve pull-over hoodie.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Our shirts are machine washable.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Pull On closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "this pull-over hoodie with the Hogwart’s house crest across the chest.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "100% Satisfaction is guaranteed!",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "If you are unsatisfied with our product, we will replace it or refund you immediately.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "All of our products are officially licensed and 100% authentic.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Each one of our designs are officially licensed and 100% authentic.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "The designs are created by our incredibly talented in house graphic art team who often hand draw and illustrate each hoodie design.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Exclusive custom, collectible, and 100% authentic die-cut stickers come with every hoodie.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çoraplar çok küçük/dar geliyor, ayak, topuk veya bilek üzerinden geçmiyor, yetişkine göre değil",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden tutarsız; aynı paketteki çiftlerin ölçüsü birbirinden farklı, bazı çiftler çok dar",
+      "yorum_numaralari": [
+        6,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Çoraplar ince, yün çorap için yeterince kalın değil",
+      "yorum_numaralari": [
+        5,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "İlk kullanımdan sonra parçalanıyor",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Çoraplarda içeride çok sayıda iplik var, ayakta iz bırakıyor ve tırnak takılıyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz yapılmış, kalitesiz",
+      "yorum_numaralari": [
+        5,
+        7,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "8 çift sipariş edilmiş, 7 çift gelmiş (eksik ürün)",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Satıcıdan yanıt alınamıyor, değişim yapılamıyor; iade süresi geçmiş",
+      "yorum_numaralari": [
+        1,
+        13
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

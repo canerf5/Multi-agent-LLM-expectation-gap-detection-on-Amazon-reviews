@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Textile",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Thong flip-flop with multicolor stacked EVA midsole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Thong flip-flop with multicolor stacked EVA midsole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "For more than 20 years on rivers, in canyons, and across the trails of the great outdoors, athletes and enthusiasts have traveled the globe comfortably and confidently in Teva footwear.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Teva is an authentic icon in the outdoor industry.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Teva supports the outdoor athletic lifestyle and remains committed to innovation in outdoor performance footwear",
+      "iddia_turu": "genel"
+    }
+  ]
+}

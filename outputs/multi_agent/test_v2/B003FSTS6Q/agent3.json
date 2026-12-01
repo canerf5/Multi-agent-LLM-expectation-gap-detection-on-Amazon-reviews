@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "durable sole ensures that her steps are steady"
+    }
+  ],
+  "ana_risk": "Dayanıklılık iddiası var, ancak müşteriler düğmelerin ilk günden koptuğunu ve ürünlerin iki ayda parçalanmaya başladığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "durable sole ensures that her steps are steady",
+      "musteri_deneyimi": "Yorum 2, 3: Düğmeler ilk günden koptu",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında 'Düğmelerin kalitesi kontrol edilmiştir; ilk günden kopma yaşanmamalıdır' ifadesi eklenmeli."
+    }
+  ]
+}

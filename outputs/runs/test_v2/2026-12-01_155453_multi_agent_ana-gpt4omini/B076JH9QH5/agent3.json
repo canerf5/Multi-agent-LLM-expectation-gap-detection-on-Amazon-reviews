@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Cow Suede"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Cow Suede' malzeme iddiasında bulunuyor ancak müşteriler yapay malzeme kullanıldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Cow Suede",
+      "musteri_deneyimi": "Yorum 2, 3, 4: Gerçek yün değil, yapay malzeme kullanılmış.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme açıklamasında 'Gerçek yün değil, yapay malzeme kullanılmış' ifadesini ekleyin."
+    }
+  ]
+}

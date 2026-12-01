@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "5-9 US, Please refer to the size chart below carefully before purchase."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "soft padded insole"
+    }
+  ],
+  "ana_risk": "Sayfa \"soft padded insole\" vaat ederken müşteriler tabanlığın sert olduğunu ve arka kısmın sert halatının ayak bileğini yaraladığını söylüyor; ayrıca ayakkabılar beklenenden büyük ve geniş geliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "5-9 US, Please refer to the size chart below carefully before purchase.",
+      "musteri_deneyimi": "Yorum 1, 2, 5: Ayakkabı önerilen bedende büyük ve geniş geliyor, ayak içinde kayıyor; yarım beden büyük hissediliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden bölümüne \"Kalıp geniş ve yarım beden büyük geliyor; yarım beden küçük almanız önerilir\" notunu ekle ve beden tablosunu bu uyarıyla birlikte göster."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "soft padded insole",
+      "musteri_deneyimi": "Yorum 6: Tabanlık sert. Yorum 4: Arka kısım sert halattan yapılmış ve ayak bileğini yaraladı.",
+      "islem": "değiştir",
+      "duzeltme": "\"soft padded insole\" ifadesini tabanlığın gerçek sertliğini yansıtacak şekilde düzelt ve arka kısmın sert örgülü halat/jüt olduğunu, ilk kullanımlarda ayak bileğini sürtebileceğini belirten bir not ekle."
+    }
+  ]
+}

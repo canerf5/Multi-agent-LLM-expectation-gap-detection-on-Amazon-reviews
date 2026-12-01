@@ -1,0 +1,14 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Because this piece of clothing material is thin, so it is transparent, please know before buying",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "The print on the dresses may vary a little from the picture;the color of the belts on the dresses may also vary.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

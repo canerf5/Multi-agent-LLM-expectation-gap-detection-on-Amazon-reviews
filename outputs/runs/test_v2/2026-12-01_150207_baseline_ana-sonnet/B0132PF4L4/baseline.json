@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Renk",
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        1,
+        4,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        6,
+        7,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "PU Leather embroidered Upper"
+    }
+  ],
+  "ana_risk": "Sayfa 'PU Leather embroidered Upper' diyerek malzeme vaat ediyor, ancak müşteriler botların plastik kokulu, karton gibi sert ve gerçek deri olmayan bir malzemeden yapıldığını belirtiyor; ayrıca renk ve topuk/taban dayanıklılığı konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 8, 9: Tan/kahverengi gösterilen bot gerçekte turuncu, kırmızımsı veya rusty orange renkte geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Renk seçeneklerinin gerçek rengini yansıtan fotoğraflar ekle ve tan renginin kırmızımsı/turuncu tonda olabileceğini belirten bir not yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 7, 13, 14: Topuk birkaç gün veya iki kullanımda düştü, taban sökülüp ayrıldı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya topuk ve taban yapıştırma/bağlantı yapısı ile kullanım amacı bilgisini ekle; yoğun kullanımda topuk ve tabanın ayrılabildiğine dair uyarıyı belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "PU Leather embroidered Upper",
+      "musteri_deneyimi": "Yorum 5, 10: Gerçek deri değil, plastik kokuyor, ayaklar terliyor; karton gibi sert hissediliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzemeyi 'sentetik PU, gerçek deri değildir; nefes almaz, sert ve plastik hissi/kokusu olabilir' şeklinde açıkça belirt."
+    }
+  ]
+}

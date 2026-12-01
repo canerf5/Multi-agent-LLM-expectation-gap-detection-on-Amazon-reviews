@@ -1,0 +1,14 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B01N3S8E2Y",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 4,
+  "sure_duvar_sn": 6.157,
+  "time": "2026-12-01T15:15:45+00:00"
+}

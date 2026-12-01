@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "Various sizes optionable: Different size options, S, M, L, XL, XXL are available for customers."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "Comfy to wear: Material Cute Graphic T-Shirt is blended cotton which is breathable, soft and delivers a soothing feeling when customers wear it."
+    }
+  ],
+  "ana_risk": "Ürün sayfasında farklı beden seçenekleri olduğu belirtiliyor, ancak müşteriler ürünün küçük veya dar geldiğini bildiriyor; ayrıca kalitenin düşük olduğu şikayetleri var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Various sizes optionable: Different size options, S, M, L, XL, XXL are available for customers.",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 7: Ürün küçük veya dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalıbının küçük geldiğine dair uyarı ekleyin; 'Kalıp küçük, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Comfy to wear: Material Cute Graphic T-Shirt is blended cotton which is breathable, soft and delivers a soothing feeling when customers wear it.",
+      "musteri_deneyimi": "Yorum 3, 5, 8: Kalite düşük, malzeme rahatsız edici.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili daha net bilgi verin; 'Kalite standartları yüksek değil, dikkatli inceleyin.'"
+    }
+  ]
+}

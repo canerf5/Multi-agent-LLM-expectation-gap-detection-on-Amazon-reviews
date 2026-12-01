@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "A make you feel better sandal with two-toned good looks you can wear all day, glossy uppers, bold colors, and a streamlined silhouette."
+    }
+  ],
+  "ana_risk": "Sayfa 'a make you feel better sandal with two-toned good looks you can wear all day, glossy uppers, bold colors, and a streamlined silhouette' diye genel bir vaat sunuyor, ancak müşteriler parlak renkli kısımların çatladığını/soyulduğunu ve burun bandının birkaç hafta veya ay içinde koptuğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "A make you feel better sandal with two-toned good looks you can wear all day, glossy uppers, bold colors, and a streamlined silhouette.",
+      "musteri_deneyimi": "Yorum 1, 3, 4: Parlak/beyaz renkli kısım birkaç ay içinde çatlayıp soyuluyor, burun bandı çatlıyor veya 34 gün sonra kopuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'glossy uppers' ve 'you can wear all day' ifadelerini yumuşat; parlak renkli (beyaz/siyah) modellerde üst yüzey kaplamasının zamanla çatlayıp soyulabileceği ve burun bandının dayanıklılığıyla ilgili bir not ekle."
+    }
+  ]
+}

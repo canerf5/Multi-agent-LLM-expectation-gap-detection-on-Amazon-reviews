@@ -1,0 +1,13 @@
+ASIN:         B07432Y6R9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 6, 10, 15 | sayfa iddiası: 'A Warm Embrace — This heavyweight coat comes with a slightly longer silhouette and a loose fit.'
+  - Kalite: yorum 3, 5, 9, 10, 11, 12, 13, 14 | sayfa iddiası: 'This shapely windproof parka also combines the contemporary casual style.'
+ana_risk:     Sayfa, ürünün bedeni ve kalıbı hakkında doğru bilgi vermiyor; birçok müşteri, beklediklerinden daha küçük veya dar geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'A Warm Embrace — This heavyweight coat comes with a slightly longer silhouette and a loose fit.' | müşteri: Yorum 1, 2, 4, 6: Çok küçük geliyor, kalıp dar.
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha net bilgi verilmeli; kalite kontrolü yapılmalı.
+      sayfa: 'This shapely windproof parka also combines the contemporary casual style.' | müşteri: Yorum 3, 5, 9, 10, 11, 12, 13, 14: Kalite kötü, dikişler ve fermuar sorunlu.

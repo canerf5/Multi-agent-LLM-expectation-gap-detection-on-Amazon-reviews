@@ -1,0 +1,16 @@
+ASIN:         B08C6C6T8S
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 4, 9, 10, 12 | sayfa iddiası: 'made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit'
+  - Beden/Kalıp: yorum 5, 8 | sayfa iddiası: 'available in different colors in 3 sizes (Small W4-6/M2-4, Medium W7-9/M5-8, and Large W10+/M 9+)'
+  - Dayanıklılık: yorum 11, 15 | sayfa iddiası: 'are machine washable'
+ana_risk:     Sayfa Large beden için M 9+ numara aralığını vaat ederken müşteriler 9-10 numara ayağa çorabın bir beden küçük geldiğini ve giyilemediğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına kalıp uyarısı ekle: kalıp dar geliyor, 9-10 numara ayak için bir beden büyük alınması önerilir.
+      sayfa: 'available in different colors in 3 sizes (Small W4-6/M2-4, Medium W7-9/M5-8, and Large W10+/M 9+)' | müşteri: Yorum 5, 8: Tek beden küçük geliyor; 9-10 numara ayağa sığmıyor, giyilemiyor.
+  - [Malzeme | değiştir] Yumuşak ve rahat vurgusunu ayırıcı bölgesi için kullanma; ayırıcıların kalınlığı bilgisini ekle ve ilk kullanımda parmak arasında sıkışma, acıma veya morarma olabileceğini, kısa süre giyilerek alışılması gerektiğini belirt.
+      sayfa: 'made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit' | müşteri: Yorum 1, 2, 4, 9, 10, 12: Parmak arası ayırıcılar çok kalın/büyük; parmak arasında acıtıyor, morartıyor, dolaşımı kesiyor, takması ve tutması zor.
+  - [Dayanıklılık | değiştir] Makinede yıkanabilir ifadesini somut yıkama talimatıyla değiştir (yıkama şekli ve dikişlere, parmak kısımlarına dikkat notu ekle) ve parmak bölgesindeki dikişlerin sökülebildiğini belirt.
+      sayfa: 'are machine washable' | müşteri: Yorum 11, 15: Birkaç kullanımdan sonra dikişler söküldü, parmak kısımları ve kumaş dağıldı.

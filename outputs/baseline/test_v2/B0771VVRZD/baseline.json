@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Junior fit ladies' Tank Top. Please check the detailed size information from our size chart at the images."
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbı konusunda bilgi veriyor; ancak müşteriler bu konuda sorun yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Junior fit ladies' Tank Top. Please check the detailed size information from our size chart at the images.",
+      "musteri_deneyimi": "Yorum 2, 4: 2XL bedeni büyük geliyor ve büyük göğüsler için yeterli kapama sağlamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının küçük geldiğine dair uyarı ekleyin; 'Beden kalıbı küçük, bir beden büyük almanız önerilir.'"
+    }
+  ]
+}

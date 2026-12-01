@@ -1,0 +1,53 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        6,
+        7,
+        10,
+        11,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        5,
+        6,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "It's a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy."
+    }
+  ],
+  "ana_risk": "Beden ve kalıp hakkında bilgi yok, ancak müşteriler ürünün çok küçük olduğunu ve beklediklerinden daha düşük kaliteli bir malzeme ile karşılaştıklarını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 6, 7, 10, 11, 13, 14: Çok küçük ve yanlış beden geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden ölçülerinin yanı sıra, kalıp hakkında daha net bilgi verin; 'kalıp dar, bir beden büyük almanız önerilir' gibi bir not ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "It's a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy.",
+      "musteri_deneyimi": "Yorum 1, 2, 5, 6, 9, 12: Malzeme çok ince ve kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'malzeme ince, altına bir tişört giymeniz gerekebilir' gibi bir not ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B0B1QC5XKW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.'
+ana_risk:     Sayfa 'Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.' diyerek beden tablosu vaat ediyor, ancak müşteriler sweater'ın belirtilen bedenden belirgin şekilde küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosuna 'Kalıp küçük gelmektedir; normal bedeninizden bir beden büyük sipariş etmeniz önerilir' uyarısı ekle ve bol/oversize isteyenler için daha büyük beden alınması gerektiğini belirt.
+      sayfa: 'Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.' | müşteri: Yorum 1, 2: Ürün çok küçük geliyor; XXL bedeni sıkı oturdu, sayfadaki öneriye göre alınan beden küçük geldi ve bir beden büyüğü gerekti.

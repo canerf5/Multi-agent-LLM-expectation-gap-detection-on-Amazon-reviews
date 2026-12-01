@@ -1,0 +1,10 @@
+ASIN:         B07TJ72HZ8
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 3, 4, 5 | sayfa iddiası: 'Designed to protect kids body from injury. Effectively protect your shoulders, chest, ribs & back in sports activities.'
+ana_risk:     Sayfa "Designed to protect kids body from injury. Effectively protect your shoulders, chest, ribs & back in sports activities." diyerek koruma vaat ediyor, ancak müşteriler dolgunun birkaç yıkama veya kullanım sonrası parçalanıp topaklandığını ve ürünün sezon boyunca dayanmadığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya yıkama ve bakım uyarısı ekle: dolgular sık yıkamada parçalanıp topaklanabilir; sık kullanımda ürünün ömrünün kısa olabileceği ve dolgu dayanıklılığına dair bilgi belirtilsin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4, 5: Dolgular birkaç yıkamada, bir el yıkamasında veya iki antrenmanda parçalanıyor, içeride topaklanıyor; ürün sezonu çıkarmıyor.

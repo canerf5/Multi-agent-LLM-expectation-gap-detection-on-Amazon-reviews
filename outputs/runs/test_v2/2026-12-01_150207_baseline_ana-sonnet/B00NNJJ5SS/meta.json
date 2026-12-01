@@ -1,0 +1,14 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "şu gap tipleri için öneri yok: ['Malzeme', 'Kalite']"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B00NNJJ5SS",
+  "split": "test_v2",
+  "run_id": "2026-12-01_150207_baseline_ana-sonnet",
+  "n_reviews": 14,
+  "sure_duvar_sn": 31.413,
+  "time": "2026-12-01T12:11:12+00:00"
+}

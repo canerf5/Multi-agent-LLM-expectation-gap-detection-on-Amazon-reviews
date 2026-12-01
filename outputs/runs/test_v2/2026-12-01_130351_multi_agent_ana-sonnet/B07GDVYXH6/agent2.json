@@ -1,0 +1,63 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kenarlardaki elastik bant esnemiyor, sert, kaba ve tahriş edici",
+      "yorum_numaralari": [
+        1,
+        4,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Sayfada pamuk yazmasına rağmen ürün %92 polyester, %8 spandex çıkıyor",
+      "yorum_numaralari": [],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor, normal bedene göre dar; en büyük beden bile sıkıyor",
+      "yorum_numaralari": [
+        6,
+        7,
+        9,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kısa sürede dikişler söküldü, elastik bozuldu, parçalandı",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel olarak ucuz ve kötü işçilik, düzgün yapılmamış",
+      "yorum_numaralari": [
+        2,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün string/tanga değil, beklenen iç çamaşırı tipi değil",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

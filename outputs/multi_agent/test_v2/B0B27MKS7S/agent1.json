@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "certified free from over 100 harmful chemicals by Oeko-Tex Standard 100",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Hand-me-down lasting quality",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Prewashed fabric for added softness and minimal shrinkage",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "A kimono-style crossover neck and side snaps make it a breeze to get baby in and out of these solid and printed bodysuits.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Stretches gently around diapers and feels like new wash after wash.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

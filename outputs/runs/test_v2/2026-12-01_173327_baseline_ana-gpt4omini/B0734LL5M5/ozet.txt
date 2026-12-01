@@ -1,0 +1,13 @@
+ASIN:         B0734LL5M5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 5 | sayfa iddiası: 'It Fits Great if You Refer to the Size Measurements before Ordering.'
+  - Malzeme: yorum 4, 5 | sayfa iddiası: '73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts'
+ana_risk:     Ürün sayfasında beden ölçülerinin doğru olduğu iddia ediliyor, ancak müşteriler ürünün çok büyük geldiğini belirtiyor; ayrıca kumaş kalitesi de bekleneni karşılamıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin yanı sıra, 'kalıp büyük; bir beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'It Fits Great if You Refer to the Size Measurements before Ordering.' | müşteri: Yorum 2, 3, 5: Ürün çok büyük geldi.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'kumaş kalitesi düşük, dikkatli inceleyin' uyarısı ekleyin.
+      sayfa: '73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts' | müşteri: Yorum 4, 5: Kumaş kalitesi kötü ve ucuz.

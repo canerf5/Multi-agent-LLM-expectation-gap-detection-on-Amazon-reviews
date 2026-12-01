@@ -1,0 +1,16 @@
+ASIN:         B094YKNG3Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 11, 15 | sayfa iddiası: 'Available in whole and half sizes in two widths'
+  - Malzeme: yorum 7, 12, 13 | sayfa iddiası: 'The orthotic insole provides arch and heel support thanks to awardwinning Orthaheel technology, but its easily removed to allow for custom orthotics.'
+  - Dayanıklılık: yorum 2, 14 | sayfa iddiası: 'a leather or printed suede upper gives the Spark Minna a fashionable durability'
+ana_risk:     Sayfa "The orthotic insole provides arch and heel support thanks to awardwinning Orthaheel technology, but its easily removed to allow for custom orthotics." diyerek ortopedik destek vaat ederken müşteriler kemer desteğinin yetersiz olduğunu, ayrıca ayakkabının (geniş seçenekte bile) dar ve alçak burunlu geldiğini ve kısa sürede yıprandığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genişlik seçeneklerinin yanına şu notu ekle: "Burun kısmı dar ve alçak; geniş ayaklar için yarım beden büyük ve geniş (wide) model önerilir." Ayrıca burun kutusu yüksekliği/genişliği bilgisini ekle.
+      sayfa: 'Available in whole and half sizes in two widths' | müşteri: Yorum 1, 4, 11, 15: Ayakkabı dar, burun kısmı alçak ve sıkışık; geniş ayaklı müşteriler parmaklarının yayılamadığını söylüyor, biri yarım beden büyük ve C/D geniş numaraya geçmek zorunda kaldı.
+  - [Malzeme | değiştir] Destek iddiasını yumuşat; plantar fasiit gibi yüksek destek ihtiyacı olanlar için kemer desteğinin hafif/orta düzeyde olduğunu ve yılan desenli malzemenin sert olabileceğini belirten bir not ekle, takma tabanın özel ortopedik tabanla değiştirilebileceğini vurgula.
+      sayfa: 'The orthotic insole provides arch and heel support thanks to awardwinning Orthaheel technology, but its easily removed to allow for custom orthotics.' | müşteri: Yorum 7, 12, 13: Kemer desteği yetersiz, topuğa fazla geride; parmakla bastırınca destek çöküyor. Yorum 13'te ayrıca yılan desenli malzeme sert ve rahatsız edici bulundu.
+  - [Dayanıklılık | kaldır] "fashionable durability" ifadesini sayfadan kaldır; yerine topuk ve taban aşınmasına dair kullanım ömrü ve bakım bilgisini ekle.
+      sayfa: 'a leather or printed suede upper gives the Spark Minna a fashionable durability' | müşteri: Yorum 2, 14: Topuklar birkaç ay hafif kullanımda aşındı, yanda delik oluştu, topuktaki deri soyuldu, 4 kullanımda belirgin aşınma görüldü.

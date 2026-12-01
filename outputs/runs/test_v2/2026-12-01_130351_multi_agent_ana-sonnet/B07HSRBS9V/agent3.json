@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Fleece"
+    }
+  ],
+  "ana_risk": "Sayfa ürünü \"Fleece\" olarak tanıtıyor, ancak müşteriler polar kumaşın ince ve ucuz hissettirdiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Fleece",
+      "musteri_deneyimi": "Yorum 1, 2: Polar/kumaş ince ve ucuz hissettiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Fleece\" ifadesini kumaşın ince yapısını yansıtacak şekilde değiştir (ör. \"ince dokulu polar\") ve kumaş kalınlığı/gramaj bilgisini ekle; kalın ve yoğun bir kumaş beklentisi yaratacak ifadeleri kaldır."
+    }
+  ]
+}

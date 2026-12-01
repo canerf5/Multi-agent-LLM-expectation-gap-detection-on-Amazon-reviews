@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Womens Satin Dresses Size is different from the normal size, Please refer our size information."
+    }
+  ],
+  "ana_risk": "Sayfa 'Womens Satin Dresses Size is different from the normal size, Please refer our size information.' diyerek yalnızca genel bir uyarı veriyor ve kalıbın ne kadar küçük geldiğini belirtmiyor; müşteriler elbiseyi küçük/dar bulduklarını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Womens Satin Dresses Size is different from the normal size, Please refer our size information.",
+      "musteri_deneyimi": "Yorum 2, 3: Elbise küçük geliyor, çok dar oturuyor; bir beden büyük alınması gerektiği düşünülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Belirsiz beden uyarısını 'Kalıp küçük geliyor; bir beden büyük almanız önerilir' şeklinde değiştir ve sayfaya beden tablosu ekle."
+    }
+  ]
+}

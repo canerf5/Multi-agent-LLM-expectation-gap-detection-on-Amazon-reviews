@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        5,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Covered elastic waist stretches for non-binding fit."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "High-stitch density, so it lasts longer, without pilling."
+    }
+  ],
+  "ana_risk": "Beden ve kalite ile ilgili ciddi sorunlar var; sayfa, esnek bel bandı ile rahat bir oturuş vaat ediyor ama müşteriler bu konuda şikayetçi.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Covered elastic waist stretches for non-binding fit.",
+      "musteri_deneyimi": "Yorum 1, 2, 5, 7, 8: Bedenler çok büyük veya çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu gözden geçirip doğru ölçüleri ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "High-stitch density, so it lasts longer, without pilling.",
+      "musteri_deneyimi": "Yorum 3, 9, 10: Kalite düşük, dikişler kötü ve ürün çabuk yıpranıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesi hakkında daha net bilgi verin ve dikişlerin dayanıklılığına dair güvence ekleyin."
+    }
+  ]
+}

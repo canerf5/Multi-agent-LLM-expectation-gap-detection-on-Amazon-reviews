@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "Relaxed/Generous fit means this is as comfortable as it gets"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "100% Mulberry Silk (19mm thickness)"
+    }
+  ],
+  "ana_risk": "Relaxed/Generous fit iddiası var, ancak müşteriler beden ölçüsünün küçük geldiğini belirtiyor; ayrıca 100% Mulberry Silk iddiası var ama kumaş kalitesi beklenenden düşük bulunmuş.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Relaxed/Generous fit means this is as comfortable as it gets",
+      "musteri_deneyimi": "Yorum 1: Beden ölçüsü küçük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçüsü hakkında daha net bilgi verin; 'Beden ölçüsü küçük geldi' uyarısını ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Mulberry Silk (19mm thickness)",
+      "musteri_deneyimi": "Yorum 2: Kumaş kalitesi beklenenden düşük.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi beklenenden düşük' uyarısını ekleyin."
+    }
+  ]
+}

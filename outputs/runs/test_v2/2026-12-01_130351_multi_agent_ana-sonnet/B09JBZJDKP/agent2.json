@@ -1,0 +1,108 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ucuz görünüyor, ince, hafif ve dayanıksız/pamuksu hissediyor; ceket için fazla ince, yapısız ve plastik parlaklıkta",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        13,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel olarak kötü kalite ve kötü işçilik, ucuz yapılmış",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Astar ceketten uzun, alttan sarkıyor; işçilik özensiz",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp garip: arkadan kısa, kollar uzun, genel olarak kutu gibi",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Düğmeler şıngırdıyor, gürültülü",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Siyah değil, koyu gri tonunda geldi",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün açıklaması ve fotoğraftan farklı; iç astar siyah değil yeşil-altın desenli",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Blazer çevrimiçi açıklandığı gibi değil",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Çirkin/bayağı görünüyor, kişisel beğeni",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün kötü kokulu, küf kokusu; depodan kullanılmış/bekletilmiş gibi geldi",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": null,
+      "ozet": "Paketleme güvensiz, siparişler teslim edilmedi, para iadesi alınamadı",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

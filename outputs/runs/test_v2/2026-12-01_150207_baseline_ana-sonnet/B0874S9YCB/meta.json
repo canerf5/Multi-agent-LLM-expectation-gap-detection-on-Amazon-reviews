@@ -1,0 +1,14 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 13 hem Malzeme hem Beden/Kalıp için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B0874S9YCB",
+  "split": "test_v2",
+  "run_id": "2026-12-01_150207_baseline_ana-sonnet",
+  "n_reviews": 15,
+  "sure_duvar_sn": 24.675,
+  "time": "2026-12-01T12:42:01+00:00"
+}

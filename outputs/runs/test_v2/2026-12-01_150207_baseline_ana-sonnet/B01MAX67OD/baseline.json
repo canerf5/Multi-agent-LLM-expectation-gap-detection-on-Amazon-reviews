@@ -1,0 +1,32 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün 1-2 beden küçük geldiğini, özellikle tişörtün çok dar ve kısa, pantolonun kısa olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 5, 6, 9: Ürün çok küçük geliyor; 2T, 3T ve hatta 4 beden çocuklara dar/kısa kaldı, tişört çok küçük, pantolon kısa. Yorum 1'de 2 beden büyük alınması öneriliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Ürün küçük kalıplıdır; 1-2 beden büyük almanız önerilir.' Ayrıca tişört ve pantolon için beden-ölçü tablosu ekle ve tişörtün dar/kısa, pantolonun kısa kaldığı notunu yaz."
+    }
+  ]
+}

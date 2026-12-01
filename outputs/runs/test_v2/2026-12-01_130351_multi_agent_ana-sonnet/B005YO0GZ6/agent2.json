@@ -1,0 +1,23 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": null,
+      "ozet": "Kot üzerindeki whiskering (solmuş görünüm) tasarımı beğenilmedi; tek renk isteniyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor; normal beden alınmasına rağmen pantolon dar ve küçük, 8 numara 4 numara gibi, paça skinny gibi",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

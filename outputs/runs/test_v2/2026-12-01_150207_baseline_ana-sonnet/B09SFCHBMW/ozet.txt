@@ -1,0 +1,13 @@
+ASIN:         B09SFCHBMW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 8, 9, 11, 15 | sayfa iddiası: 'LONGER - Full length to cover you from head to toe. Ideal mens robe for men 5 ft 7 in or taller.'
+  - Malzeme: yorum 2, 4, 5, 6, 14 | sayfa iddiası: '100% Polyester'
+ana_risk:     Sayfa "Ideal mens robe for men 5 ft 7 in or taller" diyerek boy aralığı vaat ederken müşteriler kolların birden fazla bedende çok kısa kaldığını bildiriyor; ayrıca "100% Polyester" kumaşın yıkamada ve kullanımda yoğun tüy/lif döktüğünü ve topaklandığını yaşıyorlar.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Ideal for men 5 ft 7 in or taller" ifadesini düzelt; kolların tüm bedenlerde aynı uzunlukta olduğunu ve kolların kısa kalabileceğini belirt, kol uzunluğu ölçüsünü beden tablosuna ekle ve büyük beden almanın kol boyunu uzatmadığını yaz.way
+      sayfa: 'LONGER - Full length to cover you from head to toe. Ideal mens robe for men 5 ft 7 in or taller.' | müşteri: Yorum 3, 8, 9, 11, 15: Kollar kısa kalıyor (bilekten 5-6 inç yukarıda, 3 inç kısa, 5'9" boyda ve M gömlek bedeninde bile); büyük beden alınca kol uzamıyor, sadece gövde genişliyor.
+  - [Malzeme | ekle] Kumaşın ilk kullanımlarda ve yıkamada tüy döktüğünü ve topaklanabildiğini belirten bir uyarı ekle; diğer çamaşırlardan ayrı yıkama notu ekle.
+      sayfa: '100% Polyester' | müşteri: Yorum 2, 4, 5, 6, 14: Kumaş yoğun tüy/lint döküyor, yıkamada topaklanıyor ve her yere bulaşıyor.

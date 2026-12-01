@@ -1,0 +1,13 @@
+ASIN:         B00E8FPZ9O
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'the supple, washable and breathable upper molds effortlessly around your foot for a super-natural fit'
+  - Malzeme: yorum 1, 4, 6 | sayfa iddiası: 'UniFly resilient cushioning softens landings and stabilizes takeoffs'
+ana_risk:     Sayfa ayağa kolayca uyum sağlayan 'super-natural fit' vaat ederken müşteriler burun kısmının ve kalıbın dar olduğunu, ayrıca tabanın (kemer) yeterli destek vermediğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Super-natural fit' ifadesini yumuşatıp kalıp notu ekle: 'Kalıp ve burun kısmı dardır; geniş ayaklar için uygun olmayabilir.'
+      sayfa: 'the supple, washable and breathable upper molds effortlessly around your foot for a super-natural fit' | müşteri: Yorum 3, 5: Kalıp ve burun kısmı dar geliyor.
+  - [Malzeme | değiştir] Destek iddiasını netleştir ve şu notu ekle: 'Kemer desteği sınırlıdır; yüksek kemerli kullanıcılar ek tabanlık düşünmeli.'
+      sayfa: 'UniFly resilient cushioning softens landings and stabilizes takeoffs' | müşteri: Yorum 1, 4, 6: Yüksek kemerli kullanıcılar dahil müşteriler yeterli destek/kemer desteği bulamadı.

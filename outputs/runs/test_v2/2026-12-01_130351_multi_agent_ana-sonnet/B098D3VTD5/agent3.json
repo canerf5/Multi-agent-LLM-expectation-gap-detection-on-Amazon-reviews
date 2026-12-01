@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp uyarısı konusunda bilgi yok, müşteriler botun normal numaradan 1 numara küçük geldiğini; \"100% Leather\" ifadesine rağmen derinin ucuz, plastik gibi ve keskin kokulu olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 8: Bot normal numaradan 1 numara küçük oturuyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden bölümüne kalıp uyarısı ekle: \"Kalıp dar/küçük; normal numaranızdan bir beden büyük almanız önerilir.\""
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Yorum 1, 7: Deri ucuz ve kalitesiz hissettiriyor, plastik gibi ve keskin kokulu.",
+      "islem": "değiştir",
+      "duzeltme": "\"100% Leather\" ifadesini deri türünü ve yüzey işlemini belirten şekilde değiştir (ör. hangi deri/kaplama olduğu) ve derinin başlangıçta sert hissedebileceği ile hafif kokusu olabileceği notunu ekle."
+    }
+  ]
+}

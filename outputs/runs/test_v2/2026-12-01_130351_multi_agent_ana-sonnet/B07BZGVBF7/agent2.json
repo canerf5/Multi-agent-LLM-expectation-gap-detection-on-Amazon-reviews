@@ -1,0 +1,100 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Tabandaki çiçek/desen kaplaması kısa süre kullanımda soyuluyor, ayağa yapışıyor",
+      "yorum_numaralari": [
+        4,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ürün kısa sürede (iki kullanımda taban ayrıldı, bir ayda parçalandı) bozuluyor",
+      "yorum_numaralari": [
+        6,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Dar/küçük geliyor, numara beklenenden küçük kalıyor",
+      "yorum_numaralari": [
+        1,
+        5,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bant/kayış ayağı sıkıyor, parmak arası ve yüksek ayak üstünü acıtıyor",
+      "yorum_numaralari": [
+        7,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kemer desteği yok, taban yumuşak/destek vermiyor, tutuş zayıf",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün ağır ve hantal",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün hasarlı/defolu geldi",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz görünümlü, orijinal Clarks değil taklit gibi",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Uzun kullanımda tepe bandı kabarcık yaptı, sağ ayakkabıda ayak yana kayıyor",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Tasarımı beğenmedim, genel memnuniyetsizlik",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

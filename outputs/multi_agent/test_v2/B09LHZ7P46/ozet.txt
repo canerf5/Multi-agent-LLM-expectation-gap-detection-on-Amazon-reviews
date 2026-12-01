@@ -1,0 +1,13 @@
+ASIN:         B09LHZ7P46
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2, 3, 5, 6, 8, 10, 14, 15 | sayfa iddiası: 'machine washable without shrinking or bleeding color'
+  - Beden/Kalıp: yorum 9, 11, 12 | sayfa iddiası: 'FITS TRUE TO SIZE'
+ana_risk:     Ürün sayfasında 'FITS TRUE TO SIZE' ve 'machine washable without shrinking or bleeding color' iddiaları var, ancak müşteriler ürünün hasarlı geldiğini ve beklenenden küçük veya büyük olduğunu bildiriyor.
+öneriler:
+  - [Kalite | değiştir] Ürünün kalitesiz olduğu ve hasarlı geldiği bilgisi eklenmeli.
+      sayfa: 'machine washable without shrinking or bleeding color' | müşteri: Yorum 1, 2, 3, 5, 6, 8, 10, 14, 15: Ürün ilk günden itibaren hasarlı geldi veya çabuk bozuldu.
+  - [Beden/Kalıp | değiştir] Bedenin küçük veya büyük geldiği bilgisi eklenmeli.
+      sayfa: 'FITS TRUE TO SIZE' | müşteri: Yorum 9, 11, 12: Ürün beklenenden küçük veya büyük geldi.

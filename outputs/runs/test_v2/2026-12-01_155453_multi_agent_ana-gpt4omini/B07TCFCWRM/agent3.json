@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "Foam sole"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada 'Foam sole' iddiası var, ancak tabanların kısa sürede çatladığı ve ayrıldığı belirtiliyor; bu durum malzeme kalitesiyle çelişiyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Foam sole",
+      "musteri_deneyimi": "Yorum 1, 2, 7, 8, 9, 10, 11, 12: Tabanlar kısa sürede çatladı ve ayrıldı.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Foam sole' ifadesinin yanına 'Ancak bazı kullanıcılar tabanların kısa sürede çatladığını bildirmektedir.' notunu ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5: Sırt kısmı çok dar, giyemiyorum.",
+      "islem": "ekle",
+      "duzeltme": "Sayfada beden kalıbı hakkında daha fazla bilgi ekleyin; 'Sırt kısmı dar olabilir, lütfen bedeninizi kontrol edin.'"
+    }
+  ]
+}

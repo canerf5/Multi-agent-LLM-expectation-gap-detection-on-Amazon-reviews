@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "This Trina Turk, one-piece bathing suit oozes sophistication, with a straight bandeau cut that hits just off the shoulder to create a flattering frame at the top."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Kalite iddiası var, ancak ürünün hasarlı veya defolu geldiği belirtiliyor; beden kalıbı da bazı müşteriler için sorun oluşturmuş.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "This Trina Turk, one-piece bathing suit oozes sophistication, with a straight bandeau cut that hits just off the shoulder to create a flattering frame at the top.",
+      "musteri_deneyimi": "Yorum 1, 4: Ürün hasarlı geldi.",
+      "islem": "kaldır",
+      "duzeltme": "Ürün sayfasındaki kalite iddiasını kaldır."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 5: Beden kalıbı sorunlu; bazıları büyük veya dar bulmuş.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi ver; 'kalıp dar; bir beden büyük almanız önerilir' gibi bir not ekle."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B08YDKRQSJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 9, 10 | sayfa iddiası: 'The style is ankle length.The inseam length is about 30 inch.'
+  - Malzeme: yorum 3, 6, 13 | sayfa iddiası: '81%Polyester 13%Cotton 6%Spandex'
+  - Kalite: yorum 1, 4, 8, 11 | sayfa iddiası: 'Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.'
+ana_risk:     Sayfa 'The style is ankle length.The inseam length is about 30 inch.' diyor, ancak müşteriler pantolonun paçalarının çok kısa geldiğini, kumaşın ince ve tayt/eşofman gibi olduğunu ve ilk günden işçilik hataları olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Boy bilgisini 'paçalar kısa/bilek üstü kalabilir, uzun boy tercih edenler dikkat etsin' uyarısıyla güncelle ve beden bazında gerçek içdikiş ölçüsünü gösteren bir beden tablosu ekle.
+      sayfa: 'The style is ankle length.The inseam length is about 30 inch.' | müşteri: Yorum 5, 9, 10: Pantolon paçaları çok kısa geliyor, bilekte kısa kalıyor, 'Capri şort' gibi duruyor.
+  - [Malzeme | değiştir] Kumaş kalınlığı/gramaj bilgisini ekle; kumaşın ince ve esnek, tayt benzeri bir yapıda olduğunu ve açık renklerde cep izinin görünebileceğini belirt.
+      sayfa: '81%Polyester 13%Cotton 6%Spandex' | müşteri: Yorum 3, 6, 13: Kumaş ince, eşofman/tayt gibi görünüyor, cepler pantolonun dışından görünüyor; klasik chino dokusunda değil.
+  - [Kalite | kaldır] Kalite güvencesi iddiasını sayfadan kaldır; yerine ürünün uygun fiyatlı bir segment olduğunu ve dikiş/işçilik beklentisini dürüstçe yansıtan ifade koy.
+      sayfa: 'Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.' | müşteri: Yorum 1, 4, 8, 11: Kemer biti ve dikişler ilk kullanımda söküldü, ürün ucuz ve kalitesiz geldi, ütü yanığı vardı, etiket yoktu.

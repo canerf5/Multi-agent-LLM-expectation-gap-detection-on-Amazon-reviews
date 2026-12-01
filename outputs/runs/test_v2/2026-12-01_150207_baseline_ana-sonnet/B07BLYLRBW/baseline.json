@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        6,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "High-stitch density, so it lasts longer, without pilling."
+    }
+  ],
+  "ana_risk": "Sayfa \"High-stitch density, so it lasts longer, without pilling.\" diyor, ancak müşteriler dikişlerin söküldüğünü ve ilk yıkamadan önce kasık dikişlerinde delik oluştuğunu bildiriyor; ayrıca sayfada beden/kalıp bilgisi yok ve ürün etiketteki bedenden çok büyük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 6, 7, 8: Pantolon çok bol ve büyük geliyor; \"4T yazıyor ama aslında XS boys\" gibi etiket bedeni gerçek bedene uymuyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya beden tablosu ekle ve kalıbın etiket bedeninden büyük geldiğini belirt; müşteriler bol/büyük geldiğini söylüyor, bu yüzden bir beden küçük almanın değerlendirilebileceği notunu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "High-stitch density, so it lasts longer, without pilling.",
+      "musteri_deneyimi": "Yorum 3, 9, 10: Dikişler söküldü, kasık dikişlerinde ilk yıkamadan önce delik çıktı, dikiş kötü atılmış.",
+      "islem": "değiştir",
+      "duzeltme": "\"High-stitch density, so it lasts longer\" ifadesini kaldır veya yumuşat; kasık ve diğer dikiş yerlerinin dayanıklılığı konusunda kesin söz veren cümleyi, \"pilling'e karşı dirençli kumaş\" gibi yalnızca kumaşı anlatan bir ifadeyle değiştir."
+    }
+  ]
+}

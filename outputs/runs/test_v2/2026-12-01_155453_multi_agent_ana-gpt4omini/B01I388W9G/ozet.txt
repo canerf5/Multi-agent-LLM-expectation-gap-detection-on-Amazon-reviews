@@ -1,0 +1,10 @@
+ASIN:         B01I388W9G
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün oturuşu ile ilgili bilgi vermiyor; ancak müşteriler ürünün çok büyük ve garip oturduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürünün kalıbının büyük olduğu ve oturuşunun garip olabileceğine dair uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Ürün çok büyük ve garip oturuyor.

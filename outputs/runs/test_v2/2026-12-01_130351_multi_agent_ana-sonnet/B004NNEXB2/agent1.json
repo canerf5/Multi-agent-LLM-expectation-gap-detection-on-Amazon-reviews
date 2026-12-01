@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Leather",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Manmade sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Heel measures approximately 1.25\"",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "A cushioned footbed, rounded toe, and demi-wedge heel make a sophisticated combination for everyday wear.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Trotters has been dedicated to creating high-quality women's footwear with appealing looks and exceptional comfort.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "the softest leathers, high-tech cushioning, and flexible soles",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Trotter's develops a separate last (the form around which the leather is shaped) for each size and width.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "So every pair feels like it was made just for you.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "With over 60 different sizes to choose from in most shoes, Trotter's promises you the largest selection of sizes and widths for even the hardest to fit foot.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Trotters brings you exceptional quality and comfort in every pair of shoes designed.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

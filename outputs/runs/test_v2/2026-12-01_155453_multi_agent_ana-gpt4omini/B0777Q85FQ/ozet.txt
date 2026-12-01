@@ -1,0 +1,13 @@
+ASIN:         B0777Q85FQ
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 5, 6 | sayfa iddiası: 'Viscose'
+  - Beden/Kalıp: yorum 9, 10 | sayfa iddiası: 'Fits sizes 2-12.'
+ana_risk:     Sayfa, Viscose malzeme iddiasında bulunuyor ancak müşteriler ürünün ince ve dayanıksız olduğunu belirtiyor; ayrıca beden kalıbının küçük olduğu şikayetleri var.
+öneriler:
+  - [Malzeme | değiştir] Malzeme açıklamasında 'Viscose' ifadesinin yanında 'ince ve dayanıksız' olduğu bilgisi eklenmeli.
+      sayfa: 'Viscose' | müşteri: Ürün ince ve dayanıksız, çok çabuk hasar görüyor.
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli.
+      sayfa: 'Fits sizes 2-12.' | müşteri: Ürün beden olarak küçük, bir beden büyük alınmalı.

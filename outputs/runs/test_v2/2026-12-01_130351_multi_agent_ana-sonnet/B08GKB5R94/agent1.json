@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Make of soft and stretchy comfortable fabric material",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Slim fit, casual style,great for pairing it with leggings, trousers, high waist shorts, jeans, or skinny pants for daily wear",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size Recommendation: Please refer to size chart which we provide image (not amazon's)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Round neck twist front crop top,short sleeve summer tee shirt",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Please note that the pattern of each garment may be different due to process problems,and there may be color differences due to different screen resolutions",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "there may be color differences due to different screen resolutions",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün ucuz görünüyor ve kalitesi düşük.",
+      "yorum_numaralari": [
+        1,
+        7,
+        8,
+        10,
+        12,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bedenler uyumsuz, büyük veya yanlış numara.",
+      "yorum_numaralari": [
+        2,
+        4,
+        5,
+        11,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ürün kalitesi düşük, çabuk bozuluyor.",
+      "yorum_numaralari": [
+        6,
+        9,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Açıklamada malzeme kalitesi belirtilmemiş.",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

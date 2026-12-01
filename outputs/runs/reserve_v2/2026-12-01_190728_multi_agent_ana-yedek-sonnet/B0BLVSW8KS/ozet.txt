@@ -1,0 +1,16 @@
+ASIN:         B0BLVSW8KS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 12, 13, 14 | sayfa iddiası: 'Heel height: 0.51" , Shoe Height: 13.19", Boot opening of size 8 : 16.14"'
+  - Malzeme: yorum 2, 5 | sayfa iddiası: 'Thick fur lining and top fur keep your feet warm in cold weather ,featuring 200g thermolite insulation rated to -25F.'
+  - Kalite: yorum 3, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa kalın kürk astar ve -25F'ye kadar 200g thermolite yalıtım vaat ederken müşteriler botun yeterince sıcak tutmadığını, ayaklarının üşüdüğünü söylüyor.
+öneriler:
+  - [Malzeme | değiştir] Sıcak tutma ve -25F yalıtım derecesi iddiasını yumuşat; botun çok soğuk havada ayakları yeterince sıcak tutmayabileceğini belirten bir not ekle.
+      sayfa: 'Thick fur lining and top fur keep your feet warm in cold weather ,featuring 200g thermolite insulation rated to -25F.' | müşteri: Yorum 2, 5: Bot yeterince sıcak tutmuyor, ayaklar üşüyor.
+  - [Beden/Kalıp | ekle] Ölçü satırının yanına 'Kalıp büyük; 1-2 numara küçük bir beden almanız önerilir' uyarısı ekle.
+      sayfa: 'Heel height: 0.51" , Shoe Height: 13.19", Boot opening of size 8 : 16.14"' | müşteri: Yorum 1, 4, 12, 13, 14: Bot kalıbı 1-2 numara büyük geliyor, ayak içinde kayıyor.
+  - [Kalite | ekle] Gerçek ürün fotoğraflarını ve dikiş/işçilik yakın çekimlerini ekle; üst malzeme ve astar yapısını açıkça yaz, böylece beklenti gerçek ürünle uyumlu olsun.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 9: Ürün ucuz yapılmış, kalitesiz işçilik hissi veriyor.

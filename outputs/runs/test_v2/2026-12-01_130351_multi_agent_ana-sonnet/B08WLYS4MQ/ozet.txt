@@ -1,0 +1,16 @@
+ASIN:         B08WLYS4MQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 6, 9, 13, 14, 15 | sayfa iddiası: 'We offer sizes small – 5XL shirts depending on availability.'
+  - Dayanıklılık: yorum 1, 11, 12 | sayfa iddiası: 'Our shirts are machine washable. Tumble dry low.'
+  - Görsel: yorum 8, 10 | sayfa iddiası: 'Show your school pride in this pull-over hoodie with the Hogwart’s house crest across the chest.'
+ana_risk:     Sayfa small–5XL beden aralığı sunduğunu ve ürünün makinede yıkanabildiğini vaat ederken, müşteriler ürünün çok küçük geldiğini, baskının kısa sürede soyulduğunu ve baskının fotoğraftaki konumdan farklı olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ifadesine kalıbın küçük geldiği uyarısını ekle: 'Kalıp küçük; bir veya birkaç beden büyük almanız önerilir.' Beden tablosunu gerçek ürün ölçüleriyle güncelle.
+      sayfa: 'We offer sizes small – 5XL shirts depending on availability.' | müşteri: Yorum 3, 4, 5, 6, 9, 13, 14, 15: Ürün çok küçük geliyor, beden tablosu yanıltıcı, bir veya birkaç beden büyük alınmalı.
+  - [Dayanıklılık | değiştir] Bakım talimatına baskının korunması için uyarı ekle: 'Tersine çevirip yıkayın, baskıyı ütülemeyin' ve baskının yıkamada soyulabileceğini belirt.
+      sayfa: 'Our shirts are machine washable. Tumble dry low.' | müşteri: Yorum 1, 11, 12: Baskı bir yıkamada veya birkaç haftada soyuluyor, ürün boncuklanıyor.
+  - [Görsel | değiştir] Ürün fotoğrafını gerçek baskı konumunu gösterecek şekilde güncelle ve baskının göğüste yüksek konumlandığını, ürüne göre hafif kayabileceğini açıklamaya yaz.
+      sayfa: 'Show your school pride in this pull-over hoodie with the Hogwart’s house crest across the chest.' | müşteri: Yorum 8, 10: Baskı fotoğraftakinden farklı konumda; yüksek veya merkezden kaymış, cebe ya da kapüşon açıklığına taşıyor.

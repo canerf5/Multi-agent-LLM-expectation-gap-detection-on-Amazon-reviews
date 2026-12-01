@@ -1,0 +1,108 @@
+{
+  "tag": "agent1:B00ZT0BF6E",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4574,
+    "output_tokens": 1161,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3551,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0140111,
+  "sure_sn": 6.205,
+  "created": "2026-12-01T11:56:41+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: EMEM Apparel Girls' Opaque School Uniform Microfiber Footed Tights\n\nFİYAT: $9.99\n\nÖZELLİKLER:\n• MATERIAL: Fine combination of 87% Nylon, 13% Spandex make these opaque microfiber tights smooth, soft & comfortable with a great fit that would not sag.\n• Line Dry\n• SIZING: Size 4-6: Height - 39\"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs. Size 12-14: Height - 52”-60” / Weight – 70-90 Lbs. Size A: Height - 60”-63” / Weight – 90-110 Lbs. Size B: Height - 63”-66” / Weight – 90-125 Lbs.\n• SUPREME COMFORT: Opaque microfiber tights come with a wide plush sewn in waist band that sits comfortably at natural waist. so soft & comfortable & moves freely with your legs.\n• GREAT QUALITY: Carefully designed for long lasting superior quality. opaque and durable, won‘t fade, shrink or be stretched wash after wash.\n• 100% SATISFACTION GUARANTEE: We Are Extremely Confident in The Quality of Our Products, So We Provide 100% Product Replacement Guarantee for Our Customer, If You're Not Satisfied with Your Product, Simply Contact Us for A Full Replacement Within 30 Days of Purchase\n\nAÇIKLAMA: EMEM Apparel Girls' School Uniform Opaque Microfiber Tights STYLE: school uniform opaque microfiber tights. QUANTITY: Each pack includes 1 pair of opaque colored tights. MATERIAL: Fine combination of 87% Nylon, 13% Spandex make these opaque microfiber tights smooth, soft & comfortable with a great fit that would not sag. SIZING: Size 4-6: Height - 38\"\"-45\"\"/ Weight - 38-50 Lbs. Size 6-8: Height - 45\"\"-51\"\"/ Weight - 50-62 Lbs. Size 8-10: Height - 51\"\"-56\"\"/ Weight - 62-74 Lbs. Size 10-14: Height - 56\"\"-62\"\"/ Weight - 74-95 Lbs. Size A: Height - 60\"\"-64\"\" / Weight - 90-120 Lbs. Size B: Height - 64\"\"-66\"\" / Weight - 110-130 Lbs. FEATURES: - wide comfortable sewn in waistband - sits at natural waist, providing full coverage - Thick opaque tights for durability & warmth - great selection of colors - Easy care, follow instructions below CARE INSTRUCTIONS: Laundering is easy & carefree. Machine wash with like colors in warm water, & Hang to dry. That simple!\n\nDETAYLAR:\n- Department: Girls\n- Date First Available: June 17, 2015",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Malzeme",
+        "iddia": "Fine combination of 87% Nylon, 13% Spandex make these opaque microfiber tights smooth, soft & comfortable with a great fit that would not sag.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Fine combination of 87% Nylon, 13% Spandex make these opaque microfiber tights smooth, soft & comfortable with a great fit that would not sag.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "SIZING: Size 4-6: Height - 39\"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs. Size 12-14: Height - 52”-60” / Weight – 70-90 Lbs. Size A: Height - 60”-63” / Weight – 90-110 Lbs. Size B: Height - 63”-66” / Weight – 90-125 Lbs.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Size 6-8: Height - 45\"\"-51\"\"/ Weight - 50-62 Lbs.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "wide plush sewn in waist band that sits comfortably at natural waist",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "sits at natural waist, providing full coverage",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Opaque microfiber tights come with a wide plush sewn in waist band that sits comfortably at natural waist. so soft & comfortable & moves freely with your legs.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "opaque microfiber tights",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Thick opaque tights for durability & warmth",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "Carefully designed for long lasting superior quality.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "opaque and durable, won‘t fade, shrink or be stretched wash after wash.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Renk",
+        "iddia": "won‘t fade, shrink or be stretched wash after wash",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Renk",
+        "iddia": "great selection of colors",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "We Are Extremely Confident in The Quality of Our Products, So We Provide 100% Product Replacement Guarantee for Our Customer",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "If You're Not Satisfied with Your Product, Simply Contact Us for A Full Replacement Within 30 Days of Purchase",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "Each pack includes 1 pair of opaque colored tights.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "Machine wash with like colors in warm water, & Hang to dry.",
+        "iddia_turu": "somut"
+      }
+    ]
+  }
+}

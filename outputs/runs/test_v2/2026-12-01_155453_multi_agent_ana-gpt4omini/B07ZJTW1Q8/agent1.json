@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "SHELL : 100% POLYAMIDE LINING : 100% POLYESTER",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "MEASUREMENTS (Inches) AAWCJL0054 S - Chest : 38 / Shoulder : 16 / Sleeve : 24 / Length : 32 M - Chest : 40 / Shoulder : 17 / Sleeve : 24.5 / Length : 32.5 L - Chest : 42 / Shoulder : 18 / Sleeve : 25 / Length : 33 XL - Chest : 44 / Shoulder : 18.5 / Sleeve : 25.5 / Length : 33.5 2XL - Chest : 46 / Shoulder : 19 / Sleeve : 26 / Length : 34",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Please refer to our image for the size wise.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "MACHINE WASH COLD WITH LIKE COLORS. DO NOT BLEACH. TUMBLE DRY LOW. DO NOT IRON.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Have your outdoors style at the ready with this puffer jacket, the perfect layer for an active lifestyle.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Mid-weight / Non-stretchable / Sherpa lining / Covers hip",
+      "iddia_turu": "genel"
+    }
+  ]
+}

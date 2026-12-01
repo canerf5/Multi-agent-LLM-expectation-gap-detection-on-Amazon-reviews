@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        9
+      ],
+      "sayfa_iddiasi": "STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün geniş bir kalıp sunduğunu iddia ediyor; ancak müşteriler dar ve uyumsuz bir kalıp ile karşılaştıklarını belirtiyorlar.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather.",
+      "musteri_deneyimi": "Yorum 3, 5, 9: Kalıp dar; bir beden büyük alın.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp hakkında daha net bilgi ver; 'Dar kalıp, bir beden büyük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 6, 8: Kalite düşük; pilling sorunu var.",
+      "islem": "ekle",
+      "duzeltme": "Kalite hakkında daha net bilgi ver; 'Ürün, ilk yıkamalarda pilling yapabilir' uyarısı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 6, 8: Malzeme kalitesi düşük; ucuz hissettiriyor.",
+      "islem": "ekle",
+      "duzeltme": "Malzeme hakkında daha net bilgi ver; 'Kumaş kalitesi, beklentileri karşılamayabilir' notu ekle."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B00O972BJ8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: '41 1⁄2"" back length on size medium'
+  - Görsel: yorum 3 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında belirtilen iç cep iddiası ve beden ölçüleri ile ilgili sorunlar var; müşteriler iç cep bulamadıklarını ve bedenlerin yanlış olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin daha net ve doğru bir şekilde belirtilmesi.
+      sayfa: '41 1⁄2"" back length on size medium' | müşteri: Yorum 2: Gerçek beden ölçüsü reklam edilenle uyuşmuyor.
+  - [Görsel | ekle] Ürünün iç cep özelliği hakkında bilgi ekleyin; iç cep yoksa belirtin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: İç cep bekliyordum ama dış cep var.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha fazla bilgi ekleyin; kalite kontrol süreçleri hakkında bilgi verin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Kalite çok kötü, üst cep iç taraftan hasarlı.

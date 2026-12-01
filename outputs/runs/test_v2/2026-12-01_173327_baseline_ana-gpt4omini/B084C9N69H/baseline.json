@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Set includes 2-long sleeve cotton tops paired with light weight fleece pajama pants"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün fleece olduğunu iddia ediyor; ancak müşteriler, ürünün aslında ince pamuk olduğunu belirtiyor ve bu durum ciddi bir uyumsuzluk yaratıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Set includes 2-long sleeve cotton tops paired with light weight fleece pajama pants",
+      "musteri_deneyimi": "Yorum 2, 4: Ürün fleece değil, ince pamuk gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında 'fleece' yerine 'ince pamuk' ifadesi kullanılmalı."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3: Yazın giyilmek için ağır, toksik yanıcı maddeler içeriyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına, 'Ürün yaz ayları için uygun değildir; ağır bir malzemeden yapılmıştır' uyarısı eklenmeli."
+    }
+  ]
+}

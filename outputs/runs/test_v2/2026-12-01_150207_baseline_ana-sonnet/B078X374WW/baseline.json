@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Our socks are made from the highest quality fabrics designed to wick away moisture providing maximum comfort and breathability."
+    }
+  ],
+  "ana_risk": "Sayfa \"Our socks are made from the highest quality fabrics designed to wick away moisture providing maximum comfort and breathability.\" diyerek genel bir kalite vaadi veriyor, ancak müşteriler çoraplarda dikişlerde delik ve içeride gevşek iplikler gibi ilk günden işçilik hataları yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Our socks are made from the highest quality fabrics designed to wick away moisture providing maximum comfort and breathability.",
+      "musteri_deneyimi": "Yorum 1, 4: Çoraplar dikişlerde delikli geldi ve içlerinde çok sayıda gevşek iplik vardı.",
+      "islem": "değiştir",
+      "duzeltme": "\"highest quality\" gibi genel kalite ifadesini kaldır; yerine kumaş içeriği (98% polyester / 2% spandex) ve dikiş yapısı gibi doğrulanabilir bilgilere dayanan nötr bir ifade yaz."
+    }
+  ]
+}

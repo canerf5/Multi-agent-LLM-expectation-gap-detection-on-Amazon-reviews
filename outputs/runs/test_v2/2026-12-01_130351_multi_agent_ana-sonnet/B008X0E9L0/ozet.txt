@@ -1,0 +1,10 @@
+ASIN:         B008X0E9L0
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6 | sayfa iddiası: 'Loose Casual Tunic Shirt'
+ana_risk:     Sayfa ürünü yalnızca genel olarak "Loose Casual Tunic Shirt" diye tanıtırken müşteriler alt kısmın fotoğraftaki gibi bol ve dökümlü olmadığını, büzgülü ve çan şeklinde, hamile bluzu gibi geniş bir siluet verdiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Loose Casual Tunic Shirt" ifadesini kalıbı açıklayan bir ifadeyle değiştir: alt kısım büzgülü, kalıp geniş ve çan şeklinde bir siluet veriyor. Fotoğraflara ürünün gerçek duruşunu gösteren yandan ve önden bir görsel ekle.
+      sayfa: 'Loose Casual Tunic Shirt' | müşteri: Yorum 2, 6: Alt kısım fotoğrafta bol ve dökümlü görünüyor ama gerçekte büzgülü; kalıp geniş siluet veriyor ve hamile bluzu gibi çan şeklinde duruyor.

@@ -1,0 +1,13 @@
+ASIN:         B095VWTWST
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalıbı hakkında bilgi vermiyor; müşteriler kalıbın küçük olduğunu belirtiyor. Ayrıca, ayakkabıların sert olduğu şikayetleri var.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp küçük; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Bu ayakkabılar çok küçük geliyor.
+  - [Malzeme | ekle] Ayakkabıların sert olduğu bilgisini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Ayakkabılar çok sert; giydirmek zor.

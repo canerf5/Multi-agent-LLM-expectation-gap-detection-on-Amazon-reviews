@@ -1,0 +1,13 @@
+ASIN:         B01N0DBWBV
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: 'Active Battery Life: 6+ Hours.'
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'designed to fit comfortably in your ear or worn around your neck'
+ana_risk:     Ürün sayfasında 6 saatlik pil ömrü iddiası var, ancak kullanıcılar 1-2 saatten fazla dayanmadığını belirtiyor; ayrıca konforlu oturuş iddiası da kullanıcılar tarafından desteklenmiyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Pil ömrü hakkında daha net bilgi ver; 'Gerçek kullanımda 1-2 saat dayanıyor' notunu ekle.
+      sayfa: 'Active Battery Life: 6+ Hours.' | müşteri: Yorum 1, 4: Pil ömrü 1-2 saatten fazla gitmiyor.
+  - [Beden/Kalıp | değiştir] Uygun oturuş hakkında daha net bilgi ver; 'Bazı kullanıcılar için uygun oturuş sağlamayabilir' notunu ekle.
+      sayfa: 'designed to fit comfortably in your ear or worn around your neck' | müşteri: Yorum 3: Uygun bir oturuş sağlamıyor, sürekli düşüyor.

@@ -1,0 +1,65 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        5,
+        6,
+        10,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "DESIGNED FOR DURABILITY: All the seams in this hooded onesie are lock stitched for extra strength and provide enough allowance to prevent any tearing."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "high quality materials and superb stitching"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        8,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "FITS TRUE TO SIZE"
+    }
+  ],
+  "ana_risk": "Sayfa dikişlerin \"lock stitched for extra strength\" olduğunu ve yırtılmayı önleyeceğini vaat ederken müşteriler bir-iki yıkama ya da kullanımda dikişlerin söküldüğünü, deliklerin açıldığını ve fermuarın koptuğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "DESIGNED FOR DURABILITY: All the seams in this hooded onesie are lock stitched for extra strength and provide enough allowance to prevent any tearing.",
+      "musteri_deneyimi": "Yorum 2, 5, 6, 10, 14, 15: Bir yıkama veya 1-2 kullanımdan sonra dikişler söküldü, deliklerin açıldı, fermuar koptu ya da iki taraftan çıktı.",
+      "islem": "kaldır",
+      "duzeltme": "\"Designed for durability\", \"extra strength\" ve \"prevent any tearing\" ifadelerini ile \"unrivaled durability\" iddiasını sayfadan kaldır. Yerine dikişlerin ve fermuarın hafif kullanım için uygun olduğunu, kullanıcıların ilk yıkama ve kullanımlarda dikiş sökülmesi ile fermuar kopması bildirdiğini belirten bir not ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "high quality materials and superb stitching",
+      "musteri_deneyimi": "Yorum 1, 3, 7: Ürün delikli veya açık dikişli geldi (kalçada, kasıkta delik; 5 açık dikiş).",
+      "islem": "değiştir",
+      "duzeltme": "\"high quality materials and superb stitching\" ifadesini kaldırıp yerine somut ve doğrulanabilir bir tanım koy. Alıcıya, ürünü ilk giymeden önce dikişleri ve delikleri kontrol etmesi gerektiğini belirten bir uyarı ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "FITS TRUE TO SIZE",
+      "musteri_deneyimi": "Yorum 8, 12, 13: Ürün beklenenden büyük geldi, kalıp bol ve gevşek.",
+      "islem": "değiştir",
+      "duzeltme": "\"FITS TRUE TO SIZE\" ifadesini kaldır. Yerine kalıbın bol olduğunu ve kararsız kalanların bir beden küçük almasının önerildiğini belirten bir not ekle. Ayrıca beden tablosu ekle."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp, kumaş kalınlığı/opaklık ve dayanıklılık konusunda bilgi yok; müşteriler ürünün küçük geldiğini, kumaşın ince ve şeffaf olduğunu ve yıkamada dikiş söküldüğünü ya da delik oluştuğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4, 6: Ürün küçük geliyor, bir beden büyük alınması öneriliyor ve sürekli yukarı çekmek gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya beden tablosu ve 'Kalıp küçük geliyor; bir beden büyük almanız önerilir' notunu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 10, 11: Kumaş çok ince, şeffaf; etiketler bile dışarıdan görünüyor ve eğilmeden içi görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Kumaş kompozisyonu, kalınlığı ve opaklık bilgisini ekle; açık renk/şeffaflık uyarısı ya da eğilme testi görseli ekle; 'bir beden büyük almak şeffaflığı artırabilir' notunu yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 8: Bel bandı ilk yıkamada söküldü; birkaç ay yıkama sonrası delik oluştu.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya yıkama ve bakım talimatını ekle (yıkama sıcaklığı, kurutma) ve bel bandı dikişlerinin yıkamada gevşeyebildiğine dair kullanım notu yaz."
+    }
+  ]
+}

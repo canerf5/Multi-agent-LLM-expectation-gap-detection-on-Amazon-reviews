@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "6.8 oz., 100% Peruvian Pima cotton"
+    }
+  ],
+  "ana_risk": "Sayfa \"6.8 oz., 100% Peruvian Pima cotton\" vaat ederken müşteriler kumaşın Pima pamuk gibi hissettirmediğini söylüyor; ayrıca sayfada beden/kalıp konusunda bilgi yok ve ürün çok büyük ve arkadan uzun geliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 6, 8, 9: Beden çok büyük geliyor (Large için XL/2XL gibi), arka kısım fazla uzun; dışarıda giyilince kötü duruyor. Yorum 6: bir beden küçük sipariş edin. Yorum 8: Small, Medium gibi geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: \"Kalıp bol, bir beden küçük sipariş etmeniz önerilir. Arka boy uzundur; pantolonun içine sokularak giyilmeye daha uygundur.\" Ayrıca beden ve boy ölçü tablosu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Comfort of luxurious Pima cotton",
+      "musteri_deneyimi": "Yorum 5, 7: Kumaş Pima pamuk gibi hissettirmiyor ve diğer Pima gömleklere göre yumuşak değil.",
+      "islem": "kaldır",
+      "duzeltme": "Doğrulanamayan \"luxurious Pima cotton comfort\" gibi yumuşaklık vaadini sayfadan kaldır. Kumaş içeriğini ürün etiketiyle doğrula ve kumaşın dokusunu (piqué örgü, 6.8 oz ağırlık) nesnel olarak tarif et."
+    }
+  ]
+}

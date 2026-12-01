@@ -1,0 +1,16 @@
+ASIN:         B0BL6W8FPV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 2, 8, 9, 13 | sayfa iddiası: 'Safety & Intelligent'
+  - Eksik Bilgi: yorum 6, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün güvenli ve kaliteli olduğunu iddia ediyor; ancak müşteriler, ürünün ısınmadığını, kalitesiz olduğunu ve yanma gibi tehlikeli durumlar yaşadıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp ve beden uyumu hakkında bilgi ekleyin; 'Kalıp dar, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 10, 11: Kalıp küçük, beden uyumsuzluğu var.
+  - [Kalite | değiştir] Güvenlik ve ısıtma sistemi hakkında daha net bilgi verin; 'Ürün, güvenli kullanım için tasarlanmıştır ve aşırı ısınma durumunda otomatik kapanma özelliğine sahiptir.'
+      sayfa: 'Safety & Intelligent' | müşteri: Yorum 1, 2, 8, 9, 13: Ürün güvenli değil, ısınma sorunları var.
+  - [Eksik Bilgi | ekle] Ürün açıklamasında batarya paketi gerekliliği hakkında bilgi ekleyin; 'Batarya paketi dahil değildir, ayrıca satın alınmalıdır.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 15: Batarya paketi gerektiği belirtilmemiş.

@@ -1,0 +1,104 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden büyük geliyor; sipariş edilen/normal bedene göre çok bol, 1-2 beden küçük alınmalı",
+      "yorum_numaralari": [
+        1,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Üst kısım (göğüs) bol, alt/karın kısmı dar; üst ve alt orantısız",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Omuz askısı sürekli omuzdan düşüyor",
+      "yorum_numaralari": [
+        9,
+        12,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kol boyu/kol ucu uzun ve fazla bol, stile uygun değil",
+      "yorum_numaralari": [
+        8,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftaki gibi görünmüyor; kalıp kare, omuz kesimi garip",
+      "yorum_numaralari": [
+        4,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ince ve ucuz hissi veriyor; yumuşak pamuklu görünümde değil",
+      "yorum_numaralari": [
+        3,
+        4,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yan dikişte yırtık/delik ve gevşek dikişlerle geldi; kötü işçilik",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kötü üretilmiş, kalitesiz işçilik",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Vücuda yakışmıyor, gösterişsiz/pötürsüz; beğenilmedi (kişisel zevk)",
+      "yorum_numaralari": [
+        5,
+        6,
+        14
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Paket UPS standardına uymadığı için iade çantası ücreti ödendi, geri ödeme alınamadı",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

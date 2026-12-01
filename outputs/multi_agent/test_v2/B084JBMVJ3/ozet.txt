@@ -1,0 +1,16 @@
+ASIN:         B084JBMVJ3
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 6 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 7 | sayfa iddiası: '90% cotton, 10% lycra'
+  - Dayanıklılık: yorum 4, 5 | sayfa iddiası: 'Reinforced front and back seam, for durability'
+ana_risk:     Malzeme kalitesi iddiası var, ancak kullanıcılar kumaş kalitesinin kötüleştiğini belirtiyor; dayanıklılık iddiası da çelişiyor çünkü pantolon birkaç yıkamadan sonra parçalanıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden seçiminde dikkat edilmesi gerektiği notunu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 6: Pantolonlar çok küçük geliyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; kullanıcıların deneyimlerini yansıtacak şekilde güncelleyin.
+      sayfa: '90% cotton, 10% lycra' | müşteri: Yorum 2, 7: Kumaş kalitesi kötüleşmiş.
+  - [Dayanıklılık | değiştir] Dayanıklılık iddiasını gözden geçirin ve kullanıcıların yaşadığı sorunları dikkate alarak güncelleyin.
+      sayfa: 'Reinforced front and back seam, for durability' | müşteri: Yorum 4, 5: Pantolon birkaç yıkamadan sonra parçalandı.

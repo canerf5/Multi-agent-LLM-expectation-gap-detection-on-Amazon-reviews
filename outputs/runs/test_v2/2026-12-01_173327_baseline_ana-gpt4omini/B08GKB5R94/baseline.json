@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        9,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        7,
+        8,
+        11
+      ],
+      "sayfa_iddiasi": "Make of soft and stretchy comfortable fabric material."
+    }
+  ],
+  "ana_risk": "Sayfa, bedenlerin küçük olduğu konusunda bilgi vermiyor; ancak müşteriler, ürünün çok küçük ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5, 9, 12, 15: Çok küçük ve yanlış beden geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasında bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bedenler küçük, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Make of soft and stretchy comfortable fabric material.",
+      "musteri_deneyimi": "Yorum 4, 7, 8, 11: Kumaş kalitesi düşük, rahatsız ediyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş ince ve hafif, dikkatli yıkanmalıdır.'"
+    }
+  ]
+}

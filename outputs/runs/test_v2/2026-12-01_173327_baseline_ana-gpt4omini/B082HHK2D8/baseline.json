@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "The elastic waistband provides you a comfortable fit and holds up waist area well."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "They're not real jeans but looks exactly like a pair of skinny jeans."
+    }
+  ],
+  "ana_risk": "Beden ve görünüm iddiaları var, ancak müşteriler ürünün kalıbının ve görünümünün beklentileri karşılamadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The elastic waistband provides you a comfortable fit and holds up waist area well.",
+      "musteri_deneyimi": "Yorum 2, 4, 5, 6, 8: Bedenler küçük, kalıp uyumsuz.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu daha net ve detaylı hale getir; kalıp hakkında 'normalden küçük' uyarısı ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "They're not real jeans but looks exactly like a pair of skinny jeans.",
+      "musteri_deneyimi": "Yorum 1, 4: Ürün görünümü jeans gibi değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında görünümün yanıltıcı olabileceğine dair uyarı ekle."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "tag": "agent2:B07CQL7KR2",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5132,
+    "output_tokens": 855,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0115655,
+  "sure_sn": 6.459,
+  "created": "2026-12-01T10:52:51+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Not for me — Definitely a cute style. However, they were warped when I got them. They wouldn't fit my foot properly and hurt my toes. They weren't in a package, just thrown in a box (along with several other items ordered) so that could have caused them to shape incorrectly. Just not a good fit for me.\n\n2) [1★] One Star — Ended up giving them to my sister, very cheap and didn't stay on.\n\n3) [1★] Very poor quality — This shoe was so cheaply made. Even the holes for the buckle were not lined up straight. I sent them back. They were uncomfortable and felt like they would fall apart the first time I wore them.\n\n4) [1★] Poor — Very poor quality... started chipping on the first day of wearing them\n\n5) [2★] Cheap materials — Made of cheap material, the sold degraded within days of receiving them. Was able to return them with no problem.\n\n6) [2★] Generic — For the price they're fine. But they're about as nice as the flip flops you see in the shoe section of Walgreens or cvs. They're pretty cheap looking.\n\n7) [2★] The straps around the heal do not stay on, no matter how tight I make it. — Cute shoes but the strap doesn’t stay around heal.\n\n8) [2★] Cute but not secure on my foot — Shoes felt like they would come off too easily & this mom needs to have a cute shoe, but also a little more secure on the foot than these. Too bad because these are really cute shoes & the price is nice.\n\n9) [2★] Two Stars — The straps are super stretchy.\n\n10) [2★] Fell apart walking down the street. — These sandals are really cute and fairly comfortable for the price. But you definitely get what you pay for. I've worn these shoes 5 or 6 times in the few weeks I've owned them. Tonight the sole literally fell apart as I was walking.\n\n11) [2★] Not at all what I expected... — When I first saw this pair of shoes I thought they were really cute. This is usually the style of sandals that I wear. I like a cross between flip flops and sling backs. I have owned pairs like this in the past so I was thrilled to find it here! I read some reviews and some said the back of the sandal doesn't stay on the heal. I figured that could be a concern depending on every person's foot. So I gave it a shot and bought them. Not at all what I expected. I usually vary from a size 5-6, depending on the shoe. I thought maybe I should get a size 6 and if its too big I can always shorten the strap. When I first put them on they were just too large in every way. I walked in them before shortening the strap, clearly didn't work. Then I shortened the straps as much as I could, still too big. The straps themselves are incredibly flimsy. There is no structure to them. The strap that goes across the knuckles of your toes was just as flimsy as the strap around the heel. Maybe if I had bought a size 5 it could have made it a little better, but not by much. For these shoes to have worked for me they would have needed to be made stronger. So unfortunately I will be returning them.\n\n12) [2★] Two Stars — The black patent leather looks really cheap and the back strap rubs because it's cheap material.\n\n13) [2★] Not for me — Weirdly gap at the sides, so you're looking at the inside of the show instead of the outside . The soles a size smaller than advertised, so your pinky toes hang off the sides. They look okay but they're not at all comfortable.\n\n14) [2★] Two Stars — Cute but didn't fit just right. Too snug.\n\n15) [1★] Ah lord I want a refund! Unsatisfied! I ... — Ah lord I want a refund! Unsatisfied! I don't know if it was during the shipping or what but these slippers cannot even be worn! One foot was defective and it seems as though they were sitting on the shelf and I was the recipient of one foot of stripped strap down to buckle (the left foot) which was also bent! So I cant even wear it! When I put it on I cant even walk it out to get it straightened!",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Kalite",
+        "ozet": "Ürün ucuz yapılmış, genel olarak kalitesiz ve ucuz görünüyor",
+        "yorum_numaralari": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Ucuz malzeme; ucuz görünen vernik/arka kayış ve esnek, zayıf kayışlar",
+        "yorum_numaralari": [
+          5,
+          12,
+          9,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Kısa kullanımda bozuldu: taban günler içinde aşındı/söküldü, ilk gün parçalanma",
+        "yorum_numaralari": [
+          10,
+          5,
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Topuk kayışı yerinde durmuyor, ayakta güvenli durmuyor, ayaktan çıkıyor",
+        "yorum_numaralari": [
+          7,
+          8,
+          2
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabı dar/küçük geliyor, taban bir numara küçük, yanlarda boşluk",
+        "yorum_numaralari": [
+          13,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Seçilen numara her yönden fazla büyük geldi",
+        "yorum_numaralari": [
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Toka delikleri düz hizalı değil",
+        "yorum_numaralari": [
+          3
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Yeni üründe defolu/bükülmüş, kayışı soyulmuş sol ayakkabı geldi",
+        "yorum_numaralari": [
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Paketsiz, kutuya atılmış gönderim nedeniyle ayakkabının şeklinin bozulduğu düşünülüyor",
+        "yorum_numaralari": [
+          1
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kargo/paketleme"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "PLEASE REFER TO THE SIZE CHART IN THE PICTURES FOR A PERFECT FIT! THESE TOPS RUN DIFFERENTLY THAN OTHER BRANDS! Please measure your chest size."
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbının doğru ölçülmesi gerektiğini belirtiyor; ancak müşteriler bedenin küçük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "PLEASE REFER TO THE SIZE CHART IN THE PICTURES FOR A PERFECT FIT! THESE TOPS RUN DIFFERENTLY THAN OTHER BRANDS! Please measure your chest size.",
+      "musteri_deneyimi": "Yorum 1, 3: Beden küçük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının küçük geldiğine dair uyarı ekleyin; 'Beden küçük gelmektedir, lütfen bir beden büyük alınız.'"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B085K33QYV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Eksik Bilgi
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'bilgi yok'
+  - Eksik Bilgi: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden ve kalıp hakkında bilgi vermiyor; müşteriler kalıbın dar olduğunu ve yanlış beden bilgisi aldıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Çok dar geliyor.
+  - [Eksik Bilgi | ekle] 12 yaş için uygun beden bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Yanlış beden bilgisi verildi.

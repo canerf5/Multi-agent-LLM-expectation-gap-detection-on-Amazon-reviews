@@ -1,0 +1,31 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": null,
+      "ozet": "Yeni diye satılan ürün aslında iade edilmiş, giyilmiş ve içinde önceki alıcının iade etiketi vardı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Diğer Ecco'lara göre biraz daha büyük geliyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Fotoğrafta bej görünen ayakkabı gerçekte çok açık gri",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

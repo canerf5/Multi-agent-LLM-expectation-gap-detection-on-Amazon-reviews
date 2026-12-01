@@ -1,0 +1,10 @@
+ASIN:         B0B1QC5XKW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 6 | sayfa iddiası: 'Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.'
+ana_risk:     Sayfada belirtilen beden aralığına uygun gelmediği belirtiliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerini gözden geçirerek daha doğru bilgi verin.
+      sayfa: 'Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.' | müşteri: Yorum 1, 2, 6: Çok küçük geldi.

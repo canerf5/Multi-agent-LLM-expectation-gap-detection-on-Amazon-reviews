@@ -1,0 +1,40 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        7,
+        8,
+        2,
+        5,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "Size: Please refer to the size chart as below before ordering (not amazon size)"
+    }
+  ],
+  "ana_risk": "Sayfa müşterilere beden tablosuna bakarak sipariş vermelerini söylüyor, ancak müşteriler elbisenin tablodaki ölçülerden daha dar geldiğini ve çok kısa durduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size: Please refer to the size chart as below before ordering (not amazon size)",
+      "musteri_deneyimi": "Yorum 1, 4, 7, 8: Kalıp küçük geliyor, beden tablosundan ve normal ölçülerden daha dar; büyük bedenlere olmuyor, göğüs kısmı yetmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosu ifadesinin yanına kalıp uyarısı ekle: 'Kalıp dardır, özellikle göğüs kısmı yetmeyebilir; bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 5, 10, 13: Elbise çok kısa, uzun boylu kişilerde uygunsuz duruyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına elbise boyu bilgisini ekle ve 'Elbise kısa boydur, uzun boylu kişiler için uygun olmayabilir' uyarısını yaz."
+    }
+  ]
+}

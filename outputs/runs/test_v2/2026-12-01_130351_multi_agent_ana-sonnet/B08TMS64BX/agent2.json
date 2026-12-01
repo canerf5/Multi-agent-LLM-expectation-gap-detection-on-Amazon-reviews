@@ -1,0 +1,60 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "İç astarın polyester olduğu ürün açıklamasında belirtilmemiş; müşteri viskon bekliyordu",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Alt bant gevşek geliyor, sürekli yukarı kayıyor ve yerinde durmuyor",
+      "yorum_numaralari": [
+        1,
+        4,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Plastik halka/askı bağlantısı bir hafta içinde, yıkanmadan koptu",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden çok dar geliyor, göğüs kafesini sıkıyor (büyük beden alınmasına rağmen)",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Açıklamada 'çıkarılabilir pedler' yazmasına rağmen pedler dikili ve çıkarılamıyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Tek göğüs (uniboob) görünümü oluşturuyor, kalıp ayrıştırmıyor",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

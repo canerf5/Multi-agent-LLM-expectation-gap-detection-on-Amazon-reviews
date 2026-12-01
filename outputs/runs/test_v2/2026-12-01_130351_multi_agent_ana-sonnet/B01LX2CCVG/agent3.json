@@ -1,0 +1,79 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Note: We have improved our material and size, if you have have big chest, size up would be better"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        3,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        10
+      ],
+      "sayfa_iddiasi": "The collar and striped design on each unit are random"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        5,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "Lightweight, breathable fabric comfortable relaxed fit, this womens tops prefect for your jean, legging or skirt"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca büyük göğüs için bir beden büyük alınmasını önerirken müşteriler ürünün genel olarak 1-2 beden küçük ve dar geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Note: We have improved our material and size, if you have have big chest, size up would be better",
+      "musteri_deneyimi": "Yorum 1, 6, 8, 9: Ürün beden etiketine göre çok küçük ve dar geliyor, 1-2 beden büyük almak gerekiyor",
+      "islem": "değiştir",
+      "duzeltme": "Notu yalnızca büyük göğüs için değil herkes için geçerli olacak şekilde değiştir: 'Kalıp dar; en az bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 11: Gelen ürünün rengi fotoğraftakinden farklı (açık pembe, kahverengi göründü)",
+      "islem": "ekle",
+      "duzeltme": "Renk seçeneklerinin adlarını görsellere uygun şekilde ekle ve ekran/ışık nedeniyle renk tonunun fotoğraftan farklı görünebileceği notunu yaz."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "The collar and striped design on each unit are random",
+      "musteri_deneyimi": "Yorum 4, 10: Fotoğraftaki gibi arkası uzun/asimetrik etek ucu yok; ürün daha kısa ve ön ile arka aynı uzunlukta",
+      "islem": "ekle",
+      "duzeltme": "İddiaya ek olarak etek ucunun ön ve arkada aynı uzunlukta olduğunu belirt ve fotoğraflardan asimetrik/uzun arka etek izlenimini kaldır ya da ürünün gerçek yan ve arka görünümünü ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Lightweight, breathable fabric comfortable relaxed fit, this womens tops prefect for your jean, legging or skirt",
+      "musteri_deneyimi": "Yorum 2, 5, 12, 13: Kumaş ince, tişört gibi pamuklu; fotoğraftaki gibi bol veya ipeksi değil",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş tarifini 'tişört gibi ince pamuklu doku' olarak düzelt, ipeksi/dökümlü izlenim veren ifadeleri kaldır ve kumaş kalınlığı bilgisini ekle."
+    }
+  ]
+}

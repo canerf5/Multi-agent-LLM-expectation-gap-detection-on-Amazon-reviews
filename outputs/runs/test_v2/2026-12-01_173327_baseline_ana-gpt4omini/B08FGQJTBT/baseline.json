@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Regular fit"
+    }
+  ],
+  "ana_risk": "Sayfa 'Regular fit' iddiasında bulunuyor, ancak müşteriler kalıbın küçük ve uzun olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Regular fit",
+      "musteri_deneyimi": "Yorum 1, 2: Kalıp küçük ve uzun geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp hakkında 'Küçük ve uzun; bir beden büyük almanız önerilir' notu ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        10
+      ],
+      "sayfa_iddiasi": "Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        11,
+        12,
+        6,
+        9,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off."
+    }
+  ],
+  "ana_risk": "Sayfa nefes alan, nemi çeken ve gün boyu rahat tutan streç örgü üst ile kolay giyilen esnek bir yaka vaat ederken müşteriler ayaklarının terlediğini, ayak giriş açıklığının dar olduğunu ve kalıbın hem büyük hem küçük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day.",
+      "musteri_deneyimi": "Yorum 4, 10: Nefes almıyor, ayaklar terletiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Nefes alan, nemi çeken, gün boyu rahat' vurgusunu kaldır; yalnızca kumaşın streç örgü olduğunu yaz ve bazı kullanıcıların ayakları terlettiğini bildirdiğini belirten bir not ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: İç tabanlık yerinde durmuyor, yürürken kayıp oynuyor.",
+      "islem": "ekle",
+      "duzeltme": "Çıkarılabilir iç tabanlığın sabitlenmediğini ve yürürken kayabileceğini ürün açıklamasına açıkça yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off.",
+      "musteri_deneyimi": "Yorum 11, 12: Ayak giriş açıklığı dar, giymesi zor.",
+      "islem": "değiştir",
+      "duzeltme": "'Quick and easy on and off' ifadesini kaldır; ayak giriş açıklığının dar olduğunu ve giyerken zorlanılabileceğini yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "360-degree comfort fit",
+      "musteri_deneyimi": "Yorum 6, 9: Çok büyük geliyor. Yorum 14, 15: Küçük geliyor, parmakları sıkıyor, yetişkin erkeğe olmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'360-degree comfort fit' ifadesini kaldır; müşterilerin bir kısmı çok büyük, bir kısmı küçük bulduğu için kalıbın tutarsız olduğunu belirten bir uyarı ve beden seçim tablosu ekle; yetişkin erkekler için kalıbın küçük gelebileceğini yaz."
+    }
+  ]
+}

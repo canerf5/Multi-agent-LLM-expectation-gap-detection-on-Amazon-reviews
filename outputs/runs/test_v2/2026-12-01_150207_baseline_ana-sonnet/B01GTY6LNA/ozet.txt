@@ -1,0 +1,13 @@
+ASIN:         B01GTY6LNA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5, 6 | sayfa iddiası: 'NOTE:This is Asia size,We are 1 or 2 sizes smaller than European and American people. Please kindly check the picture for the size detail before you buy it.'
+  - Malzeme: yorum 1, 7 | sayfa iddiası: 'Material:Cotton blend'
+ana_risk:     Sayfa Asya bedeni olduğunu ve 1-2 beden küçük çıktığını belirtse de müşteriler normal bedenlerini (Large) alıp tulumu çok küçük bulurken, 'Cotton blend' denen kumaşı ince, elastansız ve ucuz hissettiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Uyarıyı başlığa ve ilk maddeye taşıyıp netleştir: 'Kalıp küçük; normal bedeninizden en az bir beden büyük sipariş edin (Large alanlar için bir üst beden)'. Ayrıca sayfaya beden tablosu görseli ekle.
+      sayfa: 'NOTE:This is Asia size,We are 1 or 2 sizes smaller than European and American people. Please kindly check the picture for the size detail before you buy it.' | müşteri: Yorum 4, 5, 6: Normalde Large giyenler Large sipariş etti ama ürün Small gibi küçük geldi.
+  - [Malzeme | değiştir] Kumaş açıklamasına kumaşın ince ve hafif olduğunu, esnemeyen (elastansız) yapıda olduğunu yaz; pamuk karışım oranını ve kumaş kalınlığı bilgisini ekle.
+      sayfa: 'Material:Cotton blend' | müşteri: Yorum 1, 7: Kumaş ince, elastan içermiyor ve ucuz hissettiriyor.

@@ -1,0 +1,10 @@
+ASIN:         B09HQDBHGD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalıp veya beden uyarısı hakkında bilgi yok; müşteriler ürünün etiket bedenine göre çok küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp küçük geliyor; kollar dar ve kumaş esnemiyor, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Ürün çok küçük geliyor; 5T dört yaşındaki çocukta kısa kaldı, 12-18 ay 9 aylık bebeğe dar geldi, 2T iki yaşından küçük çocuğa küçük geldi, kollar dar.

@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "95% Cotton, 5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Skinny-slim fit, mid-rise, tapered leg",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "US Size.Fashionable Ripped Holes Denim Jeans",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "US Size.Fashionable Ripped Holes Denim Jeans",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Each pair of Mens Biker Jeans uses tough stiches, sturdy buttons and zipper.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Well Made",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "We focus on US size clothing and offer superior service, return or refund available if there is any problem with the item.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "comfortably constructed & backed by a 30 day ‘love it or your money back guarantee.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Button closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Fashion Ripped Jeans can be worn casual with flats or boots and a relaxed tee, creating a simple but fashion effect for you.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

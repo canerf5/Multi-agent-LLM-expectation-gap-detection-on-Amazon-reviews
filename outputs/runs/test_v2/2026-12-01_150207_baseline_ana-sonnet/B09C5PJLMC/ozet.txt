@@ -1,0 +1,13 @@
+ASIN:         B09C5PJLMC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5, 7 | sayfa iddiası: 'Boys grow fast, maybe you can buy one size up! Recommended only.'
+  - Malzeme: yorum 2, 4 | sayfa iddiası: 'These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.'
+ana_risk:     Sayfa yalnızca 'Boys grow fast, maybe you can buy one size up! Recommended only.' diyerek bir beden büyük almayı isteğe bağlı öneriyor, müşteriler ise pantolonun belirgin biçimde küçük geldiğini ve bedenin gerçeğe uymadığını söylüyor; kumaş için 'high-quality 95% polyester and 5% spandex fabric' denmesine rağmen baskı yüzeyi streçte beyaz gösteriyor ve renk çıkıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Recommended only' ifadesini kaldırıp kalıbın küçük geldiğini belirten net bir uyarı yaz: 'Kalıp küçük; bir beden büyük almanız önerilir.' Ayrıca sayfaya yaş/beden eşleştirme tablosu ekle.
+      sayfa: 'Boys grow fast, maybe you can buy one size up! Recommended only.' | müşteri: Yorum 1, 3, 7: Pantolon beden olarak çok küçük geliyor. Yorum 5: 4 yaş için alınan pantolonun beli 2 yaşındaki çocuğa uyuyor, beden gerçeğe uygun değil.
+  - [Malzeme | değiştir] 'high-quality' ifadesini kaldır; kumaşın streç ve baskılı desenli olduğunu belirt (desen dokuma değil baskı), kumaşın çok esneyebildiğini ve gerildiğinde beyaz zeminin görülebildiğini not et.
+      sayfa: 'These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.' | müşteri: Yorum 2: Kumaş naylon benzeri streç, plaid baskı ve gerildiğinde beyaz zemin görünüyor. Yorum 4: Halıya sürtünce pantolonun rengi çıkıyor.

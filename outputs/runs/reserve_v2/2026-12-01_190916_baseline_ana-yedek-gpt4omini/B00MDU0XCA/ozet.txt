@@ -1,0 +1,13 @@
+ASIN:         B00MDU0XCA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 6, 7, 8, 10, 11, 13 | sayfa iddiası: 'Heel measures approximately 2"'
+  - Kalite: yorum 1, 2, 14, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların kalıbı ve kalitesi hakkında bilgi veriyor; ancak müşteriler, ayakkabıların hem kalıbının küçük olduğunu hem de kalitesinin kötü olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Heel measures approximately 2"' | müşteri: Yorum 3, 4, 5, 6, 7, 8, 10, 11, 13: Ayakkabılar çok küçük geliyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekleyin; 'Ürün, yoğun kullanımda dayanıklı olmayabilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 14, 15: Kalite çok kötü, ayakkabılar hemen bozuluyor.

@@ -1,0 +1,10 @@
+ASIN:         B0BS127MY6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Because of the different measurement methods, the data will have a deviation about 1-3cm, The size char is only reference.'
+ana_risk:     Sayfa beden tablosunun yalnızca referans olduğunu ve 1-3cm sapma olabileceğini söylüyor, ancak müşteriler elbisenin kızlarına uymadığını, hatta 3 beden büyük sipariş edilmesine rağmen küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Belirsiz 'size chart is only reference' ifadesini değiştir: beden tablosunun yanına 'Bazı müşteriler elbisenin küçük geldiğini, hatta 3 beden büyük sipariş etmelerine rağmen uymadığını bildirdi; bu nedenle standart beden yerine bust, waist, hips ve boy ölçülerinizi vererek ücretsiz özel ölçü (custom made) sipariş etmeniz önerilir' notunu ekle.
+      sayfa: 'Because of the different measurement methods, the data will have a deviation about 1-3cm, The size char is only reference.' | müşteri: Yorum 2: 3 beden büyük sipariş verilmesine rağmen elbise çok küçük geldi. Yorum 3: elbise kızına uymadı, fotoğraftan neyin uyacağını anlamak imkansızdı.

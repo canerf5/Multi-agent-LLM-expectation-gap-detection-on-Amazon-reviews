@@ -1,0 +1,5 @@
+ASIN:         B0051RVQOG
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

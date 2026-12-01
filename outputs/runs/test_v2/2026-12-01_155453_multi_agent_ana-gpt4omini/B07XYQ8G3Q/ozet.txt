@@ -1,0 +1,10 @@
+ASIN:         B07XYQ8G3Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5, 7, 10, 13, 14 | sayfa iddiası: 'easy to slip-on and feel great on the foot thanks to the smooth textile linings'
+ana_risk:     Sayfada 'kolayca giyilebilir' iddiası var, ancak müşteriler ayakkabıların dar ve rahatsız olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Ayakkabılar dar ve sıkı; bir beden büyük almanız önerilir.' ifadesini ekleyin.
+      sayfa: 'easy to slip-on and feel great on the foot thanks to the smooth textile linings' | müşteri: Yorum 1, 3, 5, 7, 10, 13, 14: Ayakkabılar çok dar geliyor ve rahatsız.

@@ -1,0 +1,10 @@
+ASIN:         B019G07YQW
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kaplama ve bantların zamanla dayanıklılığı konusunda bilgi yok; müşteriler birkaç aylık kullanımda beyaz/renkli kaplamanın ve bantların çatlayıp soyulduğunu, döküldüğünü yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürün açıklamasına kaplamalı/beyaz ve renkli bantların kullanım ve aşınma bilgisini ekle: kaplamanın birkaç aylık kullanımda çatlama, soyulma veya dökülme yapabileceği uyarısı ile bakım önerilerini yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Beyaz/renkli kaplama ve bantlar birkaç ay kullanımda çatlıyor, soyuluyor, dökülüyor.

@@ -1,0 +1,33 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok ince ve şeffaf.",
+      "yorum_numaralari": [
+        1,
+        2,
+        5,
+        6,
+        9,
+        11,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden çok küçük veya yanlış ölçü.",
+      "yorum_numaralari": [
+        3,
+        4,
+        7,
+        10,
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B07BZGVBF7
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 4, 14, 6, 8 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 5, 9 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'an airy EVA footbed absorbs shock without adding weight'
+ana_risk:     Sayfada dayanıklılık ve beden/kalıp konusunda bilgi yok, oysa müşteriler tabanın kısa sürede soyulup ayrıldığını ve numaranın beklenenden küçük geldiğini; ayrıca 'an airy EVA footbed absorbs shock without adding weight' iddiasına rağmen tabanın destek vermediğini bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya taban ve üst kaplama (desen/baskı) kullanım ömrü ve bakım bilgisini ekle; tabandaki desen kaplamasının yoğun kullanımda soyulabileceği ve taban yapıştırmasının hızlı aşınabileceği uyarısını yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 14: tabandaki desen kaplaması kısa kullanımda soyuluyor ve ayağa yapışıyor; Yorum 6, 8: taban iki kullanımda ayrıldı, ürün bir ayda parçalandı
+  - [Beden/Kalıp | ekle] Beden bölümüne 'Kalıp dar/küçük geliyor; bir numara büyük almanız önerilir' notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 9: ürün dar/küçük geliyor, numara beklenenden küçük kalıyor
+  - [Malzeme | değiştir] Şok emilimi ifadesini, tabanın yumuşak olduğunu ve kemer desteği sunmadığını belirten bir açıklamayla değiştir; kemer desteği ihtiyacı olanlar için uyarı ekle.
+      sayfa: 'an airy EVA footbed absorbs shock without adding weight' | müşteri: Yorum 1, 2: kemer desteği yok, taban yumuşak olup destek vermiyor, tutuş zayıf

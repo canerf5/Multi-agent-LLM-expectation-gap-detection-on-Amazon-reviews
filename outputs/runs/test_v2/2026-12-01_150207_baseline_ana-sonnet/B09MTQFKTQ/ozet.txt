@@ -1,0 +1,16 @@
+ASIN:         B09MTQFKTQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 9 | sayfa iddiası: 'The loose design allows you to freely jump, dance, perform and relax without restriction.'
+  - Renk: yorum 2, 5, 7, 10 | sayfa iddiası: 'Color: Mainly white, with black as embellishment.'
+  - Kalite: yorum 1, 6, 8 | sayfa iddiası: 'High-quality fabric: This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear.'
+ana_risk:     Sayfa "The loose design allows you to freely jump, dance, perform and relax without restriction." diyerek bol kalıp vaat ediyor, ancak müşteriler ürünün küçük geldiğini, siyah renklerin beyaza bulaştığını ve ürünün lekeli geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Loose design" ifadesini kaldırıp yerine "Kalıp küçük gelebilir; bir beden büyük almanız önerilir" notunu yaz ve beden tablosunda bunu belirt.
+      sayfa: 'The loose design allows you to freely jump, dance, perform and relax without restriction.' | müşteri: Yorum 3, 9: Ürün küçük geliyor; normalde bol giyen biri için Large zor sığıyor ve yetişkin bedeninden çok genç bedeni gibi duruyor.
+  - [Renk | ekle] Renk bölümüne siyah kısımların beyaz kumaşa bulaşabildiğini belirten bir uyarı ve ilk yıkama/bakım talimatı ekle (ör. ayrı yıka, ilk yıkamada dikkatli ol).
+      sayfa: 'Color: Mainly white, with black as embellishment.' | müşteri: Yorum 2, 5, 7, 10: Siyah renkler beyaz kısımlara bulaşmış, renkler lekeli şekilde birbirine karışmış olarak gelmiş.
+  - [Kalite | değiştir] "High-quality fabric" ifadesini kaldır veya yumuşat; ürün görsellerine gerçek ürün fotoğrafları ekle ve lekelenme/boya bulaşması şikayetleri için sayfaya bir bakım ve kontrol notu ekle.
+      sayfa: 'High-quality fabric: This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear.' | müşteri: Yorum 1, 6, 8: Ürün yeni olmasına rağmen mavi boya gibi lekelerle ve lekeli şekilde geldi; yıkamayla çıkmayan lekeler var.

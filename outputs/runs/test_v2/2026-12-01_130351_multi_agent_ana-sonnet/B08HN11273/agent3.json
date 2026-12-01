@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "These adjustable parts offers a perfect fit and block the wind out, effectively keep warm"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "This softshell jacket includes a drawcord adjustable hood, cuffs with loop fastener and a drawstring hem line, which can be freely to fit your needs."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        5,
+        6,
+        11
+      ],
+      "sayfa_iddiasi": "superior durability and resilience"
+    }
+  ],
+  "ana_risk": "Sayfa ayarlanabilir parçalarla 'perfect fit' ve 'superior durability and resilience' vaat ederken müşteriler ceketin küçük geldiğini, bilek cırt cırtlarının tutmadığını ve fermuarın kısa sürede bozulduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "These adjustable parts offers a perfect fit and block the wind out, effectively keep warm",
+      "musteri_deneyimi": "Yorum 1, 7: Ürün küçük geliyor, bir beden büyük sipariş etmek gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Perfect fit' ifadesini kaldırıp yerine 'Kalıp dar; bir beden büyük sipariş etmeniz önerilir' notunu yaz ve sayfaya bu uyarıyı içeren bir beden tablosu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "This softshell jacket includes a drawcord adjustable hood, cuffs with loop fastener and a drawstring hem line, which can be freely to fit your needs.",
+      "musteri_deneyimi": "Yorum 2, 9, 10: Bileklerdeki cırt cırt tutmuyor, sürekli açılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Can be freely to fit your needs' ifadesini kaldır; bilek cırt cırtının tutuşunun sınırlı olabileceğini belirten gerçekçi bir açıklama yaz ve bileklik görseli ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "superior durability and resilience",
+      "musteri_deneyimi": "Yorum 5, 6, 11: Fermuar birkaç kullanım veya 1-2 ay içinde bozuldu; dişler kilitlenmiyor, kapanmıyor.",
+      "islem": "kaldır",
+      "duzeltme": "'Superior durability and resilience' ifadesini sayfadan kaldır; yerine fermuar tipini ve kullanım/bakım notunu yaz."
+    }
+  ]
+}

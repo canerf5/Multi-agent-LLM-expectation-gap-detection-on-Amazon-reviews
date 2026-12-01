@@ -1,0 +1,43 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Grafik 1 yıkamada soyuluyor.",
+      "yorum_numaralari": [
+        1,
+        11,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kalite çok kötü, dikişler ve baskı kötü.",
+      "yorum_numaralari": [
+        2,
+        7,
+        8,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün çok küçük geliyor.",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

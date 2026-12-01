@@ -1,0 +1,19 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Pull-on waterproof rain boot with rubber upper, capped toe, '",
+    "tek konu kuralı: yorum 14 hem Beden/Kalıp hem Kalite için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Pull-on waterproof rain boot with rubber upper, capped toe, '"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Pull-on waterproof rain boot with rubber upper, capped toe, '",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Pull-on waterproof rain boot with rubber upper, capped toe, '"
+  ],
+  "parent_asin": "B0019WS9CY",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 13.396,
+  "time": "2026-12-01T14:45:03+00:00"
+}

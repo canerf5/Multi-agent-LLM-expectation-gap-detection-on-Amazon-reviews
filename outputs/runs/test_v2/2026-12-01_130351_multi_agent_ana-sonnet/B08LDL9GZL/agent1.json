@@ -1,0 +1,64 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Very soft to touch and wear",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Light and breathable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Warm and Stretchy",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Drawstring closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Features: Solid ,Long sleeve, Elastic waist, Drawstring, Long pants, Casual fit, Jumpsuit Romper,Sportwear ,Pajama ,Party Clubwear.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Casual fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size Note : Do not use Amazon Size Chart Which is Not Ours.Please Check Size Chart Below the Picture Before Placing an Order.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Design : Long Sleeve Two Piece Outfits, Solid Color Activewear Set for Women, Round Neck Crop Top Hoodies, Sexy Active Tracksuits, Soft Athletic Clothing Sets.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Occasion : Perfect for Workout, Running, Yoga, Gym, Shopping, Travel, Party, Holiday, Club, Outdoor and Daily to Wear.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

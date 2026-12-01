@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Adjustable Hook and loop closure for a secure fit and easy on/off, to keep your little one safe, no matter at home or outdoor."
+    }
+  ],
+  "ana_risk": "Sayfada 'ayarlanabilir kapanma' iddiası var, ancak kalıp küçük olduğu için bir beden büyük alınması gerektiği belirtiliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Adjustable Hook and loop closure for a secure fit and easy on/off, to keep your little one safe, no matter at home or outdoor.",
+      "musteri_deneyimi": "Yorum 3, 4: Kalıp küçük, bir beden büyük alınmalı.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp küçük geldiği için bir beden büyük alınması gerektiği bilgisini ekleyin."
+    }
+  ]
+}

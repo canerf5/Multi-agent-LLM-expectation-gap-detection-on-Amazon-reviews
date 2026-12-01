@@ -1,0 +1,55 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş tamamen şeffaf.",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok dar ve rahatsız.",
+      "yorum_numaralari": [
+        2,
+        6,
+        9,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kumaş kalitesi kötü ve ucuz.",
+      "yorum_numaralari": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Açıklamada kumaşın ince olduğu belirtilmemiş.",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

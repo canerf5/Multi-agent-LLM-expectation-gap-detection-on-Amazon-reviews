@@ -1,0 +1,5 @@
+ASIN:         B0C3MH989N
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

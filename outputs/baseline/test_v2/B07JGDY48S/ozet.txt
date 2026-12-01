@@ -1,0 +1,16 @@
+ASIN:         B07JGDY48S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4, 6, 9 | sayfa iddiası: 'Length:75cm/29.5", over knee high stretchable socks fit most of people.'
+  - Malzeme: yorum 7, 10, 15 | sayfa iddiası: 'Material of these long adults leg warmers:Acrylic and cotton. Super warm and comfortable.'
+  - Eksik Bilgi: yorum 8, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'over knee' iddiasında bulunuyor ama müşteriler ürünün bu şekilde gelmediğini belirtiyor; ayrıca malzeme kalitesi de bekleneni karşılamıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında kalıp ve uzunluk hakkında daha net bilgi ver.
+      sayfa: 'Length:75cm/29.5", over knee high stretchable socks fit most of people.' | müşteri: Yorum 1, 3, 4, 6, 9: Ürün diz üstü değil, kalıp beklenenden kısa.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver, elastik özellikleri vurgula.
+      sayfa: 'Material of these long adults leg warmers:Acrylic and cotton. Super warm and comfortable.' | müşteri: Yorum 7, 10, 15: Malzeme kalitesi bekleneni karşılamıyor, elastik değil.
+  - [Eksik Bilgi | ekle] Ürün sayfasına 'Ürün 1 paket olarak gönderilmektedir' notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 8, 14: Ürün 2 paket değil, tek paket geldi.

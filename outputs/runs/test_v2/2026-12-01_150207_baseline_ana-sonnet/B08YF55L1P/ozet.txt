@@ -1,0 +1,10 @@
+ASIN:         B08YF55L1P
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'Durable rubber outsole for added traction'
+ana_risk:     Sayfa "Durable rubber outsole for added traction" diyor, ancak müşteriler yeni üründe kauçuk dikişin ayrıldığını, tabanda yapışkan lekesi olduğunu ve logonun ortada olmadığını bildiriyor.
+öneriler:
+  - [Kalite | değiştir] "Durable rubber outsole" ifadesini kaldırıp yerine sadece tabanın kauçuk olduğunu belirten nötr bir ifade yaz; taban ve dikiş birleşimini gösteren yakın çekim görsel ekle.
+      sayfa: 'Durable rubber outsole for added traction' | müşteri: Yorum 1, 2: Kauçuk dikiş ayrılıyor, taban ile ayakkabı arasında yapışkan lekesi var, logo ortada değil ve iki ayakkabı birbirinin aynısı görünmüyor.

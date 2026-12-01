@@ -1,0 +1,10 @@
+ASIN:         B08P4CMGMP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler omuz kısmının dar veya garip kesildiğini ve beden etiketinden küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: omuz kısmı dar kesimli olabilir, beden etiketinden küçük gelebilir; kararsızsanız bir beden büyük alın. Ayrıca omuz ölçüsünü içeren beden tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5: Omuzlar beklenenden dar/farklı kesimli, XL etiketli gömlek küçük veya orta beden gibi geliyor.

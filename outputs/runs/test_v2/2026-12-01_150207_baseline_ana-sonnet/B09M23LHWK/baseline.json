@@ -1,0 +1,80 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Görsel",
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3,
+        7,
+        9,
+        13,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "The contoured footbed with heel cup provides ultimate comfort for you to wear all day everyday."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "The classic Gracie leather sandal by White Mountain Footbeds™ features a crisscross strap at the toe and a molded suedette with an adjustable buckle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa her gün giyilebilecek konfor vaat ederken, birçok müşteri sandaletin birkaç gün veya birkaç kullanımda çatladığını, gevşediğini ya da dağıldığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "The contoured footbed with heel cup provides ultimate comfort for you to wear all day everyday.",
+      "musteri_deneyimi": "Yorum 1, 14: mantar tabanı bükülme noktasında birkaç kullanımda çatladı; Yorum 3, 13, 15: kısa sürede dağıldı; Yorum 7, 9: kayışlar gevşedi, tokanın altındaki elastik iki kullanımda yırtıldı.",
+      "islem": "değiştir",
+      "duzeltme": "'wear all day everyday' ifadesini kaldırıp yerine mantar tabanın bükülme noktasında çatlayabildiği ve kayışların kullanımla gevşeyebildiği yönünde gerçekçi bir kullanım notu yaz; uzun süreli yoğun kullanım vaadini çıkar."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "The classic Gracie leather sandal by White Mountain Footbeds™ features a crisscross strap at the toe and a molded suedette with an adjustable buckle.",
+      "musteri_deneyimi": "Yorum 8, 10: sayfadaki fotoğrafta çiçek desenli/örgülü deri model görünüyor ama düz koyu taba veya farklı stil geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Her renk/desen kodu için doğru varyant fotoğrafını eşleştir; çiçek desenli ve örgülü deri detaylı modelin hangi renk koduna ait olduğunu açıkça yaz, düz taba varyantın görselini ayrı göster."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5: ayakkabı dar/küçük geldi, bir beden büyük alınmasına rağmen hâlâ küçük kaldı ve geniş ayaklara uymadı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp dar/küçük gelebilir; geniş ayaklılar için uygun olmayabilir, bir beden büyük almanız önerilir.' Ayrıca ayak genişliği ve numara tablosu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 6: ürün ucuz görünüyor, tokalar sürekli çözülüyor, tabanın ses çıkardığı ve düşük kalite hissi verdiği belirtiliyor.",
+      "islem": "ekle",
+      "duzeltme": "Toka mekanizması ve taban yapısıyla ilgili bilgiyi sayfaya ekle; yürürken ses çıkarabileceği ve tokaların gevşeyebileceği uyarısını açıkça yaz."
+    }
+  ]
+}

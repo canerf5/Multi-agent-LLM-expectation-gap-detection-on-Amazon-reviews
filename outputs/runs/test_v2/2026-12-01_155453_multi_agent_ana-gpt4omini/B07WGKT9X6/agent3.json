@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Slip On closure"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa 'Slip On closure' iddiasında bulunuyor, ancak müşteriler kumaşın ince olduğunu ve kış için uygun olmadığını belirtiyor; ayrıca ürünün görseldeki gibi olmadığını ifade ediyorlar.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Slip On closure",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş çok ince ve kış için uygun değil.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince olduğu ve kış için uygun olmadığı bilgisini ekleyin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Ürün görseldeki gibi değil, jegging değil sadece tayt.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün sadece tayt olduğunu ve görseldeki gibi olmadığını belirtin."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B0776Q66XY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4 | sayfa iddiası: 'PLEASE CHOOSE YOUR SIZE IN FOLLOWING: BUST (S)35.04 inches (M)36.62 inches (L)38.98 inches (XL)42.13 inches'
+ana_risk:     Sayfa belirli göğüs ölçüleriyle beden seçimi öneriyor, ancak müşteriler bir beden büyük alsalar bile elbisenin alt kısımda ve göğüste dar geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun altına kalıp uyarısı ekle: "Kalıp dar; özellikle alt kısım ve göğüs bölgesi sıkı geliyor, bir beden büyük alın."
+      sayfa: 'PLEASE CHOOSE YOUR SIZE IN FOLLOWING: BUST (S)35.04 inches (M)36.62 inches (L)38.98 inches (XL)42.13 inches' | müşteri: Yorum 1, 3, 4: Bir beden büyük alınmasına rağmen elbise dar ve rahatsız geliyor; alt kısım ve göğüs bölgesi sıkı.

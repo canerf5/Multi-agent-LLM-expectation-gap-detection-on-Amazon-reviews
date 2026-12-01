@@ -1,0 +1,111 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Burun kısmı ve genel olarak dar geliyor, ayağı sıkıyor",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Görseldeki renk siyah görünüyor ama gelen ürün kahverengi",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Deri ucuz görünüyor ve hissettiriyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Taban ayrılıyor/yarılıyor, topuk kaplaması çabuk çiziliyor ve aşınıyor, ürün kısa sürede yıpranıyor",
+      "yorum_numaralari": [
+        4,
+        7,
+        11,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni ürün defolu geldi: lekeler, çöküntüler, kopuk fermuar, özensiz dikiş",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Süet esnemiyor, ayağı sıkıp acıtıyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Yeterli tabanlık/yastıklama yok, rahatsız",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Büyük kalıp: topuk ve ayak bileği açıklığı geniş, ayak içinde oynuyor",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yürürken tıkırdama sesi ve topukta sürtme/rahatsızlık",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Topuk açıklamada belirtildiği gibi gerçek istif topuk değil, içinde beyaz plastik görünüyor",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Topuk/taban plastik, üzerine ahşap boyanmış",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

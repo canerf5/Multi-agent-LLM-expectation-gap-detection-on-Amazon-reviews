@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Synthetic",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Synthetic sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "OOfoam Recovery Technology absorbs 37% more impact than traditional footwear foam, giving your feet the break they need.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "A make you feel better sandal with two-toned good looks you can wear all day, glossy uppers, bold colors, and a streamlined silhouette.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Featuring oofoam technology and patented footbed design to take the stress off tired feet and joints.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Keeping things easy, OOFOS are machine washable.",
+      "iddia_turu": "somut"
+    }
+  ]
+}

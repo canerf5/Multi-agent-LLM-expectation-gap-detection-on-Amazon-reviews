@@ -1,0 +1,13 @@
+ASIN:         B07L9WSQQJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 9, 10 | sayfa iddiası: 'an essential sleeveless round-hem tunic top with great quality; a must have item for spring and summer.'
+  - Malzeme: yorum 1, 4, 5, 7 | sayfa iddiası: 'Soft, Lightweight and Thin Material.'
+ana_risk:     Sayfa, ürünün kaliteli olduğu iddiasında bulunuyor; ancak müşteriler bu ürünün büyük ve ucuz hissettirdiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının büyük olduğu ve kesiminin kötü olduğu bilgisi eklenmeli.
+      sayfa: 'an essential sleeveless round-hem tunic top with great quality; a must have item for spring and summer.' | müşteri: Yorum 1, 3, 9, 10: Ürün büyük ve kötü kesim; çok büyük geliyor.
+  - [Malzeme | değiştir] Malzemenin ince ve kalitesiz olduğu bilgisi eklenmeli.
+      sayfa: 'Soft, Lightweight and Thin Material.' | müşteri: Yorum 1, 4, 5, 7: Malzeme ince ve kalitesiz; çok ince geliyor.

@@ -1,0 +1,13 @@
+ASIN:         B075WC6FFY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 7, 10, 15 | sayfa iddiası: 'Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L'
+  - Kalite: yorum 1, 5, 6, 9, 11, 13, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden kalıbının uygun olduğunu iddia ediyor; ancak birçok müşteri kalıbın çok dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında kalıp hakkında 'Dar kalıp; bir beden büyük almanız önerilir' ifadesi ekleyin.
+      sayfa: 'Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L' | müşteri: Yorum 2, 3, 4, 7, 10, 15: Kalıp çok dar, arm holes çok küçük.
+  - [Kalite | ekle] Ürün sayfasına 'Dikişlerin düzgün olmadığına dair şikayetler var; kaliteyi artırmak için çalışıyoruz' ifadesi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5, 6, 9, 11, 13, 14: Ürün kalitesi kötü, dikişler düzgün değil.

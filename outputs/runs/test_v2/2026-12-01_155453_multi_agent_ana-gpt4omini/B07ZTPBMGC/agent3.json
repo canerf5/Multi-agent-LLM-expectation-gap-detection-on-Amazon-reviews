@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        9,
+        13
+      ],
+      "sayfa_iddiasi": "fabric"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        4,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "the innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole."
+    }
+  ],
+  "ana_risk": "Sayfa, kaliteli malzeme ve destek vaat ediyor; ancak müşteriler ucuz malzeme ve yetersiz destek şikayetinde bulunuyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "fabric",
+      "musteri_deneyimi": "Yorum 2, 9, 13: Ucuz malzeme, destek yok.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'kaliteli kumaş' ifadesini 'yüksek kaliteli kumaş kullanılmaktadır' olarak değiştirin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "the innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.",
+      "musteri_deneyimi": "Yorum 3, 4, 11, 14: Yetersiz destek, rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'üst düzey destek sağlanmaktadır' ifadesini 'destekleyici özellikler sunulmaktadır' olarak değiştirin."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B0734LL5M5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'Raw edge hem shorts easy to pair with basic t-shirt,tanks,tees,sweaters,tunics,blouses,vest,jackets,coats etc,slim fit'
+  - Malzeme: yorum 3, 5 | sayfa iddiası: '73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts'
+ana_risk:     Sayfa 'slim fit' kalıp vaat ederken müşteriler şortun bedene göre çok bol/geniş geldiğini, kumaşın ise ucuz ve pürüzlü hissettirdiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'slim fit' ifadesini kaldır; yerine 'kalıp bol/geniş geliyor, normal bedeninizden daha küçük bir beden almanız önerilir' notunu yaz ve beden tablosunun yanına ekle.
+      sayfa: 'Raw edge hem shorts easy to pair with basic t-shirt,tanks,tees,sweaters,tunics,blouses,vest,jackets,coats etc,slim fit' | müşteri: Yorum 2, 4: Şort beklenenden büyük/bol geliyor, bedene göre çok geniş.
+  - [Malzeme | değiştir] 'soft and comfortable' ifadesini kaldır; kumaşın dokusunu (denim, kaba/sert his verebilir) ve kumaş kalınlığı bilgisini gerçekçi biçimde belirt.
+      sayfa: '73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts' | müşteri: Yorum 3, 5: Kumaş kalitesiz, ucuz ve pürüzlü/kaba hissettiriyor.

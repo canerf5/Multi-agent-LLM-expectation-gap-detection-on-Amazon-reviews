@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Renk"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada renk adı veya renk tonu hakkında bilgi yok; müşteriler fotoğraftaki soluk pembenin aksine canlı/parlak pembe bir ürün aldıklarını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Fotoğraftaki soluk (muted) pembe yerine çok parlak, bebek pembesi bir renk geldi.",
+      "islem": "ekle",
+      "duzeltme": "Her renk seçeneği için gerçek ürün fotoğrafı ekle ve renk adını netleştir; 'Dusty Pink' ve 'Cotton Candy' seçeneklerinin tonlarının farklı olduğunu belirt, ekran farklarına karşı canlı/parlak pembe geldiğine dair not düş."
+    }
+  ]
+}

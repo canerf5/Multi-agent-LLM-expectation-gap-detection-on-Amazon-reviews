@@ -1,0 +1,59 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Spandex, Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: Spandex, Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Good quality fabric, soft, lightweight and breathable, comfortable to wear",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Good quality fabric, soft, lightweight and breathable, comfortable to wear",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Lace trimming, v neck, sleeveless, spaghetti strap, fashion and casual",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Women Lace Trimming V Neck Crop Top Summer Beach Solid Color Sleeveless Ribbed Camisole Spaghetti Strap Vest",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Special size type: Short",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fit type: Skinny Fit",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "S------|-----------S----------|---27.6-32.3''/70-82cm---|---23.6-28.3''/60-72cm---|---15.0''/38cm",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "M------|-----------M----------|---29.1-33.9''/74-86cm---|---25.2-29.9''/64-76cm---|---15.4''/39cm",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "L------|-----------L----------|---30.7-35.4''/78-90cm---|---26.8-31.5''/68-80cm---|---15.7''/40cm",
+      "iddia_turu": "somut"
+    }
+  ]
+}

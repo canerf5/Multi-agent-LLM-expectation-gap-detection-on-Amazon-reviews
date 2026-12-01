@@ -1,0 +1,16 @@
+ASIN:         B07CQL7KR2
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 6 | sayfa iddiası: '100% Synthetic'
+  - Beden/Kalıp: yorum 11, 13, 14 | sayfa iddiası: 'Adjustible Strap'
+  - Kalite: yorum 3, 4, 5, 12, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, %100 sentetik malzeme iddiasında bulunuyor ancak müşteriler ucuz malzemeden yapıldığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Sayfada kullanılan malzeme hakkında daha net bilgi ver; 'Ucuz malzeme kullanıldığı belirtiliyor' notunu ekle.
+      sayfa: '100% Synthetic' | müşteri: Yorum 2, 6: Ucuz malzemeden yapılmış.
+  - [Beden/Kalıp | değiştir] Beden seçimi konusunda daha net bilgi ver; 'Ayakkabılar büyük geliyor, bir beden küçük almanız önerilir' notunu ekle.
+      sayfa: 'Adjustible Strap' | müşteri: Yorum 11, 13, 14: Ayakkabılar çok büyük ve rahat değil.
+  - [Kalite | ekle] Sayfada kalite ile ilgili daha fazla bilgi ekleyin; 'Dikişlerin kalitesi hakkında bilgi yok, kullanıcılar dikişlerin düzgün olmadığını belirtiyor' notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5, 12, 15: Çok kötü kalite, dikişler düzgün değil ve rahat değil.

@@ -1,0 +1,16 @@
+ASIN:         B08YDKRQSJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 9, 10 | sayfa iddiası: 'The style is ankle length.The inseam length is about 30 inch.'
+  - Malzeme: yorum 3, 6, 7, 13 | sayfa iddiası: '81%Polyester 13%Cotton 6%Spandex'
+  - Kalite: yorum 4, 11 | sayfa iddiası: 'Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.'
+ana_risk:     Sayfa bilek boyu paça ve yaklaşık 30 inç iç boy vaat ederken müşteriler paçanın çok kısa geldiğini, kumaşın da chino beklentisine göre ince olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Paça boyu ifadesini 'paça boyu kısa gelebilir; daha uzun paça isteyenler bir beden büyük almalı' notuyla değiştir. Boy ölçüsü bilgisini müşteri deneyimine uygun biçimde yeniden kontrol edip güncelle.
+      sayfa: 'The style is ankle length.The inseam length is about 30 inch.' | müşteri: Yorum 5, 9, 10: Paça boyu çok kısa geliyor.
+  - [Malzeme | değiştir] Kumaş içeriğinin yanına 'ince ve esnek kumaş, klasik kalın chino kumaşı değildir; açık renklerde cepler dışarıdan görünebilir' notunu ve kumaş kalınlığı/gramaj bilgisini ekle.
+      sayfa: '81%Polyester 13%Cotton 6%Spandex' | müşteri: Yorum 3, 13: Kumaş ince, eşofman/tayt gibi, chino beklentisini karşılamıyor. Yorum 6, 7: Kumaş ince, cepler dışarıdan görünüyor.
+  - [Kalite | kaldır] 'Work made better... ensure quality, fit, and comfort' genel kalite vaadi cümlesini sayfadan kaldır; yerine ürüne özgü doğrulanabilir bilgiler (kumaş yapısı, kalıp notu) koy.
+      sayfa: 'Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.' | müşteri: Yorum 4, 11: Ürün ucuz yapılmış, genel kalite düşük.

@@ -1,0 +1,13 @@
+ASIN:         B07YBJ8Z2G
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 6 | sayfa iddiası: 'Sizes: SM: 6-8, (Chest: 14-3/4", F.L HPS: 21-1/2", Your Measurements - Chest: 25-27", Height: 45-54"); M: 10-12, (Chest: 16-1/4", F.L HPS: 23-3/4", Your Measurements - Chest: 28-30", Height: 55-59"); L: 14-16, (Chest: 17-3/4", F.L HPS: 26-1/4", Your Measurements - Chest: 31-33", Height: 60-62"); XL: 18, (Chest: 18-3/4", F.L HPS: 28-1/4", Your Measurements - Chest: 34-35", Height: 63-64")'
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden kalıbı iddiası var ama müşteriler ürünün küçük geldiğini belirtiyor; ayrıca kalite sorunları da yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında 'Küçük geliyor, 2 beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'Sizes: SM: 6-8, (Chest: 14-3/4", F.L HPS: 21-1/2", Your Measurements - Chest: 25-27", Height: 45-54"); M: 10-12, (Chest: 16-1/4", F.L HPS: 23-3/4", Your Measurements - Chest: 28-30", Height: 55-59"); L: 14-16, (Chest: 17-3/4", F.L HPS: 26-1/4", Your Measurements - Chest: 31-33", Height: 60-62"); XL: 18, (Chest: 18-3/4", F.L HPS: 28-1/4", Your Measurements - Chest: 34-35", Height: 63-64")' | müşteri: Yorum 4, 6: Küçük geliyor, 2 beden büyük alınmalı.
+  - [Kalite | ekle] Kalite hakkında 'Dikişler sorunlu, kalite düşük' uyarısını sayfaya ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Kalite kötü, ince kumaş ve dikişler sorunlu.

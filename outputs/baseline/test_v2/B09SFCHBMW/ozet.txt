@@ -1,0 +1,16 @@
+ASIN:         B09SFCHBMW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 8, 9, 11 | sayfa iddiası: 'LONGER - Full length to cover you from head to toe. Ideal mens robe for men 5 ft 7 in or taller.'
+  - Kalite: yorum 1, 4, 5, 6, 14 | sayfa iddiası: 'THICKER - 2.5x thicker than the average fleece mens robe.'
+  - Dayanıklılık: yorum 1, 5, 14 | sayfa iddiası: 'WARMER - Extra thick, means extra warm.'
+ana_risk:     Sayfa, ürünün uzunluğu ve kalitesi hakkında somut iddialarda bulunuyor; ancak müşteriler, ürünün kalitesiz olduğunu ve beklenen uzunlukta olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında kolların uzunluğu hakkında bilgi verin; 'Kolları standart uzunluktadır, uzun kollar için bir beden büyük almanız önerilir.'
+      sayfa: 'LONGER - Full length to cover you from head to toe. Ideal mens robe for men 5 ft 7 in or taller.' | müşteri: Yorum 3, 8, 9, 11: Kolları çok kısa, uzunluk beklenenden az.
+  - [Kalite | değiştir] Ürün sayfasında kalite kontrolü hakkında bilgi verin; 'Ürün, yüksek kalite standartlarına göre üretilmiştir.'
+      sayfa: 'THICKER - 2.5x thicker than the average fleece mens robe.' | müşteri: Yorum 1, 4, 5, 6, 14: Kalite düşük, ürün hemen yıpranıyor ve tüyleniyor.
+  - [Dayanıklılık | değiştir] Ürün sayfasında dayanıklılık hakkında bilgi verin; 'Ürün, uzun süreli kullanım için tasarlanmıştır.'
+      sayfa: 'WARMER - Extra thick, means extra warm.' | müşteri: Yorum 1, 5, 14: Ürün çabuk yıpranıyor ve dayanıklılığı düşük.

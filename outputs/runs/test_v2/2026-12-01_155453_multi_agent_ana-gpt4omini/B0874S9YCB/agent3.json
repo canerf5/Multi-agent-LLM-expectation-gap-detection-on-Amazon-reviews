@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4,
+        7,
+        9,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        8,
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "The Meghan nightgown for women has a sleeveless silhouette, square neckline, and is mid-calf length."
+    }
+  ],
+  "ana_risk": "Sayfa, %100 pamuk iddiasında bulunuyor ancak kumaşın kaşındırdığına dair 7 farklı yorum var; ayrıca beden kalıbı ile ilgili de sorunlar yaşanıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Yorum 1, 4, 7, 9, 10, 13: Kumaş kaşındırıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kaşındırdığına dair bilgi ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The Meghan nightgown for women has a sleeveless silhouette, square neckline, and is mid-calf length.",
+      "musteri_deneyimi": "Yorum 3, 8, 12, 14: Beden çok büyük veya küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbı ile ilgili daha net bilgi verin; beden tablosu ekleyin."
+    }
+  ]
+}

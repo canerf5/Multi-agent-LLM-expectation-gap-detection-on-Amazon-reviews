@@ -1,0 +1,13 @@
+ASIN:         B01M18M1O9
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 4, 5, 9, 10, 15 | sayfa iddiası: 'Shawl collar 100% cotton flannel woven morning robe'
+  - Beden/Kalıp: yorum 7, 13 | sayfa iddiası: 'Please Note : These Flannel Pajamas are sized big to allow 5% shrinkage.'
+ana_risk:     Sayfa ürünü 'Shawl collar 100% cotton flannel woven morning robe' olarak ve büyük kesimli (5% çekme payı için büyük beden) diye tanıtırken müşteriler kumaşı ince, şeffaf ve flanel olmayan bir yapıda, bedeni de 1-2 beden küçük buluyor.
+öneriler:
+  - [Malzeme | değiştir] 'Flannel' ifadesini kaldırıp kumaşı gerçek yapısıyla tanımla: ince, hafif, yazlık kullanıma uygun dokuma pamuk; kalın ve pelüş olmadığını belirt, kumaş kalınlığı/gramaj bilgisini ekle.
+      sayfa: 'Shawl collar 100% cotton flannel woven morning robe' | müşteri: Yorum 1, 2, 4, 5, 9, 10, 15: Kumaş çok ince ve şeffaf, kalın ve pelüş değil, flanel gibi hissettirmiyor, sadece yazlık.
+  - [Beden/Kalıp | değiştir] 'Büyük kesim' notunu kaldır ve yerine 'Kalıp dar çıkıyor; bir beden büyük almanız önerilir' uyarısını ekle, beden tablosunu da güncelle.
+      sayfa: 'Please Note : These Flannel Pajamas are sized big to allow 5% shrinkage.' | müşteri: Yorum 7, 13: Beden beklenenden 1-2 beden küçük geliyor.

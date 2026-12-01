@@ -1,0 +1,32 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor, XXL bile çok dar; giyilmesi zor ve dolaşımı kesiyor",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Üst kısım aşağı kıvrılıyor/yuvarlanıyor, bel ve karın bölgesinde yerinde durmuyor",
+      "yorum_numaralari": [
+        2,
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Paçalar yukarı kayıp üst uyluğa batıyor",
+      "yorum_numaralari": [],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

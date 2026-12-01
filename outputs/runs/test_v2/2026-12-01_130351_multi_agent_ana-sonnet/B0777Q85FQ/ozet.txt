@@ -1,0 +1,16 @@
+ASIN:         B0777Q85FQ
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 3, 8 | sayfa iddiası: 'The open front cardigan is made from delicate material that may snag if not handled with extra love and care.'
+  - Dayanıklılık: yorum 4, 6 | sayfa iddiası: 'This is a delicate piece and can snag easily. Please be careful with jewelry and other sharp objects.'
+  - Beden/Kalıp: yorum 9, 10 | sayfa iddiası: 'One Size Fits Most'
+ana_risk:     Sayfa "One Size Fits Most" diyerek tek bedenin çoğu kişiye uyacağını vaat ediyor, ancak müşteriler ürünün dar ve küçük beden gibi oturduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "One Size Fits Most" ifadesini kaldırıp yerine "Kalıp dar/küçük oturur; tek beden olmasına rağmen küçük beden gibi durur, bedeninizi buna göre değerlendirin" notunu yaz.
+      sayfa: 'One Size Fits Most' | müşteri: Yorum 9, 10: Tek beden değil, dar/küçük beden gibi oturuyor.
+  - [Malzeme | değiştir] İfadeyi "Kumaş çok hassastır; dokunulduğunda bile iplik çekebilir ve iplikler çıkabilir" şeklinde netleştir; takı ve sivri nesnelerle temas uyarısını ürün başlığının yakınına taşı.
+      sayfa: 'The open front cardigan is made from delicate material that may snag if not handled with extra love and care.' | müşteri: Yorum 3, 8: Kumaş dokunulduğunda iplik çekiyor, iplikler çıkıyor ve ürün giyilemez hale geliyor.
+  - [Dayanıklılık | değiştir] Uyarıya "Normal kullanım sırasında da örgü gevşeyebilir, iplik kaçabilir ve delik oluşabilir; uzun ömürlü kullanım için uygun değildir" bilgisini ekle.
+      sayfa: 'This is a delicate piece and can snag easily. Please be careful with jewelry and other sharp objects.' | müşteri: Yorum 4, 6: Kullanım sırasında örgü/dikişler gevşeyip kaçıyor, delik oluşuyor.

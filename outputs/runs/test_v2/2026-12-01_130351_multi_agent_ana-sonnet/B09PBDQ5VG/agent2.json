@@ -1,0 +1,80 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün beklenenden küçük geliyor, bedenler küçük kalıyor (örn. 3 yaş bedeni yenidoğan gibi, 12-18 ay yerine 3-6 ay)",
+      "yorum_numaralari": [
+        1,
+        2,
+        9,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün büyük geliyor / bol kalıp",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Hem büyük hem küçük geldi: önü bol, arkası dar, üst güvenli durmuyor",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kız çocuk mayosunun gövdesi kısa, üst çok düşük ve alt kısmı yeterince örtmüyor",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğraftaki board short yerine bisiklet tayt/spandex şort geldi; ürün fotoğraftakinden farklı",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Desen plajda ilk kullanımda yıkanıp çıktı",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Pantolonlar gönderilmedi, sadece mayolar geldi (eksik ürün gönderimi)",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "İade/değişim yapılamadı, iade süresi geçti",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

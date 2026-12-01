@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        9,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "Surface layer Soft shell Polyester. Waterproof,Windproof,Durable,Lightweight and Breathable."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        7,
+        8,
+        14
+      ],
+      "sayfa_iddiasi": "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "Multi-pockets and Practical Design. Zipper security pockets keep your small items stay safely while moving."
+    }
+  ],
+  "ana_risk": "Sayfa \"Waterproof,Windproof\" ve belirli bel ölçüsü aralıkları vaat ederken müşteriler pantolonun suyu geçirdiğini ve bedenlerin beklenenden küçük/yanlış geldiğini, ayrıca üretim hataları yaşadığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Surface layer Soft shell Polyester. Waterproof,Windproof,Durable,Lightweight and Breathable.",
+      "musteri_deneyimi": "Yorum 2, 3, 9, 10, 13: Su geçirmez değil, su emiyor ve içine sızıyor; rüzgar geçirmez de değil, en iyi ihtimalle hafif suya dayanıklı.",
+      "islem": "değiştir",
+      "duzeltme": "\"Waterproof\" ve \"Windproof\" ifadelerini kaldırıp \"hafif su itici (water resistant), hafif çiseleme için uygun; yağmur/ıslak kar için tam su geçirmez değildir\" şeklinde düzelt."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''.",
+      "musteri_deneyimi": "Yorum 3, 4, 7, 8, 14: Bir beden büyük sipariş edilse de çok dar geldi, kalıp küçük, beden tablosu tutmuyor, boy kısa.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına \"Kalıp küçük gelmektedir; bir beden büyük sipariş etmeniz önerilir\" notu ekle ve beden aralıklarını gerçek ölçülere göre güncelle.."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Multi-pockets and Practical Design. Zipper security pockets keep your small items stay safely while moving.",
+      "musteri_deneyimi": "Yorum 11, 12: Cebin yarısı dikilerek kapalı gelmiş, kullanılamıyor; bir üründe uyluk/kasık kısmı alev almış.",
+      "islem": "değiştir",
+      "duzeltme": "Cep iddiasını kullanıcıların cepleri kontrol etmesi gerektiğini belirten bir notla destekle, ürünün ateşe/ısı kaynaklarına yaklaştırılmaması gerektiği uyarısını ekle."
+    }
+  ]
+}

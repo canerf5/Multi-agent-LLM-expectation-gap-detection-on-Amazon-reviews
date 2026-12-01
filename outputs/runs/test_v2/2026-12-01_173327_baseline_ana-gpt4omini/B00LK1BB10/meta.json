@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [2]",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Very poor material.'",
+    "tek konu kuralı: yorum 2 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Very poor material.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [2]",
+    "tek konu kuralı: yorum 2 hem Beden/Kalıp hem Malzeme için sayılmış"
+  ],
+  "parent_asin": "B00LK1BB10",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 3,
+  "sure_duvar_sn": 9.715,
+  "time": "2026-12-01T15:47:20+00:00"
+}

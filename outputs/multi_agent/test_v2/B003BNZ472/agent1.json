@@ -1,0 +1,19 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Sheen fabric caresses the body with buttery softness.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "A bra that feels like second skin.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Beneath the fabric's surface is hidden features that smooth and support.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

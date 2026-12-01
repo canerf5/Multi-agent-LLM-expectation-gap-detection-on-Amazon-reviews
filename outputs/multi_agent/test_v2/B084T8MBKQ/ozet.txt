@@ -1,0 +1,13 @@
+ASIN:         B084T8MBKQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 5, 6, 7 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 1, 2, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kısa sürede bozulacağına dair bilgi vermiyor, ancak müşteriler bu durumu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının küçük olduğu bilgisi eklenmeli; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 5, 6, 7: Numara küçük geliyor
+  - [Dayanıklılık | ekle] Ürünün dayanıklılığı hakkında bilgi eklenmeli; kısa sürede bozulabileceği belirtilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 7: Ürün kısa sürede bozuldu

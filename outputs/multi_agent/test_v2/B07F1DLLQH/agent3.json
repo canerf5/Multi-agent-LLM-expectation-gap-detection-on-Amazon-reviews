@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden ölçüleri hakkında bilgi yok, ancak müşteriler bedenlerin doğru olmadığını, XL'nin aslında L gibi geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Bedenler doğru değil, XL aslında L gibi.",
+      "islem": "ekle",
+      "duzeltme": "Beden tablosu ekleyin ve 'Bedenler normalden küçük, bir beden büyük almanız önerilir' notunu ekleyin."
+    }
+  ]
+}

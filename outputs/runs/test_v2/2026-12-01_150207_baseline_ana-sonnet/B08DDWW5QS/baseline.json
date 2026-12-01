@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "No-slip Stay Up Top"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        7,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Durable Reinforced Heel & Toe"
+    }
+  ],
+  "ana_risk": "Sayfa \"Durable Reinforced Heel & Toe\" ve \"No-slip Stay Up Top\" vaat ederken müşteriler çoraplar çok geniş/bol gelip topuğun sarktığını, ayrıca 1 yıkama ile 90 gün arasında yırtılıp delindiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "No-slip Stay Up Top",
+      "musteri_deneyimi": "Yorum 1, 5, 6, 10, 11: Çoraplar ayağa göre çok büyük/bol geliyor, topuk bölgesi sarkıyor ve çoraplar yıkamadan sonra daha da genişliyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"No-slip Stay Up Top\" ifadesini kaldırın veya yumuşatın; sayfaya beden tablosu ekleyin ve bazı kullanıcılar için çorapların bol gelebileceği, topuk bölgesinin sarkabileceği ve numaranıza göre dikkatli seçim yapılması gerektiği notunu ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Durable Reinforced Heel & Toe",
+      "musteri_deneyimi": "Yorum 7, 8, 9: Çoraplar 1 yıkamada yırtıldı, 8 ayda delik deşik oldu veya 60-90 gün içinde parçalandı.",
+      "islem": "değiştir",
+      "duzeltme": "\"Durable Reinforced Heel & Toe\" ve \"rugged durability\" gibi dayanıklılık vurgularını yumuşatın; yorumlardaki kullanım süresi deneyimine uygun gerçekçi kullanım ve bakım bilgisi ekleyin."
+    }
+  ]
+}

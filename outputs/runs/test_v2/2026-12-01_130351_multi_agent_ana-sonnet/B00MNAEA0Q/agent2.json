@@ -1,0 +1,118 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bornoz beklenenden kısa; boy dizin hemen altında kalıyor, uzun boylu kişiye kısa geliyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden dar/küçük geliyor; iki beden büyük alınmasına rağmen dar kaldı",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş teri veya suyu emmiyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Birkaç yıkama veya kısa kullanımdan sonra iplikler çözülüyor, dikişler sökülüyor, kumaş dağılıyor",
+      "yorum_numaralari": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kumaş kısa sürede çok fazla çekiliyor/ilmek atıyor (snag)",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş sert, kaba, tırmalayıcı ve kaşındırıyor; yumuşak değil",
+      "yorum_numaralari": [
+        7,
+        9,
+        12,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Havlu kumaş beklenenden ince ve kaba",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Cepler gövdeye dikilmemiş, sarkık geldi (ilk üründe üretim hatası)",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "2 ay kullanımdan sonra bornozun içi ve dışında renk solması/lekelenme oluştu",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Uzun model merdiven çıkarken ayak altına dolanıyor, düşme riski",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Tasarım hataları: kapüşon çok küçük, kemer halkaları çok yüksek, kemer kısa",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün hediye dönemi paketsiz ve kirli geldi, değişim yapılamadı",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B09PBDQ5VG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 9, 11 | sayfa iddiası: 'Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.'
+  - Kalite: yorum 7, 8 | sayfa iddiası: 'Family swimsuit is made of high quality smooth fabric, stretchy, comfortable and durable, soft shell.'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri ürünün küçük geldiğini belirtiyor; kalite iddiası da çelişiyor, çünkü bazı kullanıcılar kalitesiz olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının küçük geldiğine dair uyarı ekleyin; 'Kalıp küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.' | müşteri: Yorum 1, 2, 4, 9, 11: Ürün çok küçük geliyor.
+  - [Kalite | değiştir] Kalite ile ilgili daha net bilgi verin; 'Ürün kalitesi plajda ilk kullanımda bozulabilir.'
+      sayfa: 'Family swimsuit is made of high quality smooth fabric, stretchy, comfortable and durable, soft shell.' | müşteri: Yorum 7, 8: Kalite düşük, tasarım plajda ilk kullanımda silindi.

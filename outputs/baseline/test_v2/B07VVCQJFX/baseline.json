@@ -1,0 +1,83 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Görsel",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        1,
+        5,
+        12,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        5,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        9,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve renk iddiaları var, ancak müşteriler ürünün beklediklerinden çok farklı olduğunu belirtiyor; özellikle beden ve renk uyumsuzluğu sıkça dile getiriliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 8, 10: Beden ölçüleri yanlış, normal bedeni 2 beden büyük sipariş vermek gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına beden ölçüleri hakkında daha net bilgi ekleyin; 'Beden ölçüleri standartlardan farklıdır, 2 beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.",
+      "musteri_deneyimi": "Yorum 1, 5, 12, 13, 14: Renk, fotoğraftakiyle uyuşmuyor; beklenenden çok farklı bir renk geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Renk açıklamasını güncelleyin; 'Renkler, fotoğraftakiyle tam olarak uyuşmayabilir, lütfen dikkat edin.'"
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 5, 11, 13: Ürün fotoğrafları yanıltıcı, gerçek ürün görselden çok farklı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına gerçek ürün fotoğraflarını ekleyin veya mevcut fotoğrafların yanıltıcı olabileceğine dair bir uyarı ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9, 15: Ürün kalitesi düşük, dikişler ve fermuar sorunlu.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalite kontrol bilgisi ekleyin; 'Ürünlerimiz kalite kontrolünden geçmektedir, ancak bazı kullanıcılar dikiş ve fermuar sorunları bildirmiştir.'"
+    }
+  ]
+}

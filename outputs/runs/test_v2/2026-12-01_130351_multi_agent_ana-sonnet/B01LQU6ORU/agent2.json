@@ -1,0 +1,53 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğrafta gösterilenden farklı geliyor (fotoğraftaki orta baldır çorap yerine çok kısa/düşük konçlu; gösterilen çorapla aynı değil)",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "İlan %100 pamuk diyor ama içerik polyester/naylon/elastan; pamuk yok",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Çorap ince, 'max cushion' denmesine rağmen yastıklama/dolgu yok, destek vermiyor",
+      "yorum_numaralari": [
+        4,
+        7,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "İlk yıkamada söküldü/dağıldı, çabuk bozuldu",
+      "yorum_numaralari": [
+        3,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çorap sürekli aşağı kayıyor, düşüyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

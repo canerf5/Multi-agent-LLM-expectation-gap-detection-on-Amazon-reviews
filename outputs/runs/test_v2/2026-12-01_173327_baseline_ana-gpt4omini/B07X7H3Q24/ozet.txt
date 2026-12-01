@@ -1,0 +1,16 @@
+ASIN:         B07X7H3Q24
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 8, 1, 9 | sayfa iddiası: 'Tag-free, relaxed fit'
+  - Kalite: yorum 3, 4, 5, 11 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 5 | sayfa iddiası: '100% Cotton'
+ana_risk:     Tag-free, relaxed fit iddiası var, ancak müşteriler bedenin dar olduğunu ve kalıbın beklenenden küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Tag-free, relaxed fit' | müşteri: Yorum 8: Kesinlikle bir beden büyük alınmalı.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha net bilgi verin; ince ve çabuk yıpranma riski belirtin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5, 11: Kalite çok kötü, ince ve çabuk yıpranıyor.
+  - [Malzeme | değiştir] Kumaş kalınlığı bilgisini ekleyin.
+      sayfa: '100% Cotton' | müşteri: Yorum 4, 5: Kumaş ince ve çabuk yıpranıyor.

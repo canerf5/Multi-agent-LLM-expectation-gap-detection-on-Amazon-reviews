@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Rubber sole"
+    }
+  ],
+  "ana_risk": "Sayfa \"Rubber sole\" iddiasında bulunurken müşteriler tabanı sentetik, ucuz hissettiren ve topuğu içi boş olarak yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Rubber sole",
+      "musteri_deneyimi": "Yorum 2, 3: Topuk içi boş ve ucuz hissettiriyor, sentetik taban ucuz görünüyor",
+      "islem": "değiştir",
+      "duzeltme": "\"Rubber sole\" ifadesini tabanın gerçek malzemesini (sentetik içerik dahil) belirten net bir ifadeyle değiştir ve topuğun içi boş yapıda olduğunu açıklamaya ekle."
+    }
+  ]
+}

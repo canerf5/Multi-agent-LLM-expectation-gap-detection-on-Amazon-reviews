@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün 1-2 beden küçük geldiğini (XL'nin M/L gibi olduğunu) bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 5, 6, 7: Beden etiketteki bedenden küçük geliyor; XL ABD M/L gibi, Asya M = ABD L, iki beden büyük alınsa bile küçük kalmış; boy da kısa (bel çizgisinin hemen üstü).",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya beden tablosu ve kalıp uyarısı ekle: 'Kalıp Asya bedenidir, küçük dar gelir; en az bir beden büyük alın (örn. Asya M = ABD L, XL ≈ ABD L/M)'. Ürünün boyunun kısa olduğunu ve bel çizgisinin hemen üstünde bittiğini belirt, ürün boyu ölçüsünü ekle."
+    }
+  ]
+}

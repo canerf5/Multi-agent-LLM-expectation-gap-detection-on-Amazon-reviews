@@ -1,0 +1,10 @@
+ASIN:         B01A6LLM0Y
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3 | sayfa iddiası: 'Dual comfort foam footbed on top of a croslite foam midsole'
+ana_risk:     Sayfa "Dual comfort foam footbed on top of a croslite foam midsole" diyerek yumuşak, dolgulu bir taban vaat ediyor, ancak müşteriler tabanı/topuğu sert, esnek olmayan plastik gibi ve Crocs tabanı kadar rahat olmayan şekilde deneyimliyor.
+öneriler:
+  - [Malzeme | değiştir] "Dual comfort foam footbed on top of a croslite foam midsole" ifadesini, tabanın ve topuğun sert, esnek olmayan plastik hissi verdiğini ve klasik Crocs tabanı kadar yumuşak olmadığını belirten bir notla değiştir; yumuşaklık/konfor vaadini kaldır.
+      sayfa: 'Dual comfort foam footbed on top of a croslite foam midsole' | müşteri: Yorum 1, 2, 3: Taban/topuk sert ve yeterince yumuşak değil; Crocs tabanı gibi dolgulu ve rahat değil, sert ve esnek olmayan plastik hissi veriyor.

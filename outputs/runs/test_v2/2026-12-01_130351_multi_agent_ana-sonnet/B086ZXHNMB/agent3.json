@@ -1,0 +1,81 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Görsel",
+    "Renk"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        9,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Material: soft material; Lightweight, soft and breathable."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        6,
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "Womens Kiss Leopard Lip T-Shirt Summer Sleeveless Round Neck Graphic Tees Tops"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        2,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp bilgisi yok ve kumaş 'soft, lightweight, breathable' diye anlatılıyor; müşteriler ürünü 1-2 beden küçük, kumaşı sert ve nefes almayan, baskıyı ucuz ütü transferi gibi, rengi de farklı buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 5, 9, 10, 11: Ürün küçük geliyor, 1-2 beden küçük kalıplı.",
+      "islem": "ekle",
+      "duzeltme": "Beden bilgisine 'Kalıp dar/küçük; bir beden büyük almanız önerilir' uyarısını ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: soft material; Lightweight, soft and breathable.",
+      "musteri_deneyimi": "Yorum 4, 7, 8: Kumaş ucuz, sert/kaba, esnemiyor ve nefes almıyor; normal tişört kumaşı değil.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft, breathable' ifadesini kaldırıp gerçek kumaş cinsini ve kompozisyonunu (pamuk/polyester oranı), kalınlığını ve esneklik durumunu yaz."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Womens Kiss Leopard Lip T-Shirt Summer Sleeveless Round Neck Graphic Tees Tops",
+      "musteri_deneyimi": "Yorum 3, 6, 12, 14: Baskı ütü transferi gibi ve plastik hissi veriyor, eskitme görünümü yok, fotoğraf ürünü olduğundan iyi gösteriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Baskı tekniğini (ütü transferi/iron-on) açıkça belirt, fotoğrafları gerçek ürün görünümüyle (baskı yakın çekimi, eskitme efekti olmadığı) değiştir."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 13: Renkler farklı geliyor; siyah sipariş edilene gri geldi, ton beklenenden farklı.",
+      "islem": "ekle",
+      "duzeltme": "Her renk seçeneği için gerçek ürün fotoğrafı ekle ve siyah seçeneğinin gri/soluk tonda görünebileceği notunu yaz."
+    }
+  ]
+}

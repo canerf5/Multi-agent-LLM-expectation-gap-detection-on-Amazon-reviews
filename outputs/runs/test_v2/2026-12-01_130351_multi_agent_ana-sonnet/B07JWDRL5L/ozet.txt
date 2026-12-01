@@ -1,0 +1,18 @@
+ASIN:         B07JWDRL5L
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 11 | sayfa iddiası: 'Runs smaller: Half sizes order up'
+  - Malzeme: yorum 3, 6, 5, 7 | sayfa iddiası: 'A flexible outsole on these western boots allow you to run, dance and jump around while feeling totally comfortable and in control.'
+  - Kalite: yorum 10, 12, 15 | sayfa iddiası: 'They are 100% original high quality boots that look great with jeans, shorts, dresses, and just about everything you can think of.'
+ana_risk:     Sayfa botların küçük geldiğini söyleyip yarım beden yukarı sipariş edilmesini önerirken müşteriler botların normal numarada bir-iki numara büyük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Runs smaller: Half sizes order up" ifadesini kaldırıp yerine "Kalıp bol; normal numaranızdan bir numara küçük almanız önerilir" uyarısını yaz.
+      sayfa: 'Runs smaller: Half sizes order up' | müşteri: Yorum 4, 11: Normal numara büyük geliyor; bir-iki numara büyük, bol ve ayakta kayıyor.
+  - [Malzeme | değiştir] "Run, dance and jump around ... in control" ifadesini kaldırıp tabanın düz olduğunu ve sert/kaygan zeminlerde tutuşun sınırlı olabileceğini belirten bir not yaz.
+      sayfa: 'A flexible outsole on these western boots allow you to run, dance and jump around while feeling totally comfortable and in control.' | müşteri: Yorum 3, 6: Taban düz ve kaygan, sert zeminde tutuş yok, yürümesi zor.
+  - [Malzeme | ekle] Bot üst yüzeyinin ve iç astarın/köpük dolgunun malzemesini (deri mi, sentetik mi) açıkça yaz; sentetikse bunu belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 7: Plastik gibi görünüyor ve ucuz hissettiriyor; iç kısımdaki köpük kumaş kötü.
+  - [Kalite | değiştir] "100% original high quality" ifadesini kaldırıp yerine ürünün malzemesi ve yapısını açıklayan nesnel, doğrulanabilir bilgileri (malzeme, taban yapısı) yaz.
+      sayfa: 'They are 100% original high quality boots that look great with jeans, shorts, dresses, and just about everything you can think of.' | müşteri: Yorum 10, 12, 15: Ucuz görünüyor, fiyatına göre kalitesiz.

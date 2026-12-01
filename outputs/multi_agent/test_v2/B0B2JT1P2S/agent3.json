@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "this shirt is small than regular, please take one size up according to your usual size"
+    }
+  ],
+  "ana_risk": "Sayfada bu gömleğin normalden küçük olduğu iddiası var, ancak müşteriler ürünün küçük geldiğini ve 3X bedenin aslında M veya L gibi göründüğünü belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "this shirt is small than regular, please take one size up according to your usual size",
+      "musteri_deneyimi": "Yorum 2, 4: Ürün küçük geldi, iki beden büyük alınmalı; 3X bedeni aslında M veya L gibi görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Bu gömlek normalden küçük, lütfen alıştığınız bedenden bir beden büyük alın' ifadesini güncelleyin."
+    }
+  ]
+}

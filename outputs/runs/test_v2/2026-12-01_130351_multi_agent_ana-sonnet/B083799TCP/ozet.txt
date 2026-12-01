@@ -1,0 +1,10 @@
+ASIN:         B083799TCP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının 1,5–2 numara küçük geldiğini ve 12 numaranın 10–10,5 gibi oturduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp uyarısı ekle: "Kalıp dar/küçük; 1,5–2 numara büyük almanız önerilir." Ayrıca beden tablosuna bu kalıp farkını not olarak yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Ayakkabı 1,5–2 numara küçük geliyor; 12 numara 10–10,5 gibi oturuyor.

@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        6
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "Waterproof full grain leather"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"100% Leather\" ve \"Waterproof full grain leather\" vaat ederken müşteriler botun gerçek deri olmadığını, dış yüzeyin soyulduğunu, tabanın ayrıldığını yaşıyor; ayrıca sayfada beden/kalıp bilgisi yok ve botlar büyük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Yorum 3, 6: Bot gerçek deri gibi değil, sert sentetik malzeme hissi veriyor; sayfada deri yazmasına rağmen deri-sentetik karışımı gibi görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"100% Leather\" ifadesini botun hangi parçalarının deri, hangi parçalarının sentetik olduğunu belirten doğru malzeme bileşimiyle değiştir."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Waterproof full grain leather",
+      "musteri_deneyimi": "Yorum 4, 7, 8, 9, 11, 12: Dış yüzey ilk kullanımlarda veya birkaç ayda soyuluyor, çatlıyor; taban ön kısımdan ayrılıyor ve bot sızdırıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Waterproof full grain leather\" ifadesini gerçek malzemeye göre düzelt; tabanın ve dış yüzeyin dayanımına ilişkin bir kullanım uyarısı ekle (yorumlara göre taban ayrılması ve yüzey soyulması görülebiliyor)."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 10: Bot numarasına göre çok büyük geliyor; bir yorumda yarım ile bir beden arası fazla büyük, bir yorumda bir beden küçük alınmasına rağmen hâlâ büyük.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: \"Kalıp büyük geliyor; yarım ila bir beden küçük almanız önerilir.\" Bir beden tablosu da ekle."
+    }
+  ]
+}

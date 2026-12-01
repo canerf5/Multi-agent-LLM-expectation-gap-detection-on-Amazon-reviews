@@ -1,0 +1,13 @@
+ASIN:         B0BKTJDRM6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 9, 12 | sayfa iddiası: 'suitable for all body types, from petite to curvy'
+  - Malzeme: yorum 6, 7, 10 | sayfa iddiası: 'super thick fleece lined leggings for women for cold weather'
+ana_risk:     Sayfa 'suitable for all body types, from petite to curvy' diyerek her vücut tipine uyduğunu vaat ediyor, ancak müşteriler ürünün en büyük bedende bile beden etiketinden 1-2 numara küçük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Tüm vücut tiplerine uygun, petite'ten curvy'ye' ifadesini kaldırıp yerine 'Kalıp dar/küçük; beden etiketinden 1-2 beden küçük geliyor, bir veya iki beden büyük alın' uyarısını yaz ve beden tablosunu görselin yanına ekle.
+      sayfa: 'suitable for all body types, from petite to curvy' | müşteri: Yorum 1, 2, 3, 4, 9, 12: Ürün beklenenden çok küçük geliyor, en büyük beden bile küçük kalıyor, beden etiketinden 1-2 numara küçük.
+  - [Malzeme | değiştir] 'super thick' ifadesini kaldır; polar astarın gerçek kalınlığını ve gramajını yaz, görselleri gerçek astar kalınlığını gösterecek şekilde güncelle ve ince polar astar olduğunu belirt.
+      sayfa: 'super thick fleece lined leggings for women for cold weather' | müşteri: Yorum 6, 7, 10: İç kısımdaki polar fotoğraftaki gibi kalın ve yumuşak değil, ince.

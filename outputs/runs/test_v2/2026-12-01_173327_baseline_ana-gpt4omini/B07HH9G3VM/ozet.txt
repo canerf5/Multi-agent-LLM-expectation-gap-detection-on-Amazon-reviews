@@ -1,0 +1,16 @@
+ASIN:         B07HH9G3VM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 10, 11, 12 | sayfa iddiası: 'Fits close to the body for fitted, slim silhouette'
+  - Kalite: yorum 1, 3, 6, 8, 9 | sayfa iddiası: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.'
+  - Dayanıklılık: yorum 1, 3, 9, 13, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'slim fit' ve 'yüksek kaliteli' iddialarında bulunuyor; ancak müşteriler, ürünlerin kalıbının çok geniş olduğunu ve kalitenin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi verin; 'slim fit' yerine 'normal kalıp' ifadesi ekleyin.
+      sayfa: 'Fits close to the body for fitted, slim silhouette' | müşteri: Yorum 2, 5, 10, 11, 12: Ürün kalıbı çok geniş ve dar bir oturuş sunmuyor.
+  - [Kalite | değiştir] Kalite iddiasını gözden geçirin ve daha gerçekçi bir ifade ekleyin.
+      sayfa: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.' | müşteri: Yorum 1, 3, 6, 8, 9: Ürün kalitesi düşük, birçok müşteri hayal kırıklığına uğradı.
+  - [Dayanıklılık | ekle] Yıkama sonrası küçülme hakkında uyarı ekleyin; 'Ürünü yıkarken dikkatli olun, aşırı küçülme riski vardır.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3, 9, 13, 15: Ürün yıkama sonrası aşırı derecede küçülüyor ve kalitesiz görünüyor.

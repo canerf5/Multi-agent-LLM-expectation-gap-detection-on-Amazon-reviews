@@ -1,0 +1,10 @@
+ASIN:         B0B27MKS7S
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 4, 7 | sayfa iddiası: 'feels like new wash after wash'
+ana_risk:     Sayfa "feels like new wash after wash" diyerek yıkama sonrası yeni gibi kalacağını vaat ediyor, ancak müşteriler kısa kullanım ve yıkamadan sonra dikişlerde delik ve yırtık oluştuğunu yaşıyor.
+öneriler:
+  - [Dayanıklılık | kaldır] "feels like new wash after wash" ifadesini sayfadan kaldır; yerine dikişlerin kısa kullanım ve yıkamadan sonra delinebildiğini/yırtılabildiğini dikkate alan, yıkama sonrası dayanıklılık konusunda abartısız bir ifade kullan.
+      sayfa: 'feels like new wash after wash' | müşteri: Yorum 4, 7: Kısa kullanım ve yıkama sonrası dikişte delik/yırtık oluşuyor

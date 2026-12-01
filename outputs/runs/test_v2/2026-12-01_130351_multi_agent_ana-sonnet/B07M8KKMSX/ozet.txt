@@ -1,0 +1,12 @@
+ASIN:         B07M8KKMSX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 6, 2, 3, 8 | sayfa iddiası: 'Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.'
+ana_risk:     Sayfa "Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear." diyerek genel bir kalıp vaadi veriyor, ancak müşteriler göğüs bölgesinin ya yeterince kapatmadığını ve destek vermediğini ya da fazla bol geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Regular fit" ve "perfect for" ifadelerini kaldırıp yerine şu uyarıyı yaz: "Göğüs kısmı az kapatır ve destek vermez; bant olmadan yerinde durmayabilir, göğüs yanlardan taşabilir. Daha dolgun göğüslüler için uygun olmayabilir."
+      sayfa: 'Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.' | müşteri: Yorum 1, 5, 6: Göğüs bölgesini kapatmıyor ve destek vermiyor; bant olmadan yerinde durmuyor, göğüs yanlardan taşıyor.
+  - [Beden/Kalıp | değiştir] Kalıp açıklamasına şu notu ekle: "Göğüs kısmı bol durur; küçük göğüslüler için fazla geniş gelebilir." Beden seçimi için bu uyarıyı beden tablosunun yanında göster.
+      sayfa: 'Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.' | müşteri: Yorum 2, 3, 8: Göğüs kısmı fazla bol/büyük geliyor, küçük göğüslüler için uygun değil.

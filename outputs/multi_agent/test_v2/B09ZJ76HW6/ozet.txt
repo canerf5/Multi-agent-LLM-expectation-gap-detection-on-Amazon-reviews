@@ -1,0 +1,13 @@
+ASIN:         B09ZJ76HW6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5 | sayfa iddiası: 'Size& Color: 5-9 US, Please refer to the size chart below carefully before purchase.'
+  - Malzeme: yorum 4, 6 | sayfa iddiası: 'Lightweight wedge heel sandals, braided jute platform, non-slip rubber platform bottom, soft padded insole, comfortable and fashion sandals for women.'
+ana_risk:     Sayfa, ayakkabıların geniş olduğu ve malzeme kalitesinin düşük olduğu iddialarını içeriyor; ancak müşteriler bu konularda şikayet ediyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden seçiminde genişlik bilgisi ekleyin; 'Geniş kalıp, bir beden küçük almanız önerilir' yazın.
+      sayfa: 'Size& Color: 5-9 US, Please refer to the size chart below carefully before purchase.' | müşteri: Yorum 1, 2, 5: Ayakkabılar çok geniş geliyor.
+  - [Malzeme | değiştir] Malzeme hakkında daha fazla bilgi verin; 'Arka kısmı sert olabilir, dikkatli olun' yazın.
+      sayfa: 'Lightweight wedge heel sandals, braided jute platform, non-slip rubber platform bottom, soft padded insole, comfortable and fashion sandals for women.' | müşteri: Yorum 4, 6: Arka kısmı sert ve ayak bileğimi yaraladı; tabanı sert ve parmaklarım için çok gevşek.

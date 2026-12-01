@@ -1,0 +1,16 @@
+ASIN:         B01MS03Z8I
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 7 | sayfa iddiası: 'The Ricky is True Religion classic slim straight fit that will be your go-to style.'
+  - Renk: yorum 5, 9 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 3, 6, 8 | sayfa iddiası: 'Two back pockets with our signature horseshoe stitching'
+ana_risk:     Sayfa True Religion'ın imza at nalı dikişini vaat ediyor, ancak müşteriler sahte görünen ürünler (YKK fermuar, geniş at nalı, kötü dikiş) ve yırtık ürün aldıklarını söylüyor.
+öneriler:
+  - [Kalite | değiştir] Satıcının yetkili True Religion satıcısı olup olmadığını sayfada açıkça belirt, orijinal ürünün fermuar, at nalı ve cep detaylarını gösteren net görseller ekle; sahte ürün şüphesi olan listelemeleri sayfadan kaldır.
+      sayfa: 'Two back pockets with our signature horseshoe stitching' | müşteri: Yorum 1, 3, 8: ürünler sahte görünüyor; fermuarda YKK yazıyor, at nalı ve cepler orijinalinden farklı, dikiş kötü. Yorum 6: ürün yırtık geldi.
+  - [Beden/Kalıp | değiştir] Kalıp açıklamasına 'dar kesimdir, rahat bir kalıp için bir beden büyük alınması önerilir' notunu ekle ve beden/ölçü tablosu yerleştir.
+      sayfa: 'The Ricky is True Religion classic slim straight fit that will be your go-to style.' | müşteri: Yorum 2, 7: pantolon çok dar/skinny kalıplı geliyor.
+  - [Renk | ekle] Başlığa ve özelliklere yıkama rengi adını (ör. Dark Fusion) ekle ve ürünün gerçek rengini yansıtan fotoğraflar kullan.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 9: renk sayfadaki fotoğraftakinden farklı geldi (Dark Fusion tonu resimdeki gibi değil).

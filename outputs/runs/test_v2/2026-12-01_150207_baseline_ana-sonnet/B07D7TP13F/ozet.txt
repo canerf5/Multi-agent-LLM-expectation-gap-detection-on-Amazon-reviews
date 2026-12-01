@@ -1,0 +1,5 @@
+ASIN:         B07D7TP13F
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

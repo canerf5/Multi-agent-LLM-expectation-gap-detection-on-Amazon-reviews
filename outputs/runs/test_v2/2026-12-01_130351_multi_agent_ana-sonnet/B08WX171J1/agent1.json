@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Thermoplastic Polyurethane sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Firm ground cleats is designed for natural grass surfaces.They’ll give you extra traction on firm, dry surfaces.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "TPU firm ground outsole offers plenty of traction and a comfortable fit under the foot.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "TPU firm ground outsole offers plenty of traction and a comfortable fit under the foot.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Traditional lace up closure offers a personal fit, allowing you to lace and tighten each part of the boot as needed.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "EVA mesh midsole offers shock absorbing and breathe",
+      "iddia_turu": "somut"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B00NJT7ZY8
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 10, 13, 11 | sayfa iddiası: '100% Textile'
+  - Dayanıklılık: yorum 7, 2, 3, 1, 12 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 4, 5, 6, 14, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada '100% Textile' iddiası var, ancak müşteriler sert ve rahatsız bir malzeme ile karşılaştıklarını belirtiyor; ayrıca dayanıklılık ve beden sorunları da mevcut.
+öneriler:
+  - [Malzeme | değiştir] Malzemenin sertliği ve rahatsızlığı hakkında bilgi ekleyin.
+      sayfa: '100% Textile' | müşteri: Yorum 10, 13, 11: Sert ve rahatsız bir malzeme.
+  - [Dayanıklılık | ekle] Ürünün dayanıklılığı hakkında bilgi ekleyin; '2 ay içinde taban ayrılması yaşanabilir' uyarısı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 7, 2, 3, 1, 12: Sole peeling apart in less than 2 months.
+  - [Beden/Kalıp | ekle] Beden kalıbı hakkında bilgi ekleyin; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 6, 14, 15: Çok küçük ve dar geliyor.

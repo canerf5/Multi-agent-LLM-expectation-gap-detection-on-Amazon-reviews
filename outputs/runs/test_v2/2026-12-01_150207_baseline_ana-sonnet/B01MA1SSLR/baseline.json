@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        5,
+        9
+      ],
+      "sayfa_iddiasi": "the lightweight polyester alleviates the cumbersomeness of longer, heavier robes"
+    }
+  ],
+  "ana_risk": "Sayfa polyester kumaşın hafif olduğunu ve uzun, ağır robların hantallığını azalttığını vaat ederken, müşteriler ürünü fazla kalın ve hantal buluyor (özellikle uyurken).",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "the lightweight polyester alleviates the cumbersomeness of longer, heavier robes",
+      "musteri_deneyimi": "Yorum 1, 5, 9: Ürün çok kalın ve hantal; özellikle uyurken kemer ve kumaş fazla hacimli, küçük yapılı kullanıcılar için de aşırı hantal.",
+      "islem": "değiştir",
+      "duzeltme": "'Lightweight' ve 'alleviates the cumbersomeness' ifadelerini kaldırıp ürünün kalın, çok sıcak tutan ve hacimli bir fleece olduğunu belirt; kumaş kalınlığı bilgisini ve kemerin hacimli olduğunu ekle."
+    }
+  ]
+}

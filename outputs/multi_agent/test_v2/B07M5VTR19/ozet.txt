@@ -1,0 +1,10 @@
+ASIN:         B07M5VTR19
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'these cargo shorts are made from pure cotton twill fabric. You can wear these shorts to do any exercise and outdoor activities, they are very breathable and wearproof.'
+ana_risk:     Dayanıklılık iddiası var, ancak müşteriler dikişlerin söküldüğünü bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Daha dayanıklı dikiş teknikleri kullanıldığına dair bilgi ekleyin.
+      sayfa: 'these cargo shorts are made from pure cotton twill fabric. You can wear these shorts to do any exercise and outdoor activities, they are very breathable and wearproof.' | müşteri: Yorum 1, 2: Ürün yıkandıktan sonra dikişler söküldü ve cepler açıldı.

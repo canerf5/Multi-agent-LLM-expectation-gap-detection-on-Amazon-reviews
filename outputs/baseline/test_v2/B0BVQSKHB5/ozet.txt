@@ -1,0 +1,13 @@
+ASIN:         B0BVQSKHB5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Size for girls 2-10 years,PLS check the SIZE CHART carefully before you purchase.'
+  - Malzeme: yorum 3, 5 | sayfa iddiası: 'High Quality Material'
+ana_risk:     Sayfa, beden ve kalıp uyumu ile ilgili doğru bilgi veriyor ancak müşteriler ürünün büyük geldiğini ve uygun oturuş sağlamadığını belirtiyor; ayrıca malzeme kalitesi de beklentileri karşılamıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin büyük geldiğine dair uyarı ekleyin; 'Bedenin büyük geldiği belirtiliyor, bir beden küçük almanız önerilir.'
+      sayfa: 'Size for girls 2-10 years,PLS check the SIZE CHART carefully before you purchase.' | müşteri: Yorum 1: 2t 3t çok büyük geliyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Malzeme polyester, bazı kullanıcılar kalitesiz buldu.'
+      sayfa: 'High Quality Material' | müşteri: Yorum 3, 5: Malzeme ucuz ve kalitesiz.

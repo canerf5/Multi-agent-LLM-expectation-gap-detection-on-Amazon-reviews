@@ -1,0 +1,10 @@
+ASIN:         B08B6Y4XK5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Size 2T pajama set comes with size 3/4 slipper, size 3T comes with size 5/6 slipper, size 4T comes with size 7/8 slipper, size 5T comes with a size 9/10 slipper.'
+ana_risk:     Sayfa, pijama setinin bedenine dair net bilgi veriyor ancak müşteriler, ev terliklerinin beklenenden küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ev terliklerinin bedenleri hakkında daha net bilgi ver; örneğin, '2T seti 3/4 numara terlik ile gelir, ancak 2 yaşındaki çocuklar için uygun olmayabilir.'
+      sayfa: 'Size 2T pajama set comes with size 3/4 slipper, size 3T comes with size 5/6 slipper, size 4T comes with size 7/8 slipper, size 5T comes with a size 9/10 slipper.' | müşteri: Yorum 1, 2: Ev terlikleri çok küçük geliyor.

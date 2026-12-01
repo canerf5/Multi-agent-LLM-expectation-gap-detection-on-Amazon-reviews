@@ -1,0 +1,16 @@
+ASIN:         B07RL5HC47
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 7, 9, 11, 13, 14 | sayfa iddiası: 'They are non-slip, wear-resistant and lighter than you imagine.'
+  - Malzeme: yorum 6, 12 | sayfa iddiası: 'For people who need to stand or walk for long time, these shoes are perfect for them as these have a classic design.'
+  - Kalite: yorum 4, 5, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "wear-resistant" diyerek aşınmaya dayanıklılık vaat ediyor, ancak müşteriler tabanın 2-4 ay içinde çatladığını veya ortadan ikiye bölündüğünü bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "wear-resistant" ifadesini kaldır. Yerine, taban ve gövdenin yoğun günlük kullanımda 2-4 ay içinde çatlayabildiğini belirten gerçekçi bir kullanım ömrü notu yaz.
+      sayfa: 'They are non-slip, wear-resistant and lighter than you imagine.' | müşteri: Yorum 7, 9, 11, 13, 14: Ayakkabılar 2-4 ay içinde bozuldu; taban çatladı veya ortadan ikiye ayrıldı.
+  - [Malzeme | değiştir] "perfect" ifadesini kaldır. Taban malzemesini ve destek/yastıklama düzeyini açıkla (taban sert ve ince destekli) ve uzun süre ayakta kalanlar için uygun olmayabileceğini belirt.
+      sayfa: 'For people who need to stand or walk for long time, these shoes are perfect for them as these have a classic design.' | müşteri: Yorum 6, 12: Tabanda destek yok, ayakkabı sert; uzun süre yürüme için yeterli destek vermiyor.
+  - [Kalite | ekle] Üst malzeme ve dil bağlantısının yapısını açıkla. Ürünün ekonomik fiyat segmentinde olduğunu ve kalitenin ona göre beklenmesi gerektiğini belirt. Gerçek ürünü gösteren yakın çekim fotoğraflar ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 10: Ayakkabı ucuz görünüyor ve ucuz hissettiriyor; dil kısmı kolay çekiliyor, kalite düşük bulunuyor.

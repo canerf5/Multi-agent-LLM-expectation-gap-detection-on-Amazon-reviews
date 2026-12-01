@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "75% Suede, 25% Mesh",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Suede/mesh upper",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "EVA (Ethyl Vinyl Acetate) Foxing construction",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Triangle patterned lining, two-tone web inset logo and a contrasting heel lend new style touches to a classic look that pairs with just about everything.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Metallic sheen on N logo, heel tab and mesh",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Sporty meets chic in the New Balance Street Beat 620 for her.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "They design them to fit.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "New Balance is driven to make the finest shoes for the same reason athletes lace them up: to achieve the very best.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

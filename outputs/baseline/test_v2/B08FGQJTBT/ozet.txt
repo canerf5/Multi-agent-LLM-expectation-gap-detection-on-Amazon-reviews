@@ -1,0 +1,10 @@
+ASIN:         B08FGQJTBT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Regular fit'
+ana_risk:     Sayfa 'Regular fit' iddiasında bulunuyor, ancak müşteriler kalıbın küçük ve uzun olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında 'Küçük ve uzun; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Regular fit' | müşteri: Yorum 1, 2: Kalıp küçük ve uzun geliyor.

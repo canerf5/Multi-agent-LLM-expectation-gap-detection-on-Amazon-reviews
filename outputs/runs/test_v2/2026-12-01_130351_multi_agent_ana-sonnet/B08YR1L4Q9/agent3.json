@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "elastic , durable"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "SIZE NOTE: The US size 2XL should be tag size 3XL."
+    }
+  ],
+  "ana_risk": "Sayfa ürünü \"elastic , durable\" diye tanıtırken müşteriler harf/baskının ilk giyim veya 1-2 yıkamada dökülüp soyulduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "elastic , durable",
+      "musteri_deneyimi": "Yorum 1, 6, 7, 8, 9: Harfler/baskı ilk giyim veya 1-2 yıkamada dökülüyor, soyuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"durable\" ifadesini sayfadan çıkar; yerine baskının ilk yıkamalarda dökülebildiği veya soyulabildiği uyarısını ve baskıyı korumak için yıkama notunu (ters çevirip yıkayın) ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SIZE NOTE: The US size 2XL should be tag size 3XL.",
+      "musteri_deneyimi": "Yorum 3, 5: Beden çok küçük geliyor, birkaç beden büyük alınmalı.",
+      "islem": "değiştir",
+      "duzeltme": "Beden notuna kalıbın küçük olduğunu ve birkaç beden büyük sipariş edilmesi gerektiğini yaz; beden tablosunu bu uyarıyla birlikte göster."
+    }
+  ]
+}

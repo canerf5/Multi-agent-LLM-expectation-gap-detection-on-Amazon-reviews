@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Shell: 100% cotton; Lining: 100% polyester flannel; Sleeve: cotton quilted",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "crafted from 100% durable cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "cozy sherpa lining for comfort and warmth",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "This shapely windproof parka also combines the contemporary casual style.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "comes with a slightly longer silhouette and a loose fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "has a narrow waist with a drawstring, which will make you elegant to show your fashion feminine figure even in chilly weather.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "This heavyweight coat",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "removable faux fur trim is soft and easy to connect and detach",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "A large and thick fleece hood gives you coverage from the wind and snow when you are outdoors.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "This winter insulated parka jacket is both thermal and flattering.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

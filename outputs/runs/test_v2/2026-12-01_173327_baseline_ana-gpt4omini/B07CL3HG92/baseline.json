@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "If your feet is wider than normal, please choose one size up"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "HIGH QUALITY: The soles of these slippers are very wear-resistant and have a certain antiskid effect. There won’t be fur shedding in this slippers"
+    }
+  ],
+  "ana_risk": "Beden ve kalite ile ilgili iddialar var, ancak müşteriler ürünün kalitesiz olduğunu ve bedenin küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "If your feet is wider than normal, please choose one size up",
+      "musteri_deneyimi": "Yorum 5, 8: Beden küçük geliyor",
+      "islem": "değiştir",
+      "duzeltme": "Bedenin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir'."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "HIGH QUALITY: The soles of these slippers are very wear-resistant and have a certain antiskid effect. There won’t be fur shedding in this slippers",
+      "musteri_deneyimi": "Yorum 1, 2, 6, 7: Kalite düşük, ürün hasarlı veya kötü yapım",
+      "islem": "değiştir",
+      "duzeltme": "Kalite iddiasını gözden geçirin ve ürünün kalitesiz olduğunu belirten yorumları dikkate alarak daha gerçekçi bir ifade kullanın."
+    }
+  ]
+}

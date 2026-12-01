@@ -1,0 +1,13 @@
+ASIN:         B01DTAKSQ8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 3 | sayfa iddiası: 'You get what you pay for. Cheap soles and poor quality materials.'
+ana_risk:     Sayfa, beden kalıbı hakkında bilgi vermiyor; ancak müşteriler ayakkabıların çok küçük olduğunu ve rahatsızlık verdiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında bilgi ekleyin; 'Bu ayakkabılar normalden küçük kalıp yapısına sahiptir, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4: Ayakkabılar çok küçük geliyor ve rahatsız ediyor.
+  - [Kalite | değiştir] Kalite ile ilgili daha net bilgi verin; 'Bu ürün uygun fiyatlı bir seçenek olup, uzun süreli kullanım için tasarlanmamıştır.'
+      sayfa: 'You get what you pay for. Cheap soles and poor quality materials.' | müşteri: Yorum 1, 3: Kalite düşük, ucuz malzeme kullanılmış.

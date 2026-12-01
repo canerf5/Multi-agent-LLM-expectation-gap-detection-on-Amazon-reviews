@@ -1,0 +1,10 @@
+ASIN:         B09M71SDM2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 9 | sayfa iddiası: 'Shaft measures approximately 7.67" from arch'
+ana_risk:     Sayfada 'Shaft measures approximately 7.67" from arch' iddiası var, ancak 5 farklı yorum ayakkabıların çok dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Shaft measures approximately 7.67" from arch' | müşteri: Yorum 1, 2, 3, 4, 9: Ayakkabılar çok dar ve rahat değil.

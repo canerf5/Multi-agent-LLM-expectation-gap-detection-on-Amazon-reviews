@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "5-9 US, Please refer to the size chart below carefully before purchase."
+    }
+  ],
+  "ana_risk": "Sayfa 5-9 US beden aralığı verip beden tablosuna bakılmasını söylerken, müşteriler ayakkabının geniş ve yarım numara büyük geldiğini, ayak içinde kaydığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "5-9 US, Please refer to the size chart below carefully before purchase.",
+      "musteri_deneyimi": "Yorum 1, 2, 5: Ayakkabı geniş ve yarım numara büyük geliyor, ayak içinde kayıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosu uyarısının yanına şu notu ekle: \"Kalıp geniştir ve yarım numara büyük gelir; yarım beden küçük almanız önerilir.\""
+    }
+  ]
+}

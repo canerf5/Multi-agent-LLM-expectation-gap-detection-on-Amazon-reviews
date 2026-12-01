@@ -1,0 +1,84 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Kalite",
+      "ozet": "Fermuar ilk kullanımda veya hemen bozuldu/koptu",
+      "yorum_numaralari": [
+        7,
+        10,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Fermuar birkaç hafta veya bir süre kullanımdan sonra bozuldu, alttan açılıyor",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor, bir üst beden alınsa da dar; kollar katmanlı giyime yetmiyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Düğme ve çıtçıtlar birkaç gün veya birkaç kullanımda koptu/söküldü",
+      "yorum_numaralari": [
+        9,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftakinden/tanıtımdan farklı: yanlış ürün, yakası kabarık değil, göğüs şeridi koyu renkli",
+      "yorum_numaralari": [
+        8,
+        13,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Renk fotoğraftaki sıcak kahverengi yerine soluk zeytin kahvesi",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş su geçirmez değil, yağmurda ve karda ıslanıyor",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürünün iç tarafında yırtık var",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

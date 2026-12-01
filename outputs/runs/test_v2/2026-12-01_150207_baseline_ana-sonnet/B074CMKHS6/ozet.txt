@@ -1,0 +1,10 @@
+ASIN:         B074CMKHS6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Please use the sizing chart provided in our images to ensure you get the right size whether buying for yourself, your kids or grandma and grandpa.'
+ana_risk:     Sayfa beden tablosuna bakarak doğru bedenin seçilebileceğini söylüyor, ancak müşteriler ürünün çok kısa (karın hizasında) ve beklenenden çok küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosu ifadesine kalıp uyarısı ekle: ürün küçük/kısa geliyor, bir beden büyük sipariş edilmesi önerilir; yetişkin bedenlerinin gerçek ölçülerini beden tablosunda açıkça belirt.
+      sayfa: 'Please use the sizing chart provided in our images to ensure you get the right size whether buying for yourself, your kids or grandma and grandpa.' | müşteri: Yorum 2, 3: Ürün çok kısa ve küçük geliyor; yetişkin small sipariş eden müşteri çocuk bedeni almış gibi hissetti.

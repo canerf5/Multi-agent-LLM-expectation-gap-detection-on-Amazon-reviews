@@ -1,0 +1,10 @@
+ASIN:         B07CV6JRFP
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3 | sayfa iddiası: 'Details: Synthetic Leather,Premium man made material durable.'
+ana_risk:     Sayfa "Details: Synthetic Leather,Premium man made material durable." diyerek premium ve dayanıklı bir malzeme vaat ediyor, ancak müşteriler suni derinin ucuz ve gerçekçi olmayan bir görünüm verdiğini yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] "Premium man made material durable" ifadesini kaldırıp yerine "Suni deri (pleather) malzeme; gerçek deri görünümünde değildir" şeklinde net bir malzeme açıklaması yaz ve ürün fotoğraflarına suni deri dokusunu gösteren yakın çekim görsel ekle.
+      sayfa: 'Details: Synthetic Leather,Premium man made material durable.' | müşteri: Yorum 1, 2, 3: Suni deri (pleather) ucuz ve gerçekçi olmayan bir görünüm veriyor, malzeme kötü.

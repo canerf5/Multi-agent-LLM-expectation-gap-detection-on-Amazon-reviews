@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        10,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün doğru bedeni ve kalitesini garanti etmiyor; ancak müşteriler, ürünün kalıbının yanlış olduğunu ve kalitesinin beklentileri karşılamadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4, 9, 12: Bedenler yanlış, çok dar geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün bedenleri hakkında daha net bilgi verin; 'Bedenler küçük, bir beden büyük almanız önerilir' gibi bir not ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 10, 11, 15: Kalite sorunları var, su geçirmiyor ve sızdırıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında daha net bilgi verin; 'Bu ürün su geçirmez, yalnızca dışkıyı tutmak için tasarlanmıştır' gibi bir not ekleyin."
+    }
+  ]
+}

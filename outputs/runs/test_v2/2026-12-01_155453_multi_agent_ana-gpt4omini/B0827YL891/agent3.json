@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Slim fit stretchy skinny short jeans"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "Denim"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Slim fit stretchy skinny short jeans iddiası var, ancak müşteriler şortların çok küçük geldiğini belirtiyor; ayrıca kumaş kalitesiyle ilgili de şikayetler var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slim fit stretchy skinny short jeans",
+      "musteri_deneyimi": "Yorum 7, 8: Bu şortlar çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Beden olarak normalden bir beden büyük almanız önerilir.' ifadesi eklenmeli."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Denim",
+      "musteri_deneyimi": "Yorum 3, 5: Kumaş spandeks gibi, gerçek denim değil.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada kumaşın içeriği hakkında daha net bilgi verilmeli; 'Gerçek denim değil, spandeks karışımıdır.' ifadesi eklenmeli."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4: Ürün fotoğraftaki gibi değil.",
+      "islem": "ekle",
+      "duzeltme": "Sayfada ürünün gerçek görünümünü yansıtan daha fazla fotoğraf eklenmeli."
+    }
+  ]
+}

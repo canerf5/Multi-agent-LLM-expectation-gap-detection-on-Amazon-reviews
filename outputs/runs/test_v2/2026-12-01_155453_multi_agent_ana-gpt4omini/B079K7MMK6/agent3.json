@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        8,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "S: Dress Length 31.49\", Dress Bust 35.43\", Dress Waist 29.13\"-33.07\", Top Length 15.74\", Top Bust 40.94\", Top Shoulder and Sleeve 25.19\" /// M: Dress Length 33.85\", Dress Bust 37\", Dress Waist 31.49\"-35.43\", Top Length 16.14\", Top Bust 42.91\", Top Shoulder and Sleeve 25.59\" /// L: Dress Length 36.22\", Dress Bust 38.58\", Dress Waist 33.85\"-37.79\", Top Length 16.53\", Top Bust 44.88\", Top Shoulder and Sleeve 25.98\""
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        10,
+        12
+      ],
+      "sayfa_iddiasi": "100% Polyester"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında 100% Polyester iddiası var, ancak müşteriler kumaşın ince ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "S: Dress Length 31.49\", Dress Bust 35.43\", Dress Waist 29.13\"-33.07\", Top Length 15.74\", Top Bust 40.94\", Top Shoulder and Sleeve 25.19\" /// M: Dress Length 33.85\", Dress Bust 37\", Dress Waist 31.49\"-35.43\", Top Length 16.14\", Top Bust 42.91\", Top Shoulder and Sleeve 25.59\" /// L: Dress Length 36.22\", Dress Bust 38.58\", Dress Waist 33.85\"-37.79\", Top Length 16.53\", Top Bust 44.88\", Top Shoulder and Sleeve 25.98\"",
+      "musteri_deneyimi": "Yorum 1, 5, 8, 11, 13: Çok küçük geliyor, beden uyumsuzluğu var.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerini gözden geçirerek daha doğru bilgi verin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Polyester",
+      "musteri_deneyimi": "Yorum 4, 10, 12: Kumaş ince ve kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; ince kumaş uyarısı ekleyin."
+    }
+  ]
+}

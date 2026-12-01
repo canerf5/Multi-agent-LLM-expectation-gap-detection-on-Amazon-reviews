@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "About Size: S: |Waist: 26.7”|Length: 37.7” |Hip:40.9” | M: |Waist: 28.3”|Length: 38.1” |Hip:41.7” | L: |Waist: 28.7”|Length: 38.9” |Hip:44.0” | XL: |Waist: 30.7”|Length: 40.1” |Hip:44.8” | XXL: |Waist: 32.2”|Length: 41.3” |Hip:48.7” | 3XL: |Waist: 33.8”|Length: 41.7” |Hip:49.5” |"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6
+      ],
+      "sayfa_iddiasi": "Material Quality：100% Polyester"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında beden ölçüleri belirtilmiş ancak müşteriler ürünün çok küçük olduğunu ve çocuk bedenine yakın olduğunu belirtiyor; ayrıca malzeme kalitesi de beklenenden düşük.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "About Size: S: |Waist: 26.7”|Length: 37.7” |Hip:40.9” | M: |Waist: 28.3”|Length: 38.1” |Hip:41.7” | L: |Waist: 28.7”|Length: 38.9” |Hip:44.0” | XL: |Waist: 30.7”|Length: 40.1” |Hip:44.8” | XXL: |Waist: 32.2”|Length: 41.3” |Hip:48.7” | 3XL: |Waist: 33.8”|Length: 41.7” |Hip:49.5” |",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 5: Ürün bedenleri çok küçük, çocuk bedenine yakın.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin yanı sıra, 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material Quality：100% Polyester",
+      "musteri_deneyimi": "Yorum 6: Malzeme çok ince, sıcak tutmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'çok ince, soğuk havalarda yeterince sıcak tutmayabilir' uyarısını ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Vintage Cotton is made with a slub cotton yarn that varies i'",
+    "tek konu kuralı: yorum 3 hem Malzeme hem Dayanıklılık için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Vintage Cotton is made with a slub cotton yarn that varies i'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 3 hem Malzeme hem Dayanıklılık için sayılmış"
+  ],
+  "parent_asin": "B07YBF7XDH",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 3,
+  "sure_duvar_sn": 10.524,
+  "time": "2026-12-01T14:49:53+00:00"
+}

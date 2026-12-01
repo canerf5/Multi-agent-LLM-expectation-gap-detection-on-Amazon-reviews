@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "Our leggings come in a classic slim fit with extra stretchy spandex, providing your child with maximumComfort and flexibility during any activity."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        9
+      ],
+      "sayfa_iddiasi": "REINFORCED KNEES – Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "Preventing holes, it makes leggings last until she outgrows them."
+    }
+  ],
+  "ana_risk": "Sayfa dizlikleri \"no-show no-feel\" olarak tanıtıp \"Preventing holes, it makes leggings last until she outgrows them\" derken, müşteriler dizlerde plastik/kauçuk gibi rahatsız edici bir his, etiket bedenine göre dar kalıp ve 2-3 ay içinde dizlerde delik oluştuğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Our leggings come in a classic slim fit with extra stretchy spandex, providing your child with maximumComfort and flexibility during any activity.",
+      "musteri_deneyimi": "Yorum 5, 7, 10: Legging etiket bedenine göre çok küçük ve dar geliyor; normalde 10/12 giyen çocuğa 8 gibi geldi, 12 beden bacağa girmedi.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıbın etiket bedeninden küçük çıktığını belirt; 'kalıp dar, bir veya iki beden büyük almanız önerilir' notu ekle ve beden tablosu koy."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "REINFORCED KNEES – Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric.",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Dizlerdeki iç takviye plastik/kauçuk gibi hissettiriyor, rahatsız edici; Yorum 9: kumaş kot gibi dokulu bulundu.",
+      "islem": "değiştir",
+      "duzeltme": "'no-show no-feel' ifadesini kaldır; dizdeki takviyenin iç yüzde plastik/kauçuk benzeri ayrı bir katman olduğunu açıkça yaz, dokuya hassas çocuklar için uyarı ekle ve kumaş dokusunu tarif et.}"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Preventing holes, it makes leggings last until she outgrows them.",
+      "musteri_deneyimi": "Yorum 3, 6, 8: Dizlerde 2-3 ay içinde delik açıldı, takviye soyuldu.",
+      "islem": "kaldır",
+      "duzeltme": "'Preventing holes... last until she outgrows them' ve benzeri uzun ömür iddialarını sayfadan kaldır; yerine gerçekçi kullanım ömrü notu ekle (yoğun kullanımda dizlerde birkaç ayda aşınma bildirilmiştir)."
+    }
+  ]
+}

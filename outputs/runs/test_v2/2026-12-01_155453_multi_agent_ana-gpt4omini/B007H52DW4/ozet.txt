@@ -1,0 +1,16 @@
+ASIN:         B007H52DW4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 11 | sayfa iddiası: 'sizes a, b, c, d'
+  - Malzeme: yorum 4, 10 | sayfa iddiası: 'Shell: 84% nylon, 16% elastane'
+  - Eksik Bilgi: yorum 12, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden kalıbı ve malzeme ile ilgili somut iddialar sunuyor; ancak müşteriler bu iddiaların gerçeği yansıtmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin doğru oturduğunu belirtin; 'Beden ölçüleri standartlara uygun değildir, lütfen bir beden büyük alınız.'
+      sayfa: 'sizes a, b, c, d' | müşteri: Yorum 1, 5, 11: Kötü oturuş, beden ölçüleri tamamen yanlış.
+  - [Malzeme | değiştir] Yapışkanın hareketli durumlarda yeterince sağlam olmadığını belirtin; 'Yüksek hareketlilikte yapışkanın tutunma gücü azalabilir.'
+      sayfa: 'Shell: 84% nylon, 16% elastane' | müşteri: Yorum 4, 10: Yapışkan hareketle veya az terle iyi yapışmıyor.
+  - [Eksik Bilgi | ekle] Ürünün büyük göğüslüler için uygun olmadığını belirtin; 'Bu ürün, büyük göğüslü kullanıcılar için yeterli destek sunmamaktadır.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 12, 14: Ürün, destek sunmuyor ve büyük göğüslüler için uygun değil.

@@ -1,0 +1,10 @@
+ASIN:         B003FSTS6Q
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3 | sayfa iddiası: 'durable sole ensures that her steps are steady'
+ana_risk:     Dayanıklılık iddiası var, ancak müşteriler düğmelerin ilk günden koptuğunu ve ürünlerin iki ayda parçalanmaya başladığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürün sayfasında 'Düğmelerin kalitesi kontrol edilmiştir; ilk günden kopma yaşanmamalıdır' ifadesi eklenmeli.
+      sayfa: 'durable sole ensures that her steps are steady' | müşteri: Yorum 2, 3: Düğmeler ilk günden koptu

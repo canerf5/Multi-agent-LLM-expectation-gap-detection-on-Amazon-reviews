@@ -1,0 +1,34 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ayakkabı birkaç gün/hafta ya da ay kullanımdan sonra parçalanıyor: üst kısım yırtılıyor, topuk arkası aşınıp çöküyor, taban dişleri sökülüyor, üstte delik açılıyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ayakkabının üst kısmında kullanılan malzeme çok ucuz ve düşük kaliteli",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Şirketin müşteri önerilerine kulak vermemesi, iletişim sorunu",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

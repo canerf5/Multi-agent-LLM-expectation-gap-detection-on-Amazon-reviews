@@ -1,0 +1,10 @@
+ASIN:         B08TMS64BX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 6 | sayfa iddiası: 'Bralette pack with a smooth and comfortable fit offering light support'
+ana_risk:     Sayfa pürüzsüz ve rahat bir oturuş vaat ediyor, ancak müşteriler alt bandın gevşek geldiğini ve sürekli yukarı kaydığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Smooth and comfortable fit' ifadesini, alt bandın gevşek olabileceği ve kullanım sırasında yukarı kayabileceği uyarısını içerecek şekilde değiştir; kalıp ve alt bant gevşekliği notunu açıklamaya ekle.
+      sayfa: 'Bralette pack with a smooth and comfortable fit offering light support' | müşteri: Yorum 1, 4, 6: Alt bant gevşek geliyor, sürekli yukarı kayıyor ve yerinde durmuyor.

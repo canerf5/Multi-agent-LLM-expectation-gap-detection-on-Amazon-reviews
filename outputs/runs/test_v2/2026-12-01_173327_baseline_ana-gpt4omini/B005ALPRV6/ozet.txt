@@ -1,0 +1,13 @@
+ASIN:         B005ALPRV6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalıbı ve kalitesi hakkında bilgi vermiyor; müşteriler kalıbın küçük ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp küçük; normalde giydiğiniz numaradan bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Kalıp küçük, normalde 10 giyiyorum ama bu 9 gibi geliyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi verilmeli; dayanıklılığı düşük olabilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Ürün kalitesi düşük, bir hafta içinde parçalanmaya başladı.

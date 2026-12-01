@@ -1,0 +1,5 @@
+ASIN:         B000TGPR4O
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

@@ -1,0 +1,16 @@
+ASIN:         B0BG2BPH9M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 7, 9, 11 | sayfa iddiası: 'Loose casual and fashionable shape, adapt to all kinds of body.'
+  - Kalite: yorum 4, 6, 8, 14 | sayfa iddiası: 'High Quality Workmanship'
+  - Malzeme: yorum 5, 7, 15 | sayfa iddiası: 'soft and warm, providing you with a soft skin feel and a warm wearing sensation.'
+ana_risk:     Sayfa, ürünün bedeni ve kalıbı ile ilgili uyumlu bir iddia sunuyor; ancak müşteriler, ürünün kalıbının garip olduğunu ve beklenenden küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp ve beden hakkında daha net bilgi ver; 'kalıp dar; bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'Loose casual and fashionable shape, adapt to all kinds of body.' | müşteri: Yorum 3, 7, 9, 11: Ürün garip bir şekilde oturuyor ve beklenenden küçük.
+  - [Kalite | değiştir] Kalite kontrolü hakkında bilgi ekle; 'Ürün, yüksek kaliteli işçilikle üretilmiştir' ifadesini gözden geçir.
+      sayfa: 'High Quality Workmanship' | müşteri: Yorum 4, 6, 8, 14: Ürünün kalitesi beklenenden düşük; dikiş hataları ve hasarlı parçalar var.
+  - [Malzeme | değiştir] Malzeme kalınlığı hakkında bilgi ekle; 'Bu ürün hafif ve ince bir yapıya sahiptir' notunu ekle.
+      sayfa: 'soft and warm, providing you with a soft skin feel and a warm wearing sensation.' | müşteri: Yorum 5, 7, 15: Malzeme ince ve dayanıklı değil; beklenenden daha hafif.

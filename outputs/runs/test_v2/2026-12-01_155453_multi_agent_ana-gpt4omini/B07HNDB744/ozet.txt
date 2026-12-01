@@ -1,0 +1,10 @@
+ASIN:         B07HNDB744
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 2, 4 | sayfa iddiası: 'Unconditional Satisfaction Guarantee: If you are not completely satisfied with your Buttoned Down coat at any time, we are happy to give you a full refund'
+ana_risk:     Sayfa, ürün kalitesinin yüksek olduğunu iddia ediyor ancak müşteriler kalitenin düşük olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite garantisi ifadesini gözden geçirerek daha net bilgi verin.
+      sayfa: 'Unconditional Satisfaction Guarantee: If you are not completely satisfied with your Buttoned Down coat at any time, we are happy to give you a full refund' | müşteri: Yorum 1, 2, 4: Ürün kalitesi düşük, beklentiyi karşılamıyor.

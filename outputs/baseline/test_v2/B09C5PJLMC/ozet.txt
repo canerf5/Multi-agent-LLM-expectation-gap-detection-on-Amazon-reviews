@@ -1,0 +1,16 @@
+ASIN:         B09C5PJLMC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'Boys grow fast, maybe you can buy one size up! Recommended only.'
+  - Malzeme: yorum 2, 4, 7 | sayfa iddiası: 'Soft and comfy pajama bottoms: These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.'
+  - Kalite: yorum 2, 4 | sayfa iddiası: 'Soft and comfy pajama bottoms: These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.'
+ana_risk:     Sayfa, 'Boys grow fast, maybe you can buy one size up!' diyerek beden konusunda öneride bulunuyor; ancak müşteriler bu ürünün kalıbının küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Boys grow fast, maybe you can buy one size up! Recommended only.' | müşteri: Yorum 3, 5: Çok küçük geliyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'kumaş kalitesi düşük' uyarısını ekleyin.
+      sayfa: 'Soft and comfy pajama bottoms: These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.' | müşteri: Yorum 2, 4, 7: Kumaş kalitesi kötü ve ince.
+  - [Kalite | değiştir] Kalite hakkında daha net bilgi verin; 'kalite sorunları olabilir' uyarısını ekleyin.
+      sayfa: 'Soft and comfy pajama bottoms: These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.' | müşteri: Yorum 2, 4: Kalite düşük, dikişler ve kumaş sorunlu.

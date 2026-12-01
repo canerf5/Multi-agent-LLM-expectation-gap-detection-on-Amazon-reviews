@@ -1,0 +1,13 @@
+ASIN:         B0756FNP2S
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 8 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 2, 3, 7, 10, 11 | sayfa iddiası: "ATTENTION: The sizes of these Shirts aren't like the standard EU-Sizes."
+ana_risk:     Sayfada ürünlerin kalitesinin yüksek olduğu iddiası var, ancak müşteriler kötü kalite kontrol ve dikişlerin kalitesiz olduğunu belirtiyor; ayrıca bedenlerin standart EU bedenlerinden farklı olduğu iddia ediliyor, fakat müşteriler 2-3 beden büyük alınması gerektiğini söylüyor.
+öneriler:
+  - [Kalite | ekle] Ürünlerin kalite kontrol süreçleri hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Kötü kalite kontrol, dikişler ve düğmeler kalitesiz.
+  - [Beden/Kalıp | değiştir] Beden önerisini güncelleyerek, 'Normal bedenden 2-3 beden büyük almanız önerilir.' ifadesini ekleyin.
+      sayfa: "ATTENTION: The sizes of these Shirts aren't like the standard EU-Sizes." | müşteri: Ürünler çok küçük, normal bedenden 2-3 beden büyük alınmalı.

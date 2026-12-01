@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "80% Cotton, 20% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Zipper closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Chevy Corvette mens zip-up and pullover hoodies",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Traditional style hoodies with an attached draw string hood and a zip-up front or pullover design.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "2\" stretch knit cuffs and waistband and 2 front hand warmer pockets.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Super soft and comfortable.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

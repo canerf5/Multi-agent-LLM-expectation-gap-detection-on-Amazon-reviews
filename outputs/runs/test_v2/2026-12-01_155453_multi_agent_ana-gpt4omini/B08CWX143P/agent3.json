@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Manufactured with a lightweight and opaque four way stretch fabric"
+    }
+  ],
+  "ana_risk": "Sayfa, hafif ve opak bir kumaş kullanıldığını iddia ediyor; ancak müşteriler kumaşın çok ince ve şeffaf olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Manufactured with a lightweight and opaque four way stretch fabric",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş çok ince ve şeffaf.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince ve şeffaf olduğu bilgisini ekleyin."
+    }
+  ]
+}

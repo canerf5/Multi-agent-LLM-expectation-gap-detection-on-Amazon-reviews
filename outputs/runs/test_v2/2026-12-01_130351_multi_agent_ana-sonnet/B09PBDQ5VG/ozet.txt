@@ -1,0 +1,13 @@
+ASIN:         B09PBDQ5VG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 9, 11 | sayfa iddiası: 'Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.'
+  - Görsel: yorum 5, 10 | sayfa iddiası: 'Featuring one piece swimsuit with pattern design.'
+ana_risk:     Sayfa genel olarak kusursuz oturan ve desenli bir mayo vaat ederken müşteriler bedenlerin beklenenden küçük çıktığını ve fotoğraftaki board short yerine bisiklet tayt/spandex şort geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel 'kusursuz oturuş' ifadesini kaldırıp yerine 'Kalıp küçük geliyor; bir beden büyük almanız önerilir' uyarısını ekle ve beden tablosu yerleştir.
+      sayfa: 'Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.' | müşteri: Yorum 1, 2, 9, 11: Ürün beklenenden küçük geliyor; 3 yaş bedeni yenidoğan gibi, 12-18 ay yerine 3-6 ay bedeni gibi.
+  - [Görsel | değiştir] Ürün fotoğraflarını gerçekte gönderilen alt parçayı (bisiklet tayt/spandex şort) gösterecek şekilde güncelle ve açıklamada alt parçanın modelini açıkça belirt.
+      sayfa: 'Featuring one piece swimsuit with pattern design.' | müşteri: Yorum 5, 10: Fotoğraftaki board short yerine bisiklet tayt/spandex şort geldi; ürün fotoğraftakinden farklı.

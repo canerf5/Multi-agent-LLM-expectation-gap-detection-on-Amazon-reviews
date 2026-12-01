@@ -1,0 +1,10 @@
+ASIN:         B07HSRBS9V
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'Fleece'
+ana_risk:     Sayfa ürünü "Fleece" olarak vaat ederken, müşteriler fleece kumaşın ince ve ucuz hissettirdiğini belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Sadece "Fleece" yazan ifadeyi kumaşın gerçek kalınlığını ve ağırlığını belirten bir ifadeyle değiştir; kumaşın ince, hafif bir fleece olduğunu açıkça belirt ve kumaş kalınlığı bilgisini ekle.
+      sayfa: 'Fleece' | müşteri: Yorum 1, 2: Fleece kumaş ince ve ucuz, yeterince kalın değil.

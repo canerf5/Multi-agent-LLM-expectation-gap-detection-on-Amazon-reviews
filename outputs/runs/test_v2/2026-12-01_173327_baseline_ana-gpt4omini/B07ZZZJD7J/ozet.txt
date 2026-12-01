@@ -1,0 +1,10 @@
+ASIN:         B07ZZZJD7J
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 5, 6 | sayfa iddiası: "Men's sizing."
+ana_risk:     Sayfa, 'Men's sizing.' iddiasında bulunuyor ancak müşteriler ürünün kalıbının dar olduğunu ve yanlış beden ölçüleriyle karşılaştıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında kalıp hakkında 'Dar kalıp; bir beden büyük almanız önerilir.' ifadesi eklenmeli.
+      sayfa: "Men's sizing." | müşteri: Yorum 2, 3, 4, 5, 6: Ürün kalıbı dar; bir beden büyük alınması öneriliyor.

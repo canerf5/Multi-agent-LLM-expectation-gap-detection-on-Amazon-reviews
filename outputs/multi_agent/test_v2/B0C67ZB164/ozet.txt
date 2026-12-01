@@ -1,0 +1,13 @@
+ASIN:         B0C67ZB164
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 14, 3, 9, 10, 11, 13, 8 | sayfa iddiası: 'Rise: 10 inches, leg opening: 15 inches, n: short: 29 inches, medium: 31 inches, long: 33 inches'
+  - Malzeme: yorum 15, 5, 1 | sayfa iddiası: '69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex'
+ana_risk:     Sayfada belirtilen beden ölçüleri ile müşterilerin yaşadığı uyumsuzluklar var; bazıları uzun ve belde büyük boşluk olduğunu belirtiyor, bazıları ise malzemenin kötü koktuğunu ve toz çektiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin daha net ve doğru bir şekilde belirtildiği bir ifade ekleyin.
+      sayfa: 'Rise: 10 inches, leg opening: 15 inches, n: short: 29 inches, medium: 31 inches, long: 33 inches' | müşteri: Yorum 2, 6, 14: Jeans are too long for a short with a huge gap in waistband at the back.
+  - [Malzeme | değiştir] Kötü koku ve toz çekme sorunları hakkında bilgi verin; 'Bu ürünler kötü koku yapabilir ve toz çekebilir.' şeklinde bir uyarı ekleyin.
+      sayfa: '69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex' | müşteri: Yorum 15, 5, 1: These jeans have a terrible odor; Black pants attract and enormous amount of lint; These attract EVERYTHING!

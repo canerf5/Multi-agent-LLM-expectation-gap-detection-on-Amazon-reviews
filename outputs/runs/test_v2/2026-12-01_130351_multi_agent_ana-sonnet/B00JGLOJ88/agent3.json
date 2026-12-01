@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "It's something you'll experience in the uncompromising fit, flexibility, and strength in all their footwear."
+    }
+  ],
+  "ana_risk": "Sayfa genel olarak \"uncompromising fit\" vaat ederken müşteriler ayakkabının çok dar olduğunu ve geniş ayaklara uymadığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "It's something you'll experience in the uncompromising fit, flexibility, and strength in all their footwear.",
+      "musteri_deneyimi": "Yorum 1, 3: Ayakkabı çok dar geliyor, geniş ayaklara uymuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Uncompromising fit\" genel ifadesini kaldırıp yerine \"Kalıp dardır; geniş ayaklı kullanıcılar için uygun olmayabilir\" uyarısı yaz ve geniş ayaklar için bir beden büyük veya geniş kalıp seçeneği tercih edilmesi notunu ekle."
+    }
+  ]
+}

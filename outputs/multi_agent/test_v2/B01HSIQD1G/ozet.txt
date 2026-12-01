@@ -1,0 +1,10 @@
+ASIN:         B01HSIQD1G
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 2, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'bilgi yok' iddiasında bulunuyor, ancak müşteriler emblem ilk yıkamada eridi ve setin yırtık olarak geldiğini bildiriyor.
+öneriler:
+  - [Kalite | ekle] Ürünün kalitesiz olduğu ve yırtık olarak geldiği bilgisini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Emblem ilk yıkamada eridi ve çatladı; Set yırtık olarak geldi; Yorum 2, 6.

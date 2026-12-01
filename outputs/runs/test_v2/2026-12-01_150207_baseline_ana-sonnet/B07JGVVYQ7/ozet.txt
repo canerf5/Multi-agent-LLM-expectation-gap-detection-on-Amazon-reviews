@@ -1,0 +1,10 @@
+ASIN:         B07JGVVYQ7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'casual and standard fit ideal for hot or cold seasons.'
+ana_risk:     Sayfa "casual and standard fit ideal for hot or cold seasons." diyerek standart kalıp vaat ederken müşteriler ürünün beklenenden çok büyük ve geniş geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "standard fit" ifadesini kaldırıp kalıbın bol/büyük geldiğini belirten bir not ekle (ör. "Kalıp bol geliyor; bir beden küçük almanız önerilir") ve beden tablosunu ürün açıklamasında görünür hale getir.
+      sayfa: 'casual and standard fit ideal for hot or cold seasons.' | müşteri: Yorum 1, 2, 4: Ürün bedeninden çok büyük geliyor; 18 aylık bedeni 24 aylık gibi, yeni doğan bedeni çok bol, genel olarak bedene uygun değil ve geniş.

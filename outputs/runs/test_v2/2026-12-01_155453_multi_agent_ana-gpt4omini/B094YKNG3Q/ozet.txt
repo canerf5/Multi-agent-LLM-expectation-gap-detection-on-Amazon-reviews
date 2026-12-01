@@ -1,0 +1,13 @@
+ASIN:         B094YKNG3Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 5, 6 | sayfa iddiası: 'Available in whole and half sizes in two widths'
+  - Malzeme: yorum 2, 10, 12 | sayfa iddiası: '100% Leather'
+ana_risk:     Sayfada 'Available in whole and half sizes in two widths' iddiası var, ancak müşteriler ayakkabıların dar geldiğini ve numara uyumsuzluğu yaşadıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Ayakkabılar dar kalıp; bir beden büyük almanız önerilir' ifadesini ekleyin.
+      sayfa: 'Available in whole and half sizes in two widths' | müşteri: Yorum 1, 4, 5, 6: Ayakkabılar çok dar geliyor ve numara uyumsuzluğu var.
+  - [Malzeme | değiştir] Sayfada 'Kötü malzeme ve az destek sunuyor' ifadesini gözden geçirin ve malzeme kalitesi hakkında daha fazla bilgi ekleyin.
+      sayfa: '100% Leather' | müşteri: Yorum 2, 10, 12: Ayakkabılar çabuk bozuluyor ve kötü kokuyor; kötü malzeme ve az destek sunuyor.

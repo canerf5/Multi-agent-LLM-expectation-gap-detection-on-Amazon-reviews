@@ -1,0 +1,18 @@
+ASIN:         B08WJYF8CT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 6, 9, 10, 12, 15 | sayfa iddiası: 'Slip-on Ankle Design Allows You Easily Put On/off.'
+  - Malzeme: yorum 1, 7 | sayfa iddiası: 'Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.'
+  - Kalite: yorum 5, 8, 13, 14 | sayfa iddiası: 'Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.'
+ana_risk:     Sayfada 'kolay giyilebilir' iddiası var, ancak müşteriler ayakkabıların hem çok büyük hem de dar geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden seçimi konusunda daha net bilgi verin; 'Beden seçerken bir beden büyük almanız önerilir.'
+      sayfa: 'Slip-on Ankle Design Allows You Easily Put On/off.' | müşteri: Yorum 1, 2, 3, 4, 6, 9, 10, 12, 15: Ayakkabılar çok büyük geliyor.
+  - [Beden/Kalıp | değiştir] Beden seçimi konusunda daha net bilgi verin; 'Beden seçerken bir beden küçük almanız önerilir.'
+      sayfa: 'Slip-on Ankle Design Allows You Easily Put On/off.' | müşteri: Yorum 4, 6, 12: Ayakkabılar dar geliyor.
+  - [Malzeme | değiştir] Kullanılan malzemenin özelliklerini belirtin; 'Kullanılan malzeme yumuşak ve esnek değil, serttir.'
+      sayfa: 'Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.' | müşteri: Yorum 1, 7: Kullanılan malzeme sert ve rahatsız.
+  - [Kalite | değiştir] Ürünün dayanıklılığı hakkında daha fazla bilgi verin; 'Ürün, uzun süreli kullanımda bozulma riski taşımaktadır.'
+      sayfa: 'Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.' | müşteri: Yorum 5, 8, 13, 14: Ayakkabılar çabuk bozuluyor.

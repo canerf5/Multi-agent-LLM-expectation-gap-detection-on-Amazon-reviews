@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "92% Polyester Brushed, 8% Spandex"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, %92 polyester malzeme iddiasında bulunuyor ancak müşteriler pamuk geldiğini ve yan kısımların sert olduğunu belirtiyor; ayrıca bedenlerin küçük geldiği ve kalitenin düşük olduğu şikayetleri var.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "92% Polyester Brushed, 8% Spandex",
+      "musteri_deneyimi": "Yorum 1: Ürün açıklamasında pamuk yazmasına rağmen polyester geldi. Yorum 4, 10: Yan kısımlar sert ve kaşındırıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında kullanılan malzeme bilgisi net bir şekilde belirtilmeli; '92% Polyester Brushed, 8% Spandex' olarak güncellenmeli."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart",
+      "musteri_deneyimi": "Yorum 6: En büyük beden bile çok sıkı. Yorum 7, 10: Bedenler küçük geliyor, bazıları tam oturuyor bazıları küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi verilmeli; 'Bedenler küçük geliyor, bir beden büyük almanız önerilir.' şeklinde güncellenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Ucuz yapım, rahatsız. Yorum 3, 8: 6 ay sonra tamamen parçalandı.",
+      "islem": "ekle",
+      "duzeltme": "Kalite ile ilgili bilgi eklenmeli; 'Ürünlerin kalitesi düşük, dikkatli kullanılmalı.' şeklinde bilgi eklenmeli."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B0B27MKS7S
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 4, 5, 7 | sayfa iddiası: 'Hand-me-down lasting quality'
+  - Dayanıklılık: yorum 4, 5, 7 | sayfa iddiası: 'Prewashed fabric for added softness and minimal shrinkage'
+ana_risk:     Sayfa, 'dayanıklı kalite' iddiasında bulunuyor ancak müşteriler ürünün kalitesiz olduğunu ve çabuk yıprandığını belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrolü yapıldığına dair bilgi ekleyin.
+      sayfa: 'Hand-me-down lasting quality' | müşteri: Yorum 4, 5, 7: Ürün kalitesi düşük, dikişlerde ve kumaşta sorun var.
+  - [Dayanıklılık | değiştir] Ürünün dayanıklılığı hakkında daha net bilgi verin.
+      sayfa: 'Prewashed fabric for added softness and minimal shrinkage' | müşteri: Yorum 4, 5, 7: Ürün çabuk yıpranıyor ve dayanıklı değil.

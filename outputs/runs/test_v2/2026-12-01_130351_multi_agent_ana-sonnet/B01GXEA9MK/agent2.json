@@ -1,0 +1,24 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok dar ve küçük geliyor; XL etiketli olmasına ve beden tablosuna uymasına rağmen baldıra/yukarı çekilemiyor, bantlar aşırı sıkı",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Birkaç kullanımdan sonra kompresyon etkisi azaldı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

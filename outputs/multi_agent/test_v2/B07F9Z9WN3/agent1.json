@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Non see through and lightweight material for all day comfort, offers a smooth & low-friction performance.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "ELASTIC WAISTBAND WITH DRAWSTRING - Wide elastic waistband with external drawcord offers a personalized fit and increases the range of waist line,no rolling up or down when you wear this jogger pants.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "ElASTIC TAPERED CUFFS - Stretchy ankle cuffs keep the legs length and avoid wind, easy rolling up if you need.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Slightly tapered leg provides a appropriate room on your leg and looks slim.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "VERSATILE SWEATPANTS - Loose fit for unrestricted range of motion, this yoga sweatpant ideal for lounging, yoga, running, jogging, hiking, sleep, gym fitness, daily wear etc.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

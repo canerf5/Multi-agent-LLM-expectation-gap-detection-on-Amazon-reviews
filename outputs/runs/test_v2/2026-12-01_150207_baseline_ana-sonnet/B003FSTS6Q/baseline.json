@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "Its plush shearling linings are super warm, while the durable sole ensures that her steps are steady."
+    }
+  ],
+  "ana_risk": "Sayfa \"the durable sole ensures that her steps are steady\" ve \"quality materials\" diyerek dayanıklılık vaat ederken, müşteriler düğmelerin ilk günler/haftalarda koptuğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Our footwear is made from quality materials that provide an organic beauty that's wearable year round.",
+      "musteri_deneyimi": "Yorum 2, 3, 5: Yan düğme bir gün ile birkaç hafta içinde koptu; çocuk botu yarım takılı kaldı.",
+      "islem": "değiştir",
+      "duzeltme": "Genel \"quality materials\" ifadesini kaldırıp düğmenin tek esnek kordonla tutturulduğunu ve çocuk kullanımında düğmenin kısa sürede kopabileceğini belirten bir not ekle; düğme bağlantısının yakın çekim görselini ekle."
+    }
+  ]
+}

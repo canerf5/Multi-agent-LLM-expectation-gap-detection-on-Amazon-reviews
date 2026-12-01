@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Straight-leg jean featuring whiskered front and hidden elastic waistband"
+    }
+  ],
+  "ana_risk": "Sayfa düz paça (straight-leg) kesim vaat ederken müşteriler pantolonun normal bedenlerine göre küçük ve daha dar paçalı geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Straight-leg jean featuring whiskered front and hidden elastic waistband",
+      "musteri_deneyimi": "Yorum 2, 3: Pantolon normal bedene göre küçük geliyor; 8 beden yerine 4 beden ve dar paçalı gibi duruyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp uyarısı ekle: pantolon küçük geliyor, bir beden büyük alınması önerilir; paça kalıbının yorumlarda beklenenden daha dar bulunduğunu belirt."
+    }
+  ]
+}

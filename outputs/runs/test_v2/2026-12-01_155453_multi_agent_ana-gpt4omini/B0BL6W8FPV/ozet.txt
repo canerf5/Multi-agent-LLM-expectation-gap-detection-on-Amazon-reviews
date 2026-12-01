@@ -1,0 +1,16 @@
+ASIN:         B0BL6W8FPV
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Kalite, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 12, 14, 4 | sayfa iddiası: 'designed with the latest carbon fiber and imported high-quality TPU heating sheet for quick heat up'
+  - Kalite: yorum 7, 13, 8, 11, 2, 6, 1 | sayfa iddiası: 'If up, it would stop running until the heat returns to the standard operating temperature.'
+  - Eksik Bilgi: yorum 15, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün, sayfada belirtilen dayanıklılık ve kalite iddialarıyla çelişiyor; müşteriler ürünün kalitesiz olduğunu ve dayanıklılık sorunları yaşadıklarını bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürün sayfasında, fermuarın ve USB bağlantısının kalitesi hakkında bilgi verin.
+      sayfa: 'designed with the latest carbon fiber and imported high-quality TPU heating sheet for quick heat up' | müşteri: Yorum 12, 14, 4: Zipper hemen kırıldı ve düzgün çalışmadı; USB bağlantısı 2 ayda bozuldu.
+  - [Kalite | değiştir] Ürün sayfasında, ısınma süresi ve olası sorunlar hakkında bilgi verin.
+      sayfa: 'If up, it would stop running until the heat returns to the standard operating temperature.' | müşteri: Yorum 7, 13, 8, 11, 2, 6, 1: Ürün ısınmadı, defolu geldi.
+  - [Eksik Bilgi | ekle] Sayfaya, ürünün çalışması için bir güç bankası gerektiğini belirtin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 15, 9: Ürünün çalışması için ayrıca bir güç bankası gerektiği belirtilmemiş.

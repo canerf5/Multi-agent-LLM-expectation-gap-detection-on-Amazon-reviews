@@ -45,6 +45,7 @@ from schemas import EVAL_TYPES, GOLD_COLS, LEVELS
 
 ROOT = Path(__file__).resolve().parents[1]
 GOLD_DIR = ROOT / "data" / "gold"
+GOLD_V2_DIR = ROOT / "data" / "gold_v2"                      # ana çalışma (400 ürün)
 EB = "Eksik Bilgi"
 SYSTEMS = ("multi_agent", "baseline")
 BOOT_METRICS = ["tip_micro_f1", "tip_macro_f1", "gapvar_macro_f1", "gapvar_accuracy",
@@ -77,6 +78,23 @@ def load_gold(path):
 
 
 def load_run(run_dir):
+    """Tek koşu klasörü ya da klasör listesi (ana koşu + yedek ürün koşusu). Liste verilirse sonuçlar
+    birleştirilir; tüm koşular aynı sistem ve aynı modelde olmalı, bir ürün iki koşuda birden olamaz."""
+    if isinstance(run_dir, (list, tuple)):
+        loaded = [load_run(d) for d in run_dir]
+        mans = [m for m, _ in loaded]
+        for key in ("sistem", "model"):
+            if len({m.get(key) for m in mans}) != 1:
+                raise ValueError(f"birleştirilen koşularda '{key}' farklı: {[m.get(key) for m in mans]}")
+        merged = {}
+        for _, res in loaded:
+            dup = set(merged) & set(res)
+            if dup:
+                raise ValueError(f"birleştirilen koşularda aynı ürün birden fazla: {sorted(dup)[:5]}")
+            merged.update(res)
+        man = {**mans[0], "run_id": "+".join(str(m.get("run_id")) for m in mans),
+               "tamamlandi": all(m.get("tamamlandi") for m in mans)}
+        return man, merged
     run_dir = Path(run_dir)
     man = json.loads((run_dir / "manifest.json").read_text(encoding="utf-8"))
     rows = read_table(run_dir / "sonuclar.csv")
@@ -180,6 +198,11 @@ def is_real_gold(path):
     return GOLD_DIR.resolve() in Path(path).resolve().parents
 
 
+def is_real_gold_v2(path):
+    """Ana çalışmanın altın standart klasörü (yalnızca erişim kilidi için; metrikler aynı)."""
+    return GOLD_V2_DIR.resolve() in Path(path).resolve().parents
+
+
 def fmt(x, nd=3):
     return "—" if x is None or (isinstance(x, float) and math.isnan(x)) else f"{x:.{nd}f}"
 
@@ -222,7 +245,7 @@ def evaluate(gold_path, multi_dir, baseline_dir, out_dir, n=None, seed=None, now
     out.mkdir(parents=True, exist_ok=True)
     girdi = {"zaman": (now or datetime.now(timezone.utc)).isoformat(timespec="seconds"),
              "altin_standart": {"dosya_sha256": sha256_file(gold_path), "urun": len(asins),
-                                "surum_etiketi": "v0.1-data"},
+                                "surum_etiketi": "v0.4-data" if is_real_gold_v2(gold_path) else "v0.1-data"},
              "kosular": {s: {"run_id": runs[s].get("run_id"), "split": runs[s].get("split"),
                              "model": runs[s].get("model"), "git_commit": runs[s].get("git_commit"),
                              "prompt_hash": runs[s].get("hash", {}).get("prompt_toplam")} for s in SYSTEMS},
@@ -317,15 +340,22 @@ def report(girdi, point, majority, comp, types, process):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--gold", required=True, help="altın standart CSV'si")
-    ap.add_argument("--multi", required=True, help="3 ajanlı sistemin koşu klasörü")
-    ap.add_argument("--baseline", required=True, help="baseline'ın koşu klasörü")
+    ap.add_argument("--multi", required=True, action="append",
+                    help="3 ajanlı sistemin koşu klasörü (yedek ürün koşusu için tekrar verilebilir)")
+    ap.add_argument("--baseline", required=True, action="append",
+                    help="baseline'ın koşu klasörü (yedek ürün koşusu için tekrar verilebilir)")
     ap.add_argument("--out", help="çıktı klasörü (varsayılan reports/degerlendirme/<tarih>)")
     args = ap.parse_args(argv)
     if is_real_gold(args.gold):
         import pipeline
         pipeline.gold_lock()                                   # gerçek altın standart: yalnızca kilit açıkken
+    if is_real_gold_v2(args.gold):
+        import pipeline
+        pipeline.gold_lock_v2()                                # ana çalışma altın standardı: aynı kilit kuralı
     out = args.out or ROOT / "reports" / "degerlendirme" / datetime.now().strftime("%Y-%m-%d_%H%M%S")
-    evaluate(args.gold, args.multi, args.baseline, out)
+    multi = args.multi[0] if len(args.multi) == 1 else args.multi
+    base = args.baseline[0] if len(args.baseline) == 1 else args.baseline
+    evaluate(args.gold, multi, base, out)
     print(f"Yazıldı: {out}")
     print((Path(out) / "rapor.md").read_text(encoding="utf-8"))
 

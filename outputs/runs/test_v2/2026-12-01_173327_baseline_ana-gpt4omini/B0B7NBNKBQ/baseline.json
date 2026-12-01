@@ -1,0 +1,51 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        12
+      ],
+      "sayfa_iddiasi": "The walking shoes soles are designed according to the foot lines and perfectly fit the feet, giving you cozy wearing experience."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        6,
+        7,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabıların ayak hatlarına uygun olduğu ve rahat bir deneyim sunduğunu iddia ediyor; ancak müşteriler, ayakkabıların dar ve rahatsız olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The walking shoes soles are designed according to the foot lines and perfectly fit the feet, giving you cozy wearing experience.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 5, 8, 9, 10, 12: Ayakkabılar dar ve rahat değil.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp dar; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 6, 7, 11: Kalite düşük, çabuk bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında bilgi ekleyin; 'Ürünlerin dayanıklılığı konusunda dikkatli olun, bazı kullanıcılar kısa sürede bozulduğunu belirtti.'"
+    }
+  ]
+}

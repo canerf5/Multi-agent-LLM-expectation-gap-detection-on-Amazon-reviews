@@ -1,0 +1,59 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "A vibrant print adds tropical appeal to this casual aloha shirt made with breezy cotton for beach or out-of-office style",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "A vibrant print adds tropical appeal to this casual aloha shirt made with breezy cotton for beach or out-of-office style",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Relaxed fit: Cut generously in the chest and waist. Size up for a looser fit.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "And with two easy-to-wear fits, you’ll find your perfect one.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Spread collar, left chest pocket, coconut buttons, straight hem with side vents. Sunset Scenic has no chest pocket",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton fabric is soft and comfortable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Our unique prints, carefree colors, and lived-in fabrics give you a day-at-the-beach feeling, even in your own backyard.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Our unique prints, carefree colors, and lived-in fabrics give you a day-at-the-beach feeling, even in your own backyard.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Button closure",
+      "iddia_turu": "somut"
+    }
+  ]
+}

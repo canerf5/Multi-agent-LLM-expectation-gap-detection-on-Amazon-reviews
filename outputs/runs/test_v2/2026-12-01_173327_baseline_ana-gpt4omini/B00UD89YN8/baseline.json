@@ -1,0 +1,65 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        8,
+        12
+      ],
+      "sayfa_iddiasi": "They are not leather!"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        7,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesinin yüksek olduğunu vaat ediyor; ancak müşteriler, ürünlerin kısa sürede bozulduğunu ve kalitesiz olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 10, 13: Kalite çok kötü, kısa sürede bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında bilgi ekle; 'Ürünler yoğun kullanımda hızlıca bozulabilir' gibi bir uyarı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "They are not leather!",
+      "musteri_deneyimi": "Yorum 8, 12: Ürünün deri olmadığı belirtilmeli.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün malzemesi hakkında net bilgi ver; '100% Synthetic' ifadesini vurgula."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 7, 9, 10: Ürünlerin dayanıklılığı hakkında bilgi ekle.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün dayanıklılığı hakkında bilgi ekle; 'Ürünler yoğun kullanımda hızlıca aşınabilir' gibi bir uyarı ekle."
+    }
+  ]
+}

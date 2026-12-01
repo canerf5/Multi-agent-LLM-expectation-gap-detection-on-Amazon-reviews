@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "relaxed fit"
+    }
+  ],
+  "ana_risk": "Sayfa \"relaxed fit\" (rahat kalıp) vaat ederken müşteriler ürünün çok küçük geldiğini ve bir beden büyük sipariş vermek gerektiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "relaxed fit",
+      "musteri_deneyimi": "Yorum 2, 3: Beden çok küçük geliyor, bir beden büyük sipariş verilmeli.",
+      "islem": "değiştir",
+      "duzeltme": "\"relaxed fit\" ifadesini kaldırıp yerine \"Kalıp küçük gelmektedir; bir beden büyük almanız önerilir\" uyarısını yaz ve beden tablosunun yanına bu notu ekle."
+    }
+  ]
+}

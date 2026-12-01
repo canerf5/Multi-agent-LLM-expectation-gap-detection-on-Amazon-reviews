@@ -1,0 +1,22 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Size:S Bust:100CM/39.4\" Sleeve:22CM/8.7\" Length:56CM/22.0\";S'",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"It's a simple top, with a basic sheer chiffon material, but \"",
+    "tek konu kuralı: yorum 6 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Size:S Bust:100CM/39.4\" Sleeve:22CM/8.7\" Length:56CM/22.0\";S'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"It's a simple top, with a basic sheer chiffon material, but \""
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"It's a simple top, with a basic sheer chiffon material, but \"",
+    "tek konu kuralı: yorum 6 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"It's a simple top, with a basic sheer chiffon material, but \""
+  ],
+  "parent_asin": "B00NNJJ5SS",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 14,
+  "sure_duvar_sn": 19.045,
+  "time": "2026-12-01T14:44:50+00:00"
+}

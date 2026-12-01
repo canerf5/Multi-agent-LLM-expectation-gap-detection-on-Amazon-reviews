@@ -1,0 +1,19 @@
+ASIN:         B07432Y6R9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4 | sayfa iddiası: 'This heavyweight coat comes with a slightly longer silhouette and a loose fit.'
+  - Kalite: yorum 7, 10, 12 | sayfa iddiası: 'Double Closure -- Full-length zipper closure with snap placket provides an extra protection for you closure'
+  - Dayanıklılık: yorum 2, 3, 5, 9, 14 | sayfa iddiası: "It's crafted from 100% durable cotton and features a cozy sherpa lining for comfort and warmth"
+  - Görsel: yorum 6, 8, 11, 13, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa 'a slightly longer silhouette and a loose fit' vaat ederken müşteriler bir beden büyük alsalar bile ceketin ve kolların dar geldiğini, fermuarın ilk kullanımda veya kısa sürede bozulduğunu ve ürünün fotoğraflardan farklı göründüğünü bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Loose fit' ifadesini kaldırıp 'Kalıp dar gelebilir; kalın kıyafet altına giymek isterseniz normal bedeninizden büyük (en az bir beden büyük) almanız önerilir, kollar dardır' notu ekle.
+      sayfa: 'This heavyweight coat comes with a slightly longer silhouette and a loose fit.' | müşteri: Yorum 1, 4: Büyük/XL beden alınmasına rağmen ceket ve kollar dar geliyor, kat kat giyim için yer kalmıyor.
+  - [Kalite | değiştir] Fermuarın koruma sağladığı iddiasını yumuşat; fermuar tipini (tek yönlü, uzun) belirt ve fermuarın dikkatli kullanılması gerektiğine dair uyarı ekle.
+      sayfa: 'Double Closure -- Full-length zipper closure with snap placket provides an extra protection for you closure' | müşteri: Yorum 7, 10, 12: Fermuar ilk giyişte veya takılırken hemen bozuldu.
+  - [Dayanıklılık | değiştir] 'Durable' ifadesini kaldır; fermuar, düğme ve çıtçıtların dayanıklılığıyla ilgili gerçekçi bilgi ver ve yoğun kullanımda bu parçaların zayıf kalabileceğini belirt.
+      sayfa: "It's crafted from 100% durable cotton and features a cozy sherpa lining for comfort and warmth" | müşteri: Yorum 2, 3, 5, 9, 14: Fermuar birkaç hafta içinde bozuldu veya açıldı, düğme/çıtçıtlar 2 kullanımda koptu.
+  - [Görsel | ekle] Ürünün arka, yaka ve göğüs şeridi dahil tüm detaylarını gösteren gerçek fotoğraflar ekle; yaka tüyünün ve göğüs şeridinin rengini ve görünümünü açıkla, gerçek rengi belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 8, 11, 13, 15: Gelen ceket fotoğraftan farklı; arkadaki bağcıklar yok, yaka tüyü dağınık, göğüsteki şerit koyu renkli, renk soluk zeytin kahvesi.

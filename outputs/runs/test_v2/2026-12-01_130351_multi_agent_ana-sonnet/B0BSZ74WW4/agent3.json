@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        5,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "the plush LiteRide foam footbed delivers support and cushioning where your feet need it most"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        7,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"the plush LiteRide foam footbed delivers support and cushioning where your feet need it most\" diyerek destek ve yastıklama vaat ediyor, müşteriler ise tabanı ince, yastıksız ve sert buluyor; ayrıca ayakkabı dar ve küçük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size",
+      "musteri_deneyimi": "Yorum 2, 4: Ayakkabı küçük/dar ve sıkı geliyor, bir beden büyük alınmalı.",
+      "islem": "değiştir",
+      "duzeltme": "\"Relaxed fit\" ifadesini kaldır; yerine \"Kalıp dar ve sıkı geliyor; bir beden büyük almanız önerilir\" notunu yaz.\n"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "the plush LiteRide foam footbed delivers support and cushioning where your feet need it most",
+      "musteri_deneyimi": "Yorum 3, 5, 10, 15: Taban ince, dolgu/yastıklama yok, sert ve rahatsız; kemer desteği yok.",
+      "islem": "değiştir",
+      "duzeltme": "\"Plush ... cushioning where your feet need it most\" ifadesini kaldır; tabanın ince ve sert olduğunu, kemer desteğinin sınırlı olduğunu ve taban içindeki tırtıklı yapının çoraba yapışabildiğini belirten gerçekçi bir taban tarifi yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 7, 13: Bağcık delikleri takviyesiz olduğu için kısa sürede yırtıldı/koptu.",
+      "islem": "ekle",
+      "duzeltme": "Bağcık deliklerinin takviyesiz olduğunu ve sık bağlamada kısa sürede yırtılabildiğini belirten bir kullanım uyarısı ekle."
+    }
+  ]
+}

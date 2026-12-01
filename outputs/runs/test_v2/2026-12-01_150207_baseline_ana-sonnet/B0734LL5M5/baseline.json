@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "slim fit"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts"
+    }
+  ],
+  "ana_risk": "Sayfa \"slim fit\" kalıp vaat ediyor ve ölçülere bakılırsa bedenin uyacağını söylüyor, ancak müşteriler şortların beklenenden büyük ve bol geldiğini, kumaşın da ucuz ve kötü olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "slim fit",
+      "musteri_deneyimi": "Yorum 2, 3: Şort bol ve büyük geliyor; küçük beden bile çok bol (çöp torbası gibi) ve bel üstünde yüksek oturuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"slim fit\" ifadesini kaldırıp \"kalıp bol geliyor; bir beden küçük almanız önerilir\" notu ekleyin ve ölçü tablosunun yanına bu uyarıyı koyun."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts",
+      "musteri_deneyimi": "Yorum 4, 5: Kumaş kötü ve ucuz hissettiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"soft and comfortable\" ifadesini kaldırın; kumaş kalınlığı ve dokusu (sert/ince denim hissi) hakkında gerçekçi bir açıklama ekleyin."
+    }
+  ]
+}

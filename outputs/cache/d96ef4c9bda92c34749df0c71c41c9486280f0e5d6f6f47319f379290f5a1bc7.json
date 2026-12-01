@@ -1,0 +1,127 @@
+{
+  "tag": "agent2:B01B9UA07C",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4879,
+    "output_tokens": 891,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0114195,
+  "sure_sn": 7.907,
+  "created": "2026-12-01T10:41:19+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] Scratched Expensive Shoes — I received a very expensive pair of shoes; one shoe had scratch marks the shoe had a weird line across the toe box? Wow? Returned immediately for refund!\n\n2) [1★] Not worth your money. — These shoes are beautiful and exactly what I was looking for. They fit well, look expensive and seem like they're going to last. Unfortunately, I am currently writing this halfway through the FIRST day ever wearing them and they are already wearing in on the soles. I carried them here in a bag, they have never seen the outside world and yet the bottoms look like they've been worn for a while. The tip of the toe is looking ragged even - like it's made of an incredibly cheap material that just wears through like an eraser.\n\n3) [1★] Very uncomfortable and looks cheap. — Ran small and was uncomfortable even though I normally wear pointy toe flats. Not well made, looked cheap.\n\n4) [2★] A miss — The toe was way to pointy and too long.\n\n5) [2★] I am disappointed in the quality — Not worth the $84.00 I spent. I am disappointed in the quality. This shoe is overpriced.\n\n6) [1★] I've always had good luck with my Frye boots — I've always had good luck with my Frye boots, so I thought I would give the flats a try. Big MISTAKE!!! Maybe if you size up a size or two they'd work, but the back digs so badly into my heel that after an hour I had marks and had to apply band aids to both ankles. Mind you, I work in an office and had only walked to and from the parking lot by the time my heels were destroyed by these shoes. When I tried them on and wore them around the house they were fine, but once I left the safety of my home, all hell broke loose. They are super cute to look at, but . I would send these back if I hadn't worn them out :(\n\n7) [1★] way too large... made in china. ... — way too large...made in china...guess frye is outsourcing---disappointed returned\n\n8) [1★] Worn shoes — These shoes were used. I just looked at my order and it states new. I am returning, very disappointed\n\n9) [2★] Toe Blisters — I really wanted to love these, especially for the price I paid. I purchased them to be worn to work (commuting/walking) as well as with weekend wear, and most recently a family photo. I tried them on and they fit slightly too small but if I got a size up, they'd be too big. I wore these for one day and have blisters on some of my toes. The toe bed is so narrow that it hurts my feet. I can't return them because I've worn them, so I'm hoping there is advice on how to stretch out the toe bed. Overall, the shoe is beautiful. I just wish they were more comfortable for the price.\n\n10) [1★] Painful blisters, very possibly fake. — I’m not sure these are not fakes. I have many pairs of Frye flats and boots and these are NOT soft, supple leather. One lunch out for the first wearing and my heels ended up like this. I’m so upset. The logo isn’t on them either. It’s a bummer because they look good. I’m going to ask Frye directly if these are legit. I would not purchase.\n\n11) [2★] A no buy — Look cheap. Lacking in quality material",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Kalite",
+        "ozet": "Yeni üründe çizik/çizgi gibi defo ile geldi",
+        "yorum_numaralari": [
+          1
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Malzeme ucuz görünüyor/kalitesiz; deri yumuşak değil, ucuz materyal",
+        "yorum_numaralari": [
+          2,
+          10,
+          11,
+          3
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "İlk gün giyimde tabanlar ve burun kısmı hızla aşındı",
+        "yorum_numaralari": [
+          2
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Numara küçük geliyor, burun kısmı dar",
+        "yorum_numaralari": [
+          3,
+          9
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Burun çok sivri ve uzun",
+        "yorum_numaralari": [
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Arka kısım topuğa batıyor, yara ve su toplaması yapıyor",
+        "yorum_numaralari": [
+          6,
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Çok büyük geliyor",
+        "yorum_numaralari": [
+          7
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Kalite fiyatına değmez, pahalı",
+        "yorum_numaralari": [
+          5
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Kullanılmış ürün gönderildi, yeni diye satılmış",
+        "yorum_numaralari": [
+          8
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kullanılmış ürün"
+      },
+      {
+        "tip": null,
+        "ozet": "Çin'de üretilmiş olmasından memnuniyetsizlik",
+        "yorum_numaralari": [
+          7
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kişisel zevk"
+      },
+      {
+        "tip": null,
+        "ozet": "Sahte olabileceği şüphesi, logo yok",
+        "yorum_numaralari": [
+          10
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "satıcı/iade"
+      }
+    ]
+  }
+}

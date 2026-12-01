@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        11
+      ],
+      "sayfa_iddiasi": "sizes a, b, c, d"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        10
+      ],
+      "sayfa_iddiasi": "Shell: 84% nylon, 16% elastane"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbı ve malzeme ile ilgili somut iddialar sunuyor; ancak müşteriler bu iddiaların gerçeği yansıtmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "sizes a, b, c, d",
+      "musteri_deneyimi": "Yorum 1, 5, 11: Kötü oturuş, beden ölçüleri tamamen yanlış.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin doğru oturduğunu belirtin; 'Beden ölçüleri standartlara uygun değildir, lütfen bir beden büyük alınız.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Shell: 84% nylon, 16% elastane",
+      "musteri_deneyimi": "Yorum 4, 10: Yapışkan hareketle veya az terle iyi yapışmıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Yapışkanın hareketli durumlarda yeterince sağlam olmadığını belirtin; 'Yüksek hareketlilikte yapışkanın tutunma gücü azalabilir.'"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 12, 14: Ürün, destek sunmuyor ve büyük göğüslüler için uygun değil.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün büyük göğüslüler için uygun olmadığını belirtin; 'Bu ürün, büyük göğüslü kullanıcılar için yeterli destek sunmamaktadır.'"
+    }
+  ]
+}

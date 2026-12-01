@@ -1,0 +1,10 @@
+ASIN:         B081J25FND
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Shaft measures approximately ankle-high from arch'
+ana_risk:     Sayfa, kalıbın dar olduğunu belirtmiyor; müşteriler dar kalıp ve rahatsızlık yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Shaft measures approximately ankle-high from arch' | müşteri: Yorum 1, 3: Çok dar geliyor

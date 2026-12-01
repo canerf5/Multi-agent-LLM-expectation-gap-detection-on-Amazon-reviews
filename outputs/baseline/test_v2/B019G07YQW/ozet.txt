@@ -1,0 +1,16 @@
+ASIN:         B019G07YQW
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: '100% Synthetic'
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün malzeme kalitesi hakkında iddialarda bulunuyor, ancak müşteriler bu ürünlerin kısa sürede bozulduğunu belirtiyor; ayrıca kalıbın dar olduğu da şikayet ediliyor.
+öneriler:
+  - [Malzeme | değiştir] Ürünün malzeme kalitesi hakkında daha net bilgi ver; 'Renkli üst kısımlar çabuk bozuluyor, dikkatli kullanılması önerilir.'
+      sayfa: '100% Synthetic' | müşteri: Yorum 1, 4: Renk ve malzeme kalitesi kötü, çabuk bozuluyor.
+  - [Dayanıklılık | ekle] Ürün dayanıklılığı hakkında bilgi ekle; 'Renkli modellerin dayanıklılığı konusunda dikkatli olunması önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Ürün kısa sürede bozuluyor, dayanıklılığı yetersiz.
+  - [Beden/Kalıp | ekle] Ürün sayfasına beden kalıbı hakkında bilgi ekle; 'Kalıp dar, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Ayakkabı çok dar ve küçük.

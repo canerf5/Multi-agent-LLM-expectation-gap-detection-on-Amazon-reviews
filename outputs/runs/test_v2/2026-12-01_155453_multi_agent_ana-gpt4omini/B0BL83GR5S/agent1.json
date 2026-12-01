@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "made from 95% polyester and 5% spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "has a relaxed fit preventing any bunching or tightness",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "full-zip front offers easy on-and-off",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "pockets on both track jackets and pants",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "active jackets with 2 slant pockets, full-zip closure, stand collar, long sleeve, and a pair of jogging pants with an elastic waistband",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "this sportswear is a perfect choice",
+      "iddia_turu": "genel"
+    }
+  ]
+}

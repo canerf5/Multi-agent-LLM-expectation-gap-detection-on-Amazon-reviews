@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "featuring leather and herringbone knit detail"
+    }
+  ],
+  "ana_risk": "Sayfa, kaliteli malzeme iddiasında bulunuyor ancak müşteriler malzeme kalitesinin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "featuring leather and herringbone knit detail",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Malzeme kalitesi düşük, ince ve dayanıksız.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'kalite düşük, ince ve dayanıksız' gibi ifadeleri göz önünde bulundurun."
+    }
+  ]
+}

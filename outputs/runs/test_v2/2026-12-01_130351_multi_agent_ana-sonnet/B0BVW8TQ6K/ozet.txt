@@ -1,0 +1,13 @@
+ASIN:         B0BVW8TQ6K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5 | sayfa iddiası: 'casual loose fit'
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'soft material'
+ana_risk:     Sayfa "casual loose fit" diyerek rahat bir kalıp vaat ederken müşteriler ürünün çok küçük ve kısa geldiğini, kalıbın çocuk bedeni gibi olduğunu ve kumaşın kaşındırdığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "casual loose fit" ifadesini kaldırıp yerine "kalıp küçük ve kısa gelir; bir beden büyük almanız önerilir" uyarısını yaz.
+      sayfa: 'casual loose fit' | müşteri: Yorum 3, 4, 5: Ürün 1-2 beden küçük geliyor, çok kısa, göbeği örtmüyor, kalıp çocuk bedeni gibi.
+  - [Malzeme | değiştir] "soft material" ifadesini kaldır; yerine kumaşın örgü dokulu olduğunu ve hassas ciltte kaşıntı yapabileceğini belirten bir not yaz.
+      sayfa: 'soft material' | müşteri: Yorum 1, 2: Kumaş kaşındırıyor, rahatsız edici; örgü doku hoş değil.

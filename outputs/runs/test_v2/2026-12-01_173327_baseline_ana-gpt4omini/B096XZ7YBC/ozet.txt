@@ -1,0 +1,10 @@
+ASIN:         B096XZ7YBC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'The fabric is soft and comfortable with a little bit stretch, light weight, breathable and not see through.'
+ana_risk:     Sayfa, ürünün kalıbının küçük olduğunu belirtirken, müşteriler 3 farklı yorumda da bedenin çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının küçük olduğu bilgisi eklenmeli; 'kalıp dar, bir beden büyük almanız önerilir' notu eklenebilir.
+      sayfa: 'The fabric is soft and comfortable with a little bit stretch, light weight, breathable and not see through.' | müşteri: Yorum 1, 2, 3: Beden çok küçük geliyor.

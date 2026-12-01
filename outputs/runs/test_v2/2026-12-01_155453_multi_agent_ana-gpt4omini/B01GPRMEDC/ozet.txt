@@ -1,0 +1,10 @@
+ASIN:         B01GPRMEDC
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 4 | sayfa iddiası: '100% Rayon'
+ana_risk:     Sayfa, kumaşın %100 Rayon olduğunu iddia ediyor, ancak şikayetler kumaşın şeffaf olduğunu belirtiyor; sayfada bu konuda bilgi yok.
+öneriler:
+  - [Malzeme | ekle] Kumaşın şeffaf olduğu bilgisini ekleyin ve altına kayma yapmadığına dair bilgi verin.
+      sayfa: '100% Rayon' | müşteri: Yorum 2, 4: Kumaş şeffaf ve altına kayma yok.

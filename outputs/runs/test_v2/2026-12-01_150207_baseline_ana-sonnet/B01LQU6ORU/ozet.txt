@@ -1,0 +1,16 @@
+ASIN:         B01LQU6ORU
+gap_var:      Evet
+gap_tipleri:  Görsel, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 1, 5 | sayfa iddiası: 'Nike Unisex Dri-Fit Cushioned Crew Socks 3 Pair-Black-Large'
+  - Malzeme: yorum 2, 4, 7 | sayfa iddiası: 'Cotton'
+  - Dayanıklılık: yorum 3, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "Cotton" ve "Cushioned" diyor, ancak müşteriler çorapların pamuklu olmadığını, ince olduğunu ve kullanıcıların beklediği yastıklamayı sunmadığını bildiriyor; ayrıca fotoğraftakinden farklı bir çorap geldiğini söylüyorlar.
+öneriler:
+  - [Görsel | değiştir] Sayfa görsellerini gerçekte gönderilen çorapla değiştir; çorabın boyunu (çok kısa crew) gösteren gerçek ürün fotoğrafı ekle ve görselin gerçek ürünü yansıttığını belirt.
+      sayfa: 'Nike Unisex Dri-Fit Cushioned Crew Socks 3 Pair-Black-Large' | müşteri: Yorum 1, 5: Fotoğrafta orta boy (mid calf) çorap görünüyor, gelen ürün çok kısa bir crew çorap; gelen ürün fotoğraftakiyle aynı değil.
+  - [Malzeme | değiştir] "Cotton" ifadesini gerçek kumaş bileşimiyle (etiketteki yüzde oranlarıyla) değiştir; "Cushioned" ifadesini yalnızca doğruysa tut, kumaş kalınlığı ve yastıklama bilgisini ekle.
+      sayfa: 'Cotton' | müşteri: Yorum 2, 4, 7: Etiket %89 polyester, %8 naylon, %3 elastan gösteriyor, pamuk yok; çoraplar ince ve yastıklama hissi yok.
+  - [Dayanıklılık | ekle] Yıkama ve bakım talimatını (yıkama sıcaklığı, ters çevirip yıkama gibi) sayfaya ekle; ilk yıkamada sökülme şikayetlerine karşı net bakım uyarısı yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6: Çoraplar ilk yıkamada söküldü, dağıldı.

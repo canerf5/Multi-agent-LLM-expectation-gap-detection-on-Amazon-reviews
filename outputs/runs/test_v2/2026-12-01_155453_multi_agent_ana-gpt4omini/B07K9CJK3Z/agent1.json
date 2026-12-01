@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Synthetic-and-mesh",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Solyte Midsole Material: A lighter weight midsole compound than ASICS standard EVA and SpEVA midsoles. Also features enhanced cushioning and durability.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "SOLYTE midsole foam: A lighter weight midsole compound than ASICS standard EVA and SpEVA midsoles. Also features enhanced cushioning and durability.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "AHAR Plus Outsole: Strategically positioned in critical areas of the outsole, this exceptionally durable compound is 50% more durable than standard ASICS High Abrasion Rubber.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "With a bold design, the GEL-CHALLENGER 12 shoe will add color to your tennis whites and make sure you stand out on the court.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "the SOLYTE midsole provides lightweight cushioning with excellent bounce-back and durability",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Take to the court in style with the GEL-CHALLENGER 12 tennis shoe by ASICS.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "designed for recreational players, the shoe features under-laying support to help you dart from baseline to net and perform those skilled serves with ease.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

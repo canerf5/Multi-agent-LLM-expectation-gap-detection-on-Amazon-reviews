@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft, breathable, and non-irritating, these cotton jammies keep you cool and comfy to sail you through those warm nights.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "you’ll find a great-fitting lady pajama set from our wide size range of S-3X.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "the ladies’ pajama sets handle well in the wash without losing shape or running color.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Everything from the stitching to the hem lining is beautifully done.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "(Since every set is tie-dyed by hand, the look of your PJ set might slightly vary from the photo)",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Made with great attention to detail for a lovely finished look.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

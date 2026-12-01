@@ -1,0 +1,13 @@
+ASIN:         B07RFTMSPV
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'The leather is coming apart from the sole'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu vaat ediyor; ancak müşteriler, ürünün kalitesiz olduğunu ve dayanıklılığının düşük olduğunu belirtiyor.
+öneriler:
+  - [Kalite | ekle] Kalite ile ilgili daha net bilgi ver; 'Ürünlerimiz yüksek kalite standartlarına uygun olarak üretilmektedir' gibi bir ifade ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Kalite düşük, beklenenden kötü
+  - [Dayanıklılık | değiştir] Ürünün dayanıklılığı hakkında bilgi ekle; 'Ürünümüz yüksek kaliteli malzemelerle üretilmiştir' gibi bir ifade ekle.
+      sayfa: 'The leather is coming apart from the sole' | müşteri: Yorum 1, 2: Deri, tabandan ayrılıyor; dayanıklılık sorunları var

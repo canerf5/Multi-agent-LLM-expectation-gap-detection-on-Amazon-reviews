@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Eksik Bilgi"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbı ve renk hakkında bilgi vermiyor; müşteriler bu konularda sorun yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Biraz büyük geliyor; Yorum 3: Renk, reklamda gösterilenle uyuşmuyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbının normalden büyük olduğu ve rengin gerçek tonunun açık gri olduğu bilgisini ekle."
+    }
+  ]
+}

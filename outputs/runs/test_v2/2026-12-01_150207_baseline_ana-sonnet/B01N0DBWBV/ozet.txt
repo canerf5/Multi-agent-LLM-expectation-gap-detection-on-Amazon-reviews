@@ -1,0 +1,10 @@
+ASIN:         B01N0DBWBV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Tailored fit with immersive sound.'
+ana_risk:     Sayfa "Tailored fit with immersive sound." diyerek kulağa uyum vaat ediyor, ancak müşteriler verilen kulaklık uçlarının hiçbirinin kulağa oturmadığını ve kulaklıkların kolayca düştüğünü söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Tailored fit" ifadesini kaldırıp yerine kutuda farklı boyutlarda kulaklık uçları bulunduğunu ve bazı kullanıcılar için uçların kulağa tam oturmayıp kulaklığın kolayca düşebildiğini belirten bir not yaz; uçların boyut seçeneklerini gösteren bir görsel ekle.
+      sayfa: 'Tailored fit with immersive sound.' | müşteri: Yorum 2, 3: Kutudaki kulaklık uçlarının hiçbiri kulağa uymuyor, güvenli oturmuyor ve kulaklıklar kolayca düşüyor.

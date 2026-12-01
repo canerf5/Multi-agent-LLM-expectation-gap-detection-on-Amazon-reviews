@@ -1,0 +1,24 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Relaxed seat and thigh, sits at the waist.'",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Rugged flex durable stretch technology for ease of movement.'",
+    "tek konu kuralı: yorum 4 hem Dayanıklılık hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 5 hem Kalite hem Malzeme için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Relaxed seat and thigh, sits at the waist.'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Rugged flex durable stretch technology for ease of movement.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Relaxed seat and thigh, sits at the waist.'",
+    "tek konu kuralı: yorum 4 hem Dayanıklılık hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 5 hem Kalite hem Malzeme için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Relaxed seat and thigh, sits at the waist.'"
+  ],
+  "parent_asin": "B08M7DX56Y",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 7,
+  "sure_duvar_sn": 20.071,
+  "time": "2026-12-01T15:12:43+00:00"
+}

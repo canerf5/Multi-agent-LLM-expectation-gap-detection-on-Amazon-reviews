@@ -1,0 +1,13 @@
+ASIN:         B005BW8DT2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'Shaft measures approximately low-top from arch'
+  - Kalite: yorum 3, 4, 6 | sayfa iddiası: 'Abrasion-resistant sticky rubber outsole.'
+ana_risk:     Sayfa, ayakkabının kalıbının küçük olduğunu ve kalitesiz malzeme kullanıldığını belirtmiyor; müşteriler bu sorunları yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Shaft measures approximately low-top from arch' | müşteri: Yorum 1, 2, 4: Ayakkabı kalıbı küçük, bir beden büyük alınmalı.
+  - [Kalite | değiştir] Ürünün kalitesinin yüksek olduğu ve rahatlık sağladığı belirtilmeli.
+      sayfa: 'Abrasion-resistant sticky rubber outsole.' | müşteri: Yorum 3, 4, 6: Kalite sorunları var, ayakkabılar rahat değil ve iç taban sorunlu.

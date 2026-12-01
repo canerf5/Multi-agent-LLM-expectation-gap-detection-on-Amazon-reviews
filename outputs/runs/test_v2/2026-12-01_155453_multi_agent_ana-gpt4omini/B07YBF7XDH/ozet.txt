@@ -1,0 +1,10 @@
+ASIN:         B07YBF7XDH
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 3 | sayfa iddiası: '100% Cotton'
+ana_risk:     Malzeme iddiası var, ancak müşteriler ucuz malzeme ve yıkama sonrası buruşma sorunları yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesinin düşük olduğu ve yıkama sonrası buruşma yapabileceği bilgisi eklenmeli.
+      sayfa: '100% Cotton' | müşteri: Yorum 1, 3: Ucuz malzeme, yıkama sonrası buruşuyor.

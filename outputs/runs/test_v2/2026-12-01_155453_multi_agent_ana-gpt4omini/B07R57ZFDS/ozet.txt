@@ -1,0 +1,16 @@
+ASIN:         B07R57ZFDS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 7, 9 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 5, 8 | sayfa iddiası: 'Material: 65%Rayon+35%Polyester. Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable.'
+  - Görsel: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Malzeme kalitesi iddiası var, ancak müşteriler kumaşın ince ve ucuz olduğunu belirtiyor; ayrıca ürün fotoğrafı ile gerçek ürün arasında uyumsuzluk var.
+öneriler:
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi ver; 'Kumaş ince ve ucuz' ifadesini ekle.
+      sayfa: 'Material: 65%Rayon+35%Polyester. Just Like a Chiffon. Comfortable and Soft, Lightweight and Breathable.' | müşteri: Yorum 3, 5, 8: Kumaş kalitesi düşük, ince ve ucuz.
+  - [Görsel | ekle] Ürün fotoğrafının gerçek üründen farklı olabileceğine dair uyarı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Ürün fotoğraftaki gibi değil.
+  - [Beden/Kalıp | ekle] Beden ölçüleri hakkında bilgi ekle; 'Beden ölçüsü küçük geliyor, bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 7, 9: Beden ölçüsü beklenenden küçük geliyor.

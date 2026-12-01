@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "A self-adjusting tunnel waistband provides a reliable fit that stays secure on the move"
+    }
+  ],
+  "ana_risk": "Sayfa 'reliable fit' diyerek genel bir uyum vaadi veriyor ve beden/ölçü tablosu veya kalıp uyarısı sunmuyor; müşteriler ürünün beden etiketinden daha dar ve kısa geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "A self-adjusting tunnel waistband provides a reliable fit that stays secure on the move",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 5: Beden etiketine göre bel ve kalça dar geliyor, paçalar kısa; müşteriler normal bedenlerini alıp iade etmek zorunda kaldı.",
+      "islem": "değiştir",
+      "duzeltme": "'Reliable fit' ifadesini kaldırıp yerine kalıp uyarısı yaz: 'Kalıp etiket bedenine göre dardır; bel ve kalçada sıkı olabilir, bir beden büyük almanız önerilir.' Sayfaya bel ölçüsü/boy eşleşmesini gösteren beden tablosu da ekle."
+    }
+  ]
+}

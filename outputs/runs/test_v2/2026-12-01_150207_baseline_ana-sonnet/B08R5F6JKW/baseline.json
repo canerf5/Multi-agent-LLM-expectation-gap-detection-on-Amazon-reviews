@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "The panels are sleek and flexible, so your support never gets in the way or slows you down."
+    }
+  ],
+  "ana_risk": "Sayfa 'The panels are sleek and flexible, so your support never gets in the way or slows you down.' diyor, ancak müşteriler üst kısmın aşağı kıvrılıp belde toplandığını ve bacak ağızlarının yukarı kayıp uyluğa battığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The panels are sleek and flexible, so your support never gets in the way or slows you down.",
+      "musteri_deneyimi": "Yorum 2, 4, 5: Üst kısım gün içinde aşağı kıvrılıyor/belde toplanıyor ve bel bölgesinde yerinde durmuyor; yorum 2'de bacak ağızları da yukarı kayıp uyluğa batıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Support never gets in the way' ifadesini kaldırıp yerine şu nota yer ver: 'Bazı kullanıcılar uzun süre giyimde üst kısmın aşağı kıvrılabildiğini ve belde toplandığını bildirdi; gün içinde yerine düzeltmeniz gerekebilir.' Ayrıca ürünün bel ve bacak kısmının oturuşuyla ilgili kalıp bilgisini ekle."
+    }
+  ]
+}

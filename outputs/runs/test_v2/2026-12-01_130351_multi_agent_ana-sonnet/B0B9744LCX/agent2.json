@@ -1,0 +1,70 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çocuk bedeni sanılmış ama çocuklar için değil; daha büyük gençlik/küçük yetişkin bedeni",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok küçük geliyor, belin etrafına dolanmıyor",
+      "yorum_numaralari": [
+        5,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Large sipariş edildi ama bağlanmıyor, bağcık iki kez dolanmak gerekiyor, çok uzun; beden tablosu doğru değil",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Bağcıklar bağlansa da sıkı durmuyor, belden kayıyor; bağları geçirecek ilik/halka yok, etek kayıp sarkıyor",
+      "yorum_numaralari": [
+        4,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Bir saatlik dans dersinde kenarlar ve kurdeleler yıpranmaya başladı",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Renk balerin/şeftali pembesi değil, daha çok gerçek pembe",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İade için kargo alım ücreti ürün bedeline göre pahalı, şehirde iade etmek zor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

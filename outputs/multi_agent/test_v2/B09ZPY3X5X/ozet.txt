@@ -1,0 +1,10 @@
+ASIN:         B09ZPY3X5X
+gap_var:      Evet
+gap_tipleri:  Görsel
+seviye:       Orta
+gerekçeler:
+  - Görsel: yorum 1, 3 | sayfa iddiası: 'finished with a print and reflective details'
+ana_risk:     Sayfa, ürünün görünümünü yansıtan bir iddia sunuyor ancak müşteriler ürünün görünümünün beklenenden farklı olduğunu belirtiyor.
+öneriler:
+  - [Görsel | değiştir] Ürünün gerçek görünümünü yansıtan fotoğraflar ekleyin.
+      sayfa: 'finished with a print and reflective details' | müşteri: Yorum 1, 3: Ürün görünümü beklenenden farklı.

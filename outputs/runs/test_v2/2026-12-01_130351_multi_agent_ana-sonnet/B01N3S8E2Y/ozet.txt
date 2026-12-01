@@ -1,0 +1,10 @@
+ASIN:         B01N3S8E2Y
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün çok küçük geldiğini, büyük beden sipariş edilse de dar kaldığını ve beden tablosunun hatalı olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp dar; normal bedeninizden en az 2-3 beden büyük sipariş etmeniz önerilir.' Hatalı beden tablosunu düzelt veya kaldır.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3, 4: Beden çok küçük geliyor; en büyük veya 2-3 beden büyük sipariş edilse de dar kalıyor, beden tablosu hatalı.

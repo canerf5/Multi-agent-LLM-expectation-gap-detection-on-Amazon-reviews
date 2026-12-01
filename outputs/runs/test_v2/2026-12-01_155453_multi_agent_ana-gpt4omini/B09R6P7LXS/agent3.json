@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "Our leggings come in a classic slim fit with extra stretchy spandex, providing your child with maximumComfort and flexibility during any activity."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "95% ORGANIC COTTON / 5% SPANDEX - Mightly children’s clothes are certified to the Global Organic Textile Standard (GOTS)."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric. Preventing holes, it makes leggings last until she outgrows them."
+    }
+  ],
+  "ana_risk": "Sayfada kalıp ve malzeme ile ilgili somut iddialar var, ancak müşteriler kalıbın çok küçük olduğunu ve malzemenin yapışkan bir astar içerdiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Our leggings come in a classic slim fit with extra stretchy spandex, providing your child with maximumComfort and flexibility during any activity.",
+      "musteri_deneyimi": "Yorum 5, 10: Çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ölçülerinin daha geniş olduğunu belirtin; 'Bir beden büyük almanız önerilir' notunu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "95% ORGANIC COTTON / 5% SPANDEX - Mightly children’s clothes are certified to the Global Organic Textile Standard (GOTS).",
+      "musteri_deneyimi": "Yorum 2, 4: İç kısımda yapışkan bir astar var ve plastik kaplama var.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün iç kısmında yapışkan astar ve plastik kaplama olmadığına dair bilgi ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric. Preventing holes, it makes leggings last until she outgrows them.",
+      "musteri_deneyimi": "Yorum 3, 6: Dizlerde delikler oluştu.",
+      "islem": "değiştir",
+      "duzeltme": "Dizlerde delik oluşumunu önlemek için kullanılan malzeme ve tasarım hakkında daha fazla bilgi verin."
+    }
+  ]
+}

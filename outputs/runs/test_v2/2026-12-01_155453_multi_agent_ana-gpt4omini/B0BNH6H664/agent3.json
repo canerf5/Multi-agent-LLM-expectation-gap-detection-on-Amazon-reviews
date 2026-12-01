@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18)"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Full Polyester"
+    }
+  ],
+  "ana_risk": "Sayfada 'US SIZE' bilgisi var, ancak müşteriler ürünün çok küçük geldiğini belirtiyor; kumaş kalitesi de iddia edilen 'Full Polyester' ile çelişiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18)",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Çok küçük geldi",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin yanı sıra, 'Bir beden büyük almanız önerilir' notunu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Full Polyester",
+      "musteri_deneyimi": "Yorum 4, 5: Kumaş kalitesi kötü",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi ile ilgili şikayetler bulunmaktadır' ifadesini ekleyin."
+    }
+  ]
+}

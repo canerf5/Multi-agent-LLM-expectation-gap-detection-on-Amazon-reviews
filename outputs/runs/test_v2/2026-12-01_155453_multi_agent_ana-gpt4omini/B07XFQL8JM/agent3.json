@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Different size options, S, M, L, XL, XXL are available for customers."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "blended cotton"
+    }
+  ],
+  "ana_risk": "Sayfa, farklı beden seçenekleri sunduğunu iddia ediyor ancak müşteriler bedenin küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Different size options, S, M, L, XL, XXL are available for customers.",
+      "musteri_deneyimi": "Yorum 1, 2: Çok küçük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bedeninizden bir büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "blended cotton",
+      "musteri_deneyimi": "Yorum 3: Kalite kötü, ucuz malzeme.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'Kaliteyi artırmak için özel bir işlem uygulanmıştır.'"
+    }
+  ]
+}

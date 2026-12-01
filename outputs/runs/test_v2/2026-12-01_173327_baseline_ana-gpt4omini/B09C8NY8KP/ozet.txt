@@ -1,0 +1,13 @@
+ASIN:         B09C8NY8KP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5 | sayfa iddiası: 'About Size: S: |Waist: 26.7”|Length: 37.7” |Hip:40.9” | M: |Waist: 28.3”|Length: 38.1” |Hip:41.7” | L: |Waist: 28.7”|Length: 38.9” |Hip:44.0” | XL: |Waist: 30.7”|Length: 40.1” |Hip:44.8” | XXL: |Waist: 32.2”|Length: 41.3” |Hip:48.7” | 3XL: |Waist: 33.8”|Length: 41.7” |Hip:49.5” |'
+  - Malzeme: yorum 6 | sayfa iddiası: 'Material Quality：100% Polyester'
+ana_risk:     Ürün sayfasında beden ölçüleri belirtilmiş ancak müşteriler ürünün çok küçük olduğunu ve çocuk bedenine yakın olduğunu belirtiyor; ayrıca malzeme kalitesi de beklenenden düşük.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin yanı sıra, 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'About Size: S: |Waist: 26.7”|Length: 37.7” |Hip:40.9” | M: |Waist: 28.3”|Length: 38.1” |Hip:41.7” | L: |Waist: 28.7”|Length: 38.9” |Hip:44.0” | XL: |Waist: 30.7”|Length: 40.1” |Hip:44.8” | XXL: |Waist: 32.2”|Length: 41.3” |Hip:48.7” | 3XL: |Waist: 33.8”|Length: 41.7” |Hip:49.5” |' | müşteri: Yorum 1, 2, 3, 4, 5: Ürün bedenleri çok küçük, çocuk bedenine yakın.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'çok ince, soğuk havalarda yeterince sıcak tutmayabilir' uyarısını ekleyin.
+      sayfa: 'Material Quality：100% Polyester' | müşteri: Yorum 6: Malzeme çok ince, sıcak tutmuyor.

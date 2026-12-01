@@ -1,0 +1,16 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [6]"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B09PBDQ5VG",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 11,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 16.366,
+  "time": "2026-12-01T13:17:10+00:00"
+}

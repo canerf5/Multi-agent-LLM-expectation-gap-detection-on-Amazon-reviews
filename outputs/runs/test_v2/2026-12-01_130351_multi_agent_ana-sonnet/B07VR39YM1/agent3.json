@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        8
+      ],
+      "sayfa_iddiasi": "Size Chart(inch):M: Neckline: 32-42; Bust: 46.5; Length: 29.5; Hem: 99.2; Sleeve length: 19.3; Cuff: 9.4L: Neckline: 35-45.7; Bust: 48.8; Length: 30.1; Hem: 99.2; Sleeve length: 19.7; Cuff: 9.8XL: Neckline: 37.4-47.2; Bust: 51.1; Length: 31; Hem: 99.2; Sleeve length: 23.4; Cuff: 10.4"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5,
+        7,
+        12
+      ],
+      "sayfa_iddiasi": "Material:Made of 100% polyester, Super soft,stretchy,breathable and skin-touch,very comfortable to wear."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        13
+      ],
+      "sayfa_iddiasi": "Design:Boho sexy style, deep V neck ,sleeveless,vintage african floral print with vibrant colors combination,high waist＆wrap swing dress design, unique and beautiful, makes you charming and eye-catching in the crowed."
+    }
+  ],
+  "ana_risk": "Sayfa ölçü tablosuyla belirli bir boy ve beden vaat ederken müşteriler elbiseyi çok kısa bulduğunu, kumaşı ince ve ucuz hissettiğini ve ürünün fotoğraftaki modelden farklı göründüğünü söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size Chart(inch):M: Neckline: 32-42; Bust: 46.5; Length: 29.5; Hem: 99.2; Sleeve length: 19.3; Cuff: 9.4L: Neckline: 35-45.7; Bust: 48.8; Length: 30.1; Hem: 99.2; Sleeve length: 19.7; Cuff: 9.8XL: Neckline: 37.4-47.2; Bust: 51.1; Length: 31; Hem: 99.2; Sleeve length: 23.4; Cuff: 10.4",
+      "musteri_deneyimi": "Yorum 1, 2, 8: Elbise çok kısa geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına 'Elbise kısa boy geliyor; boy ölçüsünü kendi ölçünüzle karşılaştırın, uzun tercih edenler bir beden büyük alsın' uyarısı ekle ve tabloyu ürün açıklamasında da göster."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material:Made of 100% polyester, Super soft,stretchy,breathable and skin-touch,very comfortable to wear.",
+      "musteri_deneyimi": "Yorum 4, 5, 7, 12: Kumaş ucuz, ince ve parlak, mayo kumaşı gibi.",
+      "islem": "değiştir",
+      "duzeltme": "'Super soft, breathable' ifadesini kaldırıp kumaşın ince, hafif parlak ve esnek bir polyester olduğunu yaz; kumaş kalınlığı bilgisini ve kumaşın yakın çekim fotoğrafını ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Design:Boho sexy style, deep V neck ,sleeveless,vintage african floral print with vibrant colors combination,high waist＆wrap swing dress design, unique and beautiful, makes you charming and eye-catching in the crowed.",
+      "musteri_deneyimi": "Yorum 3, 13: Elbise fotoğraftakine benzemiyor, kalıp ve şekil farklı.",
+      "islem": "değiştir",
+      "duzeltme": "Model fotoğraflarını gerçek ürünün kalıp ve şeklini yansıtanlarla değiştir; ürünün ön, arka ve yan görünümünü gösteren gerçek ürün fotoğrafları ekle."
+    }
+  ]
+}

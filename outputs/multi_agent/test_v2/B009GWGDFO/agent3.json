@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Genuine Leather"
+    }
+  ],
+  "ana_risk": "Sayfada 'Gerçek Deri' iddiası var, ancak müşteriler kalitenin kötü olduğunu ve ürünün soyulduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Genuine Leather",
+      "musteri_deneyimi": "Yorum 1, 2: Kalitesi kötü, soyuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında 'Kalite sorunları yaşanabilir; dikkatli kullanılması önerilir' ifadesi ekleyin."
+    }
+  ]
+}

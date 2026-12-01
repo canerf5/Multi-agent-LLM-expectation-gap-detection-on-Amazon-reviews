@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        13
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "Available in wide widths"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "APMA accepted: promotes good foot health"
+    }
+  ],
+  "ana_risk": "Sayfada '100% Leather' ve 'APMA accepted: promotes good foot health' iddiaları var, ancak müşteriler iç tabanların rahatsız olduğunu ve ayakkabıların kısa sürede bozulduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Yorum 1: İç tabanları çok rahatsız ve ağrı yapıyor; Yorum 13: Kullanımda 1.5 haftada iç tabanlar bozuldu.",
+      "islem": "değiştir",
+      "duzeltme": "İç tabanların kalitesi hakkında bilgi verin; 'İç tabanlar yüksek konfor için tasarlanmıştır' ifadesini ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Available in wide widths",
+      "musteri_deneyimi": "Yorum 3, 5: Ayakkabılar çok büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden seçimi konusunda daha net bilgi verin; 'Beden seçerken bir beden küçük almanız önerilir' ifadesini ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "APMA accepted: promotes good foot health",
+      "musteri_deneyimi": "Yorum 11, 15: Sadece 8 ayda tabanı koptu; ayakkabılar 1 yıl içinde kendiliğinden parçalanıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite hakkında daha fazla bilgi verin; 'Ürünlerimiz yüksek kalite standartlarına uygundur' ifadesini ekleyin."
+    }
+  ]
+}

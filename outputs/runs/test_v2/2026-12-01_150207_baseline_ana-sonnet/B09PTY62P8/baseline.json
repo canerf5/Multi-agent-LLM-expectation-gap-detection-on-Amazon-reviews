@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Cotton lining"
+    }
+  ],
+  "ana_risk": "Sayfa \"Cotton lining\" (pamuk astar) vaat ediyor, ancak müşteriler elbisenin astarsız, tamamen şeffaf (eyelet) ve sert/kaşındırıcı kumaştan olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Cotton lining",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Elbise tamamen şeffaf; Yorum 3'e göre eyelet kumaş ve hiç astar yok; Yorum 2'ye göre kumaş sert ve kaşındırıcı; Yorum 1'e göre altına kombinezon giymek gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Astar gerçekte yoksa \"Cotton lining\" ifadesini kaldırıp yerine \"Eyelet kumaş, astarsızdır ve şeffaftır; altına kombinezon (slip) giyilmesi önerilir\" notunu yazın. Özellikle beyaz renkte şeffaflık uyarısını ve kumaşın dokusunu (sert/kaşındırıcı olabilir) açıkça belirtin."
+    }
+  ]
+}

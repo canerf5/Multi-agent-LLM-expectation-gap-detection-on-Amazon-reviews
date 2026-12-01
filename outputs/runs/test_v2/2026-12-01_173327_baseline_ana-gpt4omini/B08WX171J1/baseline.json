@@ -1,0 +1,77 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "TPU firm ground outsole offers plenty of traction and a comfortable fit under the foot."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        11
+      ],
+      "sayfa_iddiasi": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün dayanıklılığı ve kalitesi hakkında somut iddialarda bulunuyor; ancak müşteriler, ürünün kalitesiz olduğunu ve kısa sürede bozulduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 8: Bedenler yanlış ölçülendirilmiş, büyük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden ölçüleri hakkında daha net bilgi ver; 'Bu ürün normalden büyük kalıp.' gibi bir not ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.",
+      "musteri_deneyimi": "Yorum 6, 7: Ürün kalitesiz, kısa sürede bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili iddiayı gözden geçir ve daha gerçekçi bir ifade kullan."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "TPU firm ground outsole offers plenty of traction and a comfortable fit under the foot.",
+      "musteri_deneyimi": "Yorum 2, 6, 7: Ürün dayanıklı değil, kısa sürede bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Dayanıklılık ile ilgili iddiayı gözden geçir ve daha gerçekçi bir ifade kullan."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.",
+      "musteri_deneyimi": "Yorum 11: Kullanılan malzeme kalitesiz, plastik gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme ile ilgili iddiayı gözden geçir ve daha kaliteli bir malzeme kullanıldığına dair bilgi ver."
+    }
+  ]
+}

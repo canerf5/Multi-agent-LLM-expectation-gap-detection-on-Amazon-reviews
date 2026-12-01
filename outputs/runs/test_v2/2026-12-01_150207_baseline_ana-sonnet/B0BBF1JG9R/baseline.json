@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "Mens Casual Shorts Elastic Waist 7\" Inseam with Drawstring Slim Fit Summer Pants with Pockets"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        1,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "This cool classic designed cotton cargo jersey shorts has seersucker linen like fabric while retaining its sturdiness and softness."
+    }
+  ],
+  "ana_risk": "Sayfa \"7\" Inseam\" ve \"Slim Fit\" diyor, ancak müşteriler paçanın 7 inçten çok daha uzun (diz altı) ve kalıbın çok bol olduğunu bildiriyor; ayrıca renk konusunda sayfada bilgi yok ve kumaş \"softness\" vaadine rağmen sert ve pürüzlü bulunuyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Mens Casual Shorts Elastic Waist 7\" Inseam with Drawstring Slim Fit Summer Pants with Pockets",
+      "musteri_deneyimi": "Yorum 4, 7: 7 inç paça iddiasına rağmen şort 9-10 inç gibi, diz altına inecek kadar uzun ve belirtilen bedene göre çok bol geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki 7\" Inseam ve Slim Fit ifadelerini gerçek ölçüyle düzelt veya kaldır; bedenin bol ve uzun geldiği notunu ekle, gerçek paça ve bel ölçülerini içeren beden tablosunu sayfaya koy."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 10: Renk fotoğraftakinden farklı geliyor; biri aşırı sarı, diğeri açık mavi yerine parlak neon mavi buldu.",
+      "islem": "ekle",
+      "duzeltme": "Her renk seçeneği için gerçek renk adını yaz, fotoğrafları doğal ışıkta çekilmiş gerçek ürün görüntüleriyle güncelle ve renk tonunun ekranda farklı görünebileceği notunu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "This cool classic designed cotton cargo jersey shorts has seersucker linen like fabric while retaining its sturdiness and softness.",
+      "musteri_deneyimi": "Yorum 12, 14: Kumaş çok sert ve pürüzlü, kaba keten gibi; yumuşaklık vaadi karşılanmıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"softness\" ifadesini kaldır; kumaşın dokusunu (keten benzeri, sert/pürüzlü hissedebilir) doğru şekilde tanımla ve ilk yıkamadan sonra yumuşadığına dair bir bilgi yoksa bunu yazma."
+    }
+  ]
+}

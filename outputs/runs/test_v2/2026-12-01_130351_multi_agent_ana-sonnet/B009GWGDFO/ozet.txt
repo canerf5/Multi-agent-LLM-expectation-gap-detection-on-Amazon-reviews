@@ -1,0 +1,10 @@
+ASIN:         B009GWGDFO
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'STONE LEATHER VEST - 6X'
+ana_risk:     Sayfa yalnızca "STONE LEATHER VEST - 6X" beden etiketini veriyor, müşteriler ise yeleğin küçük geldiğini ve kalıbın dar olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sadece "6X" yazan beden ifadesini kalıp uyarısıyla destekle: "Kalıp dardır, küçük gelir; birkaç beden büyük almanız önerilir." Beden seçimi bölümüne de aynı notu ekle.
+      sayfa: 'STONE LEATHER VEST - 6X' | müşteri: Yorum 1, 2, 3: Ürün küçük geliyor, kalıp beklenenden dar; birkaç beden büyük alınması gerekiyor.

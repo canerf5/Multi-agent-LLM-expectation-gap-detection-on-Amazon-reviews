@@ -1,0 +1,13 @@
+ASIN:         B07WVQ83NN
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 5, 6, 8, 9 | sayfa iddiası: 'Note:Please read the size chart in the pictures in order to choose your own size!'
+  - Malzeme: yorum 1, 7 | sayfa iddiası: '100% Polyester'
+ana_risk:     Sayfa, beden ve kalıp konusunda doğru bilgi vermiyor; müşteriler ürünün küçük geldiğini ve kalitesiz bir malzeme kullandığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük olduğunu belirtin; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Note:Please read the size chart in the pictures in order to choose your own size!' | müşteri: Yorum 2, 3, 4, 5, 6, 8, 9: Beden küçük geliyor.
+  - [Malzeme | değiştir] Kumaşın kalitesiz olduğunu belirtin; 'Daha kaliteli bir malzeme kullanılmıştır' ifadesini ekleyin.
+      sayfa: '100% Polyester' | müşteri: Yorum 1, 7: Kumaş kalitesi düşük ve ince.

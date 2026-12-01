@@ -1,0 +1,105 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Topuk 10 dakika giyildikten sonra kırıldı",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı burun kısmında çok dar ve sıkıyor, ayağı kesiyor; dar kalıp",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ayakkabı çok rahatsız ve acı veriyor; kullanıcı kısa sürede çıkarmak zorunda kalıyor",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Başparmak kemiği çevresinde malzeme çok alçak, yanık/su toplaması olacak şekilde sürtüyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Yeni siparişlerde deri yumuşak değil, önceki çifte göre kalite ve doku düşmüş",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Bej/buff rengi soluk geldi, önceki çiftteki zengin renk yok",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Normal numarada olmasına rağmen ayakkabı oturmuyor, sol ayak terlik gibi bol, sağ ayak da tam oturmuyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Sağ ayakkabı sol ayakkabıdan bir numara küçük geldi (üretim/gönderim hatası)",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Topuk çok dik, oturmadı",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Marka içinde beden tutarsız; diğer modelde 8.5 iken bu modelde 8 gerekiyor",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Büyük geliyor",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

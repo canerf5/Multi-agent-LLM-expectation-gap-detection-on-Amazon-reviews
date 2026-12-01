@@ -1,0 +1,17 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'size says 54 waist but pants are cut more like a 52 waist'",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'size says 54 waist but pants are cut more like a 52 waist'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "parent_asin": "B005L7VWCC",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 5,
+  "sure_duvar_sn": 6.744,
+  "time": "2026-12-01T15:44:48+00:00"
+}

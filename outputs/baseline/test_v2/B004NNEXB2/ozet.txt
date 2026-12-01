@@ -1,0 +1,10 @@
+ASIN:         B004NNEXB2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4, 5 | sayfa iddiası: "With over 60 different sizes to choose from in most shoes, Trotter's promises you the largest selection of sizes and widths for even the hardest to fit foot."
+ana_risk:     Sayfa, genişlik ve kalıp konusunda geniş bir seçenek sunduğunu iddia ediyor; ancak müşteriler ayakkabıların geniş olduğunu ve doğru bedeni bulmanın zor olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada kalıp ve genişlik konusunda daha net bilgi ver; 'kalıp geniş, bir beden küçük almanız önerilir' gibi bir not ekle.
+      sayfa: "With over 60 different sizes to choose from in most shoes, Trotter's promises you the largest selection of sizes and widths for even the hardest to fit foot." | müşteri: Yorum 1, 4, 5: Ayakkabılar geniş ve kalıp tutarsız; doğru bedeni bulmak zor.

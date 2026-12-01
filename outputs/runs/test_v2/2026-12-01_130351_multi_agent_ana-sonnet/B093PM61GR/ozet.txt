@@ -1,0 +1,16 @@
+ASIN:         B093PM61GR
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 7, 9 | sayfa iddiası: 'Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).'
+  - Malzeme: yorum 11, 13, 14, 15 | sayfa iddiası: 'Skin-friendly, and breathable.'
+  - Dayanıklılık: yorum 3, 12 | sayfa iddiası: 'Hand Wash Only'
+ana_risk:     Sayfa "Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18)." diyerek beden tablosu vaat ederken müşteriler elbisenin göğüs ve omuzda dar, genel olarak küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına "Kalıp dar/küçük geliyor, göğüs ve omuz bölgesi dar; bir beden büyük almanız önerilir" uyarısı ekle.
+      sayfa: 'Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).' | müşteri: Yorum 6, 7, 9: Elbise küçük geliyor; göğüs ve omuz dar, genel olarak beden küçük.
+  - [Malzeme | değiştir] "Breathable" ifadesini kaldır; yerine kumaşın nispeten sert ve kalın olduğunu, nefes alırlığının sınırlı olduğunu belirten bir not yaz.
+      sayfa: 'Skin-friendly, and breathable.' | müşteri: Yorum 11, 13, 14, 15: Kumaş sert/katı, kalın ve nefes almıyor.
+  - [Dayanıklılık | değiştir] Bakım bölümüne "Yıkama ve kurutma sonrası ciddi şekilde çekebilir" uyarısı ekle ve çekmeyi önlemek için yıkama/kurutma talimatını açıkça yaz.
+      sayfa: 'Hand Wash Only' | müşteri: Yorum 3, 12: Yıkama/kurutma sonrası elbise çok çekiyor, çocuk bedenine dönüyor.

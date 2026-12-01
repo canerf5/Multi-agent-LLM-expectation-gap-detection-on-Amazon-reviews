@@ -1,0 +1,10 @@
+ASIN:         B08VNQVT7L
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 7, 8 | sayfa iddiası: '160'
+ana_risk:     Sayfa "160" beden bilgisini veriyor, ancak müşteriler ürünün belirtilen yaşa/bedene göre çok küçük ve dar geldiğini, beden tablosunun yanıltıcı olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu gerçek ürün ölçülerine göre güncelle ve "160" beden etiketinin yanına "Kalıp dar/küçük; belirtilen yaşa göre daha büyük beden almanız önerilir" uyarısını ekle.
+      sayfa: '160' | müşteri: Yorum 1, 2, 3, 4, 7, 8: Beden çok küçük geliyor, belirtilen yaşa/bedene göre kalıp dar; beden tablosu yanıltıcı.

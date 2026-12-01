@@ -1,0 +1,13 @@
+ASIN:         B085FR4Z1M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 10, 8 | sayfa iddiası: 'SIZING: Made with you in mind, we offer sizes ranging from small (size 5) to 3X-large (size 11) to accommodate a wide variety of body types.'
+  - Kalite: yorum 1, 2, 3, 5, 11, 15 | sayfa iddiası: 'Our underwear is made of ultra soft, high quality nylon and spandex that provides comfort and support from day to night.'
+ana_risk:     Sayfa, ürünün kaliteli ve uygun bedende olduğunu iddia ediyor; ancak müşteriler, ürünün kalitesiz olduğunu ve bedenlerin küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin kalıbının dar olduğu ve bir beden büyük almanız gerektiği bilgisini ekleyin.
+      sayfa: 'SIZING: Made with you in mind, we offer sizes ranging from small (size 5) to 3X-large (size 11) to accommodate a wide variety of body types.' | müşteri: Yorum 4, 10, 8: Bedenler küçük ve dar geliyor.
+  - [Kalite | değiştir] Ürünün kalitesiz olduğu ve dikişlerin çabuk bozulabileceği konusunda uyarı ekleyin.
+      sayfa: 'Our underwear is made of ultra soft, high quality nylon and spandex that provides comfort and support from day to night.' | müşteri: Yorum 1, 2, 3, 5, 11, 15: Ürün kalitesiz, çabuk yıpranıyor ve dikişleri bozuluyor.

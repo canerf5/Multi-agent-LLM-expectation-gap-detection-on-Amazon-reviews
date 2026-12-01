@@ -1,0 +1,13 @@
+ASIN:         B07K9CJK3Z
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 4, 10, 12, 13, 15 | sayfa iddiası: 'Synthetic-and-mesh'
+  - Dayanıklılık: yorum 8, 9, 10, 12 | sayfa iddiası: 'AHAR Plus Outsole: Strategically positioned in critical areas of the outsole, this exceptionally durable compound is 50% more durable than standard ASICS High Abrasion Rubber.'
+ana_risk:     Sayfada 'Synthetic-and-mesh' malzeme iddiası var, ancak kullanıcılar kötü kalite ve çabuk yıpranma sorunları yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesinin artırıldığına dair bilgi ekleyin.
+      sayfa: 'Synthetic-and-mesh' | müşteri: Yorum 4, 10, 12, 13, 15: Kötü kalite, çabuk yıpranıyor.
+  - [Dayanıklılık | değiştir] Dayanıklılık ile ilgili daha fazla bilgi ekleyin.
+      sayfa: 'AHAR Plus Outsole: Strategically positioned in critical areas of the outsole, this exceptionally durable compound is 50% more durable than standard ASICS High Abrasion Rubber.' | müşteri: Yorum 8, 9, 10, 12: Ürün kısa sürede bozuluyor.

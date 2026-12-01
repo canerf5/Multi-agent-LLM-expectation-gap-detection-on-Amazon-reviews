@@ -1,0 +1,80 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün beklenenden çok küçük geliyor; en büyük beden bile küçük kalıyor veya beden etiketinden 1-2 numara küçük",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "İç kısımdaki polar fotoğraftaki gibi kalın ve yumuşak değil, ince",
+      "yorum_numaralari": [
+        6,
+        7,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş esnek değil, sıkı; ya da parlak ve kaygan, fotoğraftaki gibi değil",
+      "yorum_numaralari": [
+        8,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Bel lastiği belde durmuyor, hareketle aşağı kayıyor",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Boy kısa, bel kısmı geniş; ölçüler tutarsız (çocuk boyu ama yetişkin beli)",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Yanlış beden gönderilmiş, ürünler ayrı gönderilmiş (satıcı hatası)",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Uzun teslimat süresi ve posta/UPS ile iade zorluğu",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        12
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

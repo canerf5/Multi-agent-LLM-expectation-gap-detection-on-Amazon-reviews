@@ -1,0 +1,16 @@
+ASIN:         B092VNWGF2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 7, 8, 14 | sayfa iddiası: "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''."
+  - Malzeme: yorum 2, 3, 9, 10, 13 | sayfa iddiası: 'Surface layer Soft shell Polyester. Waterproof,Windproof,Durable,Lightweight and Breathable.'
+  - Kalite: yorum 4, 6, 11, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında su geçirmezlik ve kalıp bilgisi var, ancak müşteriler bu pantolonların su geçirmediğini ve kalıbının yanlış olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp bilgisine 'kalıp dar; bir beden büyük almanız önerilir' notu ekle.
+      sayfa: "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''." | müşteri: Yorum 3, 4, 7, 8, 14: Kalıp yanlış, küçük geliyor.
+  - [Malzeme | değiştir] Su geçirmezlik iddiasını gözden geçir ve 'mild water resistant' olarak güncelle.
+      sayfa: 'Surface layer Soft shell Polyester. Waterproof,Windproof,Durable,Lightweight and Breathable.' | müşteri: Yorum 2, 3, 9, 10, 13: Su geçirmiyor, su geçirmezlik iddiası doğru değil.
+  - [Kalite | ekle] Ürün sayfasına kalite kontrol bilgisi ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6, 11, 12: Kalite düşük, dikiş hataları var.

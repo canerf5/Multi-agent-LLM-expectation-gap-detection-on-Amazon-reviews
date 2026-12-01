@@ -1,0 +1,13 @@
+ASIN:         B08C1G4PNY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Breathable compression knit fabric upper provides a snug and sock-like fit'
+  - Kalite: yorum 1, 3 | sayfa iddiası: 'Highly responsive, ultra-lightweight, long-lasting HYPER BURST cushioning midsole'
+ana_risk:     Sayfa, ayakkabının rahat ve destekleyici olduğunu vaat ediyor; ancak müşteriler ayakkabının rahatsız olduğunu ve yeterli destek sağlamadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Breathable compression knit fabric upper provides a snug and sock-like fit' | müşteri: Yorum 1, 2: Ayakkabı çok küçük ve rahatsız geliyor.
+  - [Kalite | değiştir] Ürün sayfasında 'konfor ve destek açısından beklentileri karşılamayabilir' uyarısı ekleyin.
+      sayfa: 'Highly responsive, ultra-lightweight, long-lasting HYPER BURST cushioning midsole' | müşteri: Yorum 1, 3: Ayakkabı yeterli destek sağlamıyor ve konforlu değil.

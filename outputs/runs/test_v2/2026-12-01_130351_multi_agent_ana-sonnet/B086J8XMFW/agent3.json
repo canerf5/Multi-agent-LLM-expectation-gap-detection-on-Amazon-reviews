@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        7,
+        8,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "The hidden elastic gore provides optimal fit."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "Latex arch insert for added support"
+    }
+  ],
+  "ana_risk": "Sayfa \"Latex arch insert for added support\" diyerek kemer desteği vaat ediyor, ancak müşteriler tabanlığın düz olduğunu ve ayak desteği vermediğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Latex arch insert for added support",
+      "musteri_deneyimi": "Yorum 10, 13: Tabanlık düz, kemer/ayak desteği yok, ayakkabı gibi hissettirmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kemer desteği vurgusunu kaldırıp tabanlığın düz ve minimal destekli olduğunu belirt; ayakkabı gibi sert destek beklemeyen kullanıcılar için uygun olduğunu yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The hidden elastic gore provides optimal fit.",
+      "musteri_deneyimi": "Yorum 6, 7, 8, 9, 12: Ayakkabı yarım ile iki numara arası dar ve kısa geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Optimal fit\" ifadesini kaldırıp kalıp uyarısı ekle: \"Kalıp dar ve kısa; yarım ila bir beden büyük almanız önerilir.\" Beden tablosuna da bu notu ekle."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B07TCFCWRM
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 7, 8, 9, 10, 11, 12 | sayfa iddiası: 'Foam sole'
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada 'Foam sole' iddiası var, ancak tabanların kısa sürede çatladığı ve ayrıldığı belirtiliyor; bu durum malzeme kalitesiyle çelişiyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Sayfada 'Foam sole' ifadesinin yanına 'Ancak bazı kullanıcılar tabanların kısa sürede çatladığını bildirmektedir.' notunu ekleyin.
+      sayfa: 'Foam sole' | müşteri: Yorum 1, 2, 7, 8, 9, 10, 11, 12: Tabanlar kısa sürede çatladı ve ayrıldı.
+  - [Beden/Kalıp | ekle] Sayfada beden kalıbı hakkında daha fazla bilgi ekleyin; 'Sırt kısmı dar olabilir, lütfen bedeninizi kontrol edin.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5: Sırt kısmı çok dar, giyemiyorum.

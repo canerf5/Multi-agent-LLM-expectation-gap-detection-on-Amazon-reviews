@@ -1,0 +1,75 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Boy beklenenden kısa; diz üstü olması gerekirken dize kadar geliyor veya beklenen uzunlukta değil",
+      "yorum_numaralari": [
+        1,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok bol ve sarkık duruyor, bacakta durmuyor, ayak kısmı çok uzun/bol",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok dar/küçük; yalnızca çok ince bacaklara veya çocuklara uygun, normal uyluğa olmuyor",
+      "yorum_numaralari": [
+        4,
+        5,
+        8,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş yeterince elastik değil, bacağı sarmıyor, bilekte şişiyor ve aşağı doğru kıvrılıyor",
+      "yorum_numaralari": [
+        7,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş bacakta kaşındırıyor",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "İlk denemede dikiş yerinden yırtıldı",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "2'li paket yerine tek çift geldi",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

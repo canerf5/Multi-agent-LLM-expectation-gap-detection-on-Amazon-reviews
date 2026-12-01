@@ -1,0 +1,13 @@
+ASIN:         B081ZZSVK1
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Length: 11-3/8" X Width: 9-1/2" X Height 18-1/2" 3, can accommodate most leather boots, cowboy boots, snow boots, etc.'
+  - Dayanıklılık: yorum 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün erkek botlarına uyum sağlayacağını iddia ediyor, ancak müşteriler ürünün beklenenden daha küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün ölçülerinin yanı sıra, 'Erkek botlarına uyum sağlamayabilir' uyarısını ekleyin.
+      sayfa: 'Length: 11-3/8" X Width: 9-1/2" X Height 18-1/2" 3, can accommodate most leather boots, cowboy boots, snow boots, etc.' | müşteri: Yorum 1, 3: Ürün, beklenenden daha küçük ve erkek botlarına uymuyor.
+  - [Dayanıklılık | ekle] Ürün açıklamasına 'Fermuarın dayanıklılığı hakkında bilgi ekleyin.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4: Ürün, ilk kullanımda bozuldu; fermuarı hemen kırıldı.

@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "Medium W7-9/M5-8"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        10,
+        12
+      ],
+      "sayfa_iddiasi": "The toe dividers on our men's socks gently separate the toes to line up with the foot"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        9,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa Medium için \"Medium W7-9/M5-8\" beden aralığını vaat ediyor, ancak müşteriler 9 numara ve 10 numara ayakkabı giyenlerin çorabı giyemediğini söylüyor; ayrıca parmak ayırıcıların kalın olup acıttığını ve dikişlerin kısa sürede söküldüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Medium W7-9/M5-8",
+      "musteri_deneyimi": "Yorum 5, 8: 9 ve 10 numara ayakkabı giyenler çorabı giyemedi, çorap küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosundaki Medium aralığını düzelt; çorabın küçük geldiğini ve 9 numara ve üzeri ayak için bir üst beden (Large) alınmasının önerildiğini belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "The toe dividers on our men's socks gently separate the toes to line up with the foot",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 10, 12: Parmak ayırıcılar kalın ve büyük, parmak arasında acıyor, morarma yapıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"gently\" ifadesini kaldır; ayırıcıların kalın olduğunu, alışma süresi gerektirdiğini ve ilk kullanımlarda kısa süre giyilmesi gerektiğini yaz; ayırıcı kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9, 11, 15: Ayırıcı dikişleri söküldü, birkaç kullanımda parmak kısmı çözüldü, kumaş dağıldı.",
+      "islem": "ekle",
+      "duzeltme": "Parmak ayırıcı dikişlerinin dayanıklılığı hakkında bilgi ekle; gece boyu giyim ve sık kullanımda dikişlerin sökülebileceği uyarısını ve yıkama/bakım talimatını yaz."
+    }
+  ]
+}

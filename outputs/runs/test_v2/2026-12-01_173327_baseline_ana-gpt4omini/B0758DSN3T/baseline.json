@@ -1,0 +1,66 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "If your size is just somewhere between two yards, the greater one will be more suitable for you"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "Fully lined to keep warm and comfort, slim fit and lightweight fashion vest for women"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesinin yüksek olduğunu ve uygun beden önerisi sunduğunu belirtirken, müşteriler kalitesiz ve ince bir malzeme ile hatalı beden uyumu yaşadıklarını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "If your size is just somewhere between two yards, the greater one will be more suitable for you",
+      "musteri_deneyimi": "Yorum 3, 5: Beden uyumu sorunlu, göğüs kısmı dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Beden uyumu sorunlu; göğüs kısmı dar gelebilir, bir beden büyük almanız önerilir.\" ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Fully lined to keep warm and comfort, slim fit and lightweight fashion vest for women",
+      "musteri_deneyimi": "Yorum 2, 3, 6, 9: Malzeme çok ince ve kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "\"Malzeme ince; soğuk havalarda yeterli sıcaklık sağlamayabilir.\" ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 6, 7, 9: Ürün kalitesi düşük, dikişler kötü, malzeme kalitesiz.",
+      "islem": "ekle",
+      "duzeltme": "\"Ürün kalitesi hakkında daha fazla bilgi verin; dikişlerin kalitesi ve malzeme dayanıklılığı hakkında açıklama ekleyin.\""
+    }
+  ]
+}

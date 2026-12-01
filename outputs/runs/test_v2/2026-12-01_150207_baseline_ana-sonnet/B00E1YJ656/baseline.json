@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        9,
+        13
+      ],
+      "sayfa_iddiasi": "Work boot in distressed leather featuring deep leg opening, rounded toe, and dual pull-on loops"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp uyarısı yokken müşteriler topuğun gevşek ve botun fazla uzun/geniş olduğunu, ayrıca ayakkabıların farklı renklerde ve fotoğraftaki açık taba yerine koyu kahve geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 6, 8, 10: Bot fazla uzun, topuk kısmı çok gevşek (ayak çıkıyor), üst kısım geniş; yarım beden küçük alınmış.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp notu ekle: bot uzun ve topuk kısmı geniş geliyor, yarım beden küçük almanız önerilir; beden/genişlik tablosunu ekle."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "Work boot in distressed leather featuring deep leg opening, rounded toe, and dual pull-on loops",
+      "musteri_deneyimi": "Yorum 9, 13: Çift ayakkabı farklı renklerde geldi; ürün fotoğraftaki açık tabadan farklı, koyu kahve.",
+      "islem": "değiştir",
+      "duzeltme": "Renk adını (koyu kahve) açıkça yaz, gerçek ürün rengini yansıtan fotoğraf kullan ve distressed deri nedeniyle iki botta ton farkı olabileceğini belirt."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "80% Cotton, 20% Polyester"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Malzeme kalitesi iddiası var, ancak müşteriler logoların kalitesiz olduğunu ve ucuz aplike kullanıldığını belirtiyor; ayrıca ürün beklenenden küçük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "80% Cotton, 20% Polyester",
+      "musteri_deneyimi": "Yorum 2, 3: Logolar ince ve kalitesiz, ucuz aplike kullanılmış.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; logoların kalitesi hakkında açıklama ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.",
+      "musteri_deneyimi": "Yorum 1, 5: Ürün kalitesi çok kötü, logolar bir yıkamada dökülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesi hakkında daha net bilgi verin; logoların dayanıklılığı hakkında bilgi ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 7: Ürün beklenenden çok daha küçük, doğru bedeni almadım.",
+      "islem": "ekle",
+      "duzeltme": "Beden tablosu ekleyin ve kalıp hakkında bilgi verin."
+    }
+  ]
+}

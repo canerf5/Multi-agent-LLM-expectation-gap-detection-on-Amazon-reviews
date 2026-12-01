@@ -1,0 +1,13 @@
+ASIN:         B08WLYS4MQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 6, 9, 14, 15 | sayfa iddiası: 'youth 50% cotton / 50% polyester long-sleeve pull-over hoodie'
+  - Kalite: yorum 1, 2, 7, 8, 11, 12, 13 | sayfa iddiası: '100% Satisfaction is guaranteed!'
+ana_risk:     Sayfa, ürünün doğru beden ve kalitede olduğunu vaat ediyor; ancak müşteriler, ürünün çok küçük geldiğini ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında bedenlerin küçük geldiğine dair bir uyarı ekleyin; 'Bir beden büyük almanız önerilir'.
+      sayfa: 'youth 50% cotton / 50% polyester long-sleeve pull-over hoodie' | müşteri: Yorum 3, 4, 5, 6, 9, 14, 15: Ürün bedenleri çok küçük geliyor.
+  - [Kalite | değiştir] Kalite kontrolü hakkında bilgi ekleyin; 'Ürünlerimiz kalite kontrolünden geçmektedir, ancak sorun yaşarsanız iade veya değişim yapabilirsiniz'.
+      sayfa: '100% Satisfaction is guaranteed!' | müşteri: Yorum 1, 2, 7, 8, 11, 12, 13: Ürün kalitesi düşük, baskı hemen çıkıyor.

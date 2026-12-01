@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "Shaft measures approximately 15.5 from arch"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        8,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "Polyurethane Faux Leather"
+    }
+  ],
+  "ana_risk": "Sayfada 'Shaft measures approximately 15.5 from arch' iddiası var, ancak müşteriler bedenin küçük geldiğini belirtiyor; ayrıca 'Polyurethane Faux Leather' iddiası var, fakat ürün kalitesinin düşük olduğu şikayet ediliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Shaft measures approximately 15.5 from arch",
+      "musteri_deneyimi": "Yorum 4, 10, 13: Beden küçük geldi, 10 numara yerine 8 gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının küçük geldiğine dair uyarı ekleyin; 'Beden küçük gelmektedir, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Polyurethane Faux Leather",
+      "musteri_deneyimi": "Yorum 3, 8, 11, 15: Ürün kalitesi düşük, ucuz malzeme.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesi hakkında daha net bilgi verin; 'Ürün kalitesi düşük, ucuz malzeme kullanılmıştır.'"
+    }
+  ]
+}

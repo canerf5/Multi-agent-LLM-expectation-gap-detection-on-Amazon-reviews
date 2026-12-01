@@ -1,0 +1,16 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B01ETRUFPY",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 3,
+  "agent1_uyarilari": [
+    "beklenti 5: iddia sayfada birebir geçmiyor: '3 back pockets (which are hard to find in tri tops)'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 10.174,
+  "time": "2026-12-01T13:46:30+00:00"
+}

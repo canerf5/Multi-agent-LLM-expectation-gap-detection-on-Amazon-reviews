@@ -1,0 +1,110 @@
+{
+  "tag": "agent2:B09M23LHWK",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5051,
+    "output_tokens": 848,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0113335,
+  "sure_sn": 8.069,
+  "created": "2026-12-01T11:36:14+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Lasted a few days — After wearing a few days, the “cork” is cracking where the shoes bend while walking. There wasn’t anything done beyond walking around grocery stores. Definitely not worth paying the full price and I will not be purchasing this brand again.\n\n2) [1★] Didnt even try them on — These sandals look cheap. So cheap I didnt even take the 2nd one out of the box. I returned them.\n\n3) [2★] Favorite til they fell apart — My favorite pair of shoes for the month I was able to use them before they started falling apart :(\n\n4) [2★] not for wider feet — Yay I received my father's flat scuba fin feet. I found White Mountain Harleys at Famous Footwear a few years ago, and loved the comfort (honestly I think they're a little ugly, though), so I thought I'd try these. I'm typically 8.5 in most things, but some brands are just too narrow. This style just didn't work for me. The footbed and straps did a miss piggy thing to my feet that honestly traumatized my ego a little bit. I'll take my flippers elsewhere, but I still like the brand. These kinds of shoes should not cost more than $40 (I'm looking at you, birks).\n\n5) [1★] Too small! — Very small! The sizing is way off. I sized up and they are still too small. Cute shoes but pretty useless when they don’t fit. I unfortunately wore them out thinking they would stretch and fit better but, not the case.\n\n6) [1★] Comfortable but low quality and they squeak loudly — These were comfortable and I almost kept them, but the buckles kept coming undone, the footbed stained dark almost immediately, and they started making a very loud squeaking, fart-like noise when I would walk, so I had to send them back.\n\n7) [2★] Not durable — Straps loosened up after using them for awhile. My husband said I looked like a hippy college girl wearing them which was not what I was going for.\n\n8) [1★] the floral print arrived wrong — if you like the floral print don't order they came in as a dark tan not the floral print so false advertising the picture is not valid for the tan code with picture\n\n9) [1★] Cheap - broke almost immediately — Elastic under buckle on ankle strap tore open at the seams, after only two casual wears.\n\n10) [2★] Not what I ordered and not what was pictured. — So sad I loved the original ones and the picture showed them It was a muted garden print and braided leather up one side. These are just OK but not anything like what was pictured or what I ordered. Obviously a problem in system because I blew it up as I placed the order as it said brown but the pic matched what I wanted which is brownish with a muted floral print and a different style.\n\n11) [1★] Leather is very hard — Leather straps very hard and rubbed until it blistered. Only wore for a few minutes. 3rd style of White Mountain sandals bought and returned. Very disappointed\n\n12) [1★] Super wide! — Way too wide and long. Definitely for a person with wide, plump feet.\n\n13) [2★] Disappointed ☹️ — I have been white mountain shoes and sandals for years, good fit and value. However….this pair is already wearing out and coming apart. I bought these on March and you would of thought that I had been wearing them for months !! Very very disappointed ☹️\n\n14) [1★] Do not hold up and cushion not Birkenstock level! — They do not hold up!!!After my third use, they are cracked on the side at the cork where it flexes from walking! Not a replacement for Birkenstock’s!!!\n\n15) [1★] The quality is not there anymore — White Mountain has changed the materials for these sandles. The say the are footbeds and the 2 pair I bought 1 year ago are falling apart. I sent these back.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Mantar tabanın yürürken bükülen yerde birkaç kullanımda çatlaması",
+        "yorum_numaralari": [
+          1,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Ayakkabı kısa sürede dağılıyor, yıpranıyor ve parçalanıyor",
+        "yorum_numaralari": [
+          3,
+          13,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Kayışlar veya bileklik tokası/elastiği kısa kullanımda gevşiyor ya da yırtılıyor",
+        "yorum_numaralari": [
+          7,
+          9
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Çok küçük geliyor, bir beden büyük alınsa da küçük",
+        "yorum_numaralari": [
+          5
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Geniş ayaklara göre; çok geniş ve uzun veya dar ayak için uygun değil",
+        "yorum_numaralari": [
+          12,
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Tokalar çözülüyor, tabanlık hemen lekeleniyor ve yürürken yüksek gıcırdama sesi çıkıyor",
+        "yorum_numaralari": [
+          6
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Renk",
+        "ozet": "Çiçek desenli görseldeki ürün yerine koyu bej/taba renk geldi",
+        "yorum_numaralari": [
+          8,
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Deri kayışlar çok sert, ayağı su toplayana kadar sürtüyor",
+        "yorum_numaralari": [
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Ürün ucuz görünüyor diye denenmeden iade edilmiş",
+        "yorum_numaralari": [
+          2
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kişisel zevk"
+      }
+    ]
+  }
+}

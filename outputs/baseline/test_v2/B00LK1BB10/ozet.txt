@@ -1,0 +1,13 @@
+ASIN:         B00LK1BB10
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Apx Length 40"-42"'
+  - Malzeme: yorum 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 40"-42" uzunluk iddiasında bulunuyor ancak müşteriler bu uzunluğun yeterli olmadığını belirtiyor; ayrıca malzeme kalitesi hakkında bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün uzunluğunun 5'10 boyundaki kişiler için yeterli olmadığına dair uyarı ekle.
+      sayfa: 'Apx Length 40"-42"' | müşteri: Yorum 1, 2: Kısa geldi.
+  - [Malzeme | ekle] Kullanılan malzemenin kalitesi hakkında bilgi ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Malzeme kalitesi çok kötü.

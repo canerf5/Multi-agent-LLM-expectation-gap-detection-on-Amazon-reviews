@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        7,
+        9,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "imported high-quality TPU heating sheet for quick heat up"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "it will fit you better and more comfortable to wear"
+    }
+  ],
+  "ana_risk": "Sayfa \"imported high-quality TPU heating sheet for quick heat up\" diyerek hızlı ısınma vaat ediyor, ancak birçok müşteri ürünün hiç ısınmadığını veya çalışmadığını bildiriyor; ayrıca kalıp \"it will fit you better\" iddiasına rağmen dar geliyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "imported high-quality TPU heating sheet for quick heat up",
+      "musteri_deneyimi": "Yorum 2, 7, 9, 11, 13: Yelek hiç ısınmadı veya çalışmadı; bazıları yeni bataryayla ya da 4 saat şarj sonrası bile denedi. Yorum 9 ürünün ısınması için prize takılması gerekip gerekmediğini anlamamış.",
+      "islem": "değiştir",
+      "duzeltme": "\"Quick heat up\" ve \"high-quality\" ifadelerini kaldır veya yumuşat. Yerine kullanım adımlarını yaz: yelek kendi bataryasıyla gelmez; ayrı bir power bank USB ile yelekteki cebe bağlanır ve güç düğmesine basılarak çalıştırılır. Yelek doğrudan prize takılmaz. Isınma süresini yalnızca doğrulanabiliyorsa belirt.."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "it will fit you better and more comfortable to wear",
+      "musteri_deneyimi": "Yorum 3, 8, 10: Kalıp dar/küçük geliyor; Large olması gereken kişiye XL gerekiyor, erkek XL kadın Small gibi geldi.",
+      "islem": "değiştir",
+      "duzeltme": "\"Fits you better\" ifadesini kaldırıp kalıp uyarısı ekle: \"Kalıp dardır; beden tablosuna göre Large giyiyorsanız XL almanız önerilir.\" Beden tablosunu da sayfaya ekle."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B09WC2ZNW4
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 3 | sayfa iddiası: 'The GEL-CONTEND 8 (Wide) running shoe provides good cushioning, support, and durability.'
+  - Dayanıklılık: yorum 2, 3 | sayfa iddiası: 'The midsole features GEL technology and AMPLIFOAM cushioning.'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu vaat ediyor; ancak müşteriler kalitesiz ve destekten yoksun olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite ile ilgili daha net bilgi ver; 'Bazı kullanıcılar kalite sorunları bildirmiştir.' ekleyin.
+      sayfa: 'The GEL-CONTEND 8 (Wide) running shoe provides good cushioning, support, and durability.' | müşteri: Yorum 1, 3: Kalite düşük, ayakkabının ön kısmı bükülüyor.
+  - [Dayanıklılık | değiştir] Dayanıklılık ile ilgili daha net bilgi ver; 'Bazı kullanıcılar dayanıklılık sorunları bildirmiştir.' ekleyin.
+      sayfa: 'The midsole features GEL technology and AMPLIFOAM cushioning.' | müşteri: Yorum 2, 3: Konfor uzun süreli değil, dayanıklılık sorunları var.

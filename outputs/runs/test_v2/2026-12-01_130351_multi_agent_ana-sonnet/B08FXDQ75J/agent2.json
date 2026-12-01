@@ -1,0 +1,59 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı/terlik küçük ve dar geliyor, bir numara büyük alınmalı",
+      "yorum_numaralari": [
+        1,
+        9,
+        12,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok geniş ve bol, ayaktan çıkıyor",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tabanda yastıklama/hafızalı köpük yok, taban sert ve düz, konforsuz",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        6,
+        10,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tüy döküyor, her yere tüycükler bırakıyor",
+      "yorum_numaralari": [
+        2,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İki çift sipariş edilmiş, iptal/geri alma isteniyor",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

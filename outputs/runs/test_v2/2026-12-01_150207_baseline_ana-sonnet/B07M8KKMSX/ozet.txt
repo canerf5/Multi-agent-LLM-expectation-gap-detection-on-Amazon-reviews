@@ -1,0 +1,15 @@
+ASIN:         B07M8KKMSX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 5 | sayfa iddiası: 'Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.'
+  - Malzeme: yorum 7, 8 | sayfa iddiası: 'Fabric has some stretch, not see-through, silky touch.'
+ana_risk:     Sayfa "Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear." diyor, ancak müşteriler küçük göğüslerde üst çok bol geliyor ve kenarlardan kayıyor; ayrıca kumaş "Fabric has some stretch, not see-through, silky touch." ifadesine rağmen çok ince bulunuyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Regular fit" ve "perfect for" ifadelerini kaldırıp göğüs bölgesinin bol kesildiğini, küçük göğüslü kullanıcılar için uygun olmadığını ve sabitlemek için vücut bandı gerekebileceğini belirt.
+      sayfa: 'Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.' | müşteri: Yorum 2, 3, 5: Göğüs bölgesi küçük bedende bile çok bol; küçük göğüslü kullanıcılara fazla büyük geliyor, göğüs kenarlardan kayıyor.
+  - [Beden/Kalıp | değiştir] "Please refer to the size measurement below" ifadesinin altına gerçek bir beden/ölçü tablosu ekle (göğüs, boyun ve bant ölçüleri), ayrıca göğüs bölgesinin bol olduğu notunu yaz.
+      sayfa: 'Please refer to the size measurement below' | müşteri: Yorum 2, 3: Küçük beden alınmasına rağmen göğüs bölgesi çok geniş geldi; ölçü bilgisi yeterli değil.
+  - [Malzeme | değiştir] "silky touch" ve "not see-through" ifadelerini kumaşın ince ve hafif olduğunu belirten bir ifadeyle değiştir; kumaş kalınlığı ve bant genişliği bilgisini ekle.
+      sayfa: 'Fabric has some stretch, not see-through, silky touch.' | müşteri: Yorum 7, 8: Kumaş ve bantlar çok ince, tuvalet kağıdı gibi hissediliyor.

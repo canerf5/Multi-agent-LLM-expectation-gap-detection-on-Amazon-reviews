@@ -1,0 +1,67 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden büyük geliyor; belirtilen bedenden 1-2 numara büyük (L yerine XL/2XL, S yerine M), bir beden küçük sipariş edilmeli",
+      "yorum_numaralari": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Gömlek boyu çok uzun, arka kısım fazla uzun; dışarıda giyilemiyor, içeri sokmak gerekiyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş Pima pamuk gibi hissettirmiyor, yeterince yumuşak değil, sahte Pima izlenimi",
+      "yorum_numaralari": [
+        4,
+        5,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Kırmızı renk beklenenden farklı; boya rengi eşit değil",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İade için kargo ücretinin müşteriye ödetilmesi, iade masrafının yüksek olması",
+      "yorum_numaralari": [
+        4,
+        9
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Genel görünüm/stil beğenilmedi, rahat şık görünüm sunmuyor, sadece işe giderken giyilebilir",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

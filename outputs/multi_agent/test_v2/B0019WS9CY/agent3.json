@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün malzeme özelliklerini vurgularken, müşteriler kalıbın dar olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 5, 6, 8, 9, 10, 12, 14, 15: Çok dar ve sıkı geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalıbının dar olduğu bilgisi eklenecek; 'Kalıbı dar, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4: Açıklamada iç astar yoktu.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına iç astar bilgisi eklenecek; 'Ürünün iç astarı hakkında bilgi verilmelidir.'"
+    }
+  ]
+}

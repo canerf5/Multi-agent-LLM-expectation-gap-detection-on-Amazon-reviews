@@ -1,0 +1,12 @@
+ASIN:         B0019WS9CY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 5, 8, 10 | sayfa iddiası: 'Boot opening measures approximately 14" around'
+ana_risk:     Sayfa bot ağzının yaklaşık 14" çevreli olduğunu belirtirken müşteriler botun baldır/bacak kısmının çok dar olduğunu ve baldıra ya da pantolonun üzerine geçmediğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 14" bot ağzı ölçüsünün yanına 'Bacak kısmı dardır; geniş baldırlara veya pantolon üzerine uymayabilir' uyarısı ekle.
+      sayfa: 'Boot opening measures approximately 14" around' | müşteri: Yorum 2, 3, 5, 8, 10: Bot baldır/bacak kısmında çok dar; baldıra veya pantolonun üzerine geçmiyor.
+  - [Beden/Kalıp | ekle] Beden bölümüne 'Kalıp dardır; ayak kısmı sıkabilir, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 9, 12, 13: Ayak kısmı dar/küçük geliyor, ayak sıkışıyor; bir beden büyük alınması öneriliyor.

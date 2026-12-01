@@ -1,0 +1,16 @@
+ASIN:         B0B3XHL88X
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3, 4, 8, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 1, 5 | sayfa iddiası: 'Relaxed modern contouring featuring anatimical arch support and heel cupping'
+  - Malzeme: yorum 7, 9 | sayfa iddiası: 'Reef signature cushion bounce foam'
+ana_risk:     Sayfa 'Reef signature cushion bounce foam' diyerek yastıklı bir taban vaat ediyor, ancak müşteriler tabanı yastıksız, sert ve ağır buluyor; ayrıca kayışların kısa sürede koptuğunu bildiriyor ve sayfada dayanıklılık konusunda bilgi yok.
+öneriler:
+  - [Malzeme | değiştir] Yastıklı taban vaadini yumuşatıp tabanın sert ve ağır hissedilebildiğini belirt; 'cushion bounce foam' ifadesini gerçek taban hissini yansıtan açıklamayla değiştir.
+      sayfa: 'Reef signature cushion bounce foam' | müşteri: Yorum 7, 9: Tabanda yastık yok, taban sert ve ağır, rahatsız ediyor.
+  - [Beden/Kalıp | ekle] Kalıp notu ekle: 'Kayışlar dar geliyor, geniş ayaklar için bir beden büyük almanız önerilir.'
+      sayfa: 'Relaxed modern contouring featuring anatimical arch support and heel cupping' | müşteri: Yorum 1, 5: Kayışlar dar ve sıkı, ayak için fazla dar geliyor.
+  - [Dayanıklılık | ekle] Sayfaya kayış dayanıklılığı hakkında uyarı ekle: 'Deri kayışlar yoğun kullanımda kısa sürede kopabilir/ayrılabilir' ve kullanım ile bakım önerilerini yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 8, 10, 11: Deri kayış birkaç kullanım veya ilk ay içinde kopuyor ya da ayrılıyor.

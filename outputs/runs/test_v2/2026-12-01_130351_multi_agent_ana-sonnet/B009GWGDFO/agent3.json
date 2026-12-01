@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "STONE LEATHER VEST - 6X"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca \"STONE LEATHER VEST - 6X\" beden etiketini veriyor, müşteriler ise yeleğin küçük geldiğini ve kalıbın dar olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "STONE LEATHER VEST - 6X",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ürün küçük geliyor, kalıp beklenenden dar; birkaç beden büyük alınması gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Sadece \"6X\" yazan beden ifadesini kalıp uyarısıyla destekle: \"Kalıp dardır, küçük gelir; birkaç beden büyük almanız önerilir.\" Beden seçimi bölümüne de aynı notu ekle."
+    }
+  ]
+}

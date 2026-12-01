@@ -1,0 +1,13 @@
+ASIN:         B01CF4A8GY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 6, 7 | sayfa iddiası: 'S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10 - Model is wearing size S/M. Measurements are 34C x 24 x 36 and height is 5\'9" (175.3 cm)'
+  - Malzeme: yorum 4, 5 | sayfa iddiası: 'The basic leggings are made from a superior quality nylon spandex fabric that is going to make designing quick outfits an easy thing.'
+ana_risk:     Sayfa "S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10" diye beden aralığı vaat ederken müşteriler ürünün çok küçük geldiğini, büyük beden alınca bile olmadığını, ayrıca kumaşın tayt gibi şeffaf olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden aralığı ifadesini düzelt; kalıbın küçük olduğunu belirten bir uyarı ekle ve bir beden büyük almayı öner. Ayrıca açıklamadaki 'one size fit ... sizes 0 - 6' ifadesiyle madde arasındaki tutarsızlığı gider.
+      sayfa: 'S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10 - Model is wearing size S/M. Measurements are 34C x 24 x 36 and height is 5\'9" (175.3 cm)' | müşteri: Yorum 1, 2, 6, 7: Ürün çok küçük geliyor, bir üst beden alınınca bile olmadı, sadece çok ince yapılılara uygun.
+  - [Malzeme | değiştir] Kumaşın ince ve yarı şeffaf olabileceğini, özellikle açık/neon renklerde alt çamaşırı veya üst katman gerektirebileceğini belirten bir not ekle; 'superior quality' gibi genel ifadeyi kaldır ve kumaş kalınlığı/opaklık bilgisini yaz.
+      sayfa: 'The basic leggings are made from a superior quality nylon spandex fabric that is going to make designing quick outfits an easy thing.' | müşteri: Yorum 4, 5: Kumaş çok şeffaf, pantolon gibi giyilemiyor, tayt (tights) gibi.

@@ -1,0 +1,13 @@
+ASIN:         B07HH9G3VM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 10 | sayfa iddiası: 'Fits close to the body for fitted, slim silhouette'
+  - Dayanıklılık: yorum 1, 3, 9, 12, 13, 15 | sayfa iddiası: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.'
+ana_risk:     Sayfa vücuda yakın, slim bir kalıp vaat ederken müşteriler gövdenin çok bol ve kutu gibi olduğunu, ayrıca yıkama/kurutmadan sonra ürünün bir iki beden çekip giyilemez hale geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Fits close to the body / slim silhouette' ifadesini kaldırıp yerine 'Gövde bol ve kutu gibi bir kalıba sahiptir, slim fit değildir' notunu yaz.
+      sayfa: 'Fits close to the body for fitted, slim silhouette' | müşteri: Yorum 2, 5, 10: Kalıp çok geniş ve kutu gibi, slim fit değil, gövde çok bol.
+  - [Dayanıklılık | değiştir] Genel 'long-lasting' vaadinin yanına bakım uyarısı ekle: 'Yıkama ve kurutmadan sonra belirgin şekilde çekebilir; bir iki beden küçülebilir. Beden seçerken bunu dikkate alın.'
+      sayfa: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.' | müşteri: Yorum 1, 3, 9, 12, 13, 15: Yıkama/kurutmadan sonra ürün çok çekiyor, bir iki beden küçülüp giyilemez hale geliyor.

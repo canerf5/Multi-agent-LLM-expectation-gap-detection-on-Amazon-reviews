@@ -1,0 +1,16 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B08571YNDC",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 11,
+  "agent1_uyarilari": [
+    "beklenti 5: iddia sayfada birebir geçmiyor: 'Closed Toe Design'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 10.773,
+  "time": "2026-12-01T14:16:39+00:00"
+}

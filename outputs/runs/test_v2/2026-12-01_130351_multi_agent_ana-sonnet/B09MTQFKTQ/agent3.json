@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        9
+      ],
+      "sayfa_iddiasi": "the loose version design allows you to wear it on the basis of existing clothing at any time."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "High-quality fabric"
+    }
+  ],
+  "ana_risk": "Sayfa bol kesim tasarımı sayesinde mevcut kıyafetin üzerine giyilebileceğini vaat ederken müşteriler ürünün normal bedenden dar ve küçük geldiğini, ayrıca yeni üründe siyah/mavi boya bulaşması ve çıkmayan lekeler olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "the loose version design allows you to wear it on the basis of existing clothing at any time.",
+      "musteri_deneyimi": "Yorum 3, 9: Beden küçük geliyor, normal bedenden dar.",
+      "islem": "değiştir",
+      "duzeltme": "Bol kalıp ve üzerine giyilebilir ifadesini kaldırıp yerine 'Kalıp dardır, normal bedeninizden küçük gelebilir; bir beden büyük almanız önerilir' notunu yaz."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "High-quality fabric",
+      "musteri_deneyimi": "Yorum 1, 2, 5, 6, 7, 10: Yeni üründe lekeler var; siyah/mavi boya beyaz alana bulaşmış, lekeler çıkmıyor.",
+      "islem": "kaldır",
+      "duzeltme": "'High-quality fabric' ifadesini sayfadan kaldır ve siyah/mavi boyanın beyaz alanlara bulaşabildiğini belirten bir uyarı notu ekle."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "59% Cotton, 39% Polyester, 2% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rain defender durable water repellent",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Rugged flex durable stretch technology for ease of movement",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Relaxed seat and thigh, sits at the waist",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Comfortable gusseted crotch and articulated knees for ease of movement",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Engineered for maximum range of motion, the cryder is the ultimate in comfortable and durable workwear.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

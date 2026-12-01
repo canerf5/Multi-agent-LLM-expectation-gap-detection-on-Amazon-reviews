@@ -1,0 +1,16 @@
+ASIN:         B00PS37QFG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 6 | sayfa iddiası: 'giving weightless support.'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'ağırlıksız destek' vaat ediyor; ancak kullanıcılar destek eksikliği ve rahatsızlık yaşadıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve destek hakkında daha net bilgi ver.
+      sayfa: 'giving weightless support.' | müşteri: Yorum 4, 6: Kalıp ya küçük ya da garip; destek yok.
+  - [Malzeme | ekle] Kullanılan malzeme hakkında bilgi ekle; alerji yapabileceği konusunda uyarı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Malzeme ince ve alerji yapıyor.
+  - [Kalite | ekle] Destek ve konfor hakkında daha gerçekçi bir ifade ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: Destek yok, rahatsız ediyor.

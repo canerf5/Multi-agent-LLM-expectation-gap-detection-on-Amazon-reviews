@@ -1,0 +1,13 @@
+ASIN:         B00JL5WCKQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 6, 8 | sayfa iddiası: 'Dunham makes outdoor, work and casual shoes in more sizes and widths than anyone else.'
+  - Kalite: yorum 3, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün genişlik ve kalıp çeşitliliği sunduğunu iddia ediyor; ancak birçok müşteri, ayakkabıların kalıbının büyük veya küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında kalıp ve beden bilgilerini daha net belirtin; 'Bu model, diğer Dunham modellerine göre farklı kalıp ve beden ölçülerine sahip olabilir.' ekleyin.
+      sayfa: 'Dunham makes outdoor, work and casual shoes in more sizes and widths than anyone else.' | müşteri: Yorum 2, 5, 6, 8: Ayakkabıların kalıbı büyük veya küçük geliyor.
+  - [Kalite | ekle] Ürün sayfasına kalite ile ilgili bilgi ekleyin; 'Bu modelde bazı kullanıcılar tarafından işçilik sorunları bildirilmiştir.' yazın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 7: Ayakkabının kalitesi ve işçiliği ile ilgili sorunlar var.

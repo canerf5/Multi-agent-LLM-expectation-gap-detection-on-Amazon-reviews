@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabıların standart bedenden en az bir ila 1,5 beden büyük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ayakkabılar bir tam beden ile 1,5 beden arasında büyük geliyor; 10M alan müşteriye 11M gibi oturmuş.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalıp uyarısı ekle: 'Kalıp büyük; normal numaranızdan yarım ila bir beden küçük almanız önerilir.' Ayrıca beden tablosu ekle."
+    }
+  ]
+}

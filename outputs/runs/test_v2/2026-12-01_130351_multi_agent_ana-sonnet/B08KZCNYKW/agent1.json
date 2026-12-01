@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Thermoplastic Elastomers sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft yak or Nappa leather crafted by ECCO",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "A long-lace closure system to fit your comfort level",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Leather molded insole for added comfort and breathability",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Dimpled outsole for grip",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Lightweight, hardwearing PU and TPU sole provide you cushioning and flexibility with our innovative ECCO FLUIDFORM system",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Lightweight, hardwearing PU and TPU sole",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "the ECCO SOFT 7 Lace-up Sneaker has a minimalist design and maximum style",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Constructed on a comfortable sole with yabuck leather and a bit of suede detailing for added texture",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "this shoe is sure to make frequent appearances in your laidback and smart-casual looks",
+      "iddia_turu": "genel"
+    }
+  ]
+}

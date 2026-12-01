@@ -1,0 +1,16 @@
+ASIN:         B0051RVQOG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Renk: yorum 4 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalıbı ve uyumu hakkında bilgi vermiyor; müşteriler büyük ve kötü oturan ayakkabılar aldıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına 'kalıp büyük; bir beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Ayakkabının kalıbı büyük, doğru bedeni bulmak zor.
+  - [Renk | ekle] Ürün sayfasına 'renk tonları değişiklik gösterebilir; lütfen dikkat edin' uyarısı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4: Renk, beklenenden çok daha koyu ve farklı.
+  - [Kalite | ekle] Ürün sayfasına 'deri kokusu olabilir; havalandırarak kullanmanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5: Derinin kokusu rahatsız edici.

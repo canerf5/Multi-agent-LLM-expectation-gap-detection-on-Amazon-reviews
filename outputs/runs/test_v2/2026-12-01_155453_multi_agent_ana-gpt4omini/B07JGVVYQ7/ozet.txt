@@ -1,0 +1,10 @@
+ASIN:         B07JGVVYQ7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'we recommend referring to the size chart in the photo gallery so that you can choose the most suitable size.'
+ana_risk:     Sayfa, beden kalıbının uygun olduğunu iddia ediyor; ancak müşteriler ürünün büyük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının büyük geldiğine dair uyarı ekleyin; 'Bedeninizden bir beden küçük almanız önerilir.'
+      sayfa: 'we recommend referring to the size chart in the photo gallery so that you can choose the most suitable size.' | müşteri: Yorum 1, 2, 4: Ürün bedeni büyük geliyor.

@@ -1,0 +1,93 @@
+{
+  "tag": "agent1:B00NNJJ5SS",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4717,
+    "output_tokens": 901,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3551,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0116971,
+  "sure_sn": 5.318,
+  "created": "2026-12-01T10:22:38+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: Sannysis(TM Cool Loose Chiffon Tops Blouses T-Shirt\n\nFİYAT: (yok)\n\nÖZELLİKLER:\n• chiffon\n• Pull On closure\n• Gender:Women,Girl;Material:Chiffon;Sleeve Length:Short Sleeve;Clothing Length:Regular\n• Size:S Bust:100CM/39.4\" Sleeve:22CM/8.7\" Length:56CM/22.0\";Size:M Bust:102CM/40.2\" Sleeve:22CM/8.7\"Length:57CM/22.4\";Size:LBust:110CM/43.3\" Sleeve:23CM/9.1\"Length:58CM/22.8\"\n• Size:XLBust:112CM/44.1\" Sleeve:24CM/9.4\"Length:60CM/23.6\";Size:XXLBust:114CM/44.9\" Sleeve:25CM/9.8\"Length:64CM/25.2\";Size:XXXLBust:116CM/45.7\" Sleeve:26CM/10.2\"Length:65CM/25.6\"\n• Please read detailed description about the size, in general, Asia will be small than the US, please messure will fit you, thank you;Its a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy;The colors are the best part - bright, cheerful stripes and blocks of yellow, purple, orange, turquoise, pink, white, beige, and navy;Beautiful flattering fit and looks just like the photo\n• Since we are in Asia size, so when you get on the problem size clothes, please contact us by e-mail, after we confirm the problem will make up your loss; if more than the estimated income date not received item, please contact us and we will solve the problem to protect your interests,thank you for your supporting\n\nAÇIKLAMA: Features: Material:Chiffon Sleeve Length:Short Sleeve Clothing Length:Regular Beautiful flattering fit and looks just like the photo The colors are the best part - bright, cheerful stripes and blocks of yellow, purple, orange, turquoise, pink, white, beige, and navy NOTE: Please compare the detail sizes with yours before you buy!!! Use similar clothing to compare with the size Size S: Bust:100CM/39.4\" Sleeve:22CM/8.7\" Length:56CM/22.0\" Size M: Bust:102CM/40.2\" Sleeve:22CM/8.7\"Length:57CM/22.4\" Size L: Bust:110CM/43.3\" Sleeve:23CM/9.1\"Length:58CM/22.8\" Size XL: Bust:112CM/44.1\" Sleeve:24CM/9.4\"Length:60CM/23.6\" Size XXL: Bust:114CM/44.9\" Sleeve:25CM/9.8\"Length:64CM/25.2\" Size XXXL: Bust:116CM/45.7\" Sleeve:26CM/10.2\"Length:65CM/25.6\" Package include: 1PC T-Shirt Special Statement: If you have any questions in the purchase or service, please contact us, the most important is that online shopping is a pleasure to be, so, I hope I can bring the service to meet you.I wish you happy every day. Sincerely thank you for your support!\n\nDETAYLAR:\n- Item model number: sannysis2358\n- Department: womens\n- Date First Available: September 17, 2014",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Malzeme",
+        "iddia": "Material:Chiffon",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Its a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "it's not cheap feeling at all",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Size:S Bust:100CM/39.4\" Sleeve:22CM/8.7\" Length:56CM/22.0\"",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Size M: Bust:102CM/40.2\" Sleeve:22CM/8.7\"Length:57CM/22.4\"",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Size L: Bust:110CM/43.3\" Sleeve:23CM/9.1\"Length:58CM/22.8\"",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Size XL: Bust:112CM/44.1\" Sleeve:24CM/9.4\"Length:60CM/23.6\"",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Size XXL: Bust:114CM/44.9\" Sleeve:25CM/9.8\"Length:64CM/25.2\"",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Size XXXL: Bust:116CM/45.7\" Sleeve:26CM/10.2\"Length:65CM/25.6\"",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "in general, Asia will be small than the US",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Beautiful flattering fit",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Sleeve Length:Short Sleeve Clothing Length:Regular",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "looks just like the photo",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Renk",
+        "iddia": "The colors are the best part - bright, cheerful stripes and blocks of yellow, purple, orange, turquoise, pink, white, beige, and navy",
+        "iddia_turu": "somut"
+      }
+    ]
+  }
+}

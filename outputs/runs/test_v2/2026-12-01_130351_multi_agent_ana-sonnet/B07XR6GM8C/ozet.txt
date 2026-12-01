@@ -1,0 +1,10 @@
+ASIN:         B07XR6GM8C
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Shaft measures approximately mid-top from arch'
+ana_risk:     Sayfa 'Shaft measures approximately mid-top from arch' diyerek yalnızca konu dışı bir ölçü bilgisi verirken, müşteriler ayakkabının tam numara olmasına rağmen dar ve kısa geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sadece şaft ölçüsü ifadesini bırakmak yerine kalıp uyarısı ekle: 'Kalıp dar ve kısa; normal numaranızın bir beden büyüğünü almanız önerilir.'
+      sayfa: 'Shaft measures approximately mid-top from arch' | müşteri: Yorum 1, 3: Ayakkabı dar ve kısa geliyor, tam numara alınmasına rağmen sıkı oluyor.

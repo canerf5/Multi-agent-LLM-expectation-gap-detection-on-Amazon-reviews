@@ -1,0 +1,13 @@
+ASIN:         B00S5528F2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'Use sizing chart below to order accurately. Sizes are athletic fit so order a larger size to ensure a looser fit.'
+  - Kalite: yorum 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalıp iddiası var, ancak kullanıcılar ürünün küçük geldiğini belirtiyor; ayrıca kalite ile ilgili de şikayetler mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının dar olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli.
+      sayfa: 'Use sizing chart below to order accurately. Sizes are athletic fit so order a larger size to ensure a looser fit.' | müşteri: Yorum 3, 4: Beden küçük geliyor.
+  - [Kalite | ekle] Ürünün kalitesi hakkında bilgi eklenmeli; dikişlerin dayanıklılığına dair uyarı yapılmalı.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Ürün kalitesi düşük, dikişleri bozuluyor.

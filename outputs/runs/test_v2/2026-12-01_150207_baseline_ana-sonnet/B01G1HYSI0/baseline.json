@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada ürünün işçilik kalitesi hakkında bilgi yok; müşteriler ürünün ucuz yapıldığını, yapıştırılmış düğmelerin, fiyonkun ve tavşan kulaklarının bozuk veya kopuk geldiğini ve kumaşta delik olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Ürün ucuz yapılmış; yakadaki fiyonk küçük ve söküldü, kol bileklerindeki düğmeler dikilmemiş yapıştırılmış ve düştü, kulaklar kopuk ve kumaşı delikli geldi.",
+      "islem": "ekle",
+      "duzeltme": "Açıklamaya parçaların yapım şeklini ekle: düğme ve süslerin yapıştırılarak tutturulduğunu, yaka fiyonkunun küçük olduğunu ve kostümün hafif, ekonomik yapıda olduğunu yaz. Ayrıca gerçek ürün fotoğraflarını (yakadaki fiyonk, kol bileklikleri ve kulak bandı yakın çekim) ekle."
+    }
+  ]
+}

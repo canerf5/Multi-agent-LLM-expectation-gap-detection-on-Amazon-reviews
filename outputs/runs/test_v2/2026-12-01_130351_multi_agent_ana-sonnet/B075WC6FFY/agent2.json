@@ -1,0 +1,127 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Kalite",
+      "ozet": "Düğme iliği dikilerek kapatılmış/açık değil, düğme kullanılamıyor",
+      "yorum_numaralari": [
+        2,
+        4,
+        6,
+        8,
+        9,
+        11,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kol delikleri çok küçük ve önde/göğüs hizasında, yanlış yerleştirilmiş; kol geçmiyor, giyimi rahatsız",
+      "yorum_numaralari": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Pelerin beklenenden kısa geliyor (5'5\" boyda diz boyu/3-4 inç kısa)",
+      "yorum_numaralari": [
+        1,
+        2,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Boyun ve omuz çevresi dar, tam kapanmıyor, tek beden uymuyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Küçük geliyor; model çok ufak, iri bedene çok küçük ve komik duruyor",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş yumuşak değil, fotoğraftaki kadar sıcak/rahat görünmüyor; ince/kalın değil, ucuz kumaş",
+      "yorum_numaralari": [
+        11,
+        12,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğraflar gerçek üründen daha güzel görünüyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel kötü işçilik, kötü yapılmış",
+      "yorum_numaralari": [
+        5,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Düğme ilk denemede koptu / zor tutunuyor",
+      "yorum_numaralari": [
+        9,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni üründe koyu mavi lekeler ve solmuş beyaz bölgeler, defolu",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Gelen ürünün yırtık olması",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün kullanılmış gibi geldi, fatura ve etiket yok",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    }
+  ]
+}

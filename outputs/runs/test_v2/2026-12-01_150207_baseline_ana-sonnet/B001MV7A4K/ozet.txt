@@ -1,0 +1,16 @@
+ASIN:         B001MV7A4K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5 | sayfa iddiası: 'The upper features a sporty cut'
+  - Malzeme: yorum 2, 4, 7, 12 | sayfa iddiası: 'the padded collar and insole offer superior comfort'
+  - Dayanıklılık: yorum 3, 8, 10, 11, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa yalnızca genel olarak 'superior comfort' ve 'sporty cut' vaat ederken, müşteriler ayakkabının burun kısmının dar, tabanın sert olduğunu ve taban/topuk ayrılmasının 1-2 ay içinde yaşandığını bildiriyor; sayfada dayanıklılık konusunda bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Sporty cut' ifadesinin yanına kalıp notu ekle: burun kısmı dar, önceki MX608 versiyonlarına göre daha dar kalıp; geniş ayak yapısı olanlar için bir sonraki geniş seçeneğin düşünülmesi önerilir."
+      sayfa: 'The upper features a sporty cut' | müşteri: Yorum 1, 5: Yeni versiyonda ayakkabı burun kısmında dar ve sıkışık geliyor, önceki versiyonlara göre daha dar.
+  - [Malzeme | değiştir] 'Superior comfort' ifadesini kaldır; yerine tabanın sert/sabit yapısı ve yastıklama seviyesi hakkında somut bilgi (taban sertliği, iç taban malzemesi) yaz.
+      sayfa: 'the padded collar and insole offer superior comfort' | müşteri: Yorum 2, 4, 7, 12: Taban sert ve esnemiyor, plastik/karton gibi hissediliyor, yastıklama yetersiz, ayak ağrıtıyor ve su toplatıyor.
+  - [Dayanıklılık | ekle] Sayfaya taban yapıştırma/dış taban bağlantısı ve beklenen kullanım ömrü hakkında bilgi ekle; yeni versiyonda dış tabanın ayakkabıyı eskisi gibi sarmadığı ve topuktan ayrılma şikayetleri olduğu notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 8, 10, 11, 13: Taban topuk kısmından 1 hafta ile 2 ay içinde ayrılıyor veya kopuyor.

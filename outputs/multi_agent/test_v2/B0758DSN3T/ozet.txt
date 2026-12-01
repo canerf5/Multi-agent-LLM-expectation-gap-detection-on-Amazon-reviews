@@ -1,0 +1,13 @@
+ASIN:         B0758DSN3T
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 3, 6, 9 | sayfa iddiası: 'Shell: 100% Polyester, Linning: 100% Polyester'
+  - Beden/Kalıp: yorum 5, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Malzeme iddiası var, ancak müşteriler ürünün çok ince ve kalitesiz olduğunu belirtiyor; Beden/Kalıp iddiası yok.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver; 'Ürün ince ve kalitesiz' ifadesini ekle.
+      sayfa: 'Shell: 100% Polyester, Linning: 100% Polyester' | müşteri: Yorum 2, 3, 6, 9: Ürün çok ince ve kalitesiz.
+  - [Beden/Kalıp | ekle] Ürün göğüs kısmının dar olduğu bilgisini ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5: Ürün göğüs kısmında dar.

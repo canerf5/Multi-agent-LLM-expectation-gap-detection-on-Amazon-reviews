@@ -1,0 +1,131 @@
+{
+  "tag": "agent1:B001AS8VOS",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 2772,
+    "output_tokens": 642,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.000801,
+  "sure_sn": 10.012,
+  "created": "2026-12-01T14:08:12+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: Ariat Men's Hermosa XR 8\" Work Boot\n\nFİYAT: (yok)\n\nÖZELLİKLER:\n• 100% Leather\n• Imported\n• Rubber sole\n• Shaft measures approximately Calf High from arch\n• Boot opening measures approximately 14 around\n• LEATHER WORK BOOT: Designed with premium full-grain leather construction, these work boots have an X-static anti-static, thermodynamic lining for optimum temperature regulation and reduces static electricity build-up.\n• SLIP RESISTANT SOLE: These men’s lace-up boots are completely slip-resistant and abrasion-resistant to resist extreme heat, tested to 750°F/400°C, perfect for hazardous work conditions.\n• COBALT-XR TECHNOLOGY: The Hermosa work boots are designed with Cobalt XR Technology to provide maximize cushioning, stability, and shock-absorption coverage for an excellent performance.\n• ADDITIONAL FEATURES: Each pair is ASTM F2892-11 EH Rated and is great for those with foot or ankle problems. The men’s work boots also include a comfort padded collar, a Goodyear welt, molded heel protector, 90-degree heel, and speed hooks for easy lacing.\n• SCIENCE OF INNOVATION: Ariat excels in advanced technologies to deliver products that outperform in various conditions. Partnering with world-class biomechanical research groups and testing labs, Ariat strives to improve performance, comfort, and durability.\n\nAÇIKLAMA: Ariat’s Hermosa XR 8\" Work Boots make a great choice for those who suffer from any foot or ankle problem. They have a comfortable footbed that disperses shock & reduces impact. Slip- and oil-resistant, the durable sole blended with the classic rugged features that finally create fusion style footwear. For greater stability and comfort, the Cobalt XR Technology provides superior cushioning, stability, and shock-absorption coverage, delivering the utmost comfort despite breaking a sweat while cleaning the animal barn or tilling the land. Other additional features like a padded collar, durable hardware, Goodyear welt, molded external heel protector, 90-degree heel, and speed hooks for easy lacing, complete the design. Ariat is a leader in developing advanced technologies to deliver products that outperform in a variety of demanding environments. The brand partners with world-class biomechanical research groups and testing labs to improve product performance, comfort, and durability – while focusing on real-world product functionality. Ariat works with global suppliers to develop new materials that are lighter, cooler, and more durable than anything in the market. The brand field-tests all of its products to consistently raise the bar for functionality and style. Here at Ariat, we are committed to delivering performance footwear and clothing with an emphasis on technology and innovation. Today, Ariat’s world-class product team builds innovative and award-winning performance products for all types of outdoor and work environments. You can see the premium, full-grained leather Ariat used in the making of their Hermosa boot. What you can't see are the features that make it extra-functional: A use-extending Goodyear welt construction, a Cobalt XR Technology sole for comfort and support, X-static® linings, and a Roper toe. Ariat was founded with one simple objective: to provide the most technologically advanced riding boots for the world's top equestrian athletes. Today, Ariat is the leading performance footwear and apparel brand for equestrian athletes around the world. From show jumping to team penning, Ariat boots provide the foundation upon which world-class athletes work, ride, and compete. See more\n\nDETAYLAR:\n- Package Dimensions: 12 x 8 x 4 inches; 2 Pounds\n- Item model number: 10002457\n- Department: Mens\n- Date First Available: September 4, 2008\n- Manufacturer: Ariat Work",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Malzeme",
+        "iddia": "100% Leather",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Designed with premium full-grain leather construction",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "tested to 750°F/400°C",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "completely slip-resistant and abrasion-resistant",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "durable sole blended with the classic rugged features",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "fusion style footwear",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "classic rugged features",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "molded external heel protector",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "90-degree heel",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "speed hooks for easy lacing",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "Goodyear welt",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "Cobalt XR Technology sole for comfort and support",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "A use-extending Goodyear welt construction",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "X-static® linings",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "Roper toe",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "Ariat is a leader in developing advanced technologies to deliver products that outperform in a variety of demanding environments",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "Ariat works with global suppliers to develop new materials that are lighter, cooler, and more durable than anything in the market",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "the brand field-tests all of its products to consistently raise the bar for functionality and style",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "committed to delivering performance footwear and clothing with an emphasis on technology and innovation",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "innovative and award-winning performance products for all types of outdoor and work environments",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "to improve product performance, comfort, and durability – while focusing on real-world product functionality",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "Ariat was founded with one simple objective: to provide the most technologically advanced riding boots for the world's top equestrian athletes",
+        "iddia_turu": "genel"
+      }
+    ]
+  }
+}

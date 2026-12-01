@@ -1,0 +1,92 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı küçük geliyor, bir numara büyük alınmalı (ayağa sığmıyor)",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı çok dar, geniş ayak/genişlik seçeneği yok",
+      "yorum_numaralari": [
+        6,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok büyük geliyor / yarım numara seçeneği yok (M küçük, L büyük)",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ara beden yok: 8 küçük, 9 büyük geliyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ayakkabı sert ve rahatsız, ayağı acıtıyor",
+      "yorum_numaralari": [
+        11,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Topuk ilk adımda kırıldı, defolu ürün",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Pakette iki sol ayakkabı geldi (üretim/paketleme hatası, yeni ürün defolu)",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Renk görseldeki gibi yakut kırmızısı değil, daha açık kiraz kırmızısı",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Yeni diye satılan ürün daha önce iade edilmiş/kullanılmış olarak geldi, ambalaj eksik, ayakkabı şekli bozuk",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    }
+  ]
+}

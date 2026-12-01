@@ -1,0 +1,90 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Etikette %95 pamuk yazmasına rağmen kumaş pamuk gibi değil; mayo/sentetik, plastik hissi veren, sıkı spandex gibi",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük ve dar geliyor, esneklik az; normal veya bir beden büyük alınsa bile çok küçük (XS gibi), kollar uzun ve sıkı",
+      "yorum_numaralari": [
+        2,
+        9,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok ince, tek başına giyilmez, sadece alt kat olarak uygun",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Siyah renk gri/solgun geldi",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün ucuz görünüyor ve ucuz hissettiriyor; kumaş ve şekil kötü (genel kalite şikayeti)",
+      "yorum_numaralari": [
+        6,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Yaka fotoğraftaki gibi kare değil, daha çok U yaka; yakadan dolayı önlük gibi duruyor",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Malzeme fotoğraftaki gibi görünmüyor",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok kalın ve hiç yumuşak değil",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Kirli, lekeli ve tozlu geldi (yeni ürün yerine kullanılmış/kirli ürün gibi)",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    }
+  ]
+}

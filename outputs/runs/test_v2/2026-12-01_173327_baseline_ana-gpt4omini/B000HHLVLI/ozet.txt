@@ -1,0 +1,13 @@
+ASIN:         B000HHLVLI
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'Designed for 100 percent waterproof protection, our economy line of rain suits is generously cut for ease of movement and comfort.'
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün dayanıklılığı ile ilgili iddialar var, ancak müşteriler ürünün kısa sürede yıprandığını belirtiyor; ayrıca bedenin büyük geldiği şikayetleri var.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürünün dayanıklılığı hakkında daha net bilgi ver; 'Ürün hafif iş kullanımı için tasarlanmıştır, ağır koşullarda uzun süreli kullanım için uygun olmayabilir.' ekleyin.
+      sayfa: 'Designed for 100 percent waterproof protection, our economy line of rain suits is generously cut for ease of movement and comfort.' | müşteri: Yorum 1, 2: Ürün dayanıklı değil, kısa sürede yıpranıyor.
+  - [Beden/Kalıp | ekle] Ürün bedenleri hakkında bilgi ekleyin; 'Bedenler geniş kesimdir, normalden bir beden küçük almanız önerilir.' yazın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Ürün çok büyük geliyor.

@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Unconditional Satisfaction Guarantee: If you are not completely satisfied with your Buttoned Down coat at any time, we are happy to give you a full refund"
+    }
+  ],
+  "ana_risk": "Sayfa, ürün kalitesinin yüksek olduğunu iddia ediyor ancak müşteriler kalitenin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Unconditional Satisfaction Guarantee: If you are not completely satisfied with your Buttoned Down coat at any time, we are happy to give you a full refund",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Ürün kalitesi düşük, beklentiyi karşılamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite garantisi ifadesini gözden geçirerek daha net bilgi verin."
+    }
+  ]
+}

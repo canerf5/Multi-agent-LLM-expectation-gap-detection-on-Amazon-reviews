@@ -1,0 +1,13 @@
+ASIN:         B07YT8J9YD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 6, 7 | sayfa iddiası: 'Available inYouth sizes XS-XL in 3 solid colors with 2 inset back pockets.'
+  - Eksik Bilgi: yorum 1, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında genç boyutları olduğu belirtiliyor, ancak müşteriler yanlışlıkla yetişkin boyutları bekleyerek sipariş veriyor ve bu durum sıkça şikayet ediliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında 'genç boyutları' ifadesinin daha belirgin hale getirilmesi.
+      sayfa: 'Available inYouth sizes XS-XL in 3 solid colors with 2 inset back pockets.' | müşteri: Yorum 2, 3, 6, 7: Yetişkin boyutları bekleniyor ama genç boyutları geliyor.
+  - [Eksik Bilgi | ekle] Ürün sayfasına 'Bu ürün yalnızca genç boyutları içermektedir' uyarısı eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Ürün açıklamasında boyutlarla ilgili yeterli bilgi yok.

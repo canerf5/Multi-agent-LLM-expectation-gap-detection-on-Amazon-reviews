@@ -1,0 +1,19 @@
+ASIN:         B08M7DX56Y
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6 | sayfa iddiası: 'Relaxed seat and thigh, sits at the waist.'
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 4, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 5, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün rahat oturuş iddiasında bulunuyor; ancak müşteriler, kalıbın dar olduğunu belirtiyor. Ayrıca, dayanıklılık ve kalite ile ilgili şikayetler var.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Relaxed fit" ifadesinin yanına "bel kısmı dar; bir beden büyük almanız önerilir" notu ekleyin.
+      sayfa: 'Relaxed seat and thigh, sits at the waist.' | müşteri: Yorum 2, 6: Bel kısmı çok dar.
+  - [Dayanıklılık | ekle] Dayanıklılık ile ilgili kullanıcı yorumlarını dikkate alın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Dayanıklılık beklenenden düşük.
+  - [Kalite | ekle] Kalite ile ilgili kullanıcı yorumlarını dikkate alın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5: Kalite düşmüş, malzeme farklı.
+  - [Malzeme | ekle] Malzeme kalitesi ile ilgili kullanıcı yorumlarını dikkate alın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 7: Malzeme kalitesi farklı.

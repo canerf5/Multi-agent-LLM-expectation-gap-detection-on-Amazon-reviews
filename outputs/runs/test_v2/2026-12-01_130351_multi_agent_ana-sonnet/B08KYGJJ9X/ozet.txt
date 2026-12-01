@@ -1,0 +1,13 @@
+ASIN:         B08KYGJJ9X
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 14 | sayfa iddiası: 'Designed with sturdy soles'
+  - Beden/Kalıp: yorum 1, 9, 12, 15 | sayfa iddiası: 'Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.'
+ana_risk:     Sayfa sağlam tabanlar vaat ediyor ve ayak parmakları için yeterli alan sunan geniş bir kalıp anlatıyor, ancak müşteriler glitter'ın kısa sürede döküldüğünü, tabanın ayrıldığını ve ayakkabının dar, 1-2 numara küçük geldiğini bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] 'Designed with sturdy soles' ifadesini kaldırıp yerine glitter yüzeyin kullanımla dökülebileceğini ve taban bağlantısının yoğun kullanımda ayrılabileceğini belirten bir bakım ve kullanım notu yaz. Bu ayakkabıyı günlük yoğun oyun için değil, kısa süreli özel günler için önerilen ürün olarak konumlandır.
+      sayfa: 'Designed with sturdy soles' | müşteri: Yorum 5, 6, 14: Ayakkabı kısa sürede dayanmıyor, taban ayrılıyor ve çizilme oluyor. Yorum 2, 3, 4, 7, 8, 10, 11, 13: Glitter bir saat ile birkaç giyim arasında dökülüyor, ayakkabı pul pul soyuluyor ve alttaki beyaz kısım görünüyor.
+  - [Beden/Kalıp | değiştir] 'Spacious Design... comfortable fit' ifadesini kaldır. Yerine 'Kalıp dardır; bir veya iki beden büyük almanız önerilir' uyarısını yaz ve bu uyarıyı beden seçimi bölümünde göster.
+      sayfa: 'Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.' | müşteri: Yorum 1, 9, 12, 15: Ayakkabı çok küçük geliyor, kalıp dar; bir veya iki numara büyük almak gerekiyor. Yorum 1, 15: Topuklarda su toplamasına yol açıyor.

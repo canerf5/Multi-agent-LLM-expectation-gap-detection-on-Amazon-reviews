@@ -1,0 +1,10 @@
+ASIN:         B00ZT0BF6E
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'SIZING: Size 4-6: Height - 39"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs.'
+ana_risk:     Sayfa, boy ve kilo aralıklarına göre net beden tablosu vaat ederken müşteriler tabloya uymasına rağmen ürünün çok küçük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu gerçek ürün ölçülerine göre güncelle ve 'Ürün beden tablosuna göre küçük geliyor; bir beden büyük almanız önerilir' uyarısı ekle. Ayrıca sayfadaki iki farklı beden tablosunu (başlık özelliklerindeki ve açıklamadaki) tek ve tutarlı hale getir.
+      sayfa: 'SIZING: Size 4-6: Height - 39"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs.' | müşteri: Yorum 1, 2: Ürün çok küçük geliyor; beden tablosuna uyulmasına rağmen 6 yaşındaki çocuğa olmayacak kadar küçük kaldı.

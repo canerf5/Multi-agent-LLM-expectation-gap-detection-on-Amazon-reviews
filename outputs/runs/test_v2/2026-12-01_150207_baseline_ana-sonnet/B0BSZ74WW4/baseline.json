@@ -1,0 +1,79 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "the plush LiteRide foam footbed delivers support and cushioning where your feet need it most"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        8,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        7,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"relaxed fit\" vaat ederken müşteriler ayakkabının dar ve küçük geldiğini, ayrıca tabanda yeterli yastıklama olmadığını, iç kısımda keskin kenar/dikiş bulunduğunu ve bağcık deliklerinin yırtıldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size",
+      "musteri_deneyimi": "Yorum 2, 3, 4: Ayakkabı dar ve küçük geliyor, çorapla bile giyilmiyor, geniş ayaklara uymuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Relaxed fit\" ifadesini kaldırıp \"Kalıp dar ve küçük geliyor, geniş ayaklar için uygun değil; bir beden büyük alın\" uyarısı yazın."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "the plush LiteRide foam footbed delivers support and cushioning where your feet need it most",
+      "musteri_deneyimi": "Yorum 5, 10, 15: Taban sert ve az yastıklı, tabandaki çıkıntılar ayağı acıtıyor, ayakkabı katı hissediliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Yastıklama ve \"plush\" ifadesini yumuşatıp taban yapısını açıkça yazın: tabanda çıkıntılı doku var, taban nispeten sert ve ince hissedilebilir. Taban kalınlığı bilgisini ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 8, 11, 12: İçeride batan dikiş, keskin plastik kenarlar, arkada sert plastik parça ve pürüzlü kenarlar ayağı yaralıyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya iç kısımdaki sert plastik arka parça ve iç kenarların bazı kullanıcılarda ayağa batabileceği uyarısını, ayrıca iç kısmı gösteren bir görsel ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 7, 13: Bağcık delikleri güçlendirilmediği için bir-üç ay içinde yırtıldı veya bağcık delikten çekildi.",
+      "islem": "ekle",
+      "duzeltme": "Bağcık deliklerinin güçlendirilmediğini ve yoğun kullanımda yırtılabileceğini belirten bir not ekleyin; bağcık deliği yapısını gösteren yakın çekim görsel koyun."
+    }
+  ]
+}

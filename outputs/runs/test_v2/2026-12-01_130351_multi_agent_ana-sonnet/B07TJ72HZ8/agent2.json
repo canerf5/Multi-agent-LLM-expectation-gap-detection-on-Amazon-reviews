@@ -1,0 +1,35 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Pedler/dolgu birkaç yıkama veya kısa kullanım sonrası parçalanıyor, topaklanıyor ve dağılıyor; ürün sezonu çıkarmıyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Gömlek iki antrenmanda parçalandı (kısa sürede bozuldu)",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün ucuz yapılmış, fiyatını hak etmiyor",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

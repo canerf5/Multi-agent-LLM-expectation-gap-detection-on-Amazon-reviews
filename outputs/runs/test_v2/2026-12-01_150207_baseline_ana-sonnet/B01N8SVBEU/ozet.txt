@@ -1,0 +1,10 @@
+ASIN:         B01N8SVBEU
+gap_var:      Evet
+gap_tipleri:  Görsel
+seviye:       Orta
+gerekçeler:
+  - Görsel: yorum 2, 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Müşteriler gelen pantolonun fotoğraftakinden farklı olduğunu (ör. fotoğraftaki marka yaması yok) söylüyor, sayfada bu konuda bilgi yok.
+öneriler:
+  - [Görsel | ekle] Fotoğraftaki marka yamasının gelen üründe bulunmayabileceğini sayfaya not olarak ekle veya görselleri gerçek ürünle (yamasız) değiştir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4, 5: Gelen pantolon fotoğraftakiyle aynı değil; fotoğraftaki marka yaması gelen üründe yok.

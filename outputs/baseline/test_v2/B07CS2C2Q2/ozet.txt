@@ -1,0 +1,10 @@
+ASIN:         B07CS2C2Q2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5 | sayfa iddiası: 'Vintage Fit (50% Cotton / 50% Polyester)'
+ana_risk:     Sayfa, unisex fit iddiasında bulunuyor ancak müşteriler ürünün kadın kesimine yakın olduğunu ve beklenenden küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasına 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Vintage Fit (50% Cotton / 50% Polyester)' | müşteri: Yorum 1, 2, 4, 5: Ürün beklenenden küçük ve kadın kesimine yakın.

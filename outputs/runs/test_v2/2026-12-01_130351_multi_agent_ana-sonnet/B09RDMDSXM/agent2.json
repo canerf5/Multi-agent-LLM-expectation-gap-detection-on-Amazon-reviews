@@ -1,0 +1,45 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Görsel",
+      "ozet": "Gelen legging modeli fotoğraftaki ve açıklamadaki ürünle uyuşmuyor; cepli ve ayak bileklerinde fermuarlı bir model geldi",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kısa süre kullanımda delikler oluşuyor, yırtılma ve boncuklanma görülüyor (uyluk, popo, kasık bölgeleri; ilk giyim, bir hafta, dört ay)",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün yeni olarak delikli geldi (ön uyluk bölgesinde delik)",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Satıcı iade kabul etmedi, iade süresi geçtiği için ürün iade edilemedi",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

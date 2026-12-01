@@ -1,0 +1,10 @@
+ASIN:         B07F5F4B5M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Versatile durable rubber sport sole with sneaker traction prevents slipping on smooth tiles or hardwood; allows you to step outside the house to fetch the morning paper or check the mailbox without switching shoes.'
+ana_risk:     Sayfada 'Versatile durable rubber sport sole' iddiası var, ancak müşteriler dar kalıp yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfada 'dar kalıp; bir beden büyük almanız önerilir' ifadesi ekleyin.
+      sayfa: 'Versatile durable rubber sport sole with sneaker traction prevents slipping on smooth tiles or hardwood; allows you to step outside the house to fetch the morning paper or check the mailbox without switching shoes.' | müşteri: Yorum 1, 2: Küçük geliyor, dar kalıp.

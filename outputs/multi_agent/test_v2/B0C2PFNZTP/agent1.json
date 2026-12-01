@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "95%polyester,5%spandex.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "High quality velvet fabric, soft/comfortable to wear, breathable, flexible for all day, friendly to your skin.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Sizes from S-2XL.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Color block design.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Velour hoodie & pants with 2 sides pockets, Half zip front, 2 front half-kangaroo pockets, elastic sleeve and waist, Drawstring elastic waistband.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "This tracksuit set perfect for some casual occations, Walking, Fitness, Workout, Jogging, Indoor or Outdoor sports, Daily wear.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

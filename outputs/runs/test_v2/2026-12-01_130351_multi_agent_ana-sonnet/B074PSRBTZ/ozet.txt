@@ -1,0 +1,5 @@
+ASIN:         B074PSRBTZ
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

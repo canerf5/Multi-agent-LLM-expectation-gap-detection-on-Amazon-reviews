@@ -1,0 +1,13 @@
+ASIN:         B09MTQFKTQ
+gap_var:      Evet
+gap_tipleri:  Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 3, 4, 6, 8 | sayfa iddiası: 'High-quality fabric: This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear.'
+  - Malzeme: yorum 2, 5, 7, 9, 10 | sayfa iddiası: 'High-quality fabric: This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear.'
+ana_risk:     Sayfa, yüksek kaliteli kumaş iddiasında bulunuyor; ancak müşteriler ürünün lekeli, kalitesiz ve ince olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Ürün sayfasında kalite kontrolü yapıldığına dair bir ifade ekleyin.
+      sayfa: 'High-quality fabric: This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear.' | müşteri: Yorum 1, 3, 4, 6, 8: Ürün lekeli ve kalitesiz geldi.
+  - [Malzeme | değiştir] Kumaşın kalınlığı ve dayanıklılığı hakkında daha net bilgi verin.
+      sayfa: 'High-quality fabric: This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear.' | müşteri: Yorum 2, 5, 7, 9, 10: Kumaş ince ve renkler birbirine karışmış.

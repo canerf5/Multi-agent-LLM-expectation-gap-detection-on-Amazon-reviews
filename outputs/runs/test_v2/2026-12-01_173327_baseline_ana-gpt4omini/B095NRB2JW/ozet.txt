@@ -1,0 +1,13 @@
+ASIN:         B095NRB2JW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: "This is exactly vintage cottage dress, it's so cottage core."
+  - Malzeme: yorum 2 | sayfa iddiası: 'This boho puff sleeves mini dress is made of ultra-lightweight cotton with polka dot design fabric, thin but not sheer, flowy, comfortable.'
+ana_risk:     Sayfa, ürünün tam oturması ve kalıbı hakkında bilgi veriyor, ancak müşteriler uyumsuz bir fit ve kalıp sorunları yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve oturuş hakkında daha net bilgi ver; 'kalıp normalden biraz büyük, bir beden küçük almanız önerilir' gibi bir not ekleyin.
+      sayfa: "This is exactly vintage cottage dress, it's so cottage core." | müşteri: Yorum 1, 3: Ürün beklenenden uzun ve kalıbı rahatsız edici.
+  - [Malzeme | değiştir] Kumaşın ince olduğunu belirtin; 'kumaş hafif ve ince, yaz aylarında rahat bir kullanım sağlar' gibi bir not ekleyin.
+      sayfa: 'This boho puff sleeves mini dress is made of ultra-lightweight cotton with polka dot design fabric, thin but not sheer, flowy, comfortable.' | müşteri: Yorum 2: Kumaş çok ince.

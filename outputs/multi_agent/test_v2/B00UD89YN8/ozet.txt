@@ -1,0 +1,13 @@
+ASIN:         B00UD89YN8
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 5, 6, 7, 8, 12, 14 | sayfa iddiası: '100% Synthetic'
+  - Kalite: yorum 1, 2, 3, 4, 10, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, %100 sentetik malzeme iddiasında bulunuyor ancak müşteriler kötü malzeme kullanımı ve çabuk bozulma sorunları yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver.
+      sayfa: '100% Synthetic' | müşteri: Kötü malzeme kullanımı, çabuk yıpranıyor; Yorum 5, 6, 7, 8, 12, 14.
+  - [Kalite | ekle] Sayfada ürün kalitesi hakkında daha net bilgi ver.
+      sayfa: 'bilgi yok' | müşteri: Kalite çok kötü, çabuk bozuluyor; Yorum 1, 2, 3, 4, 10, 13.

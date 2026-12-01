@@ -1,0 +1,19 @@
+ASIN:         B002OHE4D6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 8, 9, 10 | sayfa iddiası: 'Available in wide widths'
+  - Kalite: yorum 2, 11, 12, 13, 14, 15 | sayfa iddiası: 'information not available'
+  - Dayanıklılık: yorum 6, 12, 15 | sayfa iddiası: 'information not available'
+  - Malzeme: yorum 6, 12 | sayfa iddiası: '100% Leather'
+ana_risk:     Sayfa, geniş kalıp ve konfor iddiasında bulunuyor; ancak birçok müşteri ayakkabıların rahat olmadığını ve kalitesiz malzemeden yapıldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Bu ayakkabılar geniş kalıp olup, normalden bir beden küçük almanız önerilir.'
+      sayfa: 'Available in wide widths' | müşteri: Yorum 3, 5, 8, 9, 10: Ayakkabılar büyük geliyor.
+  - [Kalite | ekle] Ürün sayfasına kalite ile ilgili uyarı ekle; 'Ürünlerin kalitesi bazı kullanıcılar tarafından düşük bulunmuştur.'
+      sayfa: 'information not available' | müşteri: Yorum 2, 11, 12, 13, 14, 15: Kalite sorunları var, çabuk bozuluyorlar.
+  - [Dayanıklılık | ekle] Dayanıklılık hakkında bilgi ekle; 'Ayakkabıların dayanıklılığı kullanıcılar tarafından sorgulanmaktadır.'
+      sayfa: 'information not available' | müşteri: Yorum 6, 12, 15: Ayakkabılar kısa sürede aşınıyor ve malzeme kalitesi düşük.
+  - [Malzeme | değiştir] Deri kalitesi hakkında daha net bilgi ver; 'Kullanıcılar, derinin kalitesinin düşük olduğunu belirtmektedir.'
+      sayfa: '100% Leather' | müşteri: Yorum 6, 12: Deri kalitesi düşük, çabuk çatlıyor.

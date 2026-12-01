@@ -1,0 +1,13 @@
+ASIN:         B00MDU0XCA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 7, 8, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 11, 15 | sayfa iddiası: '100% Synthetic'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok, oysa birçok müşteri ayakkabının küçük ve dar geldiğini yaşıyor; ayrıca ayakkabı sert ve katı bulunuyor, sayfada ise yalnızca '100% Synthetic' yazıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp küçük ve dar; bir beden büyük sipariş etmeniz önerilir.' Yarım numara olmadığını da belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5, 7, 8, 13: Ayakkabı küçük ve dar geliyor, ayağa girmiyor; müşteriler en az bir beden büyük sipariş etmeyi öneriyor.
+  - [Malzeme | değiştir] '100% Synthetic' ifadesinin yanına malzemenin sert/katı yapıda olduğunu ve uzun süre giyimde rahatsız edebileceğini belirten bir not ekle; üst malzemenin esnekliği hakkında bilgi ver.
+      sayfa: '100% Synthetic' | müşteri: Yorum 11, 15: Ayakkabı çok sert ve katı, giymesi zor ve ayakları acıtıyor.

@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "50% combed cotton and 50% polyester jersey",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Runs Small. Size up to achieve desired drape",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "High Quality Cotton Blend, 3/4 Sleeve Raglan - SIZE LARGE",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Made with Luxesoft Water Based Inks and Distressing for a Vintage Look and Feel.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "expertly distressed graphic",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "lightweight and luxurious French terry raglan",
+      "iddia_turu": "genel"
+    }
+  ]
+}

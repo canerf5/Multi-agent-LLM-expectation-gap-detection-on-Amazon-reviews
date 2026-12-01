@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Are these see through at all? Answer: No, it's thin material but not see through."
+    }
+  ],
+  "ana_risk": "Sayfa kumaşın ince olduğunu ama şeffaf olmadığını vaat ediyor, oysa müşteriler kumaşın aşırı ince olduğunu ve vücut hatlarının ile iç çamaşırı/şort dikişlerinin göründüğünü söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Are these see through at all? Answer: No, it's thin material but not see through.",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş aşırı ince; vücut hatları ve iç çamaşırı/şort dikişleri görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Şeffaf değil\" cevabını kaldır; yerine kumaşın çok ince olduğunu, vücut hatlarının ve iç çamaşırı/şort dikişlerinin görünebildiğini belirten açık bir uyarı yaz."
+    }
+  ]
+}

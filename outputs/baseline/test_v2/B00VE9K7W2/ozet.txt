@@ -1,0 +1,16 @@
+ASIN:         B00VE9K7W2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'Please note that we are from an Asian country, so the sizes run smaller than normal US sizes'
+  - Görsel: yorum 1 | sayfa iddiası: 'Looks nothing like the picture.'
+  - Kalite: yorum 2 | sayfa iddiası: 'High quality fabric makes you feel comfortable and breathable when wearing.'
+ana_risk:     Ürün sayfasında belirtilen 'yüksek kaliteli kumaş' ve 'normal ABD bedenlerinden daha küçük' iddiaları, müşterilerin yaşadığı sorunlarla çelişiyor; özellikle kumaşın kalitesiz olduğu ve bedenin beklenenden daha büyük geldiği belirtiliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin normal ABD bedenlerinden daha küçük olduğu bilgisini daha net ifade et.
+      sayfa: 'Please note that we are from an Asian country, so the sizes run smaller than normal US sizes' | müşteri: Yorum 2: Ürün fotoğraftaki gibi oturmuyor, koltuk altları çok bol.
+  - [Görsel | değiştir] Ürün görselinin gerçek ürünü yansıtmadığına dair uyarı ekle.
+      sayfa: 'Looks nothing like the picture.' | müşteri: Yorum 1: Ürün fotoğraftakiyle alakası yok.
+  - [Kalite | değiştir] Kumaş kalitesi hakkında daha gerçekçi bir açıklama yap.
+      sayfa: 'High quality fabric makes you feel comfortable and breathable when wearing.' | müşteri: Yorum 2: Kumaş sert ve ucuz hissettiriyor.

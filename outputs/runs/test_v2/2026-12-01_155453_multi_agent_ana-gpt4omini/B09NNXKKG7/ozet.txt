@@ -1,0 +1,13 @@
+ASIN:         B09NNXKKG7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 7, 9, 14, 15 | sayfa iddiası: 'Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off.'
+  - Malzeme: yorum 1, 11, 13 | sayfa iddiası: 'Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day.'
+ana_risk:     Sayfa, ayakkabının kalıbının rahat olduğu iddiasında bulunuyor, ancak müşteriler bedenin küçük geldiğini ve ayakları sıkıştırdığını belirtiyor; ayrıca kumaşın sert olduğu da şikayet ediliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının dar olduğu ve bir beden büyük almanız gerektiği bilgisini ekleyin.
+      sayfa: 'Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off.' | müşteri: Yorum 5, 7, 9, 14, 15: Beden küçük geldi, ayakları sıkıştırıyor.
+  - [Malzeme | değiştir] Kumaşın sert olduğu ve rahatsızlık verebileceği bilgisini ekleyin.
+      sayfa: 'Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day.' | müşteri: Yorum 1, 11, 13: Kumaş sert ve rahatsız.

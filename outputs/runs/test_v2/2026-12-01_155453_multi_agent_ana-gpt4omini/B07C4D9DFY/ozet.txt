@@ -1,0 +1,10 @@
+ASIN:         B07C4D9DFY
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 3 | sayfa iddiası: 'Anti-Slip Outsole - Non-slip durable antiwear rubber outsole, with an ergonomically molded, shock absorption performance cushioning separated protective toe'
+ana_risk:     Sayfada dayanıklılık ile ilgili bir iddia var, ancak müşteriler ürünün ilk kullanımda yırtıldığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Dayanıklılık ile ilgili daha fazla bilgi ekleyin; 'Ürün ilk kullanımda yırtılma riski taşımaktadır' uyarısını ekleyin.
+      sayfa: 'Anti-Slip Outsole - Non-slip durable antiwear rubber outsole, with an ergonomically molded, shock absorption performance cushioning separated protective toe' | müşteri: Yorum 1, 3: İlk kullanımda yırtıldı

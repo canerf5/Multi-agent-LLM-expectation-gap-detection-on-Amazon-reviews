@@ -1,0 +1,13 @@
+ASIN:         B0C24JPD97
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: '[ Size and Fitting ] - Adjustable Wrist Closure and Neoprene cuff Design allow the best fitting from individuals.'
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: '[ 5MM Gel Padding with Silicon Printing on Palm ] - Durable, safe, comfortable and protected.'
+ana_risk:     Sayfa, 'en iyi uyum' ve 'dayanıklı' iddialarında bulunuyor; ancak müşteriler, ürünün kalıbının yanlış olduğunu ve dayanıklılığının yetersiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Kalıp dar; bir beden büyük almanız önerilir' notu ekle.
+      sayfa: '[ Size and Fitting ] - Adjustable Wrist Closure and Neoprene cuff Design allow the best fitting from individuals.' | müşteri: Yorum 3, 4: Çok küçük geldi; X-Large etiketli ama Medium gibi.
+  - [Dayanıklılık | değiştir] Dayanıklılık hakkında daha net bilgi ver; 'Ürün, normal kullanımda yıpranma gösterebilir' uyarısı ekle.
+      sayfa: '[ 5MM Gel Padding with Silicon Printing on Palm ] - Durable, safe, comfortable and protected.' | müşteri: Yorum 1, 2: Dayanıklılığı yetersiz; ilk kullanımda yırtıldı.

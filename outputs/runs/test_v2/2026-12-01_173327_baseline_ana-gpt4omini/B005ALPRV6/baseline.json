@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalıbı ve kalitesi hakkında bilgi vermiyor; müşteriler kalıbın küçük ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Kalıp küçük, normalde 10 giyiyorum ama bu 9 gibi geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp küçük; normalde giydiğiniz numaradan bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Ürün kalitesi düşük, bir hafta içinde parçalanmaya başladı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında bilgi verilmeli; dayanıklılığı düşük olabilir."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B079K7MMK6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 8, 11, 13 | sayfa iddiası: 'Please Note The Size: S: Dress Length 31.49", Dress Bust 35.43", Dress Waist 29.13"-33.07"'
+  - Görsel: yorum 3, 6, 12, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 10 | sayfa iddiası: '100% Polyester'
+ana_risk:     Sayfa beden tablosu vererek ölçüleri vaat ediyor, ancak müşteriler ürünün çok küçük geldiğini ve bir veya birkaç beden büyük almak gerektiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına 'Kalıp küçük; en az bir beden büyük sipariş edin, ön gençlere uygundur' uyarısı ekle.
+      sayfa: 'Please Note The Size: S: Dress Length 31.49", Dress Bust 35.43", Dress Waist 29.13"-33.07"' | müşteri: Yorum 1, 5, 8, 11, 13: Ürün küçük geliyor, bir beden büyük alanlar bile yetersiz bulmuş, ön gençlik bedenine göre kesilmiş.
+  - [Görsel | ekle] Ürünün gerçek müşteri fotoğraflarını ekle; elbisenin kalıbının düz kesim olduğunu, bel çizgisinin yüksek olduğunu ve uzunluğunu belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6, 12, 14: Elbise fotoğraftaki gibi dökümlü değil, etek büstten açılıyor, bel çizgisi çok yüksek, uzunluk ve kazak farklı geliyor.
+  - [Malzeme | ekle] Kumaşın ince, kostüm tarzı bir polyester olduğunu belirt, kumaş kalınlığı bilgisini ekle ve başlıktaki 'Cotton' ifadesini polyester ile uyumlu hale getir.
+      sayfa: '100% Polyester' | müşteri: Yorum 4, 10: Kumaş ince ve kostüm malzemesi gibi, ucuz hissettiriyor.

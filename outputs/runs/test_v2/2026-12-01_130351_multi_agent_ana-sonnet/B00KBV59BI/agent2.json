@@ -1,0 +1,15 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün çok küçük geliyor; normal bedenden 1-2 beden büyük sipariş edilmesine rağmen dar ve küçük kalıyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

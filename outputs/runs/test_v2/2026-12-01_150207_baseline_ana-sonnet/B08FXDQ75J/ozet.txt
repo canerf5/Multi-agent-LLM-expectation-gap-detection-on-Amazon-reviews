@@ -1,0 +1,15 @@
+ASIN:         B08FXDQ75J
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 9, 12, 15 | sayfa iddiası: '[SIZES INFO]: The womens slippers have 3 sizes for you to choose from - Small (5-6), Medium (7-8), Large (9-10)'
+  - Malzeme: yorum 3, 4, 5, 6, 10, 14, 2, 13 | sayfa iddiası: '[MEMORY FOAM INSOLE]: High density memory foam of the bedroom slippers women open toe cushions your every step with ultimate supportive comfort.'
+ana_risk:     Sayfa yüksek yoğunluklu memory foam tabanla destekli rahatlık ve belirli numara aralıkları vaat ederken müşteriler tabanın düz ve minderiz olduğunu, terliklerin küçük/dar geldiğini ve tüy döktüğünü bildiriyor.
+öneriler:
+  - [Malzeme | değiştir] Memory foam ve 'ultimate supportive comfort' ifadesini kaldır veya gerçek taban yapısını (dolgu yeri ve kalınlığı) doğru anlatan bir ifadeyle değiştir; dolgunun sadece bantlarda olduğunu belirt.
+      sayfa: '[MEMORY FOAM INSOLE]: High density memory foam of the bedroom slippers women open toe cushions your every step with ultimate supportive comfort.' | müşteri: Yorum 3, 4, 5, 6, 10, 14: Tabanda memory foam hissedilmiyor, taban düz ve minderiz; yalnızca bantlarda dolgu var.
+  - [Malzeme | ekle] Üst yüzeyin tüy bırakabileceği uyarısını ürün özelliklerine ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 13: Terlikler tüy döküyor, küçük tüy topları halı, koltuk ve ayaklara yapışıyor.
+  - [Beden/Kalıp | değiştir] Beden bilgisine 'Kalıp küçük ve dar geliyor; bir beden büyük almanız önerilir' notunu ekle ve beden tablosunu görseller yanında metinde de belirt.
+      sayfa: '[SIZES INFO]: The womens slippers have 3 sizes for you to choose from - Small (5-6), Medium (7-8), Large (9-10)' | müşteri: Yorum 1, 9, 12, 15: Terlikler küçük ve dar geliyor; 7/8 sipariş eden kişi 6 numara gibi oturduğunu söylüyor.

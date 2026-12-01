@@ -1,0 +1,10 @@
+ASIN:         B075R36LJW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4 | sayfa iddiası: 'X-Large'
+ana_risk:     Sayfa X-Large beden vaat ediyor, ancak müşteriler XL bedenin çok küçük geldiğini ve kalıbın junior/genç bedeni gibi olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] X-Large ifadesinin yanına kalıp uyarısı ekle: 'Kalıp küçük; bedenin junior/genç bedeni gibi oturduğu belirtiliyor, bir beden büyük alınması önerilir.'
+      sayfa: 'X-Large' | müşteri: Yorum 1, 4: XL beden çok küçük geliyor, kalıp junior/genç bedeni gibi

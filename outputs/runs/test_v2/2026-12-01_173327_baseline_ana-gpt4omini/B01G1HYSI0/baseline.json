@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Oo-La-La This Black and Pink Bunny Set is Strictly Evening Wear"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Polyester Material"
+    }
+  ],
+  "ana_risk": "Kalite ve malzeme ile ilgili iddialar var, ancak müşteriler ürünün kalitesiz olduğunu ve malzemenin dayanıklı olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Oo-La-La This Black and Pink Bunny Set is Strictly Evening Wear",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Kalite çok düşük, parçalar hasarlı veya eksik geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesinin artırıldığına dair bilgi ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Polyester Material",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Polyester kalitesiz ve dayanıklı değil.",
+      "islem": "değiştir",
+      "duzeltme": "Polyester malzemenin kalitesi hakkında daha net bilgi verin."
+    }
+  ]
+}

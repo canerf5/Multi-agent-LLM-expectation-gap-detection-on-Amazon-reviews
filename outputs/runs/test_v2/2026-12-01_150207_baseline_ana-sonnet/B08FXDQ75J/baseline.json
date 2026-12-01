@@ -1,0 +1,58 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        9,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "[SIZES INFO]: The womens slippers have 3 sizes for you to choose from - Small (5-6), Medium (7-8), Large (9-10)"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        6,
+        10,
+        14,
+        2,
+        13
+      ],
+      "sayfa_iddiasi": "[MEMORY FOAM INSOLE]: High density memory foam of the bedroom slippers women open toe cushions your every step with ultimate supportive comfort."
+    }
+  ],
+  "ana_risk": "Sayfa yüksek yoğunluklu memory foam tabanla destekli rahatlık ve belirli numara aralıkları vaat ederken müşteriler tabanın düz ve minderiz olduğunu, terliklerin küçük/dar geldiğini ve tüy döktüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "[MEMORY FOAM INSOLE]: High density memory foam of the bedroom slippers women open toe cushions your every step with ultimate supportive comfort.",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 6, 10, 14: Tabanda memory foam hissedilmiyor, taban düz ve minderiz; yalnızca bantlarda dolgu var.",
+      "islem": "değiştir",
+      "duzeltme": "Memory foam ve 'ultimate supportive comfort' ifadesini kaldır veya gerçek taban yapısını (dolgu yeri ve kalınlığı) doğru anlatan bir ifadeyle değiştir; dolgunun sadece bantlarda olduğunu belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 13: Terlikler tüy döküyor, küçük tüy topları halı, koltuk ve ayaklara yapışıyor.",
+      "islem": "ekle",
+      "duzeltme": "Üst yüzeyin tüy bırakabileceği uyarısını ürün özelliklerine ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "[SIZES INFO]: The womens slippers have 3 sizes for you to choose from - Small (5-6), Medium (7-8), Large (9-10)",
+      "musteri_deneyimi": "Yorum 1, 9, 12, 15: Terlikler küçük ve dar geliyor; 7/8 sipariş eden kişi 6 numara gibi oturduğunu söylüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden bilgisine 'Kalıp küçük ve dar geliyor; bir beden büyük almanız önerilir' notunu ekle ve beden tablosunu görseller yanında metinde de belirt."
+    }
+  ]
+}

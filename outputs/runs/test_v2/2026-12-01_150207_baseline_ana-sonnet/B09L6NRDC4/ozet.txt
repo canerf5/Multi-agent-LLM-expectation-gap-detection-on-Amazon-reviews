@@ -1,0 +1,10 @@
+ASIN:         B09L6NRDC4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 7, 8 | sayfa iddiası: 'Size: Please refer to the size chart as below before ordering (not amazon size)'
+ana_risk:     Sayfa beden tablosuna bakılmasını söylüyor ancak kalıp uyarısı vermiyor; müşteriler elbisenin beden tablosundan ve normalden daha küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına 'Kalıp küçük geliyor; bir beden büyük almanız önerilir' uyarısı ekle ve büyük beden/göğüs uyumu konusunda not düş.
+      sayfa: 'Size: Please refer to the size chart as below before ordering (not amazon size)' | müşteri: Yorum 1, 4, 7, 8: Elbise küçük geliyor; beden tablosundan daha küçük, büyük bedenlere uymuyor ve bir üst beden bulunamadı.

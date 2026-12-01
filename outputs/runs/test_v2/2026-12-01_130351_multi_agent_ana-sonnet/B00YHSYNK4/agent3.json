@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "Hand Wash Only"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca elde yıkama talimatı veriyor, ancak müşteriler birkaç gün veya birkaç kullanımda kol dikişinin söküldüğünü, kumaşın yırtıldığını ve düğmenin kırıldığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Hand Wash Only",
+      "musteri_deneyimi": "Yorum 2, 5, 6: Birkaç gün veya birkaç kullanım sonrası kol dikişi söküldü, yırtıldı, düğme kırıldı.",
+      "islem": "ekle",
+      "duzeltme": "Bakım bölümüne dikişlerin ve düğmelerin kısa sürede sökülebildiği/kırılabildiği uyarısını ekle; kol dikişi ve düğmelerin sık kullanımda zorlanabileceğini belirt ve dikkatli giyilmesini öner."
+    }
+  ]
+}

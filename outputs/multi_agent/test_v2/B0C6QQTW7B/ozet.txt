@@ -1,0 +1,13 @@
+ASIN:         B0C6QQTW7B
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 8 | sayfa iddiası: 'Please check the size chart in the image or below the product description before your ordering.'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'Material: 80% polyester+20% spandex,fabric has good elasticity,more close to the skin,quick dry.'
+ana_risk:     Sayfada kumaşın iyi bir destek sağlamadığı iddiası var, ancak müşteriler kumaşın ince olduğunu ve destekleyici olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük veya büyük geldiğine dair uyarı ekleyin.
+      sayfa: 'Please check the size chart in the image or below the product description before your ordering.' | müşteri: Yorum 6, 8: Ürün bedeni küçük veya büyük geliyor.
+  - [Malzeme | değiştir] Kumaşın ince olduğu ve destekleyici olmadığına dair bilgi ekleyin.
+      sayfa: 'Material: 80% polyester+20% spandex,fabric has good elasticity,more close to the skin,quick dry.' | müşteri: Yorum 2, 3: Kumaş ince ve destekleyici değil.

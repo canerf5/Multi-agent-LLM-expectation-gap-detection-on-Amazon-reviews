@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Friendly Note: Please check the size chart in the image or below the product description before your ordering."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        5,
+        11
+      ],
+      "sayfa_iddiasi": "Fabric wicks sweat alway from your skin,pulling it to the garment's surface and evaporation."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında beden ve malzeme ile ilgili vaatler var, ancak müşteriler bu konularda sorun yaşıyor; bedenler küçük veya büyük geliyor, malzeme ince ve kalitesiz bulunuyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Friendly Note: Please check the size chart in the image or below the product description before your ordering.",
+      "musteri_deneyimi": "Yorum 6, 8, 9: Bedenler küçük veya büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu daha net ve açıklayıcı hale getir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Fabric wicks sweat alway from your skin,pulling it to the garment's surface and evaporation.",
+      "musteri_deneyimi": "Yorum 2, 3, 5, 11: Malzeme ince ve kalitesiz, destek vermiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzemenin kalitesi hakkında daha net bilgi ver; 'ince ve destekleyici değil' gibi bir uyarı ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 7: Kalite sorunları var, dikişler ve malzeme kalitesiz.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında bilgi ekle; 'ilk kullanımda dikişlerde sorun yaşanabilir' gibi bir uyarı ekle."
+    }
+  ]
+}

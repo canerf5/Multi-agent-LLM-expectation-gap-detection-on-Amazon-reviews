@@ -1,0 +1,18 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [3]"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B08YR1L4Q9",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 9,
+  "agent1_uyarilari": [
+    "beklenti 6: iddia sayfada birebir geçmiyor: 'Elastic, durable, make it easy to full on and very comfortab'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 21.807,
+  "time": "2026-12-01T14:23:52+00:00"
+}

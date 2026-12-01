@@ -1,0 +1,16 @@
+ASIN:         B09JBZJDKP
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3, 4, 7, 11, 12, 13, 15 | sayfa iddiası: 'Material: 100% High Quality Polyester, this blazer is made of soft velvet fabric which lets you gentle and unique'
+  - Kalite: yorum 1, 4, 6, 7, 11, 12 | sayfa iddiası: 'Stylish design suit jacket. Soft, comfortable and breathable, the fashion velvet slim fit one button design suit jacket blazer is a must-have cloth for any fashion conscious men'
+  - Beden/Kalıp: yorum 2, 8, 10, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'yüksek kaliteli polyester' iddiasında bulunuyor; ancak müşteriler malzemenin ucuz ve ince olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Malzemenin kalitesi hakkında daha net bilgi ver; 'kalite standartlarına uygun değil' gibi bir not ekle.
+      sayfa: 'Material: 100% High Quality Polyester, this blazer is made of soft velvet fabric which lets you gentle and unique' | müşteri: Yorum 1, 2, 3, 4, 7, 11, 12, 13, 15: Malzeme ucuz ve ince görünüyor.
+  - [Kalite | değiştir] Kalite kontrolü yapıldığına dair bilgi ekle; 'Ürünlerimiz kalite kontrolünden geçmektedir' gibi.
+      sayfa: 'Stylish design suit jacket. Soft, comfortable and breathable, the fashion velvet slim fit one button design suit jacket blazer is a must-have cloth for any fashion conscious men' | müşteri: Yorum 1, 4, 6, 7, 11, 12: Kalite çok düşük, dikişler kötü.
+  - [Beden/Kalıp | ekle] Kalıp hakkında bilgi ekle; 'Kalıp dar, bir beden büyük almanız önerilir' gibi.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 8, 10, 15: Kalıp çok dar ve uyumsuz.

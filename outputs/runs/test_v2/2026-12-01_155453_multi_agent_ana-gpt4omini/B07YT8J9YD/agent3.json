@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Eksik Bilgi"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün yalnızca genç boyutları sunduğunu belirtirken, müşteriler yetişkin boyutlarının eksik olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 6, 7: Açıklama yanıltıcı, yetişkin boyutları değil.",
+      "islem": "ekle",
+      "duzeltme": "Yetişkin boyutları hakkında bilgi ekleyin."
+    }
+  ]
+}

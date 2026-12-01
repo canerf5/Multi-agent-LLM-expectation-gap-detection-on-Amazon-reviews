@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "STANDARD SIZE: Considering the Common Size Problem, Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10. Saying Goodbye to \"too short to put on\" \"too large to fit\""
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        7,
+        11
+      ],
+      "sayfa_iddiasi": "QUALITY MATERIAL: Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm; 10% Spandex, Stretchable and Comfortable; 60% Polyester, Durable and Long-last Shape Keeping."
+    }
+  ],
+  "ana_risk": "Sayfa, her bir çorap çiftinin 5-10 numara ayakkabılara uyacak şekilde ölçüldüğünü iddia ediyor, ancak birçok müşteri çorapların çok küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "STANDARD SIZE: Considering the Common Size Problem, Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10. Saying Goodbye to \"too short to put on\" \"too large to fit\"",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 8, 10: Çoraplar çok küçük, yetişkinler için uygun değil.",
+      "islem": "değiştir",
+      "duzeltme": "Çorapların kalıbının dar olduğunu belirtin; \"Çoraplar 5-10 numara ayakkabılar için tasarlanmış olsa da, bazı kullanıcılar için dar gelebilir. Daha büyük numara tercih edilebilir.\""
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "QUALITY MATERIAL: Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm; 10% Spandex, Stretchable and Comfortable; 60% Polyester, Durable and Long-last Shape Keeping.",
+      "musteri_deneyimi": "Yorum 5, 7, 11: Çoraplar kalitesiz ve ince.",
+      "islem": "değiştir",
+      "duzeltme": "Çorapların kalitesinin değişken olduğunu belirtin; \"Bazı çoraplar kalitesiz ve ince olabilir, bu nedenle dikkatli seçim yapılması önerilir.\""
+    }
+  ]
+}

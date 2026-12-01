@@ -1,0 +1,10 @@
+ASIN:         B084C9N69H
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 4 | sayfa iddiası: 'Set includes 2-long sleeve cotton tops paired with light weight fleece pajama pants'
+ana_risk:     Sayfa setin hafif polar pijama pantolonu içerdiğini vaat ederken, müşteriler ürünün polar değil ince pamuklu kumaştan yapıldığını yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] Polar pantolon ifadesini gerçek kumaşa göre düzelt: pantolonun ince pamuklu kumaştan yapıldığını yaz ve 'fleece' ifadesini başlık ile açıklamadan kaldır ya da gerçek kumaş bileşimiyle değiştir.
+      sayfa: 'Set includes 2-long sleeve cotton tops paired with light weight fleece pajama pants' | müşteri: Yorum 2, 4: Açıklamada polar yazmasına rağmen ürün polar değil, ince pamuklu kumaştan yapılmış.

@@ -1,0 +1,10 @@
+ASIN:         B09Q34KWHG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5 | sayfa iddiası: 'Size runs large, please check the size chart and condsider ordering one size down.'
+ana_risk:     Sayfa, bedenlerin büyük olduğu iddiasında bulunuyor ancak kullanıcılar bedenlerin uzun ve garip oturduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin uzun oturduğu bilgisini ekleyin ve kullanıcıların bir beden küçük almalarını önerin.
+      sayfa: 'Size runs large, please check the size chart and condsider ordering one size down.' | müşteri: Yorum 1, 2, 3, 4, 5: Bedenleri çok uzun ve garip oturuyor.

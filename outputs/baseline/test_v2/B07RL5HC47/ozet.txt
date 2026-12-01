@@ -1,0 +1,13 @@
+ASIN:         B07RL5HC47
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 4, 10, 12 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 7, 9, 11, 13, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalitesiz olduğu ve dayanıklılığının düşük olduğu yönünde şikayetler alıyor; bu durum, sayfada belirtilen konfor ve dayanıklılık iddialarıyla çelişiyor.
+öneriler:
+  - [Kalite | ekle] Ürün kalitesi hakkında daha net bilgi ver; 'kalite düşük, uzun süreli kullanım için uygun değil' notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 10, 12: Ürün kalitesiz ve ucuz görünüyor.
+  - [Dayanıklılık | ekle] Ürün dayanıklılığı hakkında bilgi ekle; 'kısa süreli kullanım için uygundur, uzun süreli dayanıklılık beklenmemelidir' notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 7, 9, 11, 13, 14: Ürün kısa sürede bozuluyor ve dayanıklılığı yetersiz.

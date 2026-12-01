@@ -1,0 +1,35 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Machine wash, quick drying, easy care, durable."
+    }
+  ],
+  "ana_risk": "Sayfa \"Machine wash, quick drying, easy care, durable.\" diyerek genel bir dayanıklılık vaadi veriyor, ancak müşterilerin fermuarı 2 kullanımdan 2 haftaya kadar çok kısa sürede bozuldu.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Machine wash, quick drying, easy care, durable.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Fermuar ilk haftalarda bozuluyor (2. kullanımda, 3 kullanımda, 2 haftada), fermuar ucuz ve kötü işçilikli bulunuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"durable\" ifadesini sayfadan çıkar ve cümleyi yalnızca doğrulanabilir bilgilerle (makinede yıkanabilir, çabuk kurur) bırak; fermuarın dayanıklılığını ima eden bir ifade kullanma."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "High-stitch density, so it lasts longer,suitable for all kinds of everyday life.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ürün günlük kullanımda uzun ömürlü çıkmadı; fermuar kısa sürede çalışmaz hale geldi.",
+      "islem": "kaldır",
+      "duzeltme": "\"so it lasts longer,suitable for all kinds of everyday life\" kısmını kaldır; sadece tam fermuarlı ön, kanguru cepler, geniş bel ve manşet gibi özellikleri listele."
+    }
+  ]
+}

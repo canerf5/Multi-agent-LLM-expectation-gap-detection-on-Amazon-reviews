@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Runs true to size."
+    }
+  ],
+  "ana_risk": "Sayfa ayakkabının \"Runs true to size.\" olduğunu vaat ederken müşteriler ayakkabının en az 1-2 numara büyük geldiğini, özellikle topuğun bol olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Runs true to size.",
+      "musteri_deneyimi": "Yorum 1, 2: Ayakkabılar en az 1-2 numara büyük geliyor, özellikle topuk kısmı bol.",
+      "islem": "değiştir",
+      "duzeltme": "\"Runs true to size.\" ifadesini kaldırıp yerine \"Kalıp büyük geliyor; en az 1-2 numara küçük alınması önerilir, topuk kısmı bol olabilir\" notunu yaz."
+    }
+  ]
+}

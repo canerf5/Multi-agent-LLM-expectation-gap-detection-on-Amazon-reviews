@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "97% Polyester, 3% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Fabric has some stretch, not see-through, silky touch.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Please refer to the size measurement below",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Casual, basic and sexy style, looks cute with high waisted shorts, or skirts or just a coverup",
+      "iddia_turu": "genel"
+    }
+  ]
+}

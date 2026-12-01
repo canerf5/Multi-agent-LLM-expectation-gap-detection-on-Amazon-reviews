@@ -1,0 +1,10 @@
+ASIN:         B000SP5ZXY
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 3 | sayfa iddiası: '100% Manmade'
+ana_risk:     Sayfada '100% Manmade' iddiası var ama ayakkabıların sert ve rahatsız olduğu şikayet ediliyor.
+öneriler:
+  - [Malzeme | değiştir] Kullanılan malzemenin yumuşaklığı hakkında bilgi ekleyin.
+      sayfa: '100% Manmade' | müşteri: Yorum 2, 3: Ayakkabılar sert ve rahatsız

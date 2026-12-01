@@ -1,0 +1,13 @@
+ASIN:         B0733KLG8K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 5, 6, 7, 10 | sayfa iddiası: 'Perfect for all your casual evening events.'
+  - Kalite: yorum 4, 9, 11 | sayfa iddiası: 'the material is extremely comfortable for wearing.'
+ana_risk:     Beden ve kalite iddiaları var, ancak müşteriler ürünün kalıbının çok küçük ve kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında bedenlerin dar olduğu ve kalıp hakkında bilgi verilecek.
+      sayfa: 'Perfect for all your casual evening events.' | müşteri: Yorum 1, 2, 3, 5, 6, 7, 10: Bedenler çok küçük, kalıp dar.
+  - [Kalite | değiştir] Ürün açıklamasında kumaş kalitesi hakkında daha net bilgi verilecek.
+      sayfa: 'the material is extremely comfortable for wearing.' | müşteri: Yorum 4, 9, 11: Kalite düşük, kumaş ince ve ucuz görünüyor.

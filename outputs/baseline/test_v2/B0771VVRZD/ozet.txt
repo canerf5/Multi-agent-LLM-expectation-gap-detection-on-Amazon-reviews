@@ -1,0 +1,10 @@
+ASIN:         B0771VVRZD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: "Junior fit ladies' Tank Top. Please check the detailed size information from our size chart at the images."
+ana_risk:     Sayfa, beden kalıbı konusunda bilgi veriyor; ancak müşteriler bu konuda sorun yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük geldiğine dair uyarı ekleyin; 'Beden kalıbı küçük, bir beden büyük almanız önerilir.'
+      sayfa: "Junior fit ladies' Tank Top. Please check the detailed size information from our size chart at the images." | müşteri: Yorum 2, 4: 2XL bedeni büyük geliyor ve büyük göğüsler için yeterli kapama sağlamıyor.

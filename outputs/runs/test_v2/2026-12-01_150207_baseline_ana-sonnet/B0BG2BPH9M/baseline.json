@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "This fleece hoodie sweatshirt is ideal for simple wear or layering thanks to its pleasing form and roomy fit"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "【High Quality Workmanship】Our hooded sweatshirt is made of superbly textured faux fur fabric"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        15
+      ],
+      "sayfa_iddiasi": "Our hooded sweatshirt is made of superbly textured faux fur fabric, which is soft and warm, providing you with a soft skin feel and a warm wearing sensation."
+    }
+  ],
+  "ana_risk": "Sayfa \"roomy fit\" ile bol bir kalıp vaat ederken müşteriler etiketteki bedenin beklenenden küçük geldiğini, ürünün ince olduğunu ve yeni üründe delik ile bozuk fermuar gibi üretim hataları bulunduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This fleece hoodie sweatshirt is ideal for simple wear or layering thanks to its pleasing form and roomy fit",
+      "musteri_deneyimi": "Yorum 9, 11: Etiketteki beden küçük kaldı (XL etiketli ürün 12 yaşındaki bir çocuğa uyabilir) ve ürün beklenen gibi oturmadı.",
+      "islem": "değiştir",
+      "duzeltme": "\"roomy fit\" ifadesini kaldırıp yerine kalıbın etiket bedeninden küçük geldiğini belirten bir not yaz (ör. \"Kalıp dar; bir beden büyük almanız önerilir\"). Gerçek ölçülerin yer aldığı bir beden tablosu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "【High Quality Workmanship】Our hooded sweatshirt is made of superbly textured faux fur fabric",
+      "musteri_deneyimi": "Yorum 4, 6, 8: Cepte delik, fermuarın bittiği yerde delik ve çalışmayan fermuar ile yeni ürün geldi.",
+      "islem": "kaldır",
+      "duzeltme": "\"High Quality Workmanship\" başlığını kaldır. Fermuarın işlevsel olup olmadığı ya da sadece süs olup olmadığı bilgisini ve fermuarın gerçek görünümünü gösteren görseli ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Our hooded sweatshirt is made of superbly textured faux fur fabric, which is soft and warm, providing you with a soft skin feel and a warm wearing sensation.",
+      "musteri_deneyimi": "Yorum 7, 15: Ürün çok ince ve hafif; kalın görünen fotoğrafa rağmen sıcak tutmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"soft and warm\" ve \"warm wearing sensation\" ifadelerini yumuşat. Kumaş kalınlığı/ağırlığı bilgisini ve ürünün ince, hafif bir kumaştan yapıldığını belirten bir not ekle (ör. \"ince kumaş; evde veya hafif katman olarak kullanıma uygundur\")."
+    }
+  ]
+}

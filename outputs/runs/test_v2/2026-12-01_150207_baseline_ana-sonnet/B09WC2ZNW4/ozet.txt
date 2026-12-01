@@ -1,0 +1,5 @@
+ASIN:         B09WC2ZNW4
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

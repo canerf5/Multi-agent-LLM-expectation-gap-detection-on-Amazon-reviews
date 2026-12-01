@@ -1,0 +1,53 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        6,
+        10
+      ],
+      "sayfa_iddiasi": "Wool lining"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"Wool lining\" vaat ederken müşteriler kumaşın ince ve astarsız olduğunu, kışın sıcak tutmadığını söylüyor; ayrıca fotoğraftaki kemer geçmeleri ve ceplerin üründe olmadığı konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Wool lining",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 6, 10: Kumaş ince ve hafif, astarı yok, sıcak tutmuyor, kışlık mont için yetersiz; keçe/bornoz gibi.",
+      "islem": "kaldır",
+      "duzeltme": "\"Wool lining\" ifadesini sayfadan kaldır; kumaşın ince ve hafif olduğunu, astarsız olduğunu ve kışlık kalın mont yerine ara sezon için uygun olduğunu açıkça yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Faux Wool Trench Coats",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 6, 10: Kumaş ince, ucuz hissettiriyor ve sıcak tutmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki \"Faux Wool\" ifadesini gerçek kumaş yapısını yansıtacak şekilde değiştir ve ürünün kalınlığı/sıcak tutma seviyesi bilgisini ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 7: Fotoğraftaki kemer geçmeleri ve cepler üründe yok; ürün fotoğraftakinden farklı.",
+      "islem": "ekle",
+      "duzeltme": "Fotoğrafları gerçek ürünü yansıtacak şekilde güncelle; kemer geçmeleri ve ceplerin bulunup bulunmadığını açıklamaya açıkça yaz."
+    }
+  ]
+}

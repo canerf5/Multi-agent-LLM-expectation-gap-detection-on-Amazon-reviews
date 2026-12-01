@@ -1,0 +1,10 @@
+ASIN:         B00W0TK838
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Casual Loose Chiffon Dress'
+ana_risk:     Sayfa 'Casual Loose Chiffon Dress' diyerek elbise vaat ederken müşteriler ürünün çok kısa olduğunu, elbise olarak giyilemeyip üstte şort gerektirdiğini ve geniş ama kısa kesimli olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürünün boyunun çok kısa olduğunu belirt: 'Elbise boyu kısadır, elbise olarak giymek için altına şort giyilmesi önerilir.' Sayfaya boy ölçüsünü içeren beden tablosu ekle.
+      sayfa: 'Casual Loose Chiffon Dress' | müşteri: Yorum 2, 3: Ürün çok kısa, geniş ama boyu kısa; elbise olarak giyildiğinde kısa kalıyor, şort gerektiriyor.

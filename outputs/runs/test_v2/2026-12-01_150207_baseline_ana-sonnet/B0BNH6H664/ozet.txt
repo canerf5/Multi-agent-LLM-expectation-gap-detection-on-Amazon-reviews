@@ -1,0 +1,10 @@
+ASIN:         B0BNH6H664
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18).'
+ana_risk:     Sayfa 'US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18).' diyerek beden aralığı vaat ediyor, ancak müşteriler elbisenin beklenenden küçük ve dar geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına 'Kalıp dar/küçük geliyor; bir beden büyük sipariş etmeniz önerilir' notu ekle.
+      sayfa: 'US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18).' | müşteri: Yorum 1, 2, 3: Elbise küçük/dar geliyor; XL sipariş eden göğüs ve kolda sıkılık yaşadı, diğerleri de elbisenin küçük kaldığını söyledi.

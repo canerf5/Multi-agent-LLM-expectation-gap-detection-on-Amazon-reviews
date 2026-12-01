@@ -1,0 +1,10 @@
+ASIN:         B07DK79QC8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Features a sophisticated herringbone stitch in an easy pullover silhouette with faux suede elbow patches.'
+ana_risk:     Sayfa 'easy pullover silhouette' ile genel bir kalıp tarifi verirken müşteriler bedenlerin tutarsız olduğunu ve yaka açıklığının çok dar olup çocuğun kafasından zor geçtiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Easy pullover silhouette' ifadesini kaldırıp yerine 'Yaka açıklığı dardır; kafa geçirme yeri zor olabilir, bedenler tutarsız olabilir, beden seçerken bunu dikkate alın' uyarısını yaz ve beden tablosuna yaka açıklığı ölçüsünü ekle.
+      sayfa: 'Features a sophisticated herringbone stitch in an easy pullover silhouette with faux suede elbow patches.' | müşteri: Yorum 2, 3: Bedenler tutarsız/doğru değil; yaka açıklığı çok dar, çocuğun kafasından zor geçiyor.

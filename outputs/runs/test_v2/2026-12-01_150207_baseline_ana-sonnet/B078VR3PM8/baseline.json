@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "generous fit for chubby feet"
+    }
+  ],
+  "ana_risk": "Sayfa \"generous fit for chubby feet\" diyerek geniş kalıp vaat ederken müşteriler ayakkabının dar olduğunu ve çocuğun ayağına giydirilemediğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "generous fit for chubby feet",
+      "musteri_deneyimi": "Yorum 2, 3, 4: Ayakkabı dar, bot çocuğun ayağına giydirilemiyor, küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"generous fit for chubby feet\" ifadesini kaldırıp yerine kalıbın dar olduğunu ve ayağa giydirmenin zor olabileceğini belirten bir not yaz; geniş ayaklı çocuklar için bir beden büyük alınması önerilsin."
+    }
+  ]
+}

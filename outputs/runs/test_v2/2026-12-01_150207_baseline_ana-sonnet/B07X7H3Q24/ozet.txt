@@ -1,0 +1,13 @@
+ASIN:         B07X7H3Q24
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 8 | sayfa iddiası: 'Tag-free, relaxed fit'
+  - Malzeme: yorum 3, 5 | sayfa iddiası: 'Reinforced collar and lightweight feel give way to long-lasting shape and breathability.'
+ana_risk:     Sayfa "Tag-free, relaxed fit" diyerek rahat kalıp vaat ederken müşteriler yıkamadan sonra tişörtlerin küçüldüğünü veya dar geldiğini, kumaşın da ince ve zayıf olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp açıklamasına "Yıkamada küçülebilir; normal bedeninizden bir beden büyük almanız önerilir" notu ekle ve yıkama sonrası kalıp uyarısı ver.
+      sayfa: 'Tag-free, relaxed fit' | müşteri: Yorum 4, 8: Tişörtler ilk yıkamada küçülüyor ve beklenenden dar geliyor; bir beden büyük alınması öneriliyor.
+  - [Malzeme | değiştir] Kumaşın ince ve hafif olduğunu belirt; kumaş kalınlığı/gramaj bilgisini ekle ve yıkamada kırışabileceğini açıkça yaz.
+      sayfa: 'Reinforced collar and lightweight feel give way to long-lasting shape and breathability.' | müşteri: Yorum 3, 5: Kumaş kalitesi çok kötü, ince ve hafif kırışıyor.

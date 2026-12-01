@@ -1,0 +1,10 @@
+ASIN:         B07CS2C2Q2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5 | sayfa iddiası: 'Vintage Fit (50% Cotton / 50% Polyester)'
+ana_risk:     Sayfa yalnızca "Vintage Fit (50% Cotton / 50% Polyester)" ifadesini kullanırken müşteriler tişörtün beklenenden küçük ve dar kesim geldiğini, erkek/unisex beden beklentisini karşılamadığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Vintage Fit" ifadesini kalıbın küçük ve dar geldiğini belirten bir uyarıyla değiştir (ör. "Kalıp dar ve küçük gelir; bir beden büyük almanız önerilir"), ayrıca beden tablosu ve boy/yaka ölçülerini ekle.
+      sayfa: 'Vintage Fit (50% Cotton / 50% Polyester)' | müşteri: Yorum 1, 2, 4, 5: Tişört küçük geliyor, dar kesimli ve kadın kalıbı gibi; Yorum 4'e göre yıkamada daha da küçüldü.

@@ -1,0 +1,10 @@
+ASIN:         B07D7TP13F
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Size:0X-4X this clothing is design for the plus size people,To ensure the satifaction of your order, please carefully read the Size Chart we provided in the following product description (Not Amazon Size Chart)'
+ana_risk:     Sayfa, bedenin tam olarak uyduğunu iddia ediyor; ancak müşteriler ürünün küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin küçük geldiğine dair uyarı ekle; 'Kalıp dar; bir beden büyük almanız önerilir'.
+      sayfa: 'Size:0X-4X this clothing is design for the plus size people,To ensure the satifaction of your order, please carefully read the Size Chart we provided in the following product description (Not Amazon Size Chart)' | müşteri: Yorum 1, 3: Ürün küçük geliyor.

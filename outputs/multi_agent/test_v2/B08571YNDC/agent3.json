@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        11
+      ],
+      "sayfa_iddiasi": "Adjustable Hook&Loop Clousure with Closed-toe Design"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        5,
+        7,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada 'Ayakkabının kalıbı ayarlanabilir' iddiası var, ancak müşteriler bedenlerin büyük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Adjustable Hook&Loop Clousure with Closed-toe Design",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 6, 11: Bedenler büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin büyük geldiğini belirten bir uyarı ekleyin; 'Bir beden küçük almanız önerilir'."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 7, 8, 9: Ürün kısa sürede bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün dayanıklılığı hakkında bilgi ekleyin; 'Ürün kısa sürede bozulma riski taşımaktadır'."
+    }
+  ]
+}

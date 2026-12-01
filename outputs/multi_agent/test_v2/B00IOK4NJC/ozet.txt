@@ -1,0 +1,10 @@
+ASIN:         B00IOK4NJC
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 2, 3 | sayfa iddiası: "Cole Haan's innovative Grand.OS technology keeps you comfortable from desk to dinner"
+ana_risk:     Sayfa, 'Cole Haan's innovative Grand.OS technology keeps you comfortable from desk to dinner' iddiasında bulunuyor, ancak müşteriler kalite beklentisinin karşılanmadığını belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite ile ilgili daha net bilgi verin; ürünün dayanıklılığı ve konforu hakkında detay ekleyin.
+      sayfa: "Cole Haan's innovative Grand.OS technology keeps you comfortable from desk to dinner" | müşteri: Kalite beklentiyi karşılamıyor; Yorum 2, 3

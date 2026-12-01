@@ -1,0 +1,16 @@
+ASIN:         B01LX2CCVG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 6 | sayfa iddiası: 'Note: We have improved our material and size, if you have have big chest, size up would be better'
+  - Malzeme: yorum 2, 13 | sayfa iddiası: 'Material: Cotton + Polyester, wear soft, breathe freely and durable, casual plaid shirts for women'
+  - Görsel: yorum 4, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden kalıbı ile ilgili iddia var, ancak birçok müşteri ürünün çok küçük geldiğini belirtiyor; kumaş kalitesi ile ilgili de şikayetler mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük olduğu bilgisi eklenmeli; 'Beden kalıbı küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'Note: We have improved our material and size, if you have have big chest, size up would be better' | müşteri: Yorum 1, 6: Çok küçük geldi
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verilmeli; 'Kumaş kalitesi düşük, dikkatli yıkama önerilir.'
+      sayfa: 'Material: Cotton + Polyester, wear soft, breathe freely and durable, casual plaid shirts for women' | müşteri: Yorum 2, 13: Kumaş kalitesi düşük
+  - [Görsel | ekle] Ürün fotoğraflarının gerçek ürünü yansıtması gerektiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 10: Fotoğraftaki görünümden farklı

@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "This Cute Set is an Adult Size. One Size Fits Most.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Shake that Tail Feather! The Fluffy Black Tail and Soft Flexible Headband Ears are a Cute Nod to Bunnies Everywhere",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Dress Up as a Sexy Bunny in This Five Piece Black and Pink Bunny Set.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Slip on the Wristbands and Black Collar with the Pink Bow Tie Ribbon for an Evening of Fun Under the Stars",
+      "iddia_turu": "genel"
+    }
+  ]
+}

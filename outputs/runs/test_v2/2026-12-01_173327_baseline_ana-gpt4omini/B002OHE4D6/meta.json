@@ -1,0 +1,30 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'information not available'",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'information not available'",
+    "tek konu kuralı: yorum 12 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 15 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 12 hem Dayanıklılık hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 6 hem Dayanıklılık hem Malzeme için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'information not available'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'information not available'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'information not available'",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'information not available'",
+    "tek konu kuralı: yorum 12 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 15 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 12 hem Dayanıklılık hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 6 hem Dayanıklılık hem Malzeme için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'information not available'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'information not available'"
+  ],
+  "parent_asin": "B002OHE4D6",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 17.715,
+  "time": "2026-12-01T15:09:39+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Active Battery Life: 6+ Hours. Stand By Time: 120+ Hours"
+    }
+  ],
+  "ana_risk": "Sayfa, 6+ saat pil ömrü iddiasında bulunuyor ancak kullanıcılar kötü pil ömrü ve bağlantı sorunları yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Active Battery Life: 6+ Hours. Stand By Time: 120+ Hours",
+      "musteri_deneyimi": "Yorum 1, 4: Kötü pil ömrü ve Bluetooth bağlantısı sorunları yaşıyorum.",
+      "islem": "değiştir",
+      "duzeltme": "Pil ömrü ve bağlantı sorunları hakkında daha net bilgi ver."
+    }
+  ]
+}

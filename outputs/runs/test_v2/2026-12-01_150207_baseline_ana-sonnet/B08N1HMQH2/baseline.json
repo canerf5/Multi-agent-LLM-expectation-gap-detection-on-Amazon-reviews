@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler kazağın etiket bedeninden çok daha küçük gelip daha büyük beden gerektirdiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Kazak etiket bedeninden çok küçük geliyor (3XL, XL gibi fit ediyor; Large, XXS gibi oturuyor).",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp dar/küçük geliyor; normal bedeninizden daha büyük beden almanız önerilir.' Ayrıca bedenlere göre ölçü tablosunu ekle."
+    }
+  ]
+}

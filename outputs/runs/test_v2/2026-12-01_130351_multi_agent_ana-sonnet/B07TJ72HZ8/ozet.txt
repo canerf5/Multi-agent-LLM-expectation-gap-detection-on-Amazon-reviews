@@ -1,0 +1,10 @@
+ASIN:         B07TJ72HZ8
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada pedlerin dayanıklılığı konusunda bilgi yok; müşteriler pedlerin birkaç yıkama veya kısa kullanım sonrası parçalanıp topaklandığını ve dağıldığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Pedlerin yıkamada parçalanıp topaklanabildiğini belirten bir uyarı ve yıkama/bakım talimatı ekle (ped bölgesi için nasıl yıkanacağı ve yıkama sayısına dair kullanım ömrü bilgisi dahil).
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4: Pedler/dolgu birkaç yıkama veya kısa kullanım sonrası parçalanıyor, topaklanıyor ve dağılıyor; ürün sezonu çıkarmıyor.

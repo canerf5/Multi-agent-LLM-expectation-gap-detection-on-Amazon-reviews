@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        8
+      ],
+      "sayfa_iddiasi": "DEF LEPPARD LOGO T SHIRT"
+    }
+  ],
+  "ana_risk": "Sayfa \"100% Cotton\" derken müşteriler kumaşı çok ince, içi görünen, kaşındıran ve pamuk gibi hissettirmeyen bir kumaş olarak yaşıyor; ayrıca fotoğrafta görünmeyen parlak marka/telif yazıları ve logo altı küçük yazılar çıkıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Yorum 2, 6, 7: Kumaş çok ince, içi görünüyor, ucuz hissi veriyor, kaşındırıyor ve pamuk gibi değil.",
+      "islem": "değiştir",
+      "duzeltme": "\"100% Cotton\" ifadesinin yanına kumaş kalınlığı/gramajı bilgisini ekle ve \"kumaş ince ve hafiftir, içi görünebilir\" uyarısı yaz."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "DEF LEPPARD LOGO T SHIRT",
+      "musteri_deneyimi": "Yorum 4, 8: Fotoğrafta görünmeyen parlak marka/telif yazısı ve logonun altında küçük yazılar var, ürün görseldekinden farklı.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün fotoğraflarını logonun altındaki küçük yazıları ve parlak marka/telif yazısını gösterecek şekilde güncelle ve açıklamaya bu yazıların varlığını not et."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+ASIN:         B08WX171J1
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 8 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 6, 7 | sayfa iddiası: 'Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.'
+  - Dayanıklılık: yorum 2, 6, 7 | sayfa iddiası: 'TPU firm ground outsole offers plenty of traction and a comfortable fit under the foot.'
+  - Malzeme: yorum 11 | sayfa iddiası: 'Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.'
+ana_risk:     Sayfa, ürünün dayanıklılığı ve kalitesi hakkında somut iddialarda bulunuyor; ancak müşteriler, ürünün kalitesiz olduğunu ve kısa sürede bozulduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden ölçüleri hakkında daha net bilgi ver; 'Bu ürün normalden büyük kalıp.' gibi bir not ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5, 8: Bedenler yanlış ölçülendirilmiş, büyük geliyor.
+  - [Kalite | değiştir] Kalite ile ilgili iddiayı gözden geçir ve daha gerçekçi bir ifade kullan.
+      sayfa: 'Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.' | müşteri: Yorum 6, 7: Ürün kalitesiz, kısa sürede bozuluyor.
+  - [Dayanıklılık | değiştir] Dayanıklılık ile ilgili iddiayı gözden geçir ve daha gerçekçi bir ifade kullan.
+      sayfa: 'TPU firm ground outsole offers plenty of traction and a comfortable fit under the foot.' | müşteri: Yorum 2, 6, 7: Ürün dayanıklı değil, kısa sürede bozuluyor.
+  - [Malzeme | değiştir] Malzeme ile ilgili iddiayı gözden geçir ve daha kaliteli bir malzeme kullanıldığına dair bilgi ver.
+      sayfa: 'Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.' | müşteri: Yorum 11: Kullanılan malzeme kalitesiz, plastik gibi.

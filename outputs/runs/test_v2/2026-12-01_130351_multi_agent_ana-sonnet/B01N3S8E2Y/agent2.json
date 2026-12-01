@@ -1,0 +1,33 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden çok küçük geliyor; en büyük veya 2-3 beden büyük sipariş edilse de dar kalıyor, beden tablosu hatalı",
+      "yorum_numaralari": [
+        1,
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden uymadı, beden yanlış (yön belirtilmemiş)",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "V yaka altındaki kapak kısmı içeri sokulmak zorunda, kol çaprazları ve dikişler kötü duruyor, dikişin düzeltilmesi gerekiyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

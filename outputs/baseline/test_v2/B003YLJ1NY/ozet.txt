@@ -1,0 +1,16 @@
+ASIN:         B003YLJ1NY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Eksik Bilgi
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'The contoured ankle and high Spanish cut round toe boot comes with fixed elastic laces.'
+  - Kalite: yorum 3 | sayfa iddiası: 'Made with super soft premium leather, these boots offer elegance and traditional styling of a custom made boot.'
+  - Eksik Bilgi: yorum 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalıp ile ilgili sorunlar var; sayfada uygun beden bilgisi yok.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden ölçüleri ve kalıp bilgisi ekleyin; 'Bacak kısmı dar, kalıp uygun değil' notunu belirtin.
+      sayfa: 'The contoured ankle and high Spanish cut round toe boot comes with fixed elastic laces.' | müşteri: Yorum 1, 2: Bacak kısmı dar, kalıp uygun değil.
+  - [Kalite | değiştir] Fermuar kalitesi hakkında uyarı ekleyin; 'Fermuarlar işlevsel değil, dikkatli olun'.
+      sayfa: 'Made with super soft premium leather, these boots offer elegance and traditional styling of a custom made boot.' | müşteri: Yorum 3: Fermuar kalitesiz, işlevsel değil.
+  - [Eksik Bilgi | ekle] Beden ölçüleri için bir tablo ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4: Beden ölçüleri hakkında bilgi yok.

@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Polyester+Cotton, Machine / hand washable",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "featured with all over cute cartoon pattern, Reindeer, Santa Claus, Wreath, Snowflake, etc.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Please read the size chart in the pictures in order to choose your own size!",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "lightweight and comfortable,no fading,not easy pilling!",
+      "iddia_turu": "genel"
+    }
+  ]
+}

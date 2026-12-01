@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size 2T pajama set comes with size 3/4 slipper, size 3T comes with size 5/6 slipper, size 4T comes with size 7/8 slipper, size 5T comes with a size 9/10 slipper, and size 6 pajama set comes with size 11/12 slipper.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "fun design featuring Skye the aerial rescue dog, as well as her friends Everest the husky and Rubble the construction dog",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "soft cotton fabric",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B08NGLWQ26
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 10, 11, 13 | sayfa iddiası: 'These slippers feature inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.'
+  - Dayanıklılık: yorum 1, 9, 12 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 4, 5, 7, 14, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden kalıbı ile ilgili doğru ölçü bilgisi veriyor ancak müşteriler yanlış beden gönderimi ve kalıbın küçük olduğunu belirtiyor; ayrıca kalite ile ilgili şikayetler de mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden seçiminde daha net bilgi verin; 'Küçük geliyor, bir beden büyük almanız önerilir.' ifadesini ekleyin.
+      sayfa: 'These slippers feature inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.' | müşteri: Yorum 2, 6, 10, 11, 13: Küçük geliyor, yanlış beden gönderimi.
+  - [Dayanıklılık | ekle] Ürün sayfasına 'İç astar dayanıklılığı ile ilgili bilgi ekleyin.' yazın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 9, 12: İç astar her seferinde çıkıyor.
+  - [Kalite | ekle] Ürün sayfasına 'Kalite ile ilgili daha fazla bilgi ekleyin.' yazın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 7, 14, 15: Kalite olarak bekleneni karşılamıyor, ucuz hissettiriyor.

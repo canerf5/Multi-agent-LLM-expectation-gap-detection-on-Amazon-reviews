@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, kupa bedeni ve ölçü hakkında bilgi vermiyor ancak müşteriler kupa bedeninin küçük geldiğini ve bir inç kısa olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Kupa bedeni küçük geliyor ve bir inç kısa geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Kupa bedeni ölçüsü hakkında bilgi ekleyin; 'Kupa bedeni küçük gelmektedir, bir beden büyük almanız önerilir.'"
+    }
+  ]
+}

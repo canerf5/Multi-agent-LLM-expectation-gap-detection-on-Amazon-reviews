@@ -1,0 +1,10 @@
+ASIN:         B06XSHJB4G
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'Comfortable and high quality'
+ana_risk:     Ürün kalitesi iddiası var, ancak müşteriler ürünün ilk günden itibaren hasar gördüğünü belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrol süreçlerini gözden geçirin ve ürün açıklamasını 'ilk günden itibaren hasar görme riski var' şeklinde güncelleyin.
+      sayfa: 'Comfortable and high quality' | müşteri: Yorum 1, 4: Ürün ilk günden itibaren hasar gördü.

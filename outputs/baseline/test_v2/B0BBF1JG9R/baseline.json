@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        7,
+        14
+      ],
+      "sayfa_iddiasi": "Elastic waistband with adjustable internal drawstring for a custom fit."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "This chino short has comfortable lightweight cotton twill fabric with a flat front design, perfect for fishing, beach, golf, summer activities casual occasions and everyday wear."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "Everyday made better: We listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesinin yüksek olduğunu ve uygun bir beden ayarlaması yapılabileceğini vaat ediyor; ancak müşteriler kalitenin düşük olduğunu ve bedenlerin beklenenden büyük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Elastic waistband with adjustable internal drawstring for a custom fit.",
+      "musteri_deneyimi": "Yorum 4, 7, 14: Bedenler beklenenden büyük ve kalıp garip.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin kalıbının büyük olduğunu belirtin; 'Bedenler normalden büyük, bir beden küçük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "This chino short has comfortable lightweight cotton twill fabric with a flat front design, perfect for fishing, beach, golf, summer activities casual occasions and everyday wear.",
+      "musteri_deneyimi": "Yorum 2, 4, 11, 12: Kumaş kalitesi düşük ve ince.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesinin düşük olduğunu belirtin; 'Kumaş ince ve kalitesizdir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Everyday made better: We listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.",
+      "musteri_deneyimi": "Yorum 2, 3, 11, 14: Ürün kalitesi düşük ve dayanıklılığı yetersiz.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili iddiaları gözden geçirin; 'Ürün kalitesi ve dayanıklılığı hakkında daha net bilgi verin.'"
+    }
+  ]
+}

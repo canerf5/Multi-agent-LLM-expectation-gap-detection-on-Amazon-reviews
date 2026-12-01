@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "Material: Polyester. Soft hand-feel, moderate thickness, neither too thick nor too thin."
+    }
+  ],
+  "ana_risk": "Malzeme iddiası var, ancak müşteriler cebin kumaşının çok kalın ve rahatsız olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: Polyester. Soft hand-feel, moderate thickness, neither too thick nor too thin.",
+      "musteri_deneyimi": "Yorum 1, 3: Cebin kumaşı çok kalın ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalınlığı hakkında daha net bilgi verin; 'Cebin kumaşı rahatsız edici kalınlıkta olabilir' notunu ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "Please refer to the last image or the size measurement below before ordering."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "Comfortable and Breathable to wear."
+    }
+  ],
+  "ana_risk": "Beden ve kalıp iddiası var, ancak müşteriler ürünün dar ve küçük olduğunu belirtiyor; kalite ile ilgili ciddi sorunlar yaşanıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please refer to the last image or the size measurement below before ordering.",
+      "musteri_deneyimi": "Yorum 3: Ürün, 0 beden için tasarlanmış gibi; büyük beden almasına rağmen uymadı.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin daha net ve açıklayıcı bir şekilde belirtilmesi."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 6, 7: Ürün kalitesi çok düşük; dikişler kötü, kumaşta yırtıklar var.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında daha fazla bilgi ekleyin; örneğin, 'Ürün ilk kullanımda dikkatli kullanılmalıdır.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Comfortable and Breathable to wear.",
+      "musteri_deneyimi": "Yorum 2: Ürün şeffaf ve altına bir şey giymeden giyilemez.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın şeffaf olduğu ve altına bir slip giyilmesi gerektiği bilgisi eklenmeli."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "78% Nylon, 22% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Double-knit fabric on back wings for smoothing",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "strapless bra featuring patterned sheer inset at the center front",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Innovative silicone application on back, elastic, and wire channel keep this unlined full figure strapless bra in place all day giving weightless support.",
+      "iddia_turu": "somut"
+    }
+  ]
+}

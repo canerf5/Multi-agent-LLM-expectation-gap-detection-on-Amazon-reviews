@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, %100 deri iddiasında bulunuyor ancak müşteriler kötü kalitede deri ile ilgili şikayet ediyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Yorum 1, 7: Kötü kalitede deri.",
+      "islem": "değiştir",
+      "duzeltme": "Deri kalitesinin yüksek olduğu bilgisi eklenmeli."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 8: Beden küçük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Bedenin küçük geldiğine dair bir uyarı eklenmeli; 'Bir beden büyük almanız önerilir'."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "NB DRY fast-drying technology pulls moisture away from your body to help you work out with ease",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "lightweight woven shell",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "fitted inner short with moisture-wicking NB DRYx",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Athletic fit designed to rise close to your body and skim the hip and thigh —perfect for active movement with a fit that’s not too tight",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "finished with a print and reflective details",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Drawcord closure for snug, secure fit while working out",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Viscose",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fits sizes 2-12.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "One Size Fits Most – The tie front sweater stretch to fit.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "the open front cardigan is made from delicate material that may snag if not handled with extra love and care.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "this lightweight mesh knit evening shrug folds down to a compact fit in your purse size that will never wrinkle.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Hand crafted in the artisan style in Bali, where we have a fair trade family style relationship with our clothing artisans, whom we've worked with for over 20 years.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

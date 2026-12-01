@@ -1,0 +1,10 @@
+ASIN:         B0C96SM2W9
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3 | sayfa iddiası: 'Indestructible Steel Toe Sneakers'
+ana_risk:     Sayfa "Indestructible Steel Toe Sneakers" diyor, ancak müşteriler tabanın birkaç haftada dağıldığını (tabanlık parçalanması) ve ayakkabının kısa sürede yıprandığını/yırtıldığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | kaldır] Başlıktaki "Indestructible" ifadesini kaldır; yerine tabanlığın ve taban dikişinin uzun süreli kullanımda aşınabileceğini belirten gerçekçi bir ifade ekle, tabanlık değiştirilebilir olduğunu belirt.
+      sayfa: 'Indestructible Steel Toe Sneakers' | müşteri: Yorum 2, 3: Tabanlık iki hafta içinde parçalandı; birkaç kullanımdan sonra konfor azaldı, sol ayakkabı alttan yırtılmaya başladı.

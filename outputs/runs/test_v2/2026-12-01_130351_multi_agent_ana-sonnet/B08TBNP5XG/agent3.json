@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Protect your child,safe to walk in daily life."
+    }
+  ],
+  "ana_risk": "Sayfa genel olarak \"Protect your child,safe to walk in daily life.\" diyor, ancak müşteriler ürünün ucuz göründüğünü, işçiliğinin kötü ve yapıştırılmış gibi olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Protect your child,safe to walk in daily life.",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün ucuz görünüyor, işçilik kötü, yapıştırılmış gibi duruyor.",
+      "islem": "değiştir",
+      "duzeltme": "Genel koruma ve güvenlik vurgusunu kaldırıp yerine ürünün gerçek yapısını anlatan ifade yaz: taban yapıştırmalı birleşim, mikrofiber deri üst yüzey; ürün fotoğraflarına taban ve dikiş birleşimini gösteren yakın çekim ekle."
+    }
+  ]
+}

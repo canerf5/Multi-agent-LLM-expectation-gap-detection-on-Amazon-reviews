@@ -1,0 +1,13 @@
+ASIN:         B07PXPC1X3
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 3 | sayfa iddiası: "Hand Crafted - Bloch's tights were hand-crafted in the USA, not mass produced somewhere overseas, so you know you're getting the best in quality fashion."
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, el yapımı yüksek kalite iddiasında bulunuyor ancak müşteriler ürünün çabuk yırtıldığını ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Ürün kalitesinin yüksek olduğunu vurgulayan ifadeyi gözden geçirerek, dayanıklılık ve yırtılma konusundaki sorunları ele al.
+      sayfa: "Hand Crafted - Bloch's tights were hand-crafted in the USA, not mass produced somewhere overseas, so you know you're getting the best in quality fashion." | müşteri: Yorum 1, 3: Ürün kalitesi düşük, çabuk yırtılıyor ve lekeleniyor.
+  - [Beden/Kalıp | ekle] Beden ölçüleri hakkında daha net bilgi vererek, 'dar kalıp' uyarısını ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4: Beden ölçüsü yanıltıcı, dar geliyor.

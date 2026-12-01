@@ -1,0 +1,51 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "Shaft measures approximately 11\" from arch"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        5,
+        8,
+        9,
+        15
+      ],
+      "sayfa_iddiasi": "All Terrain Grip outsole provides a specific lug pattern for ideal traction"
+    }
+  ],
+  "ana_risk": "Beden ve kalıp iddiası var, ancak birçok müşteri ayakkabıların küçük olduğunu ve rahat olmadığını belirtiyor; ayrıca dayanıklılık iddiası var ama kar birikimi nedeniyle kayganlık ve güvenlik sorunları yaşanıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Shaft measures approximately 11\" from arch",
+      "musteri_deneyimi": "Yorum 2, 3, 6, 7, 10, 11, 13: Ayakkabılar çok küçük ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Kalıp dar, bir beden büyük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "All Terrain Grip outsole provides a specific lug pattern for ideal traction",
+      "musteri_deneyimi": "Yorum 4, 5, 8, 9, 15: Kar birikimi nedeniyle kaygan ve tehlikeli.",
+      "islem": "değiştir",
+      "duzeltme": "Kar ve karlı zeminlerde kullanım için dikkatli olunması gerektiğini belirten bir uyarı ekle."
+    }
+  ]
+}

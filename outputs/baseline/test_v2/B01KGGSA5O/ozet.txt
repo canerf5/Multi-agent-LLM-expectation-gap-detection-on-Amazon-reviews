@@ -1,0 +1,13 @@
+ASIN:         B01KGGSA5O
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: '100% Cotton'
+ana_risk:     Sayfa, ürünün bedeninin doğru olmadığını ve kumaşın kalitesinin düşük olduğunu iddia etmiyor; ancak müşteriler bu konularda ciddi şikayetler bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden kalıbının büyük veya küçük olabileceğine dair uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: Bedenler büyük veya küçük geliyor.
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi verin; 'Bazı kullanıcılar kumaşın sert olduğunu belirtmiştir.' gibi bir not ekleyin.
+      sayfa: '100% Cotton' | müşteri: Yorum 2, 3: Kumaş kalitesi kötü, kaşındırıyor.

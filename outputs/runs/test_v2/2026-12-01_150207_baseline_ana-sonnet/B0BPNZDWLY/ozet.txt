@@ -1,0 +1,10 @@
+ASIN:         B0BPNZDWLY
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 3, 4 | sayfa iddiası: '100% Synthetic'
+ana_risk:     Sayfa yalnızca malzeme bilgisi olarak "100% Synthetic" ifadesini veriyor ve dayanıklılık hakkında bir söz vermiyor; müşteriler ise ayakkabının kısa süre kullanımdan sonra yanlardan ve burun bölgesinden yırtılıp söküldüğünü bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya üst kumaşın yapısını ve dikiş/burun bölgesinin dayanıklılığına dair bilgiyi ekle; yoğun veya iş ortamında kullanımda yan ve burun bölgelerinde yıpranma/yırtılma bildirildiğini belirten kullanım notu koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4: Kısa süre kullanımdan sonra ayakkabı yanlardan ve burun bölgesinden yırtılmaya, sökülmeye başlıyor.

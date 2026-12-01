@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        9
+      ],
+      "sayfa_iddiasi": "PERFECT FIT: Medium width and true to size"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"Medium width and true to size\" ve \"100% Leather\" diyor, ancak müşteriler ayakkabının küçük/dar geldiğini, malzemenin yumuşak olmayıp ucuz ve çabuk aşınan türde olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "PERFECT FIT: Medium width and true to size",
+      "musteri_deneyimi": "Yorum 3, 9: Ayakkabı küçük geliyor, burun kısmı dar olduğu için rahatsız ediyor ve bir beden büyük alınırsa da bol kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"True to size\" ifadesini kaldır; \"Kalıp küçük ve burun kısmı dar gelebilir, bir beden büyük almanız önerilebilir\" notunu ekle ve burun genişliğini belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Yorum 2, 10, 11: Malzeme ucuz görünüyor, yumuşak ve esnek bir deri hissi vermiyor, burun ve taban ilk günde aşınıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Derinin türünü ve yüzey işlemini (süet) net yaz, derinin dokusu ile sertliğini tarif et ve yakın çekim malzeme görseli ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 5: Yeni ayakkabıda çizik ve çizgi izi var, genel kalite beklentiyi karşılamıyor.",
+      "islem": "ekle",
+      "duzeltme": "Yüzey ve süet dokusunda doğal çizgi ve iz olabileceğini belirten bir uyarı ekle; ayrıca ürünün yakın çekim detay görsellerini ekle."
+    }
+  ]
+}

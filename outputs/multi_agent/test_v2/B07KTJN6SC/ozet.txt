@@ -1,0 +1,10 @@
+ASIN:         B07KTJN6SC
+gap_var:      Evet
+gap_tipleri:  Renk
+seviye:       Orta
+gerekçeler:
+  - Renk: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, malzeme ile ilgili iddialar sunarken, müşteriler ürünün renk uyumu konusunda sorunlar yaşıyor.
+öneriler:
+  - [Renk | ekle] Ürünün renk seçenekleri hakkında daha net bilgi verin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Renk fotoğraftakinden farklı, çok parlak pembe geldi.

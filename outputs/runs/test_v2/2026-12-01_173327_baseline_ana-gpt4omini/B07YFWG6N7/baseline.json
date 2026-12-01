@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbı ve dayanıklılık hakkında bilgi vermiyor; müşteriler kalıbın küçük olduğunu ve fermuarların dayanıklı olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3: Kalıp küçük; bir beden büyük almak zorunda kaldım.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp küçük; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Fermuarlar dayanıklı değil; 6 ay içinde kırılıyor.",
+      "islem": "ekle",
+      "duzeltme": "Fermuarların dayanıklılığı hakkında bilgi verin; zayıf olduğu belirtiliyor."
+    }
+  ]
+}

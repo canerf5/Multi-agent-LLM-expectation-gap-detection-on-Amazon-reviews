@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının 1,5–2 numara küçük geldiğini ve 12 numaranın 10–10,5 gibi oturduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Ayakkabı 1,5–2 numara küçük geliyor; 12 numara 10–10,5 gibi oturuyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalıp uyarısı ekle: \"Kalıp dar/küçük; 1,5–2 numara büyük almanız önerilir.\" Ayrıca beden tablosuna bu kalıp farkını not olarak yaz."
+    }
+  ]
+}

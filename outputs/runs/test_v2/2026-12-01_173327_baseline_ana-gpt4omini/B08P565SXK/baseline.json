@@ -1,0 +1,66 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        6,
+        7,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "Classic Fit is similar to a Relaxed or Regular Fit."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        8,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        4,
+        9,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Classic Fit' iddiasında bulunuyor; ancak müşteriler, bedenin uyumsuzluğu ve kalitenin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Classic Fit is similar to a Relaxed or Regular Fit.",
+      "musteri_deneyimi": "Yorum 5, 6, 7, 11, 14: Kollar çok kısa ve beden uyumsuzluğu var.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden uyumu hakkında daha net bilgi ver; 'Kalıp, standart beden ölçülerine göre tasarlanmıştır; ancak bazı kullanıcılar için uyumsuzluk yaşanabilir.' gibi bir not ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 8, 13: Kumaş kalitesi ince ve polyester gibi hissediliyor.",
+      "islem": "ekle",
+      "duzeltme": "Kumaş kalitesi hakkında bilgi ekle; 'Kumaş, hafif Supima pamuk olup, bazı kullanıcılar tarafından ince bulunabilir.' gibi bir not ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 9, 12, 15: Ürün kalitesi düşük, dikişler kötü, iade süreci zor.",
+      "islem": "ekle",
+      "duzeltme": "Kalite kontrol süreçleri hakkında bilgi ekle; 'Ürünlerimiz, kalite standartlarına uygun olarak üretilmektedir; herhangi bir sorun yaşarsanız, iade sürecimiz kolaydır.' gibi bir not ekle."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B08YRY3TTC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 7 | sayfa iddiası: 'Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility.'
+ana_risk:     Sayfa, 'Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility.' iddiasında bulunuyor ancak müşteriler kumaşın beklenenden farklı olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında 'normalden bir beden büyük almanız önerilir' ifadesini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 5: Küçük geldi, yanlış kalıp.
+  - [Malzeme | değiştir] Kumaş içeriği hakkında daha net bilgi verin; 'Kumaş polyester ve spandeks karışımıdır' ifadesini ekleyin.
+      sayfa: 'Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility.' | müşteri: Yorum 3, 7: Kumaş beklenenden farklı, spandeks var.

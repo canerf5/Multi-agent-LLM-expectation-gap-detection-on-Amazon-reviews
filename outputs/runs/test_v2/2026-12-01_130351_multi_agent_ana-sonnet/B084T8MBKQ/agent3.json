@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Premium long lasting flexible outsole"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"Premium long lasting flexible outsole\" diyerek uzun ömür vaat ederken müşteriler ayakkabının iki kullanımda ya da birkaç ayda parçalandığını yaşıyor; ayrıca kalıbın dar ve küçük olduğu konusunda sayfada bu konuda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Premium long lasting flexible outsole",
+      "musteri_deneyimi": "Yorum 1, 2: Ayakkabı çok kısa sürede (iki kullanım, birkaç ay) parçalanıyor, ayrılıyor",
+      "islem": "değiştir",
+      "duzeltme": "\"Premium long lasting\" ifadesini kaldırıp tabanın malzemesini ve kullanım amacını (günlük hafif kullanım gibi) doğru şekilde belirten nötr bir ifade yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5, 6, 7: Kalıp dar ve küçük geliyor, bir buçuk beden büyük almak gerekiyor; geniş ayaklara olmuyor, ayağa girmiyor",
+      "islem": "ekle",
+      "duzeltme": "Beden bölümüne \"Kalıp dardır ve küçük gelir; bir buçuk beden büyük almanız önerilir; geniş ayaklar için uygun değildir\" uyarısını ekle."
+    }
+  ]
+}

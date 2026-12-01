@@ -1,0 +1,10 @@
+ASIN:         B0BPNZDWLY
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, dayanıklılık hakkında bilgi vermiyor ancak kullanıcılar ayakkabıların bazı bölgelerinde yırtılma ve parçalanma sorunları yaşadıklarını belirtiyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürün sayfasında dayanıklılık ile ilgili bilgi ekleyin; 'Ürünün dayanıklılığı hakkında daha fazla bilgi verilecektir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4: Ayakkabılar bazı bölgelerde yırtılmaya başladı, bir kullanımda parçalanmaya başladı.

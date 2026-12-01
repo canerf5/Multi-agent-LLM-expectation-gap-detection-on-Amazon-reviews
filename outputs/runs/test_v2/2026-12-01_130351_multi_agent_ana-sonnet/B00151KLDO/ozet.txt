@@ -1,0 +1,10 @@
+ASIN:         B00151KLDO
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 6, 7 | sayfa iddiası: 'Since 1989, Chaco has been creating great fitting product that outlast the competition'
+ana_risk:     Sayfa Chaco'nun 'great fitting' ürünler yaptığını söylüyor, ancak müşteriler sandaletin dar ve kısa geldiğini, normal numaradan küçük kaldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel 'great fitting' ifadesinin yanına kalıp uyarısı ekle: 'Kalıp dar ve kısa; normal numaranızdan yarım veya bir numara büyük almanız önerilir.'
+      sayfa: 'Since 1989, Chaco has been creating great fitting product that outlast the competition' | müşteri: Yorum 1, 5, 6, 7: Ayakkabı dar ve kısa geliyor, normal numaradan küçük kalıyor; yarım veya bir numara büyük alınması gerekiyor.

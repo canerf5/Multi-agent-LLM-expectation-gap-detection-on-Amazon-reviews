@@ -1,0 +1,57 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Şort beklenenden büyük/bol geliyor, bedene göre çok geniş",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş kalitesiz, ucuz ve pürüzlü/kaba hissettiriyor",
+      "yorum_numaralari": [
+        3,
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftakine benzemiyor (görünüm ve uzunluk modelden farklı)",
+      "yorum_numaralari": [
+        2,
+        3,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Düğmeler kırık geldi veya aralıkları/yerleşimi hatalı (üst düğme diğerlerinden yüksek)",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Belin yüksek olması boy kısalığına bağlı, kullanıcı kendi boyuna bağlıyor (kişisel durum)",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

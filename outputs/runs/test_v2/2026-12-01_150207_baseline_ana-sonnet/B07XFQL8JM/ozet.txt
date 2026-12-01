@@ -1,0 +1,13 @@
+ASIN:         B07XFQL8JM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 7 | sayfa iddiası: 'Different size options, S, M, L, XL, XXL are available for customers.'
+  - Kalite: yorum 8, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa yalnızca S-XXL beden seçeneklerini sıralayıp beden tablosu için görsele yönlendirirken müşteriler ürünün küçük geldiğini ve (2X dahil) dar olduğunu söylüyor; ayrıca sayfada baskı yerleşimi hakkında bilgi yok ve müşteriler baskının ortalanmadığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden bilgisi yanına 'Kalıp küçük gelmektedir; bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'Different size options, S, M, L, XL, XXL are available for customers.' | müşteri: Yorum 1, 2, 4, 7: Ürün küçük geliyor, bedene uygun değil; 2X ve Large alanlar bile dar buluyor.
+  - [Kalite | ekle] Sayfaya gerçek ürün üzerinde baskının konumunu gösteren net bir görsel ve baskı yerleşimi hakkında açıklama ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 8, 10: Gelen üründe baskı/grafik ortada değil, yana kaymış.

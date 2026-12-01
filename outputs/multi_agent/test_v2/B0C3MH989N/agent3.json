@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        1
+      ],
+      "sayfa_iddiasi": "Super lightweight fit for comfort."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada 'Super lightweight fit for comfort.' iddiası var, ancak müşteriler ürünün kalitesinin düşük olduğunu ve rahat olmadığını belirtiyor; ayrıca ürün açıklamasında kaç adet olduğu bilgisi yok.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Super lightweight fit for comfort.",
+      "musteri_deneyimi": "Yorum 4, 1: Ürün kalitesi düşük, rahat değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesinin düşük olduğunu belirtin ve daha fazla bilgi verin."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Açıklamada kaç adet olduğu yazmıyordu.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına kaç adet olduğu bilgisini ekleyin."
+    }
+  ]
+}

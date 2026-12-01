@@ -1,0 +1,22 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Very poor quality — This shoe was so cheaply made.'",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Made of cheap material.'",
+    "tek konu kuralı: yorum 12 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 5 hem Kalite hem Malzeme için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Very poor quality — This shoe was so cheaply made.'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Made of cheap material.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 12 hem Kalite hem Malzeme için sayılmış",
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "parent_asin": "B07CQL7KR2",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 17.97,
+  "time": "2026-12-01T15:04:40+00:00"
+}

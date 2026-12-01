@@ -1,0 +1,14 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Sherpa Fleece Knit",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "genel"
+    }
+  ]
+}

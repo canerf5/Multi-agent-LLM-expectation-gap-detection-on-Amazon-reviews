@@ -1,0 +1,75 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Taban birkaç gün–birkaç ay kullanımda topuktan/deriden ayrılıyor veya sökülüyor",
+      "yorum_numaralari": [
+        3,
+        8,
+        10,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban/ara taban sert, plastik gibi, esnemiyor, yastıklama yetersiz; ayakları ağrıtıyor, rahatsız",
+      "yorum_numaralari": [
+        2,
+        4,
+        7,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı eskisine göre daha dar geliyor, burun kısmı sıkıyor",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "2E genişlik beklenenden çok daha geniş (4E gibi) geliyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ayakkabı dikişlerinden sökülüyor, 9 ayda 3 çift",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ayakkabı iddia edilenin aksine gerçek deri değil; ayrıca orijinal modele göre sağlam değil",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kemer (arch) desteği yok; Endonezya'da üretim nedeniyle değiştiği düşünülüyor",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

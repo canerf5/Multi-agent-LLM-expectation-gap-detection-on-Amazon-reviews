@@ -1,0 +1,10 @@
+ASIN:         B003YLJ1NY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Elastic panel offers great comfort and fit.'
+ana_risk:     Sayfa 'Elastic panel offers great comfort and fit.' diyerek rahat ve uygun bir kalıp vaat ederken, müşteriler baldır kısmının dar olduğunu ve botların baldıra sığmadığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Uyum iddiasını yumuşat ve 'Baldır kısmı dardır; kalın baldırlı kullanıcılar için uygun olmayabilir, ince bacaklara uygundur' uyarısını ekle; baldır çevresi ölçüsünü sayfaya ekle.
+      sayfa: 'Elastic panel offers great comfort and fit.' | müşteri: Yorum 1, 2: Botun baldır kısmı dar, kalın baldırlara sığmıyor; sadece ince bacaklara uygun.

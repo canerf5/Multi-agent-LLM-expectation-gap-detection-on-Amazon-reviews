@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık",
+    "Renk"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        11
+      ],
+      "sayfa_iddiasi": "We manufacture our tees to be the best super soft high quality shirts."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability."
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability."
+    }
+  ],
+  "ana_risk": "Sayfa genel olarak en iyi, yüksek kaliteli, canlı renkli ve kalıcı dayanıklılıkta tişörtler vaat ediyor; müşteriler ise yan dikişlerin bükük geldiğini, yıkamadan sonra tişörtün çekip küçüldüğünü ve rengin görseldekinden farklı (kırmızı) geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "We manufacture our tees to be the best super soft high quality shirts.",
+      "musteri_deneyimi": "Yorum 1, 11: Yan dikişler bükülmüş geliyor; biri öne, biri arkaya kayıyor.",
+      "islem": "kaldır",
+      "duzeltme": "'best super soft high quality shirts' gibi genel üstünlük ifadesini sayfadan kaldır; yerine ürüne özgü, doğrulanabilir üretim bilgisi yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability.",
+      "musteri_deneyimi": "Yorum 4, 14, 15: Yıkama sonrası tişört çekiyor, şekli bozuluyor ve küçülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "'lasting durability' ifadesini kaldır; yıkama sonrası çekme olabileceği uyarısını ekle ve bu nedenle bir beden büyük alınmasını öner."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability.",
+      "musteri_deneyimi": "Yorum 8, 9: Ürün kırmızı geliyor; görseldeki bordo/rustik renk değil.",
+      "islem": "değiştir",
+      "duzeltme": "'vibrant colors' genel ifadesi yerine ürünün gerçek rengini adıyla yaz ve fotoğrafı gerçek rengi yansıtacak şekilde güncelle; ekranlarda renk farkı olabileceğini belirt."
+    }
+  ]
+}

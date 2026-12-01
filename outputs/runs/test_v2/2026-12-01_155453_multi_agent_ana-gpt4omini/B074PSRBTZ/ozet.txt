@@ -1,0 +1,13 @@
+ASIN:         B074PSRBTZ
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: '52% Polyester, 34% Viscose, 12% Nylon, 2% Spandex'
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'features comfort toe seams, reinforced toes and the trusted craftsmanship of the GOLDTOE brand.'
+ana_risk:     Sayfa, malzeme kalitesi olarak %52 polyester, %34 viskon, %12 naylon ve %2 spandeks içerdiğini belirtirken, müşteriler ürünün çok ince olduğunu belirtiyor; ayrıca kalite iddiası olan dikişlerin açılması da şikayet konusu.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesinin ince olduğu bilgisini ekleyin.
+      sayfa: '52% Polyester, 34% Viscose, 12% Nylon, 2% Spandex' | müşteri: Yorum 1, 4: Çok ince geldi
+  - [Kalite | değiştir] Dikişlerin kalitesi hakkında daha net bilgi verin.
+      sayfa: 'features comfort toe seams, reinforced toes and the trusted craftsmanship of the GOLDTOE brand.' | müşteri: Yorum 2, 3: Kötü kalite, dikişler açılıyor

@@ -1,0 +1,10 @@
+ASIN:         B001AS8VOS
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 5 | sayfa iddiası: 'Ariat works with global suppliers to develop new materials that are lighter, cooler, and more durable than anything in the market.'
+ana_risk:     Sayfa malzemelerin piyasadaki her üründen daha dayanıklı olduğunu vaat ederken, müşteriler botların birkaç ay içinde bozulduğunu (kanca sökülmesi, taban ayrılması, bir buçuk ay dayanması) bildiriyor.
+öneriler:
+  - [Dayanıklılık | kaldır] Sayfadaki 'more durable than anything in the market' iddiasını kaldır; dayanıklılık vaadini ölçülebilir bir bilgiye (ör. taban ve kanca bağlantısının nasıl yapıldığı) dayandır veya genel ifadeyle sınırla.
+      sayfa: 'Ariat works with global suppliers to develop new materials that are lighter, cooler, and more durable than anything in the market.' | müşteri: Yorum 1: Üç bağcık kancası 4 ay içinde deriden koptu; Yorum 2: Bot bir buçuk ay dayandı; Yorum 5: Bir yıl bile dayanmadan taban söküldü.

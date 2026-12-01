@@ -1,0 +1,10 @@
+ASIN:         B01MAX67OD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 6, 9 | sayfa iddiası: "You won't get any fuss about putting this one on!"
+ana_risk:     Ürün sayfasında beden uyumu ile ilgili bir iddia var, ancak müşteriler ürünün 2 beden küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün bedenleri hakkında daha net bilgi ver; 'Kalıp dar, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: "You won't get any fuss about putting this one on!" | müşteri: Yorum 1, 2, 3, 4, 6, 9: Ürün 2 beden küçük geliyor.

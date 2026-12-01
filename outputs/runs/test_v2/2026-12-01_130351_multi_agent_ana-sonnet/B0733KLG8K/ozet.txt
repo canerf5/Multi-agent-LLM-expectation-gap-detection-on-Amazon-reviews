@@ -1,0 +1,13 @@
+ASIN:         B0733KLG8K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 6, 7, 8, 10 | sayfa iddiası: 'Casual, comfortable, breathable, straight fit cruise shirt'
+  - Malzeme: yorum 2, 9, 11 | sayfa iddiası: 'These very fresh solid color embroidered shirts are soft to touch'
+ana_risk:     Sayfa düz kesim (straight fit) ve dokunuşu yumuşak bir gömlek vaat ediyor, ancak müşteriler beden etiketine göre ürünün çok küçük geldiğini, kumaşın ise çok ince, şeffaf ve kağıt gibi olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Straight fit' ifadesinin yanına kalıp uyarısı ekle: 'Kalıp etiket bedenine göre küçük, dar ve kısa düşüyor; bir beden büyük almanız önerilir.' Ayrıca ölçü tablosu ekle.
+      sayfa: 'Casual, comfortable, breathable, straight fit cruise shirt' | müşteri: Yorum 3, 5, 6, 7, 8, 10: Beden etiketine göre çok küçük geliyor (XXL/2X bile L veya M gibi, dar ve kısa).
+  - [Malzeme | değiştir] 'Soft to touch' ifadesini kaldırıp yerine kumaşın ince ve hafif olduğunu, açık renkte hafif şeffaflık yapabildiğini belirten bir not yaz; kumaş kalınlığı/gramaj bilgisini sayfaya ekle.
+      sayfa: 'These very fresh solid color embroidered shirts are soft to touch' | müşteri: Yorum 2, 9, 11: Kumaş çok ince, şeffaf, kağıt gibi ve pürüzlü hissediyor.

@@ -1,0 +1,13 @@
+ASIN:         B01H6QGXYW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: '100% Cotton - Slim Fit - High quality comfortable tees'
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'Every order is reviewed by an expert artist, confirming that your design turns out exactly the way you envisioned it!'
+ana_risk:     Sayfa, 'slim fit' iddiasında bulunuyor ancak müşteriler bu kalıbın erkek bedenine yakın olduğunu belirtiyor; ayrıca baskı kalitesi ile ilgili sorunlar yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında bedenlerin kadın ve erkek için ayrı ayrı belirtileceği notu ekleyin.
+      sayfa: '100% Cotton - Slim Fit - High quality comfortable tees' | müşteri: Yorum 1: Ürün kadın slim fit olarak belirtilmiş ama erkek bedeninde geldi.
+  - [Kalite | değiştir] Baskı kalitesi ile ilgili daha fazla bilgi verin ve müşteri memnuniyeti için düzeltme süreci hakkında bilgi ekleyin.
+      sayfa: 'Every order is reviewed by an expert artist, confirming that your design turns out exactly the way you envisioned it!' | müşteri: Yorum 2, 3: Baskı kalitesi ile ilgili sorunlar var; yazım hatası ve baskı kayması yaşandı.

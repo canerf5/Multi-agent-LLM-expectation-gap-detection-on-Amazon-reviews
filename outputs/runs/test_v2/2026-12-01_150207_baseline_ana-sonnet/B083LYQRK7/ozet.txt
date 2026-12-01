@@ -1,0 +1,19 @@
+ASIN:         B083LYQRK7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 8, 12 | sayfa iddiası: '▶Adjustable straps for a comfortable, secure fit, easy on and off'
+  - Kalite: yorum 3, 10 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 1, 6 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 5, 11 | sayfa iddiası: '▶Mens outdoor sandals made of textile upper, breathable and quick drying'
+ana_risk:     Sayfa "Adjustable straps for a comfortable, secure fit, easy on and off" diyor, ancak müşteriler sandaletin dar ve küçük geldiğini, ayağın yanlardan taştığını belirtiyor; kalite, dayanıklılık ve malzeme konularında ise sayfada bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Comfortable, secure fit" ifadesini kaldırıp kalıp uyarısı yaz: kalıp dar ve küçük geliyor, geniş ayaklar için bir veya daha fazla beden büyük alınması önerilir. Beden tablosu ekle.
+      sayfa: '▶Adjustable straps for a comfortable, secure fit, easy on and off' | müşteri: Yorum 2, 12: Ayak yanlardan dışarı taşıyor, kalıp dar. Yorum 8: Yaklaşık 2 beden küçük geliyor.
+  - [Kalite | ekle] Dikiş ve montaj detaylarını gösteren yakın çekim görseller ekle. Sandaletin iki ayağının simetrik durduğunu gösteren bir fotoğraf koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Sol sandalet eğri duruyor, sağ normal. Yorum 10: Dikiş sökülmüş geldi, yenisinde de aynı sorun çıktı.
+  - [Dayanıklılık | ekle] Sayfaya taban ve üst parçanın birleşim yöntemini (yapıştırma/dikiş) yaz. Plaj ve su kullanımı için dayanıklılık beklentisini belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Plajda bir günde bozuldu. Yorum 6: Yapıştırıcı tutmadı, 2 ayda parçalar ayrıldı.
+  - [Malzeme | ekle] Tabanlık ve iç yüzey malzemesini yaz. Hassas ciltler için tahriş uyarısı ve çorapla kullanım notu ekle.
+      sayfa: '▶Mens outdoor sandals made of textile upper, breathable and quick drying' | müşteri: Yorum 5: Malzeme ayak tabanında aşındırıcı geliyor. Yorum 11: Ciddi döküntü/kaşıntı yaptı.

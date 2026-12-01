@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        9,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler mayonun dar ve gövdesinin kısa olduğunu, bir beden büyük alınsa bile giyilemediğini ve askıların omuzları çektiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 13: Bir beden büyük alınmasına rağmen mayo çok dar geldi, zor giyildi veya hiç giyilemedi. Yorum 9, 10: Gövde kısa, askılar omuzları çok çekiyor; 5'10\" boyundaki müşteri düzgün duramadı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: kalıp dar, esneme az, gövde kısa. Dar kalıp nedeniyle bir beden büyük almak gerekebilir. Gövdesi uzun veya uzun boylu müşteriler için askıların omuzları çekebileceğini belirt. Beden tablosuna gövde uzunluğu ölçüsünü ekle."
+    }
+  ]
+}

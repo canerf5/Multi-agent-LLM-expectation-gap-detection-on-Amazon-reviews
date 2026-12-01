@@ -1,0 +1,83 @@
+{
+  "tag": "agent2:B08HN11273",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5255,
+    "output_tokens": 1644,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0197015,
+  "sure_sn": 12.956,
+  "created": "2026-12-01T11:54:17+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Runs smallm — Euro sized which is fine but information needed prior to ordering.\n\n2) [1★] To small, cuffs are worthless — Order a size up but then it's alittle to big but better than tight. The looks are pretty nice of the jacket. I give it a poor rating because the velcro cuffs are a joke and don't hold at all. They constantly come undone. So that plus the fit you get 1 star.\n\n3) [2★] Just one MAJOR problem — One major problem, the Velcro wore out within the first month of owning it, giving it's current location on the wrist ... It's a quite problem worth noting.\n\n4) [1★] Very disappointed — Not well constructed zipper broke the first time I went to use it stitching is also starting to fall apart.\n\n5) [1★] Zipper malfunction when I bend over while fishing. — Only had jacket one month. And now the zipper comes apart, doesn’t stay close at the insertion point. Highly disappointed.\n\n6) [2★] Great jacket except for the zipper not working well — The jacket is great. It is very warm and looks good. My issue is with the quality. The zipper is a very fine toothed zipper and after wearing this jacket daily for 2 months the zipper is showing problems. I have to try to zip it up multiple times to get the zipper to work. The zipper teeth constantly do not inter lock and it goes up without actually closing.\n\n7) [1★] Order larger size — The fit is very small.\n\n8) [1★] bad zipper — Zipper a poor design, broke 1st wear.\n\n9) [1★] Loop fasteners on the cuffs do not stay attached — Jacket received did not match picture. The loop fasteners on the cuffs do not stay attached.\n\n10) [1★] Don't waste your money — Jacket lasted about 2 weeks front zipper won't actual zip jacket together and velcro wrist doesn't stick, defiently not recommending to anyone and definitely never buying this company again\n\n11) [1★] zipper is terrible, size is not accurate — I ordered a 3xl, actually got a xl. zipper was done after 3 use.\n\n12) [2★] 75% TRUE TO SIZE 25% JOKE — Soooooo, extremely disappointed but not nearly upset as my husband... Got this jacket for my husband because winter is right around the corner, and not only are the next few days of weather going to be absolutely horrible in the lower temperatures department, but we’re traveling and we planned on going further north into the mountains as we travel and he was extremely excited to get one delivered before the cold weather hit... should’ve seen the look on his face when this damn package got here after he spent 2 1/2 hours fine combing the reviews of each jacket I was suggesting. Even though the reviews said “true to size” and to “order actual size” he was persistent that his luck would get in the way and the jackets would run small. So trying to prevent the current predicament that we’re in he decided to order a 2xl knowing he only wears Xl shirts and other jackets. But instead, “the jacket fits like it’s 2xl in the hood and the arms, Xl in the chest area, and fits like it’s only a Large in the waist.” He needs the extra layer until the cold front passes so we won’t be returning this until after, but in the mean time we are going to order another one similar, but definitely by a different brand. THIS JACKET DOES NOT FIT TO SIZE. I told him we could just go up on the size but he insisted that it’s pointless to buy a brand new jacket, 2 sizes larger(probably 3 just to make sure) and then have to roll the sleeves up about 4-6 times just to be able to zip it up.... BE CAREFUL IF CONSIDERING THIS JACKET BECAUSE YOUR SLEEVES WILL BE TRUE TO SIZE BUT THE THE START OF THE ZIPPER AT THE WAIST WILL BE 2 SIZES SMALL RESULTING IN A BROKEN ZIPPER(was planning on taking a picture of the broken zipper but my husband was stubborn and insisted on just fixing it instead of complaining about something else.) hopefully the amount of details In this story convince you that I am not just a customer that is not easily satisfied or a person wanting freebies but instead someone who was put out of the way and disappointed by slightly overpriced faulty clothing.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ürün küçük geliyor, bir beden büyük sipariş edilmesi gerekiyor",
+        "yorum_numaralari": [
+          1,
+          7
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Beden tutarsız: kapüşon ve kollar 2XL, göğüs XL, bel ise L gibi; kalıp bedene uymuyor",
+        "yorum_numaralari": [
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Fermuar ilk kullanımda bozuldu/koptu, tasarımı kötü",
+        "yorum_numaralari": [
+          4,
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Fermuar birkaç kullanım veya 1-2 ay içinde bozuldu; dişler kilitlenmiyor, kapanmıyor",
+        "yorum_numaralari": [
+          5,
+          6,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Bileklerdeki cırt cırt tutmuyor, sürekli açılıyor",
+        "yorum_numaralari": [
+          2,
+          9,
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Cırt cırt ilk ay içinde aşındı",
+        "yorum_numaralari": [
+          3
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

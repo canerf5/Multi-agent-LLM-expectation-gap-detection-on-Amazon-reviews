@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün sipariş edilen bedene göre çok büyük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 5, 6: Ürün çok büyük geliyor; biri large sipariş edince 3XL gibi olduğunu, biri ise çok daha küçük beden alınması gerektiğini söylüyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıbın büyük geldiğini belirten bir uyarı ekle: 'Kalıp büyük; normal bedeninizden küçük beden almanız önerilir.' Ayrıca beden ölçü tablosu ekle."
+    }
+  ]
+}

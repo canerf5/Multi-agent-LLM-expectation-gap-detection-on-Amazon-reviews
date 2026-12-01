@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Material:Cotton Blend",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fits ture to size",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size:S ------Bust:100cm/39.4\" ------Front Length:96cm/37.8\" Size:M ------Bust:104cm/40.9\" ------Front Length:97cm/38.2\" Size:L ------Bust:108cm/42.5\" ------Front Length:98cm/38.6\" Size:XL ------Bust:112cm/44.1\" ------Front Length:99cm/39.0\"",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "We cannot guarantee the quality of other sellers provided can be same as ours.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "We focus on selling high-quality product with reasonable price",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Customer is God",
+      "iddia_turu": "genel"
+    }
+  ]
+}

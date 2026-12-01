@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Cotton,Polyester"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Cotton,Polyester' iddiasında bulunuyor ancak müşteriler kumaşın tamamen şeffaf ve sert olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Cotton,Polyester",
+      "musteri_deneyimi": "Yorum 2, 3: Kumaş tamamen şeffaf ve sert.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın şeffaf ve sert olduğu bilgisi eklenmeli."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "waterproof Moab delivers."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "waterproof hiking shoe with suede and mesh upper featuring elastic laces, OrthoLite footbed, and supportive toe bumper"
+    }
+  ],
+  "ana_risk": "Sayfa, su geçirmezlik iddiasında bulunuyor ancak müşteriler ayakkabıların su geçirmediğini belirtiyor; ayrıca kalıp dar olduğu için rahatsızlık yaşanıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "waterproof Moab delivers.",
+      "musteri_deneyimi": "Yorum 2: ayakkabılar dar, yürüyüşte rahatsızlık veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp dar; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "waterproof hiking shoe with suede and mesh upper featuring elastic laces, OrthoLite footbed, and supportive toe bumper",
+      "musteri_deneyimi": "Yorum 3: ayakkabılar su geçirmiyor, bu konuda hayal kırıklığına uğradım.",
+      "islem": "değiştir",
+      "duzeltme": "Su geçirmezlik özelliği konusunda daha net bilgi verin; ayakkabılar su geçirebilir."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [1]",
+    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [3]"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B09SSZ6P3B",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 3,
+  "agent1_uyarilari": [
+    "beklenti 3: iddia sayfada birebir geçmiyor: 'High waist and cute v-shaped waistband will greatly smooth y'",
+    "beklenti 8: iddia sayfada birebir geçmiyor: 'the flowing appearance make you look more active and confide'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 14.095,
+  "time": "2026-12-01T13:37:01+00:00"
+}

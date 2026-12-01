@@ -1,0 +1,23 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 5 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 6 hem Kalite hem Malzeme için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B0777Q85FQ",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 10,
+  "agent1_uyarilari": [
+    "beklenti 3: iddia sayfada birebir geçmiyor: 'One Size Fits Most – The tie front sweater stretch to fit.'"
+  ],
+  "agent2_uyarilari": [
+    "grup 5: ilgili = false ama ilgisiz_sebebi yok",
+    "yorum 5 birden fazla ilgili grupta (grup 1 ve 2)",
+    "yorum 6 birden fazla ilgili grupta (grup 1 ve 2)"
+  ],
+  "sure_duvar_sn": 19.954,
+  "time": "2026-12-01T14:02:10+00:00"
+}

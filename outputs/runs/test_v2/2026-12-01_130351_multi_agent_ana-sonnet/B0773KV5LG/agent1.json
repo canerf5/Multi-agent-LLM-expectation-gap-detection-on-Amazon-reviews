@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Chinlon",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Fabric: chinlon",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Design: Ruffles under the bust Lace up at back High-waisted fit",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Lace Up closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "About Cup Style: With padding bra",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "The pattern is one of a kind - The exact pattern you receive will be slightly different than the one shown.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Hand Wash,Hang Dry",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Garment Care:Hand Wash and Hang Dry. Recommend with Cold Water. Do not Use Bleach.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "To inspire confidence and beauty through refined and affordable fashion.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "CUPSHE marries aspirational elegance with affordable fashion to create swim collections designed to inspire you to live life on the beach.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının küçük geldiğini ve kayışın kısa kaldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4: Ayakkabı küçük geliyor; kayış kısa, bir beden büyük almak gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya 'Kalıp küçük gelmektedir; bir beden büyük sipariş etmeniz önerilir' notunu ekle ve kayış uzunluğunu da belirt."
+    }
+  ]
+}

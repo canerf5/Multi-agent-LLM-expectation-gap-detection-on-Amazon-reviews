@@ -1,0 +1,83 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        8,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "Available in wide widths"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "information not available"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        6,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "information not available"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6,
+        12
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    }
+  ],
+  "ana_risk": "Sayfa, geniş kalıp ve konfor iddiasında bulunuyor; ancak birçok müşteri ayakkabıların rahat olmadığını ve kalitesiz malzemeden yapıldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Available in wide widths",
+      "musteri_deneyimi": "Yorum 3, 5, 8, 9, 10: Ayakkabılar büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Bu ayakkabılar geniş kalıp olup, normalden bir beden küçük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "information not available",
+      "musteri_deneyimi": "Yorum 2, 11, 12, 13, 14, 15: Kalite sorunları var, çabuk bozuluyorlar.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalite ile ilgili uyarı ekle; 'Ürünlerin kalitesi bazı kullanıcılar tarafından düşük bulunmuştur.'"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "information not available",
+      "musteri_deneyimi": "Yorum 6, 12, 15: Ayakkabılar kısa sürede aşınıyor ve malzeme kalitesi düşük.",
+      "islem": "ekle",
+      "duzeltme": "Dayanıklılık hakkında bilgi ekle; 'Ayakkabıların dayanıklılığı kullanıcılar tarafından sorgulanmaktadır.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Yorum 6, 12: Deri kalitesi düşük, çabuk çatlıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Deri kalitesi hakkında daha net bilgi ver; 'Kullanıcılar, derinin kalitesinin düşük olduğunu belirtmektedir.'"
+    }
+  ]
+}

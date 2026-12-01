@@ -1,0 +1,51 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Fabric has some stretch, not see-through, silky touch."
+    }
+  ],
+  "ana_risk": "Sayfa \"Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.\" diyor, ancak müşteriler küçük göğüslerde üst çok bol geliyor ve kenarlardan kayıyor; ayrıca kumaş \"Fabric has some stretch, not see-through, silky touch.\" ifadesine rağmen çok ince bulunuyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.",
+      "musteri_deneyimi": "Yorum 2, 3, 5: Göğüs bölgesi küçük bedende bile çok bol; küçük göğüslü kullanıcılara fazla büyük geliyor, göğüs kenarlardan kayıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Regular fit\" ve \"perfect for\" ifadelerini kaldırıp göğüs bölgesinin bol kesildiğini, küçük göğüslü kullanıcılar için uygun olmadığını ve sabitlemek için vücut bandı gerekebileceğini belirt."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please refer to the size measurement below",
+      "musteri_deneyimi": "Yorum 2, 3: Küçük beden alınmasına rağmen göğüs bölgesi çok geniş geldi; ölçü bilgisi yeterli değil.",
+      "islem": "değiştir",
+      "duzeltme": "\"Please refer to the size measurement below\" ifadesinin altına gerçek bir beden/ölçü tablosu ekle (göğüs, boyun ve bant ölçüleri), ayrıca göğüs bölgesinin bol olduğu notunu yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Fabric has some stretch, not see-through, silky touch.",
+      "musteri_deneyimi": "Yorum 7, 8: Kumaş ve bantlar çok ince, tuvalet kağıdı gibi hissediliyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"silky touch\" ve \"not see-through\" ifadelerini kumaşın ince ve hafif olduğunu belirten bir ifadeyle değiştir; kumaş kalınlığı ve bant genişliği bilgisini ekle."
+    }
+  ]
+}

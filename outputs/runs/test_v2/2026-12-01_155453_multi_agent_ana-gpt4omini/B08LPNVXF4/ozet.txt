@@ -1,0 +1,19 @@
+ASIN:         B08LPNVXF4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 5, 7, 9, 10, 15 | sayfa iddiası: 'Please read the SIZE CHART we provide before you place an order.'
+  - Dayanıklılık: yorum 2, 8, 12, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 8, 10 | sayfa iddiası: '89% Cotton +11% Polyamind'
+  - Görsel: yorum 9, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, kumaşın %89 pamuk ve %11 polyamid olduğunu belirtirken, müşteriler kumaşın çok zayıf ve kalitesiz olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun daha net ve anlaşılır bir şekilde sunulması.
+      sayfa: 'Please read the SIZE CHART we provide before you place an order.' | müşteri: Yorum 1, 4, 5, 7, 9, 10, 15: Ürün beden olarak çok büyük geliyor.
+  - [Dayanıklılık | ekle] Ürünün dayanıklılığı hakkında bilgi ekleyin; 'Ürün açıldığında dikkatli kullanılmalıdır.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 8, 12, 13: Ürün açıldığında hemen parçalanmaya başladı.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaşın kalitesi standartların altındadır.'
+      sayfa: '89% Cotton +11% Polyamind' | müşteri: Yorum 8, 10: Kumaş çok zayıf ve kalitesiz.
+  - [Görsel | ekle] Ürün renkleri hakkında daha net bilgi ekleyin; 'Ürün renkleri fotoğraftakilerle tam olarak örtüşmeyebilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 9, 14: Ürün rengi fotoğraftakinden farklı.

@@ -1,0 +1,115 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkamadan sonra üst/pantolon belirgin şekilde çekiyor (boyu kısalıyor, genişlik kalıyor)",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        6,
+        9,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Renk akıyor/çıkıyor; beyaz giysi, çarşaf, el ve deri koltuğu pembeye/renge boyuyor",
+      "yorum_numaralari": [
+        10,
+        12,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkama veya kısa kullanım sonrası dikişler sökülüyor, kumaş yırtılıyor/parçalanıyor",
+      "yorum_numaralari": [
+        6,
+        7,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkamadan sonra yaka esniyor, boyunda sarkıyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkamadan sonra renk soluyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok ince/dayanıksız ve ucuz hissi veriyor",
+      "yorum_numaralari": [
+        8,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş yumuşak değil",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "İşçilik hatası: desenli pantolonda baskılar hizalı değil, paça ağızları farklı ölçüde",
+      "yorum_numaralari": [
+        4,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Pantolonda yeni üründe küçük delikler var",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Küçük geliyor / yıkamada çekmeye pay bırakmayacak kadar dar kalıp",
+      "yorum_numaralari": [
+        1,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Uzun boylular için pantolon paçası kısa kalıyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

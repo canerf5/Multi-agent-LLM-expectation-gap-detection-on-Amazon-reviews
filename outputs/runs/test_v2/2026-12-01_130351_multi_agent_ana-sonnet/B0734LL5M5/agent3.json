@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Raw edge hem shorts easy to pair with basic t-shirt,tanks,tees,sweaters,tunics,blouses,vest,jackets,coats etc,slim fit"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts"
+    }
+  ],
+  "ana_risk": "Sayfa 'slim fit' kalıp vaat ederken müşteriler şortun bedene göre çok bol/geniş geldiğini, kumaşın ise ucuz ve pürüzlü hissettirdiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Raw edge hem shorts easy to pair with basic t-shirt,tanks,tees,sweaters,tunics,blouses,vest,jackets,coats etc,slim fit",
+      "musteri_deneyimi": "Yorum 2, 4: Şort beklenenden büyük/bol geliyor, bedene göre çok geniş.",
+      "islem": "değiştir",
+      "duzeltme": "'slim fit' ifadesini kaldır; yerine 'kalıp bol/geniş geliyor, normal bedeninizden daha küçük bir beden almanız önerilir' notunu yaz ve beden tablosunun yanına ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts",
+      "musteri_deneyimi": "Yorum 3, 5: Kumaş kalitesiz, ucuz ve pürüzlü/kaba hissettiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "'soft and comfortable' ifadesini kaldır; kumaşın dokusunu (denim, kaba/sert his verebilir) ve kumaş kalınlığı bilgisini gerçekçi biçimde belirt."
+    }
+  ]
+}

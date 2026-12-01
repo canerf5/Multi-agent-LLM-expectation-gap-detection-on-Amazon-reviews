@@ -1,0 +1,10 @@
+ASIN:         B00123O1WM
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 3, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada bu konuda bilgi yok, ancak kullanıcılar ürünün kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Kalite | ekle] Sayfaya ürün kalitesi hakkında bilgi ekleyin; 'Ürün kalitesi bazı kullanıcılar tarafından düşük olarak değerlendirilmiştir.' yazın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6: Kalitesi çok kötü, 3 günde parçalanmaya başladı; Kalitesiz, 4 ayda parmak uçlarında delikler oluştu.

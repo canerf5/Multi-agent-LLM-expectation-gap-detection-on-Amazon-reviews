@@ -1,0 +1,12 @@
+ASIN:         B086PGB7G8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 13, 9, 10 | sayfa iddiası: 'It features core compression at the shirred front for a flattering silhouette, and a Hydrobra that offers high support.'
+ana_risk:     Sayfa, büzgülü ön kısımda kompresyon ve yüksek destekli Hydrobra ile gösterişli bir siluet vaat ediyor; müşteriler ise mayonun bir veya iki beden büyük alınmasına rağmen çok dar geldiğini ve gövdesinin kısa kaldığını, askıların omuzları çektiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden bölümüne kalıp uyarısı ekle: 'Kalıp dar fallıyor; bir veya iki beden büyük almanız önerilir.' Ayrıca kompresyonlu yapının dar oturabileceğini belirten bir not düş.
+      sayfa: 'It features core compression at the shirred front for a flattering silhouette, and a Hydrobra that offers high support.' | müşteri: Yorum 6, 13: Bir veya iki beden büyük alınmasına rağmen mayo çok dar/küçük geliyor ve giyilemiyor.
+  - [Beden/Kalıp | ekle] Ürün açıklamasına gövde boyunun kısa olduğunu ve uzun gövdeli kişilerde askıların omuzlarda çekebileceğini belirten bir uyarı ekle; beden tablosuna gövde boyu (torso) ölçüsünü ekle.
+      sayfa: 'It features core compression at the shirred front for a flattering silhouette, and a Hydrobra that offers high support.' | müşteri: Yorum 9, 10: Gövde/torso çok kısa geliyor, askılar omuzlarda çekiyor ve dik durmayı engelliyor.

@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "Classic Fit: updated take on a classic silhouette with relaxed Fit across the shoulders, chest, armhole, and sleeves with a shaped waist."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "Long-sleeve check pattern non-iron dress shirt featuring pocket at chest, offered in variety of collar types"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa gömleği non-iron olarak tanıtırken müşteriler yıkamadan sonra gömleğin çok kırıştığını, ütü gerektirdiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Long-sleeve check pattern non-iron dress shirt featuring pocket at chest, offered in variety of collar types",
+      "musteri_deneyimi": "Yorum 3, 8: Ütü gerektirmez özelliği yok, yıkamadan sonra çok kırışıyor",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki ve açıklamadaki 'non-iron' ifadesini kaldır; yıkamadan sonra kırışabileceğini ve ütü gerekebileceğini belirten bir bakım notu yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Classic Fit: updated take on a classic silhouette with relaxed Fit across the shoulders, chest, armhole, and sleeves with a shaped waist.",
+      "musteri_deneyimi": "Yorum 5, 7: Kollar aynı beden ölçüsündeki diğer gömleklerden birkaç inç kısa geliyor",
+      "islem": "değiştir",
+      "duzeltme": "Kol rahatlığı ifadesinin yanına 'kollar aynı bedendeki diğer gömleklere göre kısa gelebilir' uyarısı ekle ve beden tablosuna kol boyu ölçülerini yaz."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 9: Yeni ürün siyah mürekkep lekesi ve yanık izleriyle geldi",
+      "islem": "ekle",
+      "duzeltme": "Lekeli veya yanık izli ürün gelirse müşterinin ne yapacağını anlatan bir not ekle: fotoğrafla bildirim ve ücretsiz değişim ya da iade."
+    }
+  ]
+}

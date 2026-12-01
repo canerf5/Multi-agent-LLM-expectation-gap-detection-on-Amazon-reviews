@@ -1,0 +1,118 @@
+{
+  "tag": "agent2:B085X1DXCP",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5431,
+    "output_tokens": 1830,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0219135,
+  "sure_sn": 14.711,
+  "created": "2026-12-01T11:23:03+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Low quality — The shirt is a bit smaller than most other shorts of the same size. The seams were all messed up. One seam is in front of me and the other is behind me. Not on the sides. Makes the short most uncomfortable to wear because it has a permanent twisted shirt feel. So $8 for a short I will never wear again.\n\n2) [2★] One wash/dry and it looks like the two year old beat up shirt it was meant to replace. — Printing looked good, fit was good so why the two star rating? ONE trip through the washer (cold) / dryer (low) and the graphics look chewed up. I had to go back and look at the original image to see if it was stylized that way but nope... just fell apart.\n\n3) [2★] I'd like to suggest people get the original and help support ... — As a long time fan of XKCD, I'd like to suggest people get the original and help support Randall Munroe.\n\n4) [2★] Ordered and XL and after washing it on delicate and ... — Ordered and XL and after washing it on delicate and drying it the same, I now have a mens medium.\n\n5) [1★] Plagiarism — This is a complete rip off from xkcd. If you want to support the *real* author behind this awesomeness, then google \"xkcd try science\".\n\n6) [1★] False advertising - received a Fruit of the Loom shirt instead — I ordered two different sizes - a normal sized shirt and a plus sized shirt. The normal shirt is a Crazy Dog shirt and the material is soft and lightweight (what I was expecting). The plus sized shirt is Fruit of the Loom crap - it's lightweight, but the material is nowhere near as nice or soft and I'm sure it'll shrink after one wash cycle. Disappointed.\n\n7) [2★] Get what you pay for. — I ordered this as a joke for work. Slightly disappointed with it for a few reasons. The print is off centered but not that big of a deal. After the first wash it's already losing stitching. Lastly there is some strange sticky type substance on the inside of the shirt. Almost as if it were washed with a piece of gum before it shipped. Other than that it's a great shirt.\n\n8) [1★] Not as the described. Color and brand are different than advertised. — I selected this T-shirt due to the color and brand. The description said Crazy Dog T-shirt branded tees are designed and printed in the USA\". Instead, I received a different brand, \"Fruit something\". Sadly the color is red, It is not the russet from the picture I chose. Very disappointed.\n\n9) [1★] color off and size not right — The shirt is bright red but the picture is of the shirt on the website was maroon color. Also, when I bought it, it listed that the sizes run small and to order an extra size up. So I ordered a 2XL, it is way too big. there are cheaper and better one like this on Amazon, do your self a favor and order one of those not this one.\n\n10) [1★] Not as shown... — The material and color was not as advertised. Its a stiff cotton, I am going to keep it but I was VERY disappointed in what I received.\n\n11) [1★] Terrible manufacturing! — Got this t-shirt for Christmas...extremely disappointed. If I could give it half a star I would. The seams that go down the sides of the shirt are twisted! So, one seam starts at the under arm, twists as it goes down the shirt and ends up at the back of the bottom of the shirt and the other twists and ends at the bottom of the front of the shirt!!! How is this manufacturing mistake even possible? Perhaps the company will correct this bizarre error; short of that I would recommend that you stear clear of this company and take your business elsewhere. Terrible product!\n\n12) [2★] Way too small... — Great shirt in that we love the design & color but way too small. Must be the t-shirt brand. Fits like a larger sized medium...\n\n13) [2★] Sheer fabric... — The drama about alleged infringement that's mentioned in other comments aside, out of the ten different 5-shirts that I ordered from many vendors on Amazon, and that were shipped together in the same box, the quality of the fabric of this shirt is flimsy and sheer. It feels more like material made for a handkerchief than a t-shirt and since I've washed it I'm stuck with it. Otherwise, the transfer seems to be sturdy, for what that's worth. I predict this shirt won't last more than a handfull of wash cycles before it ends up being a dust rag due to the less-than-stellar fabric durability.\n\n14) [1★] bad quality — The quality of this shirt is awful. I wore it once then washed it. I can no longer wear it because it is so warped. It will not hold up in the wash!!\n\n15) [1★] Tried the shirt on and fit great. Washed it once per label instructions and it ... — Tried the shirt on and fit great. Washed it once per label instructions and it shrank and deformed to the point that it is not wearable. Disappointed.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Kalite",
+        "ozet": "Yan dikişler bükülmüş; biri öne, biri arkaya kayıyor (üretim hatası)",
+        "yorum_numaralari": [
+          1,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Baskı/grafik tek yıkamada bozuldu, aşındı",
+        "yorum_numaralari": [
+          2
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Yıkama sonrası çekti, şekli bozuldu ve küçüldü",
+        "yorum_numaralari": [
+          4,
+          14,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "İlk yıkamada dikişler sökülmeye başladı",
+        "yorum_numaralari": [
+          7
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Tasarımın xkcd'den intihal/kopya olduğu, orijinalin desteklenmesi gerektiği",
+        "yorum_numaralari": [
+          3,
+          5
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kişisel zevk"
+      },
+      {
+        "tip": "Görsel",
+        "ozet": "Crazy Dog yerine Fruit of the Loom marka ürün geldi",
+        "yorum_numaralari": [
+          6
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Renk",
+        "ozet": "Renk sayfadakinden farklı; kırmızı geldi, görseldeki bordo/rustik renk değil",
+        "yorum_numaralari": [
+          8,
+          9
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Pamuk sert, açıklanandan farklı",
+        "yorum_numaralari": [
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Çok küçük geliyor, bir beden büyük gibi",
+        "yorum_numaralari": [
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş ince, şeffaf ve dayanıksız hissi veriyor",
+        "yorum_numaralari": [
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

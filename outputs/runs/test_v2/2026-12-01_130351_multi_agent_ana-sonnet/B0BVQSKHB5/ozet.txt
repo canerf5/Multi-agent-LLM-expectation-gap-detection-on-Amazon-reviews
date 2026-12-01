@@ -1,0 +1,13 @@
+ASIN:         B0BVQSKHB5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4 | sayfa iddiası: 'Appropriate Height:31.5in/80cm(2-3 Years), 35.4in/90cm(3-4 Years), 39.4in/100cm(5-6 Years), US 43in/110cm (6-7 Years), US 47in/120cm(7-8 Years), US 51in/130cm(8-9 Years), US 55in/140cm(9-10 Years)'
+  - Malzeme: yorum 3, 5 | sayfa iddiası: 'Super Soft,Skin friendly, lightweight dress for girls'
+ana_risk:     Sayfa belirli boy aralıklarına göre beden önerisi vaat ederken müşteriler elbisenin çok büyük geldiğini, omuzların geniş olduğunu ve 2T-3T bedenin küçük çocuğa oturmadığını belirtiyor; ayrıca sayfa 'Super Soft' derken müşteriler kumaşı ucuz hissiyatlı, parlak ve yumuşak olmayan polyester olarak tanımlıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden/boy tablosunun yanına kalıp uyarısı ekle: 'Kalıp büyük geliyor, omuzlar ve üst kısım geniş oturuyor; çocuğunuz için bir beden küçük almanız önerilir.' Tablodaki boy-beden eşleşmesini bu uyarıyla uyumlu hale getir.
+      sayfa: 'Appropriate Height:31.5in/80cm(2-3 Years), 35.4in/90cm(3-4 Years), 39.4in/100cm(5-6 Years), US 43in/110cm (6-7 Years), US 47in/120cm(7-8 Years), US 51in/130cm(8-9 Years), US 55in/140cm(9-10 Years)' | müşteri: Yorum 1, 4: Ürün çok büyük geliyor; 2T-3T beden küçük çocuğa oturmuyor, omuzlar geniş, üst kısım oturmuyor.
+  - [Malzeme | değiştir] 'Super Soft' ifadesini kaldırıp kumaşı gerçeğe uygun tanımla: 'Polyester+Spandex karışımı, hafif parlak yüzeyli kumaş.' Ürün fotoğraflarına kumaşın yakın çekim görselini ekle.
+      sayfa: 'Super Soft,Skin friendly, lightweight dress for girls' | müşteri: Yorum 3, 5: Kumaş ucuz görünümlü ve hissiyatlı, parlak polyester; yumuşak değil.

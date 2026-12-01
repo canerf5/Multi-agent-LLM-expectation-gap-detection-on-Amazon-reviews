@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "finished with a print and reflective details"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün görünümünü yansıtan bir iddia sunuyor ancak müşteriler ürünün görünümünün beklenenden farklı olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "finished with a print and reflective details",
+      "musteri_deneyimi": "Yorum 1, 3: Ürün görünümü beklenenden farklı.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün gerçek görünümünü yansıtan fotoğraflar ekleyin."
+    }
+  ]
+}

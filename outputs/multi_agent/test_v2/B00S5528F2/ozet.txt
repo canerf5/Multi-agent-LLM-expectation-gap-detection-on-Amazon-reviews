@@ -1,0 +1,10 @@
+ASIN:         B00S5528F2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'Use sizing chart below to order accurately. Sizes are athletic fit so order a larger size to ensure a looser fit.'
+ana_risk:     Sayfa, bedenlerin atletik kesim olduğunu ve daha rahat bir oturuş için bir beden büyük sipariş verilmesi gerektiğini belirtiyor, ancak kullanıcılar eldivenlerin çok küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden önerisini 'Bedenler atletik kesimdir, daha rahat bir oturuş için bir beden büyük sipariş vermeniz önerilir.' şeklinde güncelleyin.
+      sayfa: 'Use sizing chart below to order accurately. Sizes are athletic fit so order a larger size to ensure a looser fit.' | müşteri: Yorum 3, 4: Eldivenler çok küçük geldi.

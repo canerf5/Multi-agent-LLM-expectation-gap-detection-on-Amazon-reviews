@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "94% Nylon, 6% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Our underwear is made of ultra soft, high quality nylon and spandex that provides comfort and support from day to night.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "we offer sizes ranging from small (size 5) to 3X-large (size 11) to accommodate a wide variety of body types.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Leaves virtually no panty lines, no rolling or bunching and has an amazing smoothing effect.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Our seamless fabrication is breathable and lightweight for a “barely there” wear.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "FULL BRIEF CUT: The most classic cut, the full brief cut, sits right below the belly button with hassle-free, full seat coverage.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

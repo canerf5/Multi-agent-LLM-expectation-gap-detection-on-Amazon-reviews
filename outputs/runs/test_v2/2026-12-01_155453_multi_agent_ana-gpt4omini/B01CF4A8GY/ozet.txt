@@ -1,0 +1,13 @@
+ASIN:         B01CF4A8GY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 7 | sayfa iddiası: 'S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10'
+  - Malzeme: yorum 3, 4 | sayfa iddiası: "92% Nylon 8% Spandex Full Length Women's Basic Nylon Spandex Leggings"
+ana_risk:     Beden/Kalıp iddiası var, ancak müşteriler ürünün çok küçük geldiğini belirtiyor; Malzeme iddiası da var ama kumaşın ince ve şeffaf olduğu şikayet ediliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerini gözden geçirerek daha doğru bilgi verin; 'Bir beden büyük almanız önerilir' notunu ekleyin.
+      sayfa: 'S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10' | müşteri: Yorum 2, 6, 7: Çok küçük geldi
+  - [Malzeme | değiştir] Kumaşın ince ve şeffaf olduğu bilgisini ekleyin; 'Kumaşın ince olduğunu ve şeffaf olabileceğini belirtin'.
+      sayfa: "92% Nylon 8% Spandex Full Length Women's Basic Nylon Spandex Leggings" | müşteri: Yorum 3, 4: Kumaş ince ve şeffaf

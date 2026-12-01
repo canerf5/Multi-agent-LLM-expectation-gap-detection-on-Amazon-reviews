@@ -1,0 +1,10 @@
+ASIN:         B00KBV59BI
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden ölçüleriyle ilgili bilgi vermiyor; ancak müşteriler büyük beden sipariş etmelerine rağmen ürünün çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına beden ölçüleri ve kalıp hakkında bilgi ekleyin; örneğin, 'kalıp dar; bir beden büyük almanız önerilir'.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Bedenler küçük geliyor; büyük beden sipariş edenler bile küçük buluyor.

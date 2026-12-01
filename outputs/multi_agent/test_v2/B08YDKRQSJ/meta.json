@@ -1,0 +1,17 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B08YDKRQSJ",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 13,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 4 birden fazla ilgili grupta (grup 3 ve 4)",
+    "yorum 13 birden fazla ilgili grupta (grup 3 ve 5)"
+  ],
+  "sure_duvar_sn": 14.486,
+  "time": "2026-12-01T13:01:58+00:00"
+}

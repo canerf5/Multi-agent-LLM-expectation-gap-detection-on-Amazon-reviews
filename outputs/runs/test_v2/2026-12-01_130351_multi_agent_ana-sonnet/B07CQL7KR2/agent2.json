@@ -1,0 +1,96 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün ucuz yapılmış, genel olarak kalitesiz ve ucuz görünüyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ucuz malzeme; ucuz görünen vernik/arka kayış ve esnek, zayıf kayışlar",
+      "yorum_numaralari": [
+        5,
+        12,
+        9,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kısa kullanımda bozuldu: taban günler içinde aşındı/söküldü, ilk gün parçalanma",
+      "yorum_numaralari": [
+        10,
+        5,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Topuk kayışı yerinde durmuyor, ayakta güvenli durmuyor, ayaktan çıkıyor",
+      "yorum_numaralari": [
+        7,
+        8,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı dar/küçük geliyor, taban bir numara küçük, yanlarda boşluk",
+      "yorum_numaralari": [
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Seçilen numara her yönden fazla büyük geldi",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Toka delikleri düz hizalı değil",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni üründe defolu/bükülmüş, kayışı soyulmuş sol ayakkabı geldi",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Paketsiz, kutuya atılmış gönderim nedeniyle ayakkabının şeklinin bozulduğu düşünülüyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

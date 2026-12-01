@@ -1,0 +1,45 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün beklenenden küçük geliyor; çocuk/genç bedeni gibi, normal yetişkin bedeni küçük kalıyor ve beden tablosu yetişkin bedeni gösterse de uymuyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Atlet çok kısa, crop top gibi; göbeği bile örtmüyor, fotoğrafta normal boyda görünüyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün selofan veya koruyucu ambalaj olmadan ince bir plastik zarfla geldi",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    },
+    {
+      "tip": null,
+      "ozet": "İadede yeniden stoklama ücreti kesilmesinden şikayet ediliyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

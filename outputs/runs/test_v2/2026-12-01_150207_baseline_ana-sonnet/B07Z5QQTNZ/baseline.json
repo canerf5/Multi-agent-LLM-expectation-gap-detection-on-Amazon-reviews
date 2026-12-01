@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada dayanıklılık/yıkama sonrası form koruma konusunda bilgi yok; müşteriler yaka kısmının gevşediğini ve dikişlerin yıkamada söküldüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4: Yıkamadan sonra dikişler söküldü ve yaka gevşeyip şeklini kaybetti; Yorum 4'te soğuk yıkama ve ısısız kurutmaya rağmen oluyor.",
+      "islem": "ekle",
+      "duzeltme": "Bakım bölümüne yıkama sonrası yaka ve dikiş dayanıklılığına dair bilgi ekle: yaka kısmının yıkamalarda gevşeyebildiği ve dikişlerin söküldüğü yönünde müşteri geri bildirimi olduğunu belirt; hassas/soğuk yıkama ve ısısız kurutma talimatını açıkça yaz."
+    }
+  ]
+}

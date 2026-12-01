@@ -1,0 +1,10 @@
+ASIN:         B01DTAKSQ8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının çok küçük geldiğini, parmaklarını sıktığını ve ayağını vurup su toplattığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasına kalıp uyarısı ekle: "Kalıp dar/küçük geliyor; normal numaranızdan bir beden büyük almanız önerilir." Beden seçim alanının yanında da bu notu göster.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4: Ayakkabı çok küçük geliyor, ayak parmaklarını sıkıyor ve ayağı vurup su toplatıyor.

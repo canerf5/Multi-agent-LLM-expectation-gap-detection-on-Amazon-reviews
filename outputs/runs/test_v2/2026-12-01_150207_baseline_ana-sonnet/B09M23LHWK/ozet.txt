@@ -1,0 +1,19 @@
+ASIN:         B09M23LHWK
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Görsel, Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 3, 7, 9, 13, 14, 15 | sayfa iddiası: 'The contoured footbed with heel cup provides ultimate comfort for you to wear all day everyday.'
+  - Görsel: yorum 8, 10 | sayfa iddiası: 'The classic Gracie leather sandal by White Mountain Footbeds™ features a crisscross strap at the toe and a molded suedette with an adjustable buckle.'
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa her gün giyilebilecek konfor vaat ederken, birçok müşteri sandaletin birkaç gün veya birkaç kullanımda çatladığını, gevşediğini ya da dağıldığını yaşıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] 'wear all day everyday' ifadesini kaldırıp yerine mantar tabanın bükülme noktasında çatlayabildiği ve kayışların kullanımla gevşeyebildiği yönünde gerçekçi bir kullanım notu yaz; uzun süreli yoğun kullanım vaadini çıkar.
+      sayfa: 'The contoured footbed with heel cup provides ultimate comfort for you to wear all day everyday.' | müşteri: Yorum 1, 14: mantar tabanı bükülme noktasında birkaç kullanımda çatladı; Yorum 3, 13, 15: kısa sürede dağıldı; Yorum 7, 9: kayışlar gevşedi, tokanın altındaki elastik iki kullanımda yırtıldı.
+  - [Görsel | değiştir] Her renk/desen kodu için doğru varyant fotoğrafını eşleştir; çiçek desenli ve örgülü deri detaylı modelin hangi renk koduna ait olduğunu açıkça yaz, düz taba varyantın görselini ayrı göster.
+      sayfa: 'The classic Gracie leather sandal by White Mountain Footbeds™ features a crisscross strap at the toe and a molded suedette with an adjustable buckle.' | müşteri: Yorum 8, 10: sayfadaki fotoğrafta çiçek desenli/örgülü deri model görünüyor ama düz koyu taba veya farklı stil geldi.
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp dar/küçük gelebilir; geniş ayaklılar için uygun olmayabilir, bir beden büyük almanız önerilir.' Ayrıca ayak genişliği ve numara tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5: ayakkabı dar/küçük geldi, bir beden büyük alınmasına rağmen hâlâ küçük kaldı ve geniş ayaklara uymadı.
+  - [Kalite | ekle] Toka mekanizması ve taban yapısıyla ilgili bilgiyi sayfaya ekle; yürürken ses çıkarabileceği ve tokaların gevşeyebileceği uyarısını açıkça yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6: ürün ucuz görünüyor, tokalar sürekli çözülüyor, tabanın ses çıkardığı ve düşük kalite hissi verdiği belirtiliyor.

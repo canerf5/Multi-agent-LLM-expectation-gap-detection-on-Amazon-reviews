@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "Basic Slim Fitted Solid Tops"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa %95 pamuk ve %5 spandex içerikli, yumuşak ve rahat bir kumaş vaat ederken müşteriler kumaşı pamuk gibi değil, mayo benzeri sentetik ve plastik hissinde buluyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.",
+      "musteri_deneyimi": "Yorum 1, 5: Etikette %95 pamuk yazmasına rağmen kumaş pamuk gibi değil; mayo/sentetik, plastik hissi veren, sıkı spandex gibi.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft and breathable, comfy against the skin' ifadelerini kaldır; kumaşın pamuk hissi vermeyebileceğini, sıkı ve spandex benzeri, mayo kumaşına yakın bir dokuda olduğunu açıkça yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Basic Slim Fitted Solid Tops",
+      "musteri_deneyimi": "Yorum 2, 9, 12: Beden küçük ve dar geliyor, esneklik az; normal veya bir beden büyük alınsa bile çok küçük, kollar uzun ve sıkı.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıbın dar ve küçük olduğunu, esnekliğin az olduğunu, kolların uzun ve sıkı geldiğini belirten bir kalıp uyarısı yaz; bir beden büyük alınması önerilsin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 11: Ürün ucuz görünüyor ve ucuz hissettiriyor; kumaş ve şekil kötü.",
+      "islem": "ekle",
+      "duzeltme": "Ürün fotoğraflarına kumaş dokusunu ve duruşunu gösteren yakın çekim ile vücut üstü gerçek görsel ekle."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Adjustable Hook and loop closure for a secure fit and easy on/off,to keep your little one safe, no matter at home or outdoor."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "We would rather it be lighter than a feather."
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabıların güvenli oturuş ve kalitesi hakkında iddialarda bulunuyor; ancak müşteriler strapların kısa olduğunu ve kalitenin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Adjustable Hook and loop closure for a secure fit and easy on/off,to keep your little one safe, no matter at home or outdoor.",
+      "musteri_deneyimi": "Yorum 3, 4: Strap çok kısa, kalıp küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Strap uzunluğu ve kalıp hakkında daha net bilgi ver; 'Küçük kalıp, bir beden büyük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "We would rather it be lighter than a feather.",
+      "musteri_deneyimi": "Yorum 1, 2: Kalite düşük, malzeme ucuz görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite hakkında daha net bilgi ver; 'Ürün kalitesi ile ilgili dikkatli olunması önerilir' notu ekle."
+    }
+  ]
+}

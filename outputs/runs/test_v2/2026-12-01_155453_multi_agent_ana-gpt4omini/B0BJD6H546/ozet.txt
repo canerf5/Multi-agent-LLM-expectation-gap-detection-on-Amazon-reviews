@@ -1,0 +1,13 @@
+ASIN:         B0BJD6H546
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 6 | sayfa iddiası: 'Material: cotton, polyester, spandex.'
+  - Kalite: yorum 1, 3, 4 | sayfa iddiası: 'good quality, soft and comfortable'
+ana_risk:     Sayfa, ürünün malzeme kalitesinin yüksek olduğunu iddia ediyor; ancak müşteriler ince ve kalitesiz malzeme kullandığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesinin düşük olduğunu belirtin.
+      sayfa: 'Material: cotton, polyester, spandex.' | müşteri: Malzeme ince ve kalitesiz, soğuk havalarda uygun değil; Yorum 2, 6.
+  - [Kalite | değiştir] Ürün kalitesinin düşük olduğunu belirtin.
+      sayfa: 'good quality, soft and comfortable' | müşteri: Ürün kalitesi çok düşük, dikişler kötü ve ince malzeme kullanılmış; Yorum 1, 3, 4.

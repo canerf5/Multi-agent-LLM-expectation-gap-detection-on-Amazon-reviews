@@ -1,0 +1,88 @@
+{
+  "tag": "agent1:B09MTQFKTQ",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4642,
+    "output_tokens": 891,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3551,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0114471,
+  "sure_sn": 4.701,
+  "created": "2026-12-01T10:49:43+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: Oiziuzio Animal Unisex Onesie Holloween Cosplay Costume Dragon Pajamas for Adult Women Men\n\nFİYAT: $18.99\n\nÖZELLİKLER:\n• Button closure\n• Machine Wash\n• High-quality fabric: This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear. It is your best choice to keep warm in the cold winter.\n• Cute and interesting design details: eye-catching animal pajamas have a hood with big eyes, nose and ears, wings and tails on the back, and wearable claws on the cuffs. The overall design is very lifelike, allowing you to experience the pleasure of the role you act and helps you become the focus of the pajama party.\n• Practicality: The cuffs are designed with wearable claws, keeping your hands warm at any time. Pockets on both sides make it easy to carry your phone, keys and wallet with you. The button closure design makes it easy to wear, which allows you to quickly get dressed and get warmth quickly. It is the best partner for get up in hardship, and the loose version design allows you to wear it on the basis of existing clothing at any time.\n• Applicable occasions: This animal onesie has a wide range of uses, such as: homewear, birthdays, Halloween, Christmas, pajama parties, animal role playing, cosplay costume, performances, etc. It is also the best gift to your favorite family and friends.\n• Size table: S size is suitable for height 145cm-158cm (4'9\"-5'2\"), M size is suitable for height 160cm-168cm (5'3\"-5'6\"), L size is suitable for height 170cm-178cm (5'7\"-5'10\"), XL size is suitable for the height of 178cm-187cm (5'10-6'2\"). Due to manual measurement, please allow 1-2 inches of measurement difference.\n\nAÇIKLAMA: Adult animal dragon sloth onesies pajamas, allowing you to easily combine fun and cosy! Feature: Oiziuzio animal jumpsuit is made of a very soft polar fleece fabric, which is machine washable and skin-friendly, allowing you to experience the ultimate comfort at any time. The loose design allows you to freely jump, dance, perform and relax without restriction. The button closure is easy to wear; the pockets on both sides allow you to carry your personal belongings with you; the novel hood, tail and back design make your role more realistic, and you don't have to worry about dressing up for parties anymore! The animal pajamas is not only suitable for all kinds of masquerades, but also can be your companion in cold weather. With multiple sizes of loose version, everyone can choose their satisfied size. Color: Mainly white, with black as embellishment. The size we recommend for you: S fit height from 145cm-158cm (57\"-62\") M fit height from 160cm-168cm (63\"-66\") L fit height from 170cm-178cm (67\"-70\") XL fit height from 178cm-187cm (70\"-74\") Please refer to our size chart carefully and choose your size according to your actual situation. Package including: Only 1 x Animal onesie\n\nDETAYLAR:\n- Department: womens\n- Date First Available: September 28, 2021",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Malzeme",
+        "iddia": "This animal pajama uses soft and durable fleece material, which is machine washable, soft to the touch, comfortable and light to wear.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "This animal pajama uses soft and durable fleece material",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Oiziuzio animal jumpsuit is made of a very soft polar fleece fabric, which is machine washable and skin-friendly",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "High-quality fabric",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "eye-catching animal pajamas have a hood with big eyes, nose and ears, wings and tails on the back, and wearable claws on the cuffs.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "The overall design is very lifelike, allowing you to experience the pleasure of the role you act and helps you become the focus of the pajama party.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "Pockets on both sides make it easy to carry your phone, keys and wallet with you.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "The button closure design makes it easy to wear, which allows you to quickly get dressed and get warmth quickly.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "the loose version design allows you to wear it on the basis of existing clothing at any time.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "The loose design allows you to freely jump, dance, perform and relax without restriction.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "S size is suitable for height 145cm-158cm (4'9\"-5'2\"), M size is suitable for height 160cm-168cm (5'3\"-5'6\"), L size is suitable for height 170cm-178cm (5'7\"-5'10\"), XL size is suitable for the height of 178cm-187cm (5'10-6'2\").",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Due to manual measurement, please allow 1-2 inches of measurement difference.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Renk",
+        "iddia": "Color: Mainly white, with black as embellishment.",
+        "iddia_turu": "somut"
+      }
+    ]
+  }
+}

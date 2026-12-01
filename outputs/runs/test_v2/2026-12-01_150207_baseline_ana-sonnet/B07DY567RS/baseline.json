@@ -1,0 +1,51 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Fit:Fits ture to size"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        6,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "Thickness:Standard"
+    }
+  ],
+  "ana_risk": "Sayfa \"Fit:Fits ture to size\" derken müşteriler elbisenin ciddi şekilde küçük geldiğini ve kendi bedenlerini sipariş etmelerine rağmen 2-3 beden küçük kaldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Fit:Fits ture to size",
+      "musteri_deneyimi": "Yorum 3, 5, 7, 8, 9, 13, 14: Elbise çok küçük geliyor; 5x beden 1x gibi, 3x ise XL gibi oturuyor, kendi bedenini alanlar bile küçük buluyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Fits ture to size\" ifadesini kaldırıp \"Kalıp küçüktür; en az bir beden, mümkünse birkaç beden büyük sipariş edin\" uyarısı yaz ve beden tablosunu bu uyarıyla birlikte göster."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Thickness:Standard",
+      "musteri_deneyimi": "Yorum 4, 6, 11, 12: Kumaş çok ince, şeffaf ve plastik hissi veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Thickness:Standard\" ifadesini \"Kumaş ince ve yarı şeffaf olabilir; astar veya iç giyim önerilir\" şeklinde değiştir ve kumaşın inceliği/şeffaflığı hakkında not ekle."
+    }
+  ]
+}

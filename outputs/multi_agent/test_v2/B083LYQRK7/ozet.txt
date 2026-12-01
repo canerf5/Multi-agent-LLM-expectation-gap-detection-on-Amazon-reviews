@@ -1,0 +1,16 @@
+ASIN:         B083LYQRK7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 8, 9 | sayfa iddiası: 'Adjustable straps for a comfortable, secure fit, easy on and off'
+  - Malzeme: yorum 5, 11 | sayfa iddiası: 'made of textile upper, breathable and quick drying'
+  - Kalite: yorum 3, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada 'ayarlanabilir kayışlar rahat ve güvenli bir oturuş sağlar' deniyor, ancak kullanıcılar numara uyumsuzluğu ve rahatsız edici malzeme sorunları yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Numara uyumsuzluğu nedeniyle 2 numara büyük almanız önerilir.' ifadesi eklenmeli.
+      sayfa: 'Adjustable straps for a comfortable, secure fit, easy on and off' | müşteri: Yorum 8, 9: 2 numara küçük geliyor.
+  - [Malzeme | değiştir] Sayfada 'Abrasif malzeme nedeniyle yürürken rahatsızlık hissedebilirsiniz.' ifadesi eklenmeli.
+      sayfa: 'made of textile upper, breathable and quick drying' | müşteri: Yorum 5, 11: Abrasif malzeme; yürürken rahatsız ediyor.
+  - [Kalite | ekle] Sayfada 'Dikiş hataları nedeniyle ürünün kalitesi etkilenebilir.' ifadesi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 10: Dikiş hatası; dikişler çözülüyor.

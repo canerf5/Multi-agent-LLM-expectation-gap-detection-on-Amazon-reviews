@@ -1,0 +1,69 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "manmade sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rearfoot GEL technology cushioning: Improves impact absorption and creates a softer feeling at footstrike.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Jacquard mesh upper: Improves airflow.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "OrthoLite sockliner: Offers excellent step-in comfort.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Flex grooves in the outsole: Improve flexibility.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Synthetic stitching on the overlays: Improves support.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "The GEL-CONTEND 8 (Wide) running shoe provides good cushioning, support, and durability.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "The GEL-CONTEND 8 (Wide) running shoe",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "A jacquard mesh upper stretches with the foot's natural motion and creates a comfortable fit.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "A jacquard mesh upper stretches with the foot's natural motion and creates a comfortable fit.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "the synthetic stitching on the overlays helps create a more supportive foothold.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "The midsole features GEL technology and AMPLIFOAM cushioning.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "These technologies help increase durability while creating a softer feel underfoot.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

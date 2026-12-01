@@ -1,0 +1,13 @@
+ASIN:         B08YR1L4Q9
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 6, 7, 8, 9 | sayfa iddiası: 'elastic , durable'
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'SIZE NOTE: The US size 2XL should be tag size 3XL.'
+ana_risk:     Sayfa ürünü "elastic , durable" diye tanıtırken müşteriler harf/baskının ilk giyim veya 1-2 yıkamada dökülüp soyulduğunu yaşıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "durable" ifadesini sayfadan çıkar; yerine baskının ilk yıkamalarda dökülebildiği veya soyulabildiği uyarısını ve baskıyı korumak için yıkama notunu (ters çevirip yıkayın) ekle.
+      sayfa: 'elastic , durable' | müşteri: Yorum 1, 6, 7, 8, 9: Harfler/baskı ilk giyim veya 1-2 yıkamada dökülüyor, soyuluyor.
+  - [Beden/Kalıp | değiştir] Beden notuna kalıbın küçük olduğunu ve birkaç beden büyük sipariş edilmesi gerektiğini yaz; beden tablosunu bu uyarıyla birlikte göster.
+      sayfa: 'SIZE NOTE: The US size 2XL should be tag size 3XL.' | müşteri: Yorum 3, 5: Beden çok küçük geliyor, birkaç beden büyük alınmalı.

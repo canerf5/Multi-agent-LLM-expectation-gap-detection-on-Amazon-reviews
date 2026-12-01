@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "7.2-oz. cotton blend fleece is super soft and comfortable.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "7.2 oz. 80/20 cotton/polyester 100% ring-spun face",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Enzyme washed for ultimate softness",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Proprietary process minimizes dye migration",
+      "iddia_turu": "genel"
+    }
+  ]
+}

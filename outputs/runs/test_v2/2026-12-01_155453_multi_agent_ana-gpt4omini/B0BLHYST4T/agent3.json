@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "70% Viscose, 30% Nylon"
+    }
+  ],
+  "ana_risk": "Sayfa, %70 Viskoz ve %30 Naylon malzeme kullanıldığını iddia ediyor, ancak müşteriler ucuz malzeme kullanıldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "70% Viscose, 30% Nylon",
+      "musteri_deneyimi": "Yorum 1, 3: Çok ucuz malzeme kullanılmış.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'Kullanılan malzeme %70 Viskoz ve %30 Naylon'dur, ancak bazı kullanıcılar kalitesiz bulmuş olabilir.'"
+    }
+  ]
+}

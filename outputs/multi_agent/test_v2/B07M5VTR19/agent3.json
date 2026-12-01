@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "these cargo shorts are made from pure cotton twill fabric. You can wear these shorts to do any exercise and outdoor activities, they are very breathable and wearproof."
+    }
+  ],
+  "ana_risk": "Dayanıklılık iddiası var, ancak müşteriler dikişlerin söküldüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "these cargo shorts are made from pure cotton twill fabric. You can wear these shorts to do any exercise and outdoor activities, they are very breathable and wearproof.",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün yıkandıktan sonra dikişler söküldü ve cepler açıldı.",
+      "islem": "değiştir",
+      "duzeltme": "Daha dayanıklı dikiş teknikleri kullanıldığına dair bilgi ekleyin."
+    }
+  ]
+}

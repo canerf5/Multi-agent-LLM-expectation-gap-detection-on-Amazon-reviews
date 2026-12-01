@@ -1,0 +1,10 @@
+ASIN:         B003FSTS6Q
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3, 5 | sayfa iddiası: 'the durable sole ensures that her steps are steady'
+ana_risk:     Sayfa yalnızca tabanın dayanıklı olduğunu genel bir dille söylüyor, müşteriler ise düğmelerin ilk gün ile ilk hafta arasında, birkaç kullanımda koptuğunu ve düştüğünü yaşıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Genel 'durable' ifadesini yalnızca taban için geçerli şekilde netleştir ve sayfaya düğme/toggle bağlantısının kısa kullanımda kopabildiği, kullanırken dikkatli olunması gerektiği uyarısını ekle.
+      sayfa: 'the durable sole ensures that her steps are steady' | müşteri: Yorum 2, 3, 5: Düğmeler kısa sürede (ilk gün, ilk hafta, 3 kullanım sonrası) koptu veya düştü.

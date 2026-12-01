@@ -1,0 +1,69 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "Note: We have improved our material and size, if you have have big chest, size up would be better"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        11,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Material: Cotton + Polyester, wear soft, breathe freely and durable, casual plaid shirts for women"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında belirtilen beden ve kalıp bilgisi ile müşterilerin yaşadığı dar kalıp ve uyumsuzluk sorunları arasında çelişki var; birçok müşteri ürünün beklenenden küçük ve kısa olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Note: We have improved our material and size, if you have have big chest, size up would be better",
+      "musteri_deneyimi": "Yorum 1, 6, 8, 10, 12, 15: Ürün kalıbı beklenenden küçük, iki beden büyük alınması öneriliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden bilgisi için daha net bir uyarı ekleyin; 'Kalıp dar, bir beden büyük almanız önerilir'."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 10, 11, 12: Ürün görseldeki gibi değil, farklı renk ve uzunlukta geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün görselinin gerçek görünümünü yansıtması için açıklama ekleyin; 'Görseldeki ürünle birebir aynı olmayabilir, renk ve uzunluk farklılıkları olabilir'."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: Cotton + Polyester, wear soft, breathe freely and durable, casual plaid shirts for women",
+      "musteri_deneyimi": "Yorum 2, 11, 13, 14: Müşteriler kumaşın kalitesiz olduğunu ve beklenenden farklı olduğunu belirtiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş hafif ve ince, günlük kullanım için uygundur'."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        10,
+        2,
+        6,
+        7,
+        8,
+        14,
+        11
+      ],
+      "sayfa_iddiasi": "Our Secretly Shapes Regular Fit Straight Leg Jean features a patented tummy panel for a slimmer, trimmer look & feel."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex"
+    }
+  ],
+  "ana_risk": "Sayfa düz paça (Straight Leg) ve Regular kalıp vaat ederken müşteriler paçanın bootcut/flare geldiğini, ürünün boyunun uzun ve belinin dar/sıkı olduğunu, kumaşın da aşırı tüy/tiftik topladığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Our Secretly Shapes Regular Fit Straight Leg Jean features a patented tummy panel for a slimmer, trimmer look & feel.",
+      "musteri_deneyimi": "Yorum 4, 10: Düz paça değil, bootcut/flare paça geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Straight Leg' ifadesini kaldırıp paça kesimini gerçek haliyle yaz (paçanın bootcut/flare'e yakın geldiğini belirt) ve paça görselini buna uygun güncelle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Fit Type: Regular",
+      "musteri_deneyimi": "Yorum 8, 14, 11: Dar/küçük geliyor, aynı beden diğer ürünlerden daha sıkı, tayt gibi oturuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Fit Type: Regular' yanına kalıp uyarısı ekle: 'Kalıp dar oturuyor, normalde giydiğiniz bedenden bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Rise: 10 inches, leg opening: 15 inches, n: short: 29 inches, medium: 31 inches, long: 33 inches",
+      "musteri_deneyimi": "Yorum 2, 6, 7: Petite/kısa beden alınmasına rağmen boy çok uzun geliyor, belde boşluk var.",
+      "islem": "değiştir",
+      "duzeltme": "Boy ölçülerinin yanına 'Boy uzun gelebilir, kısa boy seçeneğinde bile paça uzun kalabilir; belde boşluk olabilir' uyarısını ekle ve ölçü tablosunu beden bazında açıkça göster."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex",
+      "musteri_deneyimi": "Yorum 1, 5: Kumaş tüy/toz çekiyor, özellikle siyah pantolon aşırı tiftik topluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına 'Kumaş tüy/toz çekebilir, özellikle siyah renkte tiftiklenme görülebilir' notunu ve bakım önerisini ekle."
+    }
+  ]
+}

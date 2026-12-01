@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "60% Polyester, 35% Rayon, 5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "This Flowy Shirts Is Made Of Skin-Friendly Material",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "This Ruffled Top Is US Standard Size, It's A Loose Fit And Flowy Camisole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Unique Design Makes This Blouse Shirt Always In Style And Standing Out In Crowded",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Long Length Which Can Cover Bottom Makes This Tunic Top Is Great To Pair With Leggings",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Fashion Sleeveless Tops, Casual Loose Tops With Ruffles For Women",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "It's Such A Flattering Top For Spring, Summer, Autumn, Even Winter",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Relaxed Fit Tees With Ultra Soft Touch Feeling",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "You Can Dress This Cami At Almost Any Occasion, Going Out Or Just As Loungewear At Home",
+      "iddia_turu": "genel"
+    }
+  ]
+}

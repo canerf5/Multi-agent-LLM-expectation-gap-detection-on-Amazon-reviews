@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: 95% cotton + 5% Spandex, breathable fabric, comfortable and healthy for skin",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "NOTICE: Small, Medium, Large, X-Large, XX-Large, 3X-Large, 4X-Large available; Before order, please refers to the Size Chart on the Product Pictures (Not the Amazon size chart)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "STYLE: Audrey Hepburn Style Dress, 50s Vintage Dress, Retro Dress, Elegant, Sleeveless, Boatneck, Concealed Zipper at Back, Comes with a Belt As Pictures Show",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Zipper closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Package Contents: 1x Dress + 1x Belt",
+      "iddia_turu": "somut"
+    }
+  ]
+}

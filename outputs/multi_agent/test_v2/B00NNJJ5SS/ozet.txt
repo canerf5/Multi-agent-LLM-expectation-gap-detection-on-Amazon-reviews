@@ -1,0 +1,13 @@
+ASIN:         B00NNJJ5SS
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 5, 6, 9, 11, 12 | sayfa iddiası: 'Material:Chiffon'
+  - Beden/Kalıp: yorum 3, 4, 7, 10, 13, 14 | sayfa iddiası: 'Size S: Bust:100CM/39.4" Sleeve:22CM/8.7" Length:56CM/22.0" Size M: Bust:102CM/40.2" Sleeve:22CM/8.7"Length:57CM/22.4" Size L: Bust:110CM/43.3" Sleeve:23CM/9.1"Length:58CM/22.8" Size XL: Bust:112CM/44.1" Sleeve:24CM/9.4"Length:60CM/23.6" Size XXL: Bust:114CM/44.9" Sleeve:25CM/9.8"Length:64CM/25.2" Size XXXL: Bust:116CM/45.7" Sleeve:26CM/10.2"Length:65CM/25.6"'
+ana_risk:     Kumaşın chiffon olduğu belirtiliyor, ancak müşteriler kumaşın çok ince ve şeffaf olduğunu belirtiyor; ayrıca beden ölçüleri de küçük geliyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın ince ve şeffaf olduğu bilgisi eklenmeli.
+      sayfa: 'Material:Chiffon' | müşteri: Yorum 1, 2, 5, 6, 9, 11, 12: Kumaş çok ince ve şeffaf.
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük geldiği bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu eklenmeli.
+      sayfa: 'Size S: Bust:100CM/39.4" Sleeve:22CM/8.7" Length:56CM/22.0" Size M: Bust:102CM/40.2" Sleeve:22CM/8.7"Length:57CM/22.4" Size L: Bust:110CM/43.3" Sleeve:23CM/9.1"Length:58CM/22.8" Size XL: Bust:112CM/44.1" Sleeve:24CM/9.4"Length:60CM/23.6" Size XXL: Bust:114CM/44.9" Sleeve:25CM/9.8"Length:64CM/25.2" Size XXXL: Bust:116CM/45.7" Sleeve:26CM/10.2"Length:65CM/25.6"' | müşteri: Yorum 3, 4, 7, 10, 13, 14: Beden çok küçük veya yanlış ölçü.

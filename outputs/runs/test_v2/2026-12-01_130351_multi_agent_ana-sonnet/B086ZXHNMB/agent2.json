@@ -1,0 +1,107 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün küçük geliyor, 1-2 beden küçük kalıplı",
+      "yorum_numaralari": [
+        1,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ucuz, sert/kaba, esnemiyor ve nefes almıyor; normal tişört kumaşı değil",
+      "yorum_numaralari": [
+        4,
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Baskı ütü transferi (iron-on) gibi, plastik hissi veriyor; gerçek serigrafi değil, fotoğraftaki görünümden farklı",
+      "yorum_numaralari": [
+        3,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğraftaki gibi değil: baskı kalitesiz/ucuz görünüyor, eskitme (distressed) görünümü yok, fotoğraf ürünü olduğundan iyi gösteriyor",
+      "yorum_numaralari": [
+        2,
+        12,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Renkler farklı; siyah sipariş edilmesine rağmen gri geldi, renk tonu beklenenden farklı",
+      "yorum_numaralari": [
+        2,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp garip, göğüs/koltuk altında dalgalanma yapıyor ve vücutta hacimli duruyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Tişört biraz büyük geliyor",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kolsuz yapmak için kollar kesilmiş gibi görünüyor (işçilik hatası)",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Baskının birkaç yıkamadan fazla dayanmayacağı düşünülüyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Tişört fotoğraftaki gibi akıcı (flowy) değil",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B0825Y2B22
+gap_var:      Evet
+gap_tipleri:  Görsel, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 2, 4 | sayfa iddiası: 'Short front and long back design by handmade crochet craft,the beach cover ups featuring hollow out sexy style and slits at sides,elegant and cute'
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa kısa önlü uzun arkalı, yanlarda yırtmaçlı zarif bir tasarım vaat ederken müşteriler ürünün fotoğraftakine benzemeyen, yanları açık dikdörtgen bir gömlek gibi olduğunu ve beden konusunda sayfada bilgi olmadığı için beklenenden çok büyük geldiğini yaşıyor.
+öneriler:
+  - [Görsel | değiştir] Ürünün gerçek kesimini yansıtan fotoğraflar ekle; yan yırtmaçların tamamen açık olduğunu ve küçük bir kumaş parçasıyla tutulduğunu, kesimin dikdörtgen olduğunu belirt ve 'elegant and cute' gibi ifadeleri kaldır.
+      sayfa: 'Short front and long back design by handmade crochet craft,the beach cover ups featuring hollow out sexy style and slits at sides,elegant and cute' | müşteri: Yorum 2, 4: Ürün fotoğraftaki gibi değil; yanları açık, küçük bir kumaş parçasıyla tutulan, dikdörtgen bir gömleğe benziyor.
+  - [Beden/Kalıp | ekle] Sayfaya beden tablosu ve ölçüleri ekle; kalıbın büyük olduğunu, daha küçük beden almanın önerildiğini belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5: Beden çok büyük geliyor; küçük beden bile kocaman, ayrıca kumaş çok esniyor.

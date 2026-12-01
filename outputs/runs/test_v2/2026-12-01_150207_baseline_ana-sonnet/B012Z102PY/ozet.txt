@@ -1,0 +1,10 @@
+ASIN:         B012Z102PY
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 3, 5 | sayfa iddiası: 'Soft Elastic Waistband'
+ana_risk:     Sayfa "Soft Elastic Waistband" derken müşteriler bel lastiğini yaklaşık 1 inç genişliğinde dar, sert, kauçuk gibi ve kıvrılan bir bant olarak deneyimliyor.
+öneriler:
+  - [Malzeme | değiştir] "Soft Elastic Waistband" ifadesini, bel lastiğinin yaklaşık 1 inç genişliğinde dar bir bant olduğunu belirten somut bir açıklamayla değiştir ve görseldeki geniş bel görünümünün gerçek lastik yapısını yansıtmasını sağla.
+      sayfa: 'Soft Elastic Waistband' | müşteri: Yorum 2, 3, 5: Bel lastiği yaklaşık 1 inç genişliğinde dar bir bant, kauçuk bant gibi rahatsız edici, pantolona dikilmemiş ve takarken kıvrılıyor.

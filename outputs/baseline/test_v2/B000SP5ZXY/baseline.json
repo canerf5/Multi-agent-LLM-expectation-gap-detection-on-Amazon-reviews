@@ -1,0 +1,58 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün konforlu olduğu iddiasında bulunuyor; ancak müşteriler ayakkabıların rahatsız olduğunu ve kalitesiz malzemeden yapıldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1: Ayakkabılar birbirinden farklı oturuyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında bilgi ekleyin; 'Ayakkabılar farklı kalıplarda olabilir, dikkatli seçim yapın.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4: Ayakkabılar zamanla ses çıkarıyor ve kalitesi düşük.",
+      "islem": "ekle",
+      "duzeltme": "Kalite hakkında bilgi ekleyin; 'Ürünlerin zamanla ses çıkarabileceği ve dayanıklılığının sınırlı olabileceği belirtilmelidir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Ürün malzemesi rahatsız edici ve sert.",
+      "islem": "ekle",
+      "duzeltme": "Malzeme hakkında bilgi ekleyin; 'Ürün, bazı kullanıcılar için rahatsız edici olabilir.'"
+    }
+  ]
+}

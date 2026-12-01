@@ -1,0 +1,10 @@
+ASIN:         B002CQTZAG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5, 7, 8, 9, 12, 13, 14 | sayfa iddiası: 'Begin 1/2 size up from street shoe size, For high instep, choose wide width, Child size 2 is equivalent to Women size 4'
+ana_risk:     Sayfa sokak ayakkabısı numarasından yalnızca yarım beden büyük alınmasını ve çocuk 2 numaranın kadın 4'e denk olduğunu söylerken, müşteriler ayakkabıların numarasından 1-2 beden ve daha fazla küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Sokak ayakkabısı numarasından yarım beden büyük başlayın' ifadesini kaldırıp yerine 'Kalıp dar/küçük geliyor; sokak ayakkabısı numaranızdan 1-2 beden büyük alın' notunu yaz. Çocuk 2 = Kadın 4 eşleştirmesini müşteri deneyimine göre güncelle veya beden tablosundan çıkar.
+      sayfa: 'Begin 1/2 size up from street shoe size, For high instep, choose wide width, Child size 2 is equivalent to Women size 4' | müşteri: Yorum 1, 2, 3, 4, 5, 7, 8, 9, 12, 13, 14: Ayakkabılar numaradan 1-2 beden ve daha fazla küçük geliyor; beden tablosu ve 'tam kalıp' beklentisi doğru çıkmıyor.

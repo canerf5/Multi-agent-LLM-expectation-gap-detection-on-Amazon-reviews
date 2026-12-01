@@ -1,0 +1,17 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B0C24JPD97",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 4,
+  "agent1_uyarilari": [
+    "beklenti 2: iddia sayfada birebir geçmiyor: 'Deerskin Suede Palm - Premium Genuine Deerskin Leather Suede'",
+    "beklenti 4: iddia sayfada birebir geçmiyor: '5MM Gel Padding with Silicon Printing on Palm - Durable, saf'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 12.436,
+  "time": "2026-12-01T13:05:38+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Stretchy & Soft comfy fabric"
+    }
+  ],
+  "ana_risk": "Sayfa 'Stretchy & Soft comfy fabric' diye genel bir vaat veriyor, ancak müşteriler kumaşın ince ve zayıf olduğunu, spor için destek ve yapı sağlamadığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Stretchy & Soft comfy fabric",
+      "musteri_deneyimi": "Yorum 2, 3: Kumaş ince ve zayıf, destek ve yapı sağlamıyor, spor için yetersiz.",
+      "islem": "değiştir",
+      "duzeltme": "'Stretchy & Soft comfy fabric' ifadesini, kumaşın ince yapıda olduğunu ve yüksek destek beklentisi olanlar için sınırlı destek sağlayabileceğini belirten net bir açıklamayla değiştir; kumaş kalınlığı ve kompozisyon bilgisini ekle."
+    }
+  ]
+}

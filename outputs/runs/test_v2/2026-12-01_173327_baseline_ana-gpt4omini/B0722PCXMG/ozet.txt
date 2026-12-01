@@ -1,0 +1,13 @@
+ASIN:         B0722PCXMG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 7, 9, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 2, 3, 5, 6, 10 | sayfa iddiası: 'Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.'
+ana_risk:     Ürün sayfasında yüksek kaliteli grafikler ve malzeme iddiası var, ancak müşteriler kalitenin düşük olduğunu ve logoların çabuk bozulduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasında bedenlerin küçük olduğu bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 7, 9, 10, 11: Bedenler beklenenden çok küçük.
+  - [Kalite | değiştir] Kalite ile ilgili iddialar gözden geçirilmeli ve gerçek müşteri deneyimlerine uygun hale getirilmeli.
+      sayfa: 'Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.' | müşteri: Yorum 1, 2, 3, 5, 6, 10: Kalite düşük, logolar çabuk bozuluyor.

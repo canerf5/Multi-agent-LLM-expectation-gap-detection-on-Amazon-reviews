@@ -1,0 +1,112 @@
+{
+  "tag": "agent2:B092VNWGF2",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4879,
+    "output_tokens": 789,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0103995,
+  "sure_sn": 5.919,
+  "created": "2026-12-01T11:17:20+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] dont like — not for me dont like the fit\n\n2) [2★] Not Waterproof as Described — These pants are listed as waterproof, but they are anything but. My friend had pants on that beaded and the water rolled down them. These pants simply absorbed the water and got darker and heavier as the hike went on. The only thing I can say is that they are comfortable and warm, but they are NOT waterproof. They are mildly water resistant but that's about it.\n\n3) [2★] What do you expect for 20 bucks. — Not waterproof not windproof as toted by the seller also I ordered a size bigger than I usually do and they came in super tight.\n\n4) [1★] Bad quality — First off the clasp broke before I even got them on. I bought a pair last year and loved them, but these also seemed to run small\n\n5) [2★] Hand written note of different color — I’m sure these are fine but I ordered a different color than the ones I received with a hand written note about which ones I ordered and which ones I got. Kind of disappointed.\n\n6) [1★] Poor quality — Pants ripped after 2 uses. Don’t waste your money on these\n\n7) [2★] Ok quality, sizing way off — OK quality vs similar pants sold by other sellers. Sizing was off, way off. Not even worth a return.\n\n8) [1★] XXX when I order a XL — Feels warm but it is the incorrect size so returned\n\n9) [1★] Not waterproof — This fabric seemed pretty sketchy. Pulled out of package, poured 1/4 cup of water on leg. Within 3 seconds, water soaked through leg and started dripping through the fleece lining on the inside of the pant. Put back in package, carefully reinserted the desiccant packages that came with the pants so that they could be dry when they got back to seller, then returned for a refund. What a joke!\n\n10) [1★] NOT WATERPROOF — Not waterproof at all. I wouldnt even say water resistant. If it was misty, you might be ok.\n\n11) [1★] Terrible Quality!! So mad! — another example of zero quality control. Put the pants on and put my left hand in the pocket and it was ok, put my hand in the right pocket and it is sewn incorrectly so I can not use that pocket. They sewed it wrong!!! Half of the pocket is sewed shut!!! Trying to show you with pics.. Pissed as I was planning on using them tomorrow!!!\n\n12) [1★] Crap — My son wore in Alaska and the crouch caught on fire. They are no good\n\n13) [1★] its not waterproof — its not 100 percent waterproof\n\n14) [2★] Double check sizing — Did not get to try them - they were much to short and a size to small for my husband\n\n15) [2★] Will be great in the winter...but if I wore these hiking, I'd kill someone. — You know that \"swish swish swish swish\" sound that ski pants make? These do that. A lot. When you're out hiking, you expect peace and quiet. Before the end of a hike, I'd end up ditching them in a bush and possibly get arrested for hiking in my briefs. Accidentally ripped the tag off while getting them out of the package, so can't return em...but will keep them around for winter I guess to go wandering out in the snow.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Malzeme",
+        "ozet": "Pantolon su geçirmez değil; suyu emiyor, su geçirmezlik iddiasıyla uyuşmuyor",
+        "yorum_numaralari": [
+          2,
+          3,
+          9,
+          10,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Beden küçük geliyor / dar, normal bedenden küçük kalıp",
+        "yorum_numaralari": [
+          3,
+          4,
+          7,
+          8,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Ürün ilk günden üretim hatalı: toka kırık geldi, cep yanlış dikilmiş",
+        "yorum_numaralari": [
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Toka giymeden önce kırıldı; genel kötü kalite",
+        "yorum_numaralari": [
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Pantolon 2 kullanımda yırtıldı",
+        "yorum_numaralari": [
+          6
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Alaska'da kullanımda kasık kısmı alev aldı",
+        "yorum_numaralari": [
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş yürürken yüksek sesli hışırtı çıkarıyor",
+        "yorum_numaralari": [
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Farklı renkte ürün gönderilmiş, el yazılı notla belirtilmiş (satıcı hatası)",
+        "yorum_numaralari": [
+          5
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "satıcı/iade"
+      },
+      {
+        "tip": null,
+        "ozet": "Kalıbı beğenmedi, bana göre değil",
+        "yorum_numaralari": [
+          1
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kişisel zevk"
+      }
+    ]
+  }
+}

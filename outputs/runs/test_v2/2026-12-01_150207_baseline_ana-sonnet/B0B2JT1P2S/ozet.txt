@@ -1,0 +1,10 @@
+ASIN:         B0B2JT1P2S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'this shirt is small than regular, please take one size up according to your usual size.'
+ana_risk:     Sayfa 'this shirt is small than regular, please take one size up according to your usual size.' diyerek bir beden büyük alınmasını öneriyor, ancak müşteriler gömleğin çok daha küçük geldiğini (iki beden büyük alınması gerektiğini, 3X'in Medium/Large gibi durduğunu) bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp uyarısını 'bir beden büyük alın' yerine 'kalıp çok dar; en az iki beden büyük almanız önerilir' olarak değiştir ve ABD bedenleriyle uyumlu olmadığını (3X'in Medium/Large gibi durabildiğini) belirten not ile ölçü tablosu ekle.
+      sayfa: 'this shirt is small than regular, please take one size up according to your usual size.' | müşteri: Yorum 2, 4: Gömlek çok küçük geliyor; biri iki beden büyük alınmasını öneriyor, diğeri 3X bedenin Medium/Large gibi durduğunu belirtiyor.

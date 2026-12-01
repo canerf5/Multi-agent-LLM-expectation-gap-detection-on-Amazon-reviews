@@ -1,0 +1,13 @@
+ASIN:         B084T8MBKQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 5, 6 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 2, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalite ile ilgili sorunlar var; sayfa, kalıp ve dayanıklılık hakkında bilgi vermiyor ama müşteriler bu konularda şikayet ediyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında 'Bir buçuk beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 5, 6: Kalıp dar, bir buçuk beden büyük alınması öneriliyor.
+  - [Kalite | ekle] Ürün açıklamasına 'Daha dayanıklı bir yapı için dikkatli kullanılması önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 7: Kalite düşük, ürün kısa sürede bozuluyor.

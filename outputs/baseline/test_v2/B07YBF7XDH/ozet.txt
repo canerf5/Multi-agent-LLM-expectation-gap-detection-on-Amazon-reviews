@@ -1,0 +1,13 @@
+ASIN:         B07YBF7XDH
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 3 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün malzeme kalitesinin yüksek olduğunu iddia etmiyor; ancak müşteriler ucuz ve kalitesiz buluyor.
+öneriler:
+  - [Malzeme | ekle] Malzeme kalitesi hakkında bilgi ekle; 'kalite düşük' gibi ifadeleri ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3: ucuz malzeme, kalitesiz.
+  - [Dayanıklılık | ekle] Yıkama sonrası ürünün nasıl davranacağına dair bilgi ekle; 'yıkama sonrası kırışma yapabilir' uyarısı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: yıkama sonrası deforme oluyor, çok kırışıyor.

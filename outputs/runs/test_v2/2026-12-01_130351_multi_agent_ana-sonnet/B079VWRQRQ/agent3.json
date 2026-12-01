@@ -1,0 +1,35 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "Sequins flip for toddler sizes"
+    }
+  ],
+  "ana_risk": "Sayfa payetlerin çevrilebildiğini (flip) vaat ederken müşteriler payetlerin çevrilmediğini, sabit dikilmiş sıradan payet olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Sequins flip for toddler sizes",
+      "musteri_deneyimi": "Yorum 1-7, 9-11: Payetler çevrilmiyor, sabit dikilmiş sıradan payet olarak geliyor.",
+      "islem": "kaldır",
+      "duzeltme": "'Sequins flip for toddler sizes' ifadesini sayfadan kaldır; payetlerin sabit dikilmiş olduğunu ve çevrilemediğini belirt, ürün görsellerinden ve videolardan payetlerin renk değiştirdiği izlenimi veren kareleri çıkar."
+    }
+  ]
+}

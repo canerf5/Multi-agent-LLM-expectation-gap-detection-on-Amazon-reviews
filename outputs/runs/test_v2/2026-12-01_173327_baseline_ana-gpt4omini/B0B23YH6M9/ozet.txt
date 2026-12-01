@@ -1,0 +1,13 @@
+ASIN:         B0B23YH6M9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 6 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden ve kalıp hakkında bilgi vermiyor; müşteriler ürünün çok büyük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının büyük olduğu ve bir beden küçük alınması gerektiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 6: Ürün çok büyük, kalıp hatalı.
+  - [Malzeme | ekle] Kumaş kalitesi hakkında bilgi eklenmeli; 'malzeme ince ve şeffaf olabilir' uyarısı yapılmalı.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4, 5: Malzeme kalitesi beklenenden düşük, şeffaf ve ince.

@@ -1,0 +1,63 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ince ve şeffaf, ışığı geçiriyor",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Başlıkta yazmasına rağmen kompresyon etkisi yok, parlak kumaş selülit çıkıntılarını belli ediyor",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş pürüzsüz değil: fırçalanmış/sürtünen doku, yürürken ses çıkarıyor, yapışıyor ve iplik sayısı hissediliyor",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok küçük geliyor, giyerken sıkışılıyor ve dizde büzüşüyor",
+      "yorum_numaralari": [
+        2,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp büyük/bol, vücuda yeterince oturmuyor (özellikle diz bölgesi gevşek)",
+      "yorum_numaralari": [
+        9,
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden tuhaf, giyince rahat hissettirmedi (belirsiz)",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

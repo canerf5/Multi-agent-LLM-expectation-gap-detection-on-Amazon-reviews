@@ -1,0 +1,16 @@
+ASIN:         B07X7H3Q24
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 4, 5 | sayfa iddiası: '100% Cotton'
+  - Kalite: yorum 3, 7 | sayfa iddiası: 'long-lasting shape and breathability'
+  - Beden/Kalıp: yorum 8, 4 | sayfa iddiası: 'Tag-free, relaxed fit'
+ana_risk:     Sayfada '100% Cotton' iddiası var, ancak müşteriler kumaşın ince ve kalitesiz olduğunu belirtiyor; ayrıca 'long-lasting shape and breathability' iddiası var ama dikişlerin kalitesiz olduğu şikayet ediliyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi ver.
+      sayfa: '100% Cotton' | müşteri: Kumaş ince ve kalitesiz; Yorum 4, 5.
+  - [Kalite | değiştir] Dikişlerin kalitesi hakkında daha net bilgi ver.
+      sayfa: 'long-lasting shape and breathability' | müşteri: Malzeme kalitesi çok kötü; Yorum 3. Dikişler çok küçük, her zaman katlanıyor; Yorum 7.
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında daha net bilgi ver.
+      sayfa: 'Tag-free, relaxed fit' | müşteri: Shirtler küçük geldi, bir beden büyük alınmalı; Yorum 8. Ürün yıkandıktan sonra iki beden küçüldü; Yorum 4.

@@ -1,0 +1,13 @@
+ASIN:         B07K9CJK3Z
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 7, 14 | sayfa iddiası: 'Rearfoot and Forefoot GEL Technology Cushioning System: Attenuates shock during impact and toe-off phases, and allows movement in multiple planes as the foot transitions through the gait cycle.'
+  - Dayanıklılık: yorum 8, 9, 12, 13, 15 | sayfa iddiası: 'Also features enhanced cushioning and durability.'
+ana_risk:     Sayfa GEL teknolojisiyle darbe emen bir yastıklama sistemi vaat ediyor, ancak müşteriler tabanın yetersiz yastıklı ve iç kısmın sert olduğunu, ayrıca ürünün kısa sürede yırtılıp logo ve şeritlerin soyulduğunu yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] GEL yastıklama iddiasını kesin ifadeden çıkarıp yumuşatılmış hale getir ve sayfaya 'bazı kullanıcılar tabanı ve iç kısmı sert bulabilir, yastıklama beklentisi yüksekse deneme önerilir' notu ekle.
+      sayfa: 'Rearfoot and Forefoot GEL Technology Cushioning System: Attenuates shock during impact and toe-off phases, and allows movement in multiple planes as the foot transitions through the gait cycle.' | müşteri: Yorum 7, 14: Taban yastıklaması yetersiz, iç kısım sert ve rahatsız edici.
+  - [Dayanıklılık | kaldır] 'Enhanced cushioning and durability' ifadesini sayfadan kaldır; yerine dayanıklılık iddiasını yalnızca doğrulanabilir taban bilgisiyle sınırla ve logo/şerit ile iç taban gibi bölgelerin yoğun kullanımda aşınabileceğini belirten bir bakım ve kullanım notu ekle.
+      sayfa: 'Also features enhanced cushioning and durability.' | müşteri: Yorum 8, 12: Logo ve kırmızı şeritler kısa sürede soyuluyor, gevşiyor. Yorum 9, 13, 15: Kısa sürede arka kısımda, burunda ve iç tabanda yırtılma ve delinme oluyor.

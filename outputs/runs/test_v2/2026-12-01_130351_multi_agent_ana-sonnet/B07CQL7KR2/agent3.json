@@ -1,0 +1,79 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        7,
+        8,
+        2
+      ],
+      "sayfa_iddiasi": "Adjustible Strap"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        12,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "100% Synthetic"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        10,
+        5,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        6,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"Adjustible Strap\" vaat ediyor, ancak müşteriler topuk kayışının yerinde durmadığını ve ayaktan çıktığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Adjustible Strap",
+      "musteri_deneyimi": "Yorum 7, 8, 2: Topuk kayışı yerinde durmuyor, ayakta güvenli durmuyor, ayaktan çıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Adjustible Strap\" ifadesini, topuk kayışının ayakta sabit durmayabileceğini belirten bir uyarıyla değiştir ve kayışın ayarlama aralığını açıkla."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Synthetic",
+      "musteri_deneyimi": "Yorum 12, 9, 11: Malzeme ucuz, vernik/arka kayış ucuz görünüyor, kayışlar esnek ve zayıf.",
+      "islem": "değiştir",
+      "duzeltme": "\"100% Synthetic\" ifadesini kayış ve vernik kısmının sentetik, esnek ve ince yapısını belirten açıklamayla değiştir."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 10, 5, 4: Taban günler içinde aşındı/söküldü, ilk gün parçalanma oldu.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya taban ve kayışların yoğun kullanımda kısa sürede aşınabileceğini belirten kullanım/dayanıklılık notu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 6, 15: Ürün ucuz görünüyor, toka delikleri hizasız, yeni üründe defo ve soyulmuş kayış var.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya ürünün fiyat segmentine uygun, ekonomik bir yapıda olduğunu belirten bir not ekle; ürünün gerçek müşteri fotoğraflarını ekle."
+    }
+  ]
+}

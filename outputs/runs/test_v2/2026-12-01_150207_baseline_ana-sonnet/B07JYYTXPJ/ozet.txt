@@ -1,0 +1,5 @@
+ASIN:         B07JYYTXPJ
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

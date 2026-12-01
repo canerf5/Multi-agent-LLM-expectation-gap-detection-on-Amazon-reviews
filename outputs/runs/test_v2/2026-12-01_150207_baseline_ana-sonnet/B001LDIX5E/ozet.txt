@@ -1,0 +1,13 @@
+ASIN:         B001LDIX5E
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 7, 8, 9, 15 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 11, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp ve dayanıklılık konusunda bilgi yok; müşteriler bedenin önceki New Balance modellerinden farklı (kimi küçük, kimi büyük) geldiğini ve ayakkabının kısa sürede dağıldığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp notu ekle: Bu model önceki New Balance modellerinden farklı oturabilir; yorumlarda kimi kullanıcılar daha küçük, kimi daha büyük bulmuş. Beden ve genişlik (4E vb.) için ölçü tablosu ekle ve mevcut ayakkabıyla karşılaştırmayı öner.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 7: beden önceki modellere göre daha küçük geliyor; Yorum 8, 15: iç hacim aynı numaraya rağmen çok daha büyük geliyor; Yorum 9: aynı numara ve genişlik olmasına rağmen oturmuyor.
+  - [Dayanıklılık | ekle] Sayfaya garanti süresi ve kapsamı bilgisini ekle; taban yapıştırma ve dış kaplama için beklenen kullanım ömrü ile bakım notu (ör. yağmurda kullanım) ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 11: birkaç ay sonra dağıldı; Yorum 12: 2 yıldan kısa sürede taban ve burun kısmı yapışmadan ayrıldı.

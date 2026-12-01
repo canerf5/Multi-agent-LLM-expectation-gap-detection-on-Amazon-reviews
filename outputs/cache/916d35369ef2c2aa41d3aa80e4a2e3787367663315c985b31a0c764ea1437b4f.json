@@ -1,0 +1,82 @@
+{
+  "tag": "agent2:B084JLHR8K",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 3142,
+    "output_tokens": 284,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.0006417,
+  "sure_sn": 5.149,
+  "created": "2026-12-01T13:37:36+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Cheap vinyl look — Cheap vinyl look of the 70’s\n\n2) [2★] Didn't fit and were rough. — I wear a size 8 regular so naturally I ordered a size 8. When I received the sandal and tried them on the strap that goes around my ankle was too big. Even though it has a velcro adustment, even on the smallest setting the shoe allows it was way to lose around my ankel. The shoe was also really rough around my toe area. I couldn't see walking in these very far without the shoe cutting into my toes and leaving them blistered. I ended up returning them and will continue my search for the perfect sandal.\n\n3) [1★] Not a major brand. — Shoe is not true fit runs way smaller than size wide fits like a medium.\n\n4) [2★] Extremely narrow! — I can wear medium or wide widths, and based on reviews here, I ordered wide. Wow, this sandal is so narrow, I could barely squeeze my foot into it. I can't help but wonder if someone at the manufacturing facility put the W stamp on a batch of N shoes! I like the design and the workmanship looks good, but I cannot wear these. Sending them back!\n\n5) [2★] Design too busy — I bought this sandal because I thought it would be like a black Naturalizer sandal I bought last year and love! Problem is that the white sandal is a different design that looks too busy and heavy. The shoe is extremely comfortable so if you like they design you’ll love the shoe. It just wasn’t my style\n\n6) [2★] Cute sandals but the quality is not as good as a few years ago — I was debating if I should return these sandals or not, but they look very cute and the insole is soft and comfortable enough when I walk around the house, and they were the last pair of white color of my size available when I purchased them, so I decided to keep them. The quality of these sandals is just OK. The white leather on the side of the shoes is a little wrinkly, and the brown cushion pads are not lined up evenly when I compare them side by side, one pad is bigger than the other, but I don't feel too much of a difference so it doesn't bother me that much, the thread they used to sew the pad on the insole is not very soft, I can feel it sometimes if I'm walking, but I don't feel them if I'm sitting, hopefully they will soften up if I wear them enough. the cut of the leather is not very straight, the edge is a little rough and cheap looking, and the thread is not lined up evenly, those are minor flaws if I don't look at them closely. and both velcro have some pink mark on them, it might be a defective pair. I have another pair of white Naturalizer I purchased on Amazon a few years ago, the quality of the leather, cut and sewing was way better, they were made in China, and this pair is made in Ethiopia, I wish Amazon can list out which country products are made, I would choose shoes that are made in China since they seem to have better quality compare to some other countries.\n\n7) [1★] Runs big — I am returning this not of the best fit it’s big in front\n\n8) [1★] Runs Narrow — Beautiful shoe; but runs so narrow my foot could not get into the shoe (and I ordered wide width). Returned them.\n\n9) [2★] Way too narrow! — I ordered a 10 Wide, as I always do with Naturalizer shoes. When the shoe arrived and I tried it on, I couldn't even get my foot into it. I'm not sure the wide width would even fit a normal width foot. This is shoe would likely be a decent option for those with narrow feet. I don't recommend it for those with wide feet.\n\n10) [1★] i do not know what you want me to say! — I liked the shoe very much but for a size wide ??….. I personally think it was mis labeled\n\n11) [1★] way too wide — I have purchased the same size sandel in the past that fit snug, which is fine because leather will stretch but this pair had way to much slack when i first put them on. I had to return them.\n\n12) [2★] Not wide as described — I’m a huge fan of Naturalizer shoes! I’ve bought this identical style in a variety of colors in the past and these are smaller in comparison, both in length and width. The wide is definitely NOT wide! I will need to try the extra wide.\n\n13) [1★] Two different fits — Both shoes were marked N (Narrow). The right shoe fit, but was just a little wider than I would like. The left shoe did not fit well at all. It looked like there was a defect as one of the straps that goes towards the back of the shoe was longer than it should have been. The shoe flopped off of my foot. I returned it and seeing that the right shoe was also a litle too wide I will not be buying that shoe again.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Sandalın kalıbı dar, ayak sığmadı.",
+        "yorum_numaralari": [
+          4,
+          8,
+          9,
+          12,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Sandal büyük geldi, ön kısmı geniş.",
+        "yorum_numaralari": [
+          7,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Sandalın kalitesi önceki yıllara göre düşük.",
+        "yorum_numaralari": [
+          6
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Sandalın görünümü ucuz ve kalitesiz.",
+        "yorum_numaralari": [
+          1
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Görsel",
+        "ozet": "Sandalın tasarımı çok karmaşık.",
+        "yorum_numaralari": [
+          5
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Sandalın kalıbı dar, ayak sığmadı.",
+        "yorum_numaralari": [
+          2,
+          3,
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

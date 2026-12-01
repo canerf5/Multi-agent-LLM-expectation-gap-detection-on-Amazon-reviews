@@ -1,0 +1,56 @@
+{
+  "tag": "agent1:B08DFDP2XH",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 2734,
+    "output_tokens": 254,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.0005625,
+  "sure_sn": 4.824,
+  "created": "2026-12-01T13:35:56+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: Just Love Pajama Jogger Pant Set Sleepwear Pjs - Buffalo Plaid and Tie Dye\n\nFİYAT: $19.99\n\nÖZELLİKLER:\n• 100% Cotton\n• Drawstring closure\n• Machine Wash\n• DREAM AWAY IN STYLE: Make your snooze sessions uniquely stylish with Just Love’s tie dye women’s pajama pant set. Dip-dyed by hand, each pj set stands out with a unique pattern signature on both the shorts and top. Choose from the eye-catching colors and look extra-cute as you catch some Z’s\n• ALL-NIGHT COMFORT: We’ve designed these long pant pajamas for women using 100% cotton jersey knit fabric. Soft, breathable, and non-irritating, these cotton jammies keep you cool and comfy to sail you through those warm nights. They make great loungewear whenever you’re kicking back, you’ll even be inclined to wear the stylish V-neck t shirt out with a pair of jeans.\n• COMFY FIT: A functional drawstring with elastic waist and cuff on the tie dye pajama jogger pants paired with a cute v-neck tee shirt treat you to the perfect fit. Whether you’re petite, plus size or somewhere in between, you’ll find a great-fitting lady pajama set from our wide size range of S-3X.\n• HIGH-QUALITY DESIGN: This 2-piece adult pajama pant set is carefully made to give you a garment that lasts. Everything from the stitching to the hem lining is beautifully done, and the ladies’ pajama sets handle well in the wash without losing shape or running color.\n• GREAT VALUE: Just Love prides itself on giving you the latest styling at the best value around. You’ll love the great attention to detail that has gone into making every one of our tapered fit jogger pant and short sleeve t shirt pajama sets, and all at a price that gives you the best bang for your buck.\n\nAÇIKLAMA: COMFORTABLY SNOOZE AND LOUNGE AWAY IN UNIQUE TIE AND DYE Cute n Colorful Treat your downtime to a splash of beautiful color and pretty patterns! Sleepwear shouldn’t be boring. And our tie and dye pajama jogger set makes unwinding an eye-catching affair. Whether you’re into swirls or waves, vibrant hues or more muted tones, you’ll find the right combo of pattern and color to match your taste from our collection. (Since every set is tie-dyed by hand, the look of your PJ set might slightly vary from the photo) Experience Total Comfort Looking for a pajama set to complement those warm nights or lazy days spent lounging? Then these 100% cotton jammies will certainly do the trick! You’ll love the softness of the jersey knit fabric, the breathable nature of cotton that keeps you cool, and the elastic waist and cuff of the jogger bottom. And we’ve enhanced the comfort by fitting the pantss with a functional drawstring and a sexy & cute fitting V-neck t-shirt. Here are more reasons to love this tie and dye pajama pant set: - Handles well in the wash without stretching out of shape. - Made with great attention to detail for a lovely finished look. - Available in S-3X to fit the petite to the plus size. - Can be worn as loungewear while at home. - Competitively priced to give you great value for money. Upgrade your sleepwear with a PJ short set that combines comfort with unique cuteness!\n\nDETAYLAR:\n- Department: womens\n- Date First Available: July 22, 2020",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Malzeme",
+        "iddia": "100% Cotton",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Soft, breathable, and non-irritating, these cotton jammies keep you cool and comfy to sail you through those warm nights.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "you’ll find a great-fitting lady pajama set from our wide size range of S-3X.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "the ladies’ pajama sets handle well in the wash without losing shape or running color.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "Everything from the stitching to the hem lining is beautifully done.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "(Since every set is tie-dyed by hand, the look of your PJ set might slightly vary from the photo)",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "Made with great attention to detail for a lovely finished look.",
+        "iddia_turu": "genel"
+      }
+    ]
+  }
+}

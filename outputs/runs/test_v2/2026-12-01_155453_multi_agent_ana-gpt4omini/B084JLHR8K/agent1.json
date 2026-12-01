@@ -1,0 +1,19 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "cushioned insole, lightweight components, flexible sole and breathable linings",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "strappy sandal",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "adjustable DRing closure and straps that hold your foot in all the right places",
+      "iddia_turu": "somut"
+    }
+  ]
+}

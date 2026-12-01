@@ -1,0 +1,13 @@
+ASIN:         B08YR7FRGB
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4, 5, 7, 8, 9 | sayfa iddiası: "Recommended Size---|-----------Bust----------|----------Waist----------|------Length-- ---S------|-----------S----------|---27.6-32.3''/70-82cm---|---23.6-28.3''/60-72cm---|---15.0''/38cm ---M------|-----------M----------|---29.1-33.9''/74-86cm---|---25.2-29.9''/64-76cm---|---15.4''/39cm ---L------|-----------L----------|---30.7-35.4''/78-90cm---|---26.8-31.5''/68-80cm---|---15.7''/40cm"
+  - Kalite: yorum 2, 6, 10 | sayfa iddiası: 'Good quality fabric, soft, lightweight and breathable, comfortable to wear'
+ana_risk:     Ürün sayfasında belirtilen beden ölçüleri ve kalitesi, müşterilerin yaşadığı sorunlarla çelişiyor; birçok müşteri ürünün çok küçük olduğunu ve kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin yanı sıra, kalıp hakkında 'küçük kalıp; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: "Recommended Size---|-----------Bust----------|----------Waist----------|------Length-- ---S------|-----------S----------|---27.6-32.3''/70-82cm---|---23.6-28.3''/60-72cm---|---15.0''/38cm ---M------|-----------M----------|---29.1-33.9''/74-86cm---|---25.2-29.9''/64-76cm---|---15.4''/39cm ---L------|-----------L----------|---30.7-35.4''/78-90cm---|---26.8-31.5''/68-80cm---|---15.7''/40cm" | müşteri: Yorum 1, 3, 4, 5, 7, 8, 9: Ürün çok küçük ve kalıp hatalı.
+  - [Kalite | değiştir] Kalite hakkında 'daha dayanıklı malzeme kullanılmıştır' ifadesini ekleyin.
+      sayfa: 'Good quality fabric, soft, lightweight and breathable, comfortable to wear' | müşteri: Yorum 2, 6, 10: Kalite düşük, dikişler ve dantel hemen bozuluyor.

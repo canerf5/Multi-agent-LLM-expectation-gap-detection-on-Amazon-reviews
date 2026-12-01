@@ -1,0 +1,24 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Ayakkabının kalitesi düşük, derisi ucuz görünüyor.'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Ayakkabının kalitesi düşük, derisi ucuz görünüyor.'"
+  ],
+  "parent_asin": "B004I5D2PI",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 11 birden fazla ilgili grupta (grup 3 ve 4)",
+    "yorum 5 birden fazla ilgili grupta (grup 3 ve 5)",
+    "yorum 7 birden fazla ilgili grupta (grup 3 ve 6)",
+    "yorum 14 birden fazla ilgili grupta (grup 3 ve 7)"
+  ],
+  "sure_duvar_sn": 24.029,
+  "time": "2026-12-01T14:15:57+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Please check if the size of the boot cover fits your boots"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "Made of high quality non-woven fabric - waterproof and durable."
+    }
+  ],
+  "ana_risk": "Ürün, 'boot cover fits your boots' iddiasıyla sunulmuşken, müşteriler ürünün küçük olduğunu ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please check if the size of the boot cover fits your boots",
+      "musteri_deneyimi": "Yorum 1, 3, 4: Küçük, erkek botlarına uymuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında, 'Kadın botları için uygun, erkek botları için uygun olmayabilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Made of high quality non-woven fabric - waterproof and durable.",
+      "musteri_deneyimi": "Yorum 2, 5, 6: Kalite düşük, ürün hasarlı geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında, 'Ürün kalitesi ile ilgili dikkatli olun; bazı kullanıcılar kalite sorunları bildirmiştir' notu ekleyin."
+    }
+  ]
+}

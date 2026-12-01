@@ -1,0 +1,73 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "high quality materials and superb stitching"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        6,
+        13,
+        5,
+        8,
+        14,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "All the seams in this hooded onesie are lock stitched for extra strength and provide enough allowance to prevent any tearing."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "FITS TRUE TO SIZE"
+    }
+  ],
+  "ana_risk": "Sayfa \"All the seams in this hooded onesie are lock stitched for extra strength and provide enough allowance to prevent any tearing.\" diyerek dikişlerin sağlam olduğunu vaat ediyor, ancak müşteriler dikişlerin ve kumaşın kısa sürede söküldüğünü, delindiğini ve fermuarın koptuğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "All the seams in this hooded onesie are lock stitched for extra strength and provide enough allowance to prevent any tearing.",
+      "musteri_deneyimi": "Yorum 2, 6, 13: dikişler birkaç yıkama/kullanımda söküldü veya ayrıldı; Yorum 5, 8, 14: kumaşta kısa sürede delikler oluştu; Yorum 10, 15: fermuar bir iki kullanımda koptu veya çıktı.",
+      "islem": "değiştir",
+      "duzeltme": "\"Tüm dikişler çok sağlam, yırtılmayı önler\" ifadesini kaldırıp yerine kullanım ve yıkama bakım uyarısı yaz: dikişlerin ve fermuarın sık yıkama ve sert kullanımda söküldüğü/koptuğu bildirildiği için nazik kullanım ve hassas yıkama önerilir."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "But what really sets these adult pjs apart is the high quality materials and superb stitching that makes for unrivaled durability.",
+      "musteri_deneyimi": "Yorum 2, 6, 13: dikişler söküldü; Yorum 5, 8, 14: kumaşta delikler oluştu; Yorum 10, 15: fermuar koptu.",
+      "islem": "kaldır",
+      "duzeltme": "\"Rakipsiz dayanıklılık\" ifadesini sayfadan sil; yerine gerçek yıkama ve kullanım bakım talimatlarını yaz."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "high quality materials and superb stitching",
+      "musteri_deneyimi": "Yorum 1, 3, 7: ürün yeni geldiğinde kalçada/kasıkta delikli veya dikişleri açık çıktı.",
+      "islem": "kaldır",
+      "duzeltme": "\"High quality materials and superb stitching\" ifadesini sayfadan kaldır; yerine ürünün dikiş ve fermuar yapısını açıklayan somut bir ifade yaz."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "FITS TRUE TO SIZE",
+      "musteri_deneyimi": "Yorum 9, 11: beden beklenenden küçük geliyor, kalıp dar.",
+      "islem": "değiştir",
+      "duzeltme": "\"FITS TRUE TO SIZE\" ifadesini kaldırıp yerine \"Kalıp dar/küçük gelebilir; bir beden büyük almanız önerilir\" notunu ekle."
+    }
+  ]
+}

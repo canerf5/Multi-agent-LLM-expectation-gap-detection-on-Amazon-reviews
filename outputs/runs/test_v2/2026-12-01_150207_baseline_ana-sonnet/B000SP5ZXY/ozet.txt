@@ -1,0 +1,5 @@
+ASIN:         B000SP5ZXY
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

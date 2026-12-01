@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Adjustable straps for a comfortable, secure fit, easy on and off"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        11
+      ],
+      "sayfa_iddiasi": "made of textile upper, breathable and quick drying"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada 'ayarlanabilir kayışlar rahat ve güvenli bir oturuş sağlar' deniyor, ancak kullanıcılar numara uyumsuzluğu ve rahatsız edici malzeme sorunları yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Adjustable straps for a comfortable, secure fit, easy on and off",
+      "musteri_deneyimi": "Yorum 8, 9: 2 numara küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Numara uyumsuzluğu nedeniyle 2 numara büyük almanız önerilir.' ifadesi eklenmeli."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "made of textile upper, breathable and quick drying",
+      "musteri_deneyimi": "Yorum 5, 11: Abrasif malzeme; yürürken rahatsız ediyor.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Abrasif malzeme nedeniyle yürürken rahatsızlık hissedebilirsiniz.' ifadesi eklenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 10: Dikiş hatası; dikişler çözülüyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfada 'Dikiş hataları nedeniyle ürünün kalitesi etkilenebilir.' ifadesi eklenmeli."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        10,
+        8
+      ],
+      "sayfa_iddiasi": "SIZING: Made with you in mind, we offer sizes ranging from small (size 5) to 3X-large (size 11) to accommodate a wide variety of body types."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "Our underwear is made of ultra soft, high quality nylon and spandex that provides comfort and support from day to night."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kaliteli ve uygun bedende olduğunu iddia ediyor; ancak müşteriler, ürünün kalitesiz olduğunu ve bedenlerin küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SIZING: Made with you in mind, we offer sizes ranging from small (size 5) to 3X-large (size 11) to accommodate a wide variety of body types.",
+      "musteri_deneyimi": "Yorum 4, 10, 8: Bedenler küçük ve dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin kalıbının dar olduğu ve bir beden büyük almanız gerektiği bilgisini ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Our underwear is made of ultra soft, high quality nylon and spandex that provides comfort and support from day to night.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 5, 11, 15: Ürün kalitesiz, çabuk yıpranıyor ve dikişleri bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün kalitesiz olduğu ve dikişlerin çabuk bozulabileceği konusunda uyarı ekleyin."
+    }
+  ]
+}

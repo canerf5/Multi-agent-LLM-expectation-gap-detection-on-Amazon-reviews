@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "The stretch fabric back and deerskin palm designed to fit most of the hands"
+    }
+  ],
+  "ana_risk": "Sayfa eldivenlerin \"designed to fit most of the hands\" olduğunu vaat ederken, müşteriler beden etiketine rağmen eldivenlerin çok küçük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The stretch fabric back and deerskin palm designed to fit most of the hands",
+      "musteri_deneyimi": "Yorum 3, 4: Eldivenler çok küçük geliyor; X-Large alan müşteri ürünün Medium gibi olduğunu, diğeri yanlış beden gönderildiğini düşünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"designed to fit most of the hands\" ifadesini kaldırıp yerine kalıbın küçük geldiğini belirten bir uyarı yaz (ör. \"Kalıp dar; bir beden büyük almanız önerilir\") ve beden tablosu ekle."
+    }
+  ]
+}

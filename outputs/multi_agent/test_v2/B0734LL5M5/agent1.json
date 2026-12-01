@@ -1,0 +1,19 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "It Fits Great if You Refer to the Size Measurements before Ordering.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size Hip Waist Length S 33.9in 26.8in 12.6in M 35.4in 27.6in 12.8in L 37.0in 28.3in 13.0in XL 38.6in 29.9in 13.2in",
+      "iddia_turu": "somut"
+    }
+  ]
+}

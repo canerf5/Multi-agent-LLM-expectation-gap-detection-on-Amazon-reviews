@@ -1,0 +1,13 @@
+ASIN:         B086J8XMFW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 7, 8, 9, 12, 14, 15 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 10, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların kalıp ve destek özellikleri hakkında bilgi vermiyor; ancak müşteriler ayakkabıların çok küçük olduğunu ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına 'Ayakkabılar kalıp olarak küçük gelmektedir; bir beden büyük almanız önerilir.' ifadesi eklenmelidir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6, 7, 8, 9, 12, 14, 15: Ayakkabılar çok küçük geliyor.
+  - [Kalite | ekle] Ürün sayfasına 'Ürün kalitesi hakkında daha fazla bilgi verilmeli; malzeme kalitesi ve destek özellikleri açıklanmalıdır.' ifadesi eklenmelidir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 10, 4: Ayakkabılar kalitesiz ve destek yok; ürün sahte gibi görünüyor.

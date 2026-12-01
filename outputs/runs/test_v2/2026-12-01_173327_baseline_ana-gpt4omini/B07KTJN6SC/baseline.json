@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Renk",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Renk ve beden kalıbı ile ilgili iddialar yok, ancak müşteriler ürünün renginin fotoğraftakiyle uyuşmadığını ve bedenin dar geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Renk fotoğraftaki gibi değil, çok parlak pembe geldi.",
+      "islem": "ekle",
+      "duzeltme": "Renk açıklamasına, 'Renkler fotoğraftakiyle tam uyuşmayabilir; lütfen dikkat edin.' notunu ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4: 2x olmasına rağmen kollar dar geldi.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında bilgi ekleyin; 'Kollar dar, bir beden büyük almanız önerilir'."
+    }
+  ]
+}

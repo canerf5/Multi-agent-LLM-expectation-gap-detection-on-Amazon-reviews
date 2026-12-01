@@ -1,0 +1,16 @@
+ASIN:         B08YDKRQSJ
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 6, 7, 11, 12, 13 | sayfa iddiası: 'Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.'
+  - Beden/Kalıp: yorum 4, 9, 10 | sayfa iddiası: 'The style is ankle length.The inseam length is about 30 inch.'
+  - Malzeme: yorum 2, 3, 8 | sayfa iddiası: 'Our chinos come in a skinny fit, tapered right down to the ankle in our new chino fabric in bespoke checked pattern.'
+ana_risk:     Kalite iddiası var, ancak birçok müşteri kalitenin düşük olduğunu ve ürünlerin çabuk bozulduğunu belirtiyor; beden kalıbı da beklenenden kısa geliyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrol süreçlerini gözden geçirin ve müşteri geri bildirimlerine göre iyileştirmeler yapın.
+      sayfa: 'Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.' | müşteri: Yorum 1, 6, 7, 11, 12, 13: Kalite çok düşük, ürünler çabuk bozuluyor.
+  - [Beden/Kalıp | ekle] Kalıp ve uzunluk hakkında daha net bilgi verin; 'Kısa kalıp, bir beden büyük almanız önerilir' gibi bir not ekleyin.
+      sayfa: 'The style is ankle length.The inseam length is about 30 inch.' | müşteri: Yorum 4, 9, 10: Beden kalıbı beklenenden kısa geliyor.
+  - [Malzeme | değiştir] Kullanılan malzeme hakkında daha net bilgi verin; 'Kumaş kalitesi yüksek, dayanıklı ve rahat' gibi ifadeler ekleyin.
+      sayfa: 'Our chinos come in a skinny fit, tapered right down to the ankle in our new chino fabric in bespoke checked pattern.' | müşteri: Yorum 2, 3, 8: Malzeme kalitesi düşük, ince ve ucuz görünüyor.

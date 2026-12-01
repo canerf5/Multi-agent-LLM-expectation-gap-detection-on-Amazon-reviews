@@ -1,0 +1,13 @@
+ASIN:         B01GMD711E
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: 'plus size unlined'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: '90% Nolyn, 10% Spandex'
+ana_risk:     Sayfa, 'plus size unlined' iddiasında bulunuyor ancak müşteriler bedenin beklenenden küçük ve büyük olduğunu belirtiyor; ayrıca malzeme ile ilgili rahatsızlık yaşandığı ifade ediliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının daha net bir şekilde belirtildiği bir ifade ekleyin.
+      sayfa: 'plus size unlined' | müşteri: Yorum 4, 5: Kupa boyutu beklenenden küçük, beden beklenenden büyük, çok fazla boşluk var.
+  - [Malzeme | değiştir] Kullanılan malzemenin rahatsızlık vermediğine dair bilgi ekleyin.
+      sayfa: '90% Nolyn, 10% Spandex' | müşteri: Yorum 2, 3: Telin çıkması ve rahatsızlık vermesi.

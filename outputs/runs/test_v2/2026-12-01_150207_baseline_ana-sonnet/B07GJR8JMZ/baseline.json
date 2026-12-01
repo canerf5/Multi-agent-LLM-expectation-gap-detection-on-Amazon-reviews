@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Runs true to size."
+    }
+  ],
+  "ana_risk": "Sayfa \"Runs true to size.\" diyerek bedenin tam oturacağını vaat ederken, müşteriler ayakkabıların en az iki beden büyük geldiğini ve topukta bol olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Runs true to size.",
+      "musteri_deneyimi": "Yorum 1, 2: Ayakkabı iki beden büyük geliyor, topukta çok bol; iki farklı müşteri birden çok kez daha küçük beden denemek zorunda kaldı.",
+      "islem": "değiştir",
+      "duzeltme": "\"Runs true to size.\" ifadesini kaldırıp yerine \"Kalıp büyük; en az iki beden küçük almanız önerilir\" uyarısını yazın ve bu uyarıyı beden seçimi bölümünde de gösterin."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "premium waterproof leather or suede uppers",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Waterproof construction",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Forefoot and heel Rubber pods for added traction and durability",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Shaft measures approximately mid-calf from arch",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Nothing beats a well-crafted, cushioned boot.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Cole Haan boots and booties keep you warm and snug during the cold seasons while making you stand out from the crowd.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "These winter essentials for women - leather boots and ankle boots complement everything from jeans and leather jackets to dresses and jumpsuits.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

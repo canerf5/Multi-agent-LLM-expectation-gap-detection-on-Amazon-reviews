@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        5,
+        9,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Size from 14W-50W. Please refer to the below size chart in descriptions before place an order."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        7,
+        10,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve kalıp iddiası var, ancak müşteriler ürünün büyük ve rahatsız olduğunu belirtiyor; kalite ile ilgili de ciddi şikayetler var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size from 14W-50W. Please refer to the below size chart in descriptions before place an order.",
+      "musteri_deneyimi": "Yorum 1, 2, 5, 9, 14, 15: Ürün büyük ve rahatsız; normal bedenden 1-2 beden küçük alınması öneriliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında, 'normal bedeninizden 1-2 beden küçük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 7, 10, 12: Ürün kalitesi düşük, ince ve ucuz malzeme kullanılmış; kalite ile ilgili bilgi eklenmeli.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına, 'kalite ile ilgili sorunlar yaşanabileceği' uyarısını ekleyin."
+    }
+  ]
+}

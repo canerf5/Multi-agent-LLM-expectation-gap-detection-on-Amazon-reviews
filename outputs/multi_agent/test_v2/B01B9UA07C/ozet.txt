@@ -1,0 +1,22 @@
+ASIN:         B01B9UA07C
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık, Beden/Kalıp, Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2, 5 | sayfa iddiası: 'Cushioned leather foot bed and rubber forepart for endless comfort'
+  - Dayanıklılık: yorum 2 | sayfa iddiası: 'Heel measures approximately 0.5"'
+  - Beden/Kalıp: yorum 3, 6 | sayfa iddiası: 'Medium width and true to size'
+  - Malzeme: yorum 2 | sayfa iddiası: '100% Leather'
+  - Görsel: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında 'Cushioned leather foot bed and rubber forepart for endless comfort' iddiası var, ancak kullanıcılar ürün kalitesinin beklentilerini karşılamadığını belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite ile ilgili daha net bilgi verin; 'Ürün kalitesi beklentileri karşılamıyor' ifadesini kaldırın.
+      sayfa: 'Cushioned leather foot bed and rubber forepart for endless comfort' | müşteri: Yorum 2, 5: Ürün kalitesi beklentiyi karşılamıyor.
+  - [Dayanıklılık | değiştir] Dayanıklılık ile ilgili daha net bilgi verin; 'Ürün ilk giyimde aşındı' ifadesini kaldırın.
+      sayfa: 'Heel measures approximately 0.5"' | müşteri: Yorum 2: Ürün ilk giyimde aşındı.
+  - [Beden/Kalıp | değiştir] Beden kalıbı ile ilgili daha net bilgi verin; 'Ayakkabılar küçük ve rahatsız' ifadesini kaldırın.
+      sayfa: 'Medium width and true to size' | müşteri: Yorum 3, 6: Ayakkabılar küçük ve rahatsız.
+  - [Malzeme | değiştir] Malzeme ile ilgili daha net bilgi verin; 'Kullanılan malzeme kalitesiz' ifadesini kaldırın.
+      sayfa: '100% Leather' | müşteri: Yorum 2: Kullanılan malzeme kalitesiz.
+  - [Görsel | ekle] Ürün görünümü ile ilgili daha net bilgi ekleyin; 'Ürün görünümü ucuz duruyor' ifadesini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Ürün görünümü ucuz duruyor.

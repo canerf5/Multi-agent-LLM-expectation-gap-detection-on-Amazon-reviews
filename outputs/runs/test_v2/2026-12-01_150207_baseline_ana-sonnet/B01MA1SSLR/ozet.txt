@@ -1,0 +1,10 @@
+ASIN:         B01MA1SSLR
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 5, 9 | sayfa iddiası: 'the lightweight polyester alleviates the cumbersomeness of longer, heavier robes'
+ana_risk:     Sayfa polyester kumaşın hafif olduğunu ve uzun, ağır robların hantallığını azalttığını vaat ederken, müşteriler ürünü fazla kalın ve hantal buluyor (özellikle uyurken).
+öneriler:
+  - [Malzeme | değiştir] 'Lightweight' ve 'alleviates the cumbersomeness' ifadelerini kaldırıp ürünün kalın, çok sıcak tutan ve hacimli bir fleece olduğunu belirt; kumaş kalınlığı bilgisini ve kemerin hacimli olduğunu ekle.
+      sayfa: 'the lightweight polyester alleviates the cumbersomeness of longer, heavier robes' | müşteri: Yorum 1, 5, 9: Ürün çok kalın ve hantal; özellikle uyurken kemer ve kumaş fazla hacimli, küçük yapılı kullanıcılar için de aşırı hantal.

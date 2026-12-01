@@ -1,0 +1,56 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "【Micro Fleece Lined】 90% Polyester, 10% Spandex."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"【Micro Fleece Lined】 90% Polyester, 10% Spandex.\" diyerek polar astarlı bir ürün vaat ederken müşteriler kumaşın ince olduğunu, astar hissedilmediğini ve ısıtmadığını söylüyor; ayrıca beden konusunda sayfada bilgi yok ve ürün küçük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "【Micro Fleece Lined】 90% Polyester, 10% Spandex.",
+      "musteri_deneyimi": "Yorum 2, 4, 7, 10, 11, 12, 15: Kumaş çok ince, polar astar hissedilmiyor, ürün sıcak tutmuyor, ince taytı andırıyor; Yorum 6: bacaklar daha soğuk.",
+      "islem": "değiştir",
+      "duzeltme": "Polar astar ifadesini kumaşın gerçek kalınlığını yansıtacak şekilde düzelt; ürünün ince, hafif bir alt kat olduğunu ve çok soğuk havada tek başına yeterli olmayabileceğini, daha çok ev içi ve hafif soğuk hava kullanımına uygun olduğunu yaz; kumaş kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "【Ultra Soft & Warm】 Thermal tech fleece fabric of the baselayer caresses the skin so naturally providing maximum comfort and softness.",
+      "musteri_deneyimi": "Yorum 4, 6, 10, 12, 15: Ürün termal değil, sıcak tutmuyor, pijama gibi kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Warm\" ve \"thermal tech\" ifadelerini kaldır veya kullanım sıcaklığı aralığını belirten yumuşatılmış bir ifadeyle değiştir; sıcaklık seviyesini hafif/orta olarak belirt."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 9: Ürün küçük geliyor (normalde Large giyen biri XL sipariş etmesine rağmen çok küçük bulmuş, Medium giyen biri küçük gelince bir beden büyük alınmasını önermiş).",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya beden tablosu ve \"küçük geliyor, bir beden büyük almanız önerilir\" notu ekle."
+    }
+  ]
+}

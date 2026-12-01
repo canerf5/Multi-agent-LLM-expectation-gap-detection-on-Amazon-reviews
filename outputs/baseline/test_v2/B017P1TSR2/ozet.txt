@@ -1,0 +1,13 @@
+ASIN:         B017P1TSR2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'These Women / Girl socks come is a standard US SIZE that fit shoe sizes from US 6 - 10, so everyone can enjoy these colorful, fashion socks.'
+  - Malzeme: yorum 3 | sayfa iddiası: 'COLOR CITY fashion Winter women Wool socks are made of 35% Wool, 24% Cotton, 36% Polyester, 5% Spandex.'
+ana_risk:     Sayfa, standart US 6-10 numara aralığına uygun olduğunu iddia ediyor, ancak müşteriler bu kalıbın küçük olduğunu belirtiyor; ayrıca, ürünün gerçekten yün olmadığına dair şikayetler var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp küçük; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'These Women / Girl socks come is a standard US SIZE that fit shoe sizes from US 6 - 10, so everyone can enjoy these colorful, fashion socks.' | müşteri: Yorum 2: çok küçük geldi.
+  - [Malzeme | değiştir] Ürünün yün içeriği hakkında daha net bilgi verin; 'Gerçek yün değil, ince bir yapıya sahip' notunu ekleyin.
+      sayfa: 'COLOR CITY fashion Winter women Wool socks are made of 35% Wool, 24% Cotton, 36% Polyester, 5% Spandex.' | müşteri: Yorum 3: gerçekten yün değil.

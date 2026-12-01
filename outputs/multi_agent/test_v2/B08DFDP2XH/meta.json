@@ -1,0 +1,23 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 8 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 4 hem Kalite hem Malzeme için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B08DFDP2XH",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [
+    "beklenti 5: iddia sayfada birebir geçmiyor: 'Everything from the stitching to the hem lining is beautiful'"
+  ],
+  "agent2_uyarilari": [
+    "yorum 8 birden fazla ilgili grupta (grup 2 ve 3)",
+    "yorum 4 birden fazla ilgili grupta (grup 2 ve 3)",
+    "yorum 12 birden fazla ilgili grupta (grup 2 ve 4)"
+  ],
+  "sure_duvar_sn": 27.753,
+  "time": "2026-12-01T13:36:23+00:00"
+}

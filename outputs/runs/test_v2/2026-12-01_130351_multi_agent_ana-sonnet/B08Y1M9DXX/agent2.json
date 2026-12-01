@@ -1,0 +1,51 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş kötü hissettiriyor: sırt çantası astarı gibi dokulu, esnemiyor; sert, kaygan ve rahatsız edici, üzerinde kayıyor",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Dikişler çok kötü dikilmiş (işçilik hatası)",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkama ve kurutmadan sonra kumaş bozuldu, iplik topakları dalgalanma yaptı, şeklini korumadı",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Renkler fotoğraftakinden çok daha parlak",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Tuhaf kesim, tunik gibi, yakışmıyor; pijama üstüne benziyor, dışarıda giyilmez",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

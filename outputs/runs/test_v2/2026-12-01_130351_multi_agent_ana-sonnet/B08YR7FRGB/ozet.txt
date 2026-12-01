@@ -1,0 +1,13 @@
+ASIN:         B08YR7FRGB
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4, 5, 7, 8, 9 | sayfa iddiası: 'Fit type: Skinny Fit'
+  - Dayanıklılık: yorum 2, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa 'Fit type: Skinny Fit' ve beden tablosuyla ölçüleri vaat ederken müşteriler ürünün çok küçük geldiğini ve esnemediğini yaşıyor; ayrıca dantelin birkaç giyim/yıkamada söküldüğü konusunda sayfada bu konuda bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ifadesinin yanına 'Kalıp dar ve esneme az; bir beden büyük almanız önerilir' uyarısı ekle ve beden tablosunun küçük kaldığını belirt.
+      sayfa: 'Fit type: Skinny Fit' | müşteri: Yorum 1, 3, 4, 5, 7, 8, 9: Ürün çok küçük geliyor, beden tablosuna göre alınan beden küçük kalıyor, esneme yok; bir beden büyük alınmalı
+  - [Dayanıklılık | ekle] Bakım bölümüne dantel kısmın hassas olduğunu belirten uyarı ekle: yıkamada dantel kenarın sökülebileceği, elde ve hassas yıkama önerildiği yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 10: Dantel kısım 2 giyim/yıkama sonrası alt kısımdan söküldü/düştü

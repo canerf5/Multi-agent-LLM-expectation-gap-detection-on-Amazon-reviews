@@ -1,0 +1,22 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [12]",
+    "tek konu kuralı: yorum 12 hem Malzeme hem Beden/Kalıp için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B08NHGTSSK",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [
+    "beklenti 6: iddia sayfada birebir geçmiyor: 'Toddler S (4-5 Years), Toddler M (6-7 Years), Toddler L(8-9 '"
+  ],
+  "agent2_uyarilari": [
+    "grup 5: ilgili = false ama ilgisiz_sebebi yok",
+    "yorum 12 birden fazla ilgili grupta (grup 3 ve 4)"
+  ],
+  "sure_duvar_sn": 24.753,
+  "time": "2026-12-01T14:33:08+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "92% Polyester, 8% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Surface layer Soft shell Polyester. Waterproof,Windproof,Durable,Lightweight and Breathable.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Multi-pockets and Practical Design. Zipper security pockets keep your small items stay safely while moving.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Belt included. Adjustable stretchy waist with belt allows the maximum comfort.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

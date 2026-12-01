@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        12,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "✔ Thick fur lining and top fur keep your feet warm in cold weather ,featuring 200g thermolite insulation rated to -25F."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok, oysa müşteriler botların bir beden ya da daha fazla büyük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 12, 13, 14: Botlar büyük geliyor; normal numaradan bir ila bir buçuk beden küçük sipariş etmek gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıbın büyük olduğunu belirten bir uyarı ekle: 'Kalıp büyük; normal ayakkabı numaranızdan bir ila bir buçuk beden küçük sipariş etmeniz önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "✔ Thick fur lining and top fur keep your feet warm in cold weather ,featuring 200g thermolite insulation rated to -25F.",
+      "musteri_deneyimi": "Yorum 2, 5: Botlar ayakları sıcak tutmadı, kalın çorap gerekti, ayaklar üşüdü.",
+      "islem": "değiştir",
+      "duzeltme": "'-25F' sıcaklık derecesi iddiasını kaldır veya yumuşat; hangi koşullarda ne kadar sıcak tuttuğunu belirt ve kalın çorap kullanımı önerisini ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 7, 9: Ürün ucuz yapılmış, iç astar burun kısmında kıvrılıp bunuyor, kalitesiz üretim.",
+      "islem": "ekle",
+      "duzeltme": "Gerçek ürün fotoğraflarını (burun içi astar, dikişler, taban) ekle ve iç astar yapısı ile işçilik detaylarını açıkla."
+    }
+  ]
+}

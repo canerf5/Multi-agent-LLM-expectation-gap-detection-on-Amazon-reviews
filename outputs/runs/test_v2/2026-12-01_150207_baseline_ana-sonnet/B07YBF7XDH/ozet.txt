@@ -1,0 +1,10 @@
+ASIN:         B07YBF7XDH
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 3 | sayfa iddiası: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.'
+ana_risk:     Sayfa genel olarak 'long-lasting everyday clothing' vaat ediyor, ancak müşteriler ilk yıkamadan sonra kumaşın aşırı buruştuğunu ve şeklinin bozulduğunu belirtiyor.
+öneriler:
+  - [Dayanıklılık | ekle] Özelliklere bakım notu ekle: 'Yıkama sonrası belirgin şekilde buruşabilir; vintage enzim yıkamalı slub pamuk kumaş bu görünümü verir.' Genel 'long-lasting' vaadini ürüne özgü açıklamayla dengele.
+      sayfa: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.' | müşteri: Yorum 1, 3: İlk yıkamadan sonra ürün çok buruşuyor ve şekli bozuluyor.

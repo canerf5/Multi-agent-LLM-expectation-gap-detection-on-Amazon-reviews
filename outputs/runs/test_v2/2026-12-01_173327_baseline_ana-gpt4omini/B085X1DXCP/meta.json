@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"MENS FIT: This is a fitted men's shirt made of ring spun cot\"",
+    "tek konu kuralı: yorum 1 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 14 hem Kalite hem Malzeme için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"MENS FIT: This is a fitted men's shirt made of ring spun cot\""
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 1 hem Kalite hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 14 hem Kalite hem Malzeme için sayılmış"
+  ],
+  "parent_asin": "B085X1DXCP",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 18.215,
+  "time": "2026-12-01T15:25:28+00:00"
+}

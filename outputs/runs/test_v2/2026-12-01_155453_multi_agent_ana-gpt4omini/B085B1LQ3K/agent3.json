@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbının dar olduğunu belirtmiyor ancak müşteriler çok küçük ve çok büyük geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5: Çok küçük ve çok büyük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalıbının dar ve geniş olduğunu belirtin; beden tablosu ekleyin."
+    }
+  ]
+}

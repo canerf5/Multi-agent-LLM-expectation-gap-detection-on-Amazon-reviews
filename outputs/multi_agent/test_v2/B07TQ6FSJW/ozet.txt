@@ -1,0 +1,10 @@
+ASIN:         B07TQ6FSJW
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'Ethylene Vinyl Acetate sole' malzeme iddiasında bulunurken, müşteriler bağcık deliklerinin yırtılması ve kayışların kopması gibi dayanıklılık sorunları yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Bağcık deliklerinin dayanıklılığı hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Bağcık delikleri yırtıldı ve kayışları ilk günde koptu.

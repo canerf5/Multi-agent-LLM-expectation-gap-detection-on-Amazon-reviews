@@ -1,0 +1,65 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        6,
+        7,
+        11,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "The style is ankle length.The inseam length is about 30 inch."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "Our chinos come in a skinny fit, tapered right down to the ankle in our new chino fabric in bespoke checked pattern."
+    }
+  ],
+  "ana_risk": "Kalite iddiası var, ancak birçok müşteri kalitenin düşük olduğunu ve ürünlerin çabuk bozulduğunu belirtiyor; beden kalıbı da beklenenden kısa geliyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.",
+      "musteri_deneyimi": "Yorum 1, 6, 7, 11, 12, 13: Kalite çok düşük, ürünler çabuk bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrol süreçlerini gözden geçirin ve müşteri geri bildirimlerine göre iyileştirmeler yapın."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The style is ankle length.The inseam length is about 30 inch.",
+      "musteri_deneyimi": "Yorum 4, 9, 10: Beden kalıbı beklenenden kısa geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp ve uzunluk hakkında daha net bilgi verin; 'Kısa kalıp, bir beden büyük almanız önerilir' gibi bir not ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Our chinos come in a skinny fit, tapered right down to the ankle in our new chino fabric in bespoke checked pattern.",
+      "musteri_deneyimi": "Yorum 2, 3, 8: Malzeme kalitesi düşük, ince ve ucuz görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kullanılan malzeme hakkında daha net bilgi verin; 'Kumaş kalitesi yüksek, dayanıklı ve rahat' gibi ifadeler ekleyin."
+    }
+  ]
+}

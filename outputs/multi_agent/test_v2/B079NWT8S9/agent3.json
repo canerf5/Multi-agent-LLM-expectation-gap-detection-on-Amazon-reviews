@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "S:Bust:33.07Inch,Length:23.62Inch,Sleeve:5.90Inch,Shoulder:14.17 M:Bust:34.64Inch,Length:24.01Inch,Sleeve:6.29Inch,Shoulder:14.56 L:Bust:36.22Inch,Length:24.40Inch,Sleeve:6.69Inch,Shoulder:14.96 XL:Bust:37.79Inch,Length:24.80Inch,Sleeve:7.08Inch,Shoulder:15.35"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında belirtilen beden ölçüleri ile müşterilerin yaşadığı küçük gelme sorunu var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "S:Bust:33.07Inch,Length:23.62Inch,Sleeve:5.90Inch,Shoulder:14.17 M:Bust:34.64Inch,Length:24.01Inch,Sleeve:6.29Inch,Shoulder:14.56 L:Bust:36.22Inch,Length:24.40Inch,Sleeve:6.69Inch,Shoulder:14.96 XL:Bust:37.79Inch,Length:24.80Inch,Sleeve:7.08Inch,Shoulder:15.35",
+      "musteri_deneyimi": "Yorum 1, 3: Ürün küçük geldi",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerini gözden geçirerek daha doğru bilgi verin."
+    }
+  ]
+}

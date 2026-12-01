@@ -1,0 +1,10 @@
+ASIN:         B0BPNZDWLY
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler ayakkabının kısa kullanımdan sonra yanlardan ve ayak parmağı bölgesinden yırtılıp sökülmeye başladığını yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürün açıklamasına, yan ve ayak parmağı bölgelerinin dayanıklılığı ile ayakkabının hangi kullanım için uygun olduğu (hangi aktivite, ne yoğunlukta kullanım) bilgisini ekle. Bazı müşterilerin kısa kullanımdan sonra bu bölgelerde yırtılma/sökülme yaşadığını belirten bir kullanım uyarısı da yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4: Kısa süre kullanımdan sonra ayakkabı yanlardan ve ayak parmağı bölgesinden yırtılmaya/sökülmeye başlıyor.

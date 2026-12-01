@@ -1,0 +1,16 @@
+ASIN:         B08NGLWQ26
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 10 | sayfa iddiası: 'Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.'
+  - Kalite: yorum 1, 9, 12 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 7, 14 | sayfa iddiası: 'Each slipper is fitted with a multi-density cushioned insole topped with memory foam for a cloud-like feeling on your feet.'
+ana_risk:     Sayfa "Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12." diyerek net numara aralıkları vaat ediyor, ancak müşteriler terliğin küçük geldiğini (7 numara Medium'un dar kalması, 10 wide numaranın ayağa girmemesi) bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosuna kalıbın küçük geldiği uyarısını ekle: "Kalıp dar; normal numaranız iki beden arasındaysa veya geniş ayaksanız bir beden büyük alın." Numara aralığı ifadesini bu uyarıyla birlikte ver.
+      sayfa: 'Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.' | müşteri: Yorum 2, 6, 10: Terlik beklenenden küçük geliyor; 7 numara ayak Medium'da dar kalıyor, 10 wide numara ayağa hiç girmiyor.
+  - [Kalite | ekle] İç tabanın çıkarılabilir olduğunu ve terliği çıkarırken yerinden çıkabildiğini belirten bir not ekle; iç tabanın nasıl takılacağını gösteren bir görsel veya kısa açıklama ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 9, 12: Ayağı çıkarırken iç taban/astar dışarı çıkıyor ve bir sonraki girişte yeniden yerleştirmek gerekiyor.
+  - [Malzeme | değiştir] "cloud-like feeling" ifadesini kaldır; yerine iç taban kalınlığı ve destek düzeyi hakkında gerçekçi bilgi yaz, ayrıca çorapsız kullanımda iç yüzeyin kaba hissedilebileceğini belirt.
+      sayfa: 'Each slipper is fitted with a multi-density cushioned insole topped with memory foam for a cloud-like feeling on your feet.' | müşteri: Yorum 4, 7, 14: Tabanda destek ve yumuşaklık yok, taban ince ve yastıksız hissediliyor; çorapsız iç yüzey kaba ve tırtıklı.

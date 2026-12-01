@@ -1,0 +1,13 @@
+ASIN:         B07WVQ83NN
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 5, 8, 9 | sayfa iddiası: 'Please read the size chart in the pictures in order to choose your own size!'
+  - Malzeme: yorum 1, 7 | sayfa iddiası: '100% Polyester'
+ana_risk:     Beden uyumsuzluğu ve düşük kumaş kalitesi iddiaları var, ancak sayfada bu konularda yeterli bilgi verilmemiş.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden uyumu hakkında daha net bilgi verin; 'Bedeninizden bir beden büyük almanız önerilir.' ekleyin.
+      sayfa: 'Please read the size chart in the pictures in order to choose your own size!' | müşteri: Yorum 2, 4, 5, 8, 9: Küçük geldi, beden uyumsuzluğu var.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaşın kalitesi yüksek polyester ve pamuk karışımıdır.' ekleyin.
+      sayfa: '100% Polyester' | müşteri: Yorum 1, 7: Kumaş kalitesi çok düşük, polyester.

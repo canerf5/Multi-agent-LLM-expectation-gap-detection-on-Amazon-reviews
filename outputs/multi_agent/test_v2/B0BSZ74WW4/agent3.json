@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        14
+      ],
+      "sayfa_iddiasi": "we recommend ordering a size up to the next largest whole size"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6,
+        11,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "Thermoplastic Elastomers sole"
+    }
+  ],
+  "ana_risk": "Sayfada 'bir beden büyük almanız önerilir' iddiası var, ancak müşteriler ürünün çok küçük ve dar geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "we recommend ordering a size up to the next largest whole size",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 8, 9, 10, 14: Çok küçük ve dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden seçimi için 'Bir beden büyük almanız önerilir' ifadesini 'Bir beden büyük almanız önerilir; ürün kalıbı dar olabilir' şeklinde değiştirin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Thermoplastic Elastomers sole",
+      "musteri_deneyimi": "Yorum 6, 11, 12, 15: İç kısımda sert plastik var, ayağı rahatsız ediyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme açıklamasına 'İç kısımda sert plastik bulunabilir, bu nedenle bazı kullanıcılar için rahatsızlık verebilir' ifadesini ekleyin."
+    }
+  ]
+}

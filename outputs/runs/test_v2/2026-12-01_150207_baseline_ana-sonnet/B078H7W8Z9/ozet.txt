@@ -1,0 +1,10 @@
+ASIN:         B078H7W8Z9
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3, 4, 7, 8, 9, 14, 15 | sayfa iddiası: 'It is a very soft fabric with great elasticity. Skin-friendly and breathable. Great for all day wear.'
+ana_risk:     Sayfa kumaşı "very soft fabric with great elasticity. Skin-friendly and breathable. Great for all day wear." diye tanıtırken müşteriler özellikle beyaz renkte kumaşın tamamen şeffaf ve çok ince olduğunu bildiriyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaş tanımını güncelle: kumaşın ince olduğunu ve özellikle beyaz renkte şeffaf olduğunu belirt, iç çamaşırı/astar giyilmesi gerektiği uyarısını ekle; sadece bust bölgesinin çift katlı olduğunu belirt (Yorum 9).
+      sayfa: 'It is a very soft fabric with great elasticity. Skin-friendly and breathable. Great for all day wear.' | müşteri: Yorum 1, 2, 3, 4, 7, 8, 9, 14, 15: Kumaş çok ince ve şeffaf; özellikle beyaz renk tamamen see-through, beyaz iç çamaşırıyla bile içi görünüyor.

@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Details: Synthetic Leather,Premium man made material durable."
+    }
+  ],
+  "ana_risk": "Sayfa \"Details: Synthetic Leather,Premium man made material durable.\" diyerek premium ve dayanıklı bir malzeme vaat ediyor, ancak müşteriler suni derinin ucuz ve gerçekçi olmayan bir görünüm verdiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Details: Synthetic Leather,Premium man made material durable.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Suni deri (pleather) ucuz ve gerçekçi olmayan bir görünüm veriyor, malzeme kötü.",
+      "islem": "değiştir",
+      "duzeltme": "\"Premium man made material durable\" ifadesini kaldırıp yerine \"Suni deri (pleather) malzeme; gerçek deri görünümünde değildir\" şeklinde net bir malzeme açıklaması yaz ve ürün fotoğraflarına suni deri dokusunu gösteren yakın çekim görsel ekle."
+    }
+  ]
+}

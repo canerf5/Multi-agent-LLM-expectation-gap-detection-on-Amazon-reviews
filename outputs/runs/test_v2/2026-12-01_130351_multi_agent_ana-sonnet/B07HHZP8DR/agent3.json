@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün göğüs ve karında dar, boyca kısa geldiğini ve beden tablosunun yanıltıcı olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Beden tablosu yanıltıcı; ürün çok küçük/dar geliyor, göğüs ve karın bölgesi dar, boy kısa.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp dar ve boy kısadır; göğüs ve karın bölgesinde sıkabilir, bir beden büyük almanız önerilir.' Beden tablosunu bu uyarıya göre güncelle."
+    }
+  ]
+}

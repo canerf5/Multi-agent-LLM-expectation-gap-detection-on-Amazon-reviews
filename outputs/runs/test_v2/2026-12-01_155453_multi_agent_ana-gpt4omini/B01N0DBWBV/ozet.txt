@@ -1,0 +1,10 @@
+ASIN:         B01N0DBWBV
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: 'Active Battery Life: 6+ Hours. Stand By Time: 120+ Hours'
+ana_risk:     Sayfa, 6+ saat pil ömrü iddiasında bulunuyor ancak kullanıcılar kötü pil ömrü ve bağlantı sorunları yaşıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Pil ömrü ve bağlantı sorunları hakkında daha net bilgi ver.
+      sayfa: 'Active Battery Life: 6+ Hours. Stand By Time: 120+ Hours' | müşteri: Yorum 1, 4: Kötü pil ömrü ve Bluetooth bağlantısı sorunları yaşıyorum.

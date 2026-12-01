@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "Wool lining"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "You can refer to our size chart in the product picture to find your best fit."
+    }
+  ],
+  "ana_risk": "Sayfa \"Wool lining\" vaat ederken müşteriler kumaşın ince, yetersiz sıcak tutan ve astarsız olduğunu söylüyor; ayrıca ürün görseldeki gibi çıkmıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Wool lining",
+      "musteri_deneyimi": "Yorum 4, 10: astar yok, kumaş çok ince; Yorum 3, 5, 6, 7: kış için ince, sıcak tutmuyor, çok hafif.",
+      "islem": "değiştir",
+      "duzeltme": "\"Wool lining\" ifadesini kaldırın veya düzeltin; kumaşın ince ve hafif olduğunu, astar bulunup bulunmadığını ve kalınlık bilgisini yazın, kışlık sıcak tutma iddiasını kaldırın."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1: kemer lastikleri ve cepler görseldeki gibi değil, fotoğraftan çok farklı; Yorum 2: kumaş üstte düzgün durmuyor, görünümü beklenenden farklı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına ürünün cepsiz olduğunu ve kemer lastiği/halkası bulunmadığını açıkça yazın; görselleri gerçek ürünü gösterecek şekilde güncelleyin."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Bootie construction"
+    }
+  ],
+  "ana_risk": "Sayfa \"Bootie construction\" iddiasını vermesine rağmen müşteriler ayakkabının burun kısmında dar geldiğini, ayağı sıktığını ve tam oturmadığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Bootie construction",
+      "musteri_deneyimi": "Yorum 1, 4: Ayakkabı dar geliyor; burun kısmı küçük ve ayak önünü sıkıştırıyor, ayağa tam oturmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Bootie construction\" ifadesinin yanına kalıp uyarısı ekle: \"Burun kısmı dardır, ayak önünü sıkabilir; geniş ayaklar için bir beden büyük alınması önerilir.\""
+    }
+  ]
+}

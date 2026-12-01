@@ -1,0 +1,13 @@
+ASIN:         B07YYJGMML
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalıbı hakkında bilgi vermiyor; müşteriler kalıbın küçük olduğunu ve kalitenin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında bilgi ekleyin; 'Kalıp küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Kalıbı küçük, 11 numara tam oturmuyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekleyin; 'Ürünlerin dayanıklılığı hakkında bilgi verin.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Kalite düşük, ürünün kullanılmış geldiği ve çabuk bozulacağı belirtiliyor.

@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "Nothing beats a well-crafted, cushioned boot."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "Waterproof construction."
+    }
+  ],
+  "ana_risk": "Sayfa, konforlu ve iyi yapılmış bir bot vaat ediyor; ancak müşteriler, botların rahatsız olduğunu ve kalitesiz malzemeden yapıldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Nothing beats a well-crafted, cushioned boot.",
+      "musteri_deneyimi": "Yorum 2, 4, 6, 8: Botlar rahatsız ve dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail.",
+      "musteri_deneyimi": "Yorum 4, 7: Ürün görseldeki gibi değil, farklı bir malzeme geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün görselinin açıklamasını güncelleyerek, 'görseldeki ürünle birebir aynı olmayabilir' uyarısı ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Waterproof construction.",
+      "musteri_deneyimi": "Yorum 4, 5, 10: Botlar plastik gibi görünüyor ve beklenenden kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme açıklamasını güncelleyerek, 'kullanılan malzeme hakkında daha net bilgi verin'."
+    }
+  ]
+}

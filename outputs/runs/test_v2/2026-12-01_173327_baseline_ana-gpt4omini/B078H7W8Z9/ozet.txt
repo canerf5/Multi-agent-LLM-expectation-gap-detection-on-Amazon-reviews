@@ -1,0 +1,13 @@
+ASIN:         B078H7W8Z9
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3, 4, 7, 8, 9, 14, 15 | sayfa iddiası: 'Material: 10% Spandex and 90% Polyester.It is a very soft fabric with great elasticity. Skin-friendly and breathable. Great for all day wear.'
+  - Beden/Kalıp: yorum 2, 6, 14 | sayfa iddiası: 'Size USA:S=4-6,M=8-10,L=12-14,XL=16-18'
+ana_risk:     Sayfa, kumaşın kalitesinin yüksek olduğunu ve rahat bir kullanım sunduğunu iddia ediyor; ancak müşteriler, ürünün tamamen şeffaf olduğunu ve kalitesiz bir malzemeden yapıldığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın şeffaf olduğu ve ince olduğu bilgisi eklenmeli.
+      sayfa: 'Material: 10% Spandex and 90% Polyester.It is a very soft fabric with great elasticity. Skin-friendly and breathable. Great for all day wear.' | müşteri: Yorum 1, 2, 4, 7, 14: Ürün tamamen şeffaf.
+  - [Beden/Kalıp | değiştir] Kalıp dar olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli.
+      sayfa: 'Size USA:S=4-6,M=8-10,L=12-14,XL=16-18' | müşteri: Yorum 2, 6, 14: Ürün kalıbı dar ve vücuda oturmuyor.

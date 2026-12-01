@@ -1,0 +1,13 @@
+ASIN:         B08571YNDC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 6, 11 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 5, 7, 8, 9 | sayfa iddiası: 'Outsole: Anti-slip Rubber with Abrasion-resistance'
+ana_risk:     Sayfada kalıp/beden uyarısı yok ve müşteriler ayakkabıların belirgin şekilde büyük geldiğini söylerken, Velcro ve bağcıklar 1-2 ay içinde bozuluyor; sayfadaki yalnızca tabanla ilgili 'Abrasion-resistance' iddiası ise bu bağlantı parçalarının dayanıklılığı hakkında bilgi vermiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya 'Kalıp büyük geliyor; çocuğunuzun normal numarasından bir beden küçük almanız önerilir' uyarısı ekle ve beden tablosunu gerçek ölçülerle güncelle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 6, 11: Ayakkabılar büyük geliyor, beden tablosu yanlış; 1,5-2 inç büyük geldi, bir numara küçük sipariş edilmesi gerekti.
+  - [Dayanıklılık | ekle] Sayfaya Velcro ve bağcık/kordon parçalarının yoğun kullanımda 1-2 ay içinde yıpranabileceğine dair beklenti notu ekle; aşınma dayanıklılığı ifadesinin yalnızca taban için geçerli olduğunu belirt.
+      sayfa: 'Outsole: Anti-slip Rubber with Abrasion-resistance' | müşteri: Yorum 5, 7, 9: Velcro 1-2 ay içinde yapışmaz hale geldi, kumaş yıpranıp söküldü; Yorum 8: üstteki kordon 2 aydan kısa sürede koptu.

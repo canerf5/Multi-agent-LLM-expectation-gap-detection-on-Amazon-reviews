@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "sewing well with four threads flatlock stitch."
+    }
+  ],
+  "ana_risk": "Sayfada dayanıklılık ile ilgili iddia var, ancak müşteriler ürünün dayanıklılığı ile ilgili sorunlar yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "sewing well with four threads flatlock stitch.",
+      "musteri_deneyimi": "Yorum 1, 2: Zipper ilk kullanımdan sonra kırıldı.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında 'Zipper ilk kullanımdan sonra kırılabilir' uyarısını ekleyin."
+    }
+  ]
+}

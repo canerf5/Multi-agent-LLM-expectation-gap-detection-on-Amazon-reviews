@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "90% Polyester, 10% Spandex.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Micro Fleece Lined",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Thermal tech fleece fabric of the baselayer caresses the skin so naturally providing maximum comfort and softness.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Spandex added for extra stretch and shape retention; close-fitting style does better in retaining body heat to keep you warm.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "2 Piece thermal set they are ultra soft, warm, comfortable and great to wear at home or add an extra layer of warmth under your clothes.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Thermal underwear with ultra soft hand feel and heat-retention is a perfect option during various indoor activities, outdoor excursion and recreational activities.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

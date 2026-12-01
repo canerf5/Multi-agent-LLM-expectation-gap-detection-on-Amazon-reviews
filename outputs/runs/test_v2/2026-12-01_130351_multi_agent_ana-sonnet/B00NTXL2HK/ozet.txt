@@ -1,0 +1,10 @@
+ASIN:         B00NTXL2HK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'SIZE NOTICE: Asian sizes are 1-2 sizes smaller than EU or US. Please refer to the detailed size chart on the left'
+ana_risk:     Sayfa Asya bedenlerinin EU/US'den 1-2 beden küçük olduğunu belirtip beden tablosuna yönlendirirken, müşteriler 3XL/5XL/3X aldıkları halde ürünün çok küçük geldiğini, giyilemediğini veya omuzlara sığmadığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Mevcut beden uyarısını daha belirgin hale getir: 'Ürün etiketteki bedenden çok küçük gelmektedir; 3XL/5XL alan müşteriler bile giyemedi veya omuzlara sığmadı. Normal bedeninizden daha büyük beden almanız önerilir.' Beden tablosunu uyarının hemen yanına yerleştir.
+      sayfa: 'SIZE NOTICE: Asian sizes are 1-2 sizes smaller than EU or US. Please refer to the detailed size chart on the left' | müşteri: Yorum 1, 2, 3: 3XL/5XL/3X alınmasına rağmen ürün etiketteki bedenden çok küçük geliyor, giyilemiyor veya omuzlara sığmıyor

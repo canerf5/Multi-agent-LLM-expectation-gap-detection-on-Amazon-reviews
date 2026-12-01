@@ -1,0 +1,66 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Size S Waist: Could cover approx.59cm-90cm /23.5\"-36\" Size:M Waist: Could cover approx.70cm-104cm /28\"-41\" Size:L Waist:Could cover approx.79cm-117cm /31\"-46\" Size:XL Waist:could cover approx.89cm-127cm/35\"-50\""
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4,
+        11,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "inner material:lining:a synthetic fiber"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında belirtilen beden aralığına rağmen, birçok müşteri bedenin dar olduğunu ve ürün kalitesinin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size S Waist: Could cover approx.59cm-90cm /23.5\"-36\" Size:M Waist: Could cover approx.70cm-104cm /28\"-41\" Size:L Waist:Could cover approx.79cm-117cm /31\"-46\" Size:XL Waist:could cover approx.89cm-127cm/35\"-50\"",
+      "musteri_deneyimi": "Yorum 3, 5, 14, 15: Bedenler dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden aralığını gözden geçirerek daha net bilgi ver."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 11, 12, 13: Ürün kalitesi düşük, hasarlı geldi.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında bilgi ekleyin; 'Ürün kalitesi düşük olabilir, dikkatli kullanın.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "inner material:lining:a synthetic fiber",
+      "musteri_deneyimi": "Yorum 2, 4, 7, 8: Malzeme kalitesi düşük ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'Kumaş sentetik ve hafif rahatsız edici olabilir.'"
+    }
+  ]
+}

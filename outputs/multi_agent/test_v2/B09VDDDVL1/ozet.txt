@@ -1,0 +1,13 @@
+ASIN:         B09VDDDVL1
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 3, 4 | sayfa iddiası: '65% Cotton / 35% Linen'
+  - Beden/Kalıp: yorum 2, 7 | sayfa iddiası: 'Elastic waist with drawstring, Freely adjustable for a perfect fit'
+ana_risk:     Sayfa, kumaşın %65 pamuk ve %35 keten olduğunu iddia ediyor; ancak müşteriler kumaşın çok ince ve şeffaf olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın ince ve şeffaf olduğu bilgisi eklenmeli.
+      sayfa: '65% Cotton / 35% Linen' | müşteri: Yorum 1, 3, 4: Kumaş çok ince ve şeffaf.
+  - [Beden/Kalıp | değiştir] Bedenin büyük geldiği bilgisi eklenmeli; 'Bir beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'Elastic waist with drawstring, Freely adjustable for a perfect fit' | müşteri: Yorum 2, 7: Beden büyük geldi.

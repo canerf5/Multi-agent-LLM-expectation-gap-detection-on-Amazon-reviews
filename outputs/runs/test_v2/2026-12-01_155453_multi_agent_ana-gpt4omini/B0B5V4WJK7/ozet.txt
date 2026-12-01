@@ -1,0 +1,13 @@
+ASIN:         B0B5V4WJK7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 8, 9 | sayfa iddiası: 'This stretchy cotton mens underwear is made in standard american size, available in size : S 28”-30”; M 32”-34”; L 36”-38%; XL 40”-42%; XXL 44”-46%; XXXL 48”-50%.'
+  - Dayanıklılık: yorum 1, 5 | sayfa iddiası: 'Double stitched for durability'
+ana_risk:     Sayfada 'standart Amerikan bedeni' iddiası var, ancak müşteriler 'çok küçük geldi' diyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Eğer normalde M giyiyorsanız, L almanız önerilir.'
+      sayfa: 'This stretchy cotton mens underwear is made in standard american size, available in size : S 28”-30”; M 32”-34”; L 36”-38%; XL 40”-42%; XXL 44”-46%; XXXL 48”-50%.' | müşteri: Yorum 2, 3, 4, 8, 9: Çok küçük geldi.
+  - [Dayanıklılık | değiştir] Dayanıklılık hakkında daha net bilgi verin; 'Ürün, uzun süreli kullanım için tasarlanmamıştır.'
+      sayfa: 'Double stitched for durability' | müşteri: Yorum 1, 5: İki ayda delik açıldı.

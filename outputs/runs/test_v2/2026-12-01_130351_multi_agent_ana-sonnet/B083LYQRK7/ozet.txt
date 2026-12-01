@@ -1,0 +1,16 @@
+ASIN:         B083LYQRK7
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 6 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 2, 8, 12 | sayfa iddiası: 'Adjustable straps for a comfortable, secure fit, easy on and off'
+  - Malzeme: yorum 5, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa ayarlanabilir bantlarla rahat ve güvenli oturuş vaat ediyor, ancak müşteriler sandaletin dar/küçük geldiğini, kısa sürede bozulduğunu ve ciltte tahriş yaptığını yaşıyor; sayfada dayanıklılık ve cilt hassasiyeti konusunda bilgi yok.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya kullanım ve dayanıklılık notu ekle: sandaletin plaj/su ve yoğun kullanımdaki ömrü, uzun süreli ıslak/güneşli kullanımda tabanda yapışma ve parça ayrılması şikayetleri olabileceği ve bakım/kullanım önerileri.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 6: Ürün kısa sürede bozuluyor; plajda bir günde patladı, 2 ayda yapışkanlaşıp parçalar ayrıldı.
+  - [Beden/Kalıp | değiştir] Rahat oturuş vurgusunu kalıp uyarısıyla değiştir: 'Kalıp dar ve küçük çalışabilir; bir beden büyük almanız önerilir. Bantlar ayarlanabilir ama taban genişliğini değiştirmez.' Beden tablosu ekle.
+      sayfa: 'Adjustable straps for a comfortable, secure fit, easy on and off' | müşteri: Yorum 2, 8, 12: Ayakkabı dar geliyor, ayak yanlardan taşıyor; kalıp yaklaşık 2 numara küçük çalışıyor.
+  - [Malzeme | ekle] Taban ve bant malzemesinin içeriğini ve cilde temas eden yüzeylerin yapısını ekle; hassas ciltliler için çıplak ayakla uzun kullanımda kızarıklık/tahriş olabileceği uyarısını ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 11: Tabanda aşındırıcı his, ciltte kızarıklık ve döküntü oluyor.

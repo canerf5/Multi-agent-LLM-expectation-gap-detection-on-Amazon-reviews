@@ -1,0 +1,59 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton,Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "soft and breathable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "stretchy well",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Basic Slim Fitted Solid Tops",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "shape your figure",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Sexy low cut square neckline, full sleeve, solid color slinky style",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "elegant and feminine",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Hand wash recommended with cold water, machine wash cold gentle cycle, do not bleach, hang or line dry.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Suitable for spring, fall, winter, vacation, travel, going out, shopping, dating, party, school, home daily.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Perfect to pair with necklaces, high waist shorts and skirts, skinny jeans, sandals, high heels, pumps or flats.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

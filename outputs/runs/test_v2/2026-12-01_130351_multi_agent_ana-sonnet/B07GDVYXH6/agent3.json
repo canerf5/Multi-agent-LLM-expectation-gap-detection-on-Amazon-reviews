@@ -1,0 +1,76 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4,
+        10
+      ],
+      "sayfa_iddiasi": "Flexible Fabric No Rub"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "Super Soft Brilliant Color Popping Prints Wash After Wash"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa 'PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart' diyerek bedenlerin standart olduğunu vaat ediyor, ancak müşteriler ürünün küçük geldiğini ve en büyük bedenin bile sıktığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart",
+      "musteri_deneyimi": "Yorum 6, 9: Beden küçük geliyor, normal bedene göre dar; en büyük beden bile sıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'True to USA Size Chart' ifadesini kaldırıp kalıp uyarısı yaz: 'Kalıp dardır; bir beden büyük almanız önerilir.' Beden tablosunu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Flexible Fabric No Rub",
+      "musteri_deneyimi": "Yorum 1, 4, 10: Kenarlardaki elastik bant esnemiyor, sert, kaba ve tahriş edici.",
+      "islem": "değiştir",
+      "duzeltme": "'Flexible Fabric No Rub' ifadesini kaldır veya değiştir; bel ve bacak kenarlarındaki elastik bandın yapısını ve sertlik düzeyini açıkça belirt, hassas ciltler için tahriş uyarısı ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Super Soft Brilliant Color Popping Prints Wash After Wash",
+      "musteri_deneyimi": "Yorum 3, 8: Kısa sürede dikişler söküldü, elastik bozuldu, ürün parçalandı.",
+      "islem": "değiştir",
+      "duzeltme": "'Wash After Wash' dayanıklılık vaadini kaldır; yıkama bakım talimatını (soğuk yıkama, nazik program) ve ürünün kısa sürede dikiş sökülmesi/elastik bozulması yaşanabildiğini belirten gerçekçi kullanım notunu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 7: Genel olarak ucuz ve kötü işçilik, düzgün yapılmamış.",
+      "islem": "ekle",
+      "duzeltme": "Dikiş ve bant işçiliğini gösteren yakın çekim gerçek ürün fotoğrafları ekle ve ürünün fiyat segmentine uygun, ekonomik seviye bir ürün olduğunu belirt."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "68% Recycled Polyester, 19% Polyester, 13% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Recycled polyester blend stretch woven dress",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "bluesign approved materials",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Capped sleeves and a V-neckline give it a fashion-forward look worthy of any museum tour or upscale restaurant",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "when it needs a refresh, just give it a quick sink wash and you're good to go",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "UPF 50+",
+      "iddia_turu": "somut"
+    }
+  ]
+}

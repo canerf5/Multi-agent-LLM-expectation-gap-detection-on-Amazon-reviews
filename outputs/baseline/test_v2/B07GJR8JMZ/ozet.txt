@@ -1,0 +1,10 @@
+ASIN:         B07GJR8JMZ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Runs true to size.'
+ana_risk:     Sayfa, 'gerçek bedene uygun' iddiasında bulunuyor; ancak müşteriler ayakkabıların en az iki beden büyük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında 'Ayakkabılar en az iki beden büyük geliyor; bir beden küçük almanız önerilir.' notunu ekle.
+      sayfa: 'Runs true to size.' | müşteri: Yorum 1, 2: Ayakkabılar en az iki beden büyük geliyor.

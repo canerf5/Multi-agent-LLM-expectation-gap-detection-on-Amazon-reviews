@@ -1,0 +1,10 @@
+ASIN:         B093TFYHLM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalıp ile ilgili bilgi yok, ancak müşteriler ürünün kalıbının yanlış olduğunu ve rahat olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasında 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Beden kalıbı yanlış; küçük ve rahat değil.

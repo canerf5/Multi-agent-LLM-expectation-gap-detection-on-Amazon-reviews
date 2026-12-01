@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "FS21035200 scrub set has a flattering fit design and reinforced double-needle stitching to provide you perfect fit, comfort and durability."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility."
+    }
+  ],
+  "ana_risk": "Sayfa polyester-rayon karışımı bir kumaş vaat ederken müşteriler kumaşta belirgin spandex hissi ve içeriğin farklı olduğunu (%93 polyester, %7 spandex) bildiriyor; ayrıca set küçük geliyor ve sayfadaki genel 'perfect fit' ifadesiyle uyuşmuyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility.",
+      "musteri_deneyimi": "Yorum 3, 7: Kumaş beklenenden fazla spandex hissi veriyor; içerik açıklamadaki polyester/rayon ile uyuşmuyor (%93 polyester, %7 spandex).",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş içeriğini gerçek bileşime göre düzelt: '%93 polyester, %7 spandex' yaz ve polyester-rayon ifadesini kaldır; kumaşın belirgin esnek/spandex hissi verdiğini belirt."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "FS21035200 scrub set has a flattering fit design and reinforced double-needle stitching to provide you perfect fit, comfort and durability.",
+      "musteri_deneyimi": "Yorum 1, 4: Ürün küçük geliyor, küçük kalıplı; bir beden büyük alınsa bile dar kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'perfect fit' ifadesini kaldır ve kalıp uyarısı ekle: 'Kalıp küçük; bir beden büyük almanız önerilir, bir beden büyük alsanız bile dar gelebilir.'"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        9,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4,
+        7,
+        8,
+        14
+      ],
+      "sayfa_iddiasi": "Material: soft material; Lightweight, soft and breathable."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        2,
+        3,
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında 'yumuşak ve nefes alabilir' malzeme iddiası var, ancak müşteriler malzemenin kalitesiz ve sert olduğunu belirtiyor; ayrıca bedenlerin küçük olduğu şikayetleri de mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 5, 9, 10, 11: Ürün küçük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasında 'Küçük beden geliyor; bir beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: soft material; Lightweight, soft and breathable.",
+      "musteri_deneyimi": "Yorum 1, 4, 7, 8, 14: Malzeme kalitesiz ve sert.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme açıklamasını 'Kalitesiz ve sert; yumuşak değil' şeklinde güncelleyin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 12, 14: Ürün görseldeki gibi değil.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'Görseldeki gibi olmayabilir; renk ve baskı farklılıkları olabilir' uyarısı ekleyin."
+    }
+  ]
+}

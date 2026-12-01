@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Runs smaller: Half sizes order up",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "These special boots feature a long – lasting thick rubber outsole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Forget about cheap, low quality shoes that don’t last",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "These cowboy boots have a classic embroidery design",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "long – lasting thick rubber outsole that is forgiving with every stride and step",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "These Cowboy Boots would be the best affordable gift for your Mom, friend or anyone close to you.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

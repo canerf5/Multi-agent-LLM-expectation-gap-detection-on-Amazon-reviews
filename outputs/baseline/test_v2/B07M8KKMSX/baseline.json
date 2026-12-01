@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Fabric has some stretch, not see-through, silky touch."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün bedeni ve kalıbı hakkında 'regular fit' iddiasında bulunuyor, ancak birçok müşteri bu kalıbın uygun olmadığını belirtiyor; ayrıca kumaşın kalitesiyle ilgili de şikayetler var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 6: Ürün bedeni çok büyük ve kalıbı uygun değil.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden uyumu hakkında daha net bilgi ver; 'Kalıp dar, bir beden büyük almanız önerilir' gibi bir not ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Fabric has some stretch, not see-through, silky touch.",
+      "musteri_deneyimi": "Yorum 7, 8: Kumaş çok ince ve kalitesiz, destek sağlamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi ver; 'Kumaş ince, destek sağlamıyor' gibi bir not ekle."
+    }
+  ]
+}

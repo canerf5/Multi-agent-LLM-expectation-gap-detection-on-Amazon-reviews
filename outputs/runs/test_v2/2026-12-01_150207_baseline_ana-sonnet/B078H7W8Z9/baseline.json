@@ -1,0 +1,34 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "It is a very soft fabric with great elasticity. Skin-friendly and breathable. Great for all day wear."
+    }
+  ],
+  "ana_risk": "Sayfa kumaşı \"very soft fabric with great elasticity. Skin-friendly and breathable. Great for all day wear.\" diye tanıtırken müşteriler özellikle beyaz renkte kumaşın tamamen şeffaf ve çok ince olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "It is a very soft fabric with great elasticity. Skin-friendly and breathable. Great for all day wear.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 7, 8, 9, 14, 15: Kumaş çok ince ve şeffaf; özellikle beyaz renk tamamen see-through, beyaz iç çamaşırıyla bile içi görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş tanımını güncelle: kumaşın ince olduğunu ve özellikle beyaz renkte şeffaf olduğunu belirt, iç çamaşırı/astar giyilmesi gerektiği uyarısını ekle; sadece bust bölgesinin çift katlı olduğunu belirt (Yorum 9)."
+    }
+  ]
+}

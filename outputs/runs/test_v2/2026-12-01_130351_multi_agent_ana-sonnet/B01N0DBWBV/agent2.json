@@ -1,0 +1,33 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kulaklık uçları kulağa oturmuyor, güvenli bir kalıp sağlamıyor ve kolayca düşüyor",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Bluetooth bağlantısı zayıf: menzil kısa, müzik sürekli kesiliyor, bağlantı kopup yeniden eşleşmiyor (yorum 1'de ayrıca pil ömrü 1-2 saat ve mikrofon arka plan gürültüsü şikayeti var)",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürünü çirkin ve fazla gösterişli buluyor, kutudaki pazarlama bilgilerinden hoşlanmamış",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

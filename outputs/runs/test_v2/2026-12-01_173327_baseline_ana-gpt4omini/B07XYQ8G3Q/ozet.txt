@@ -1,0 +1,13 @@
+ASIN:         B07XYQ8G3Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5, 6, 7, 9, 10, 15 | sayfa iddiası: 'Slip-on'
+  - Kalite: yorum 4, 8, 13, 14 | sayfa iddiası: 'Comfort Features: Removable Ortholite footbed, Cushion Soft technology, Smooth Textile Linings, Durable EVA outsole'
+ana_risk:     Sayfa, 'Slip-on' iddiasında bulunuyor ama birçok müşteri ayakkabının dar olduğunu ve rahat olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Slip-on' | müşteri: Yorum 1, 3, 6, 9, 10, 15: Ayakkabılar dar geliyor ve kalıp sorunları var.
+  - [Kalite | değiştir] Ürün kalitesinin gözden geçirilmesi ve daha net bilgi verilmesi.
+      sayfa: 'Comfort Features: Removable Ortholite footbed, Cushion Soft technology, Smooth Textile Linings, Durable EVA outsole' | müşteri: Yorum 4, 8, 13, 14: Kalite sorunları var; ayakkabılar çabuk bozuluyor ve rahatsız ediyor.

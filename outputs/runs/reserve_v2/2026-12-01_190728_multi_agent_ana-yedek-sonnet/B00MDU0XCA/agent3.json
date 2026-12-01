@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "100% Synthetic"
+    }
+  ],
+  "ana_risk": "Sayfada kalıbın küçük geldiğine dair bilgi yok, oysa müşterilerin çoğu ayakkabının küçük geldiğini ve bir numara büyük alınması gerektiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 7, 8, 13: Ayakkabı küçük geliyor, ayağa sığmıyor, bir numara büyük almak gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden bölümüne kalıp uyarısı ekle: \"Kalıp küçük gelmektedir; bir numara büyük almanız önerilir.\""
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Synthetic",
+      "musteri_deneyimi": "Yorum 11, 15: Ayakkabı sert ve rahatsız, ayağı acıtıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"100% Synthetic\" ifadesinin yanına malzemenin sert ve esnemeyen yapıda olduğunu belirten bir not ekle ve üst malzemenin esnekliği ile iç taban dolgusu bilgisini yaz."
+    }
+  ]
+}

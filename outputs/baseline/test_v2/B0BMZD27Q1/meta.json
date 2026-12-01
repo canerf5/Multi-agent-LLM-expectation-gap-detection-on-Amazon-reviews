@@ -1,0 +1,25 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: '4-way stretch construction moves better in every direction.'",
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Superlative innovation.'",
+    "tek konu kuralı: yorum 11 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 4 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 5 hem Malzeme hem Kalite için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: '4-way stretch construction moves better in every direction.'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Superlative innovation.'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 11 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 4 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 5 hem Malzeme hem Kalite için sayılmış",
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "parent_asin": "B0BMZD27Q1",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 19.604,
+  "time": "2026-12-01T14:34:32+00:00"
+}

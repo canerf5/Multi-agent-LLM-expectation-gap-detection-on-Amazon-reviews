@@ -1,0 +1,10 @@
+ASIN:         B002GYW3IA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler alt bandın kısa geldiğini, C kupun fazla küçük kaldığını ve göğüslerin sıkıştığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: alt bant kısa ve kup küçük kalıyor, C kup için kupların dar olduğu belirtilsin ve bir beden büyük alınması önerilsin; ayrıca beden tablosu eklensin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Alt bant kısa geliyor, C kup fazla küçük kalıyor ve göğüsler sıkışıyor.

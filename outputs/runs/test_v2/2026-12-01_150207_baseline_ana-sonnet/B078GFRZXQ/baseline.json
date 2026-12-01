@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Waterproof Durable Insulated Neoprene Boot"
+    }
+  ],
+  "ana_risk": "Sayfa ürünü 'Waterproof Durable Insulated Neoprene Boot' olarak tanıtırken müşteriler botların birkaç hafta veya ay içinde topuk ve dikişlerden yırtılıp ayrıldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Waterproof Durable Insulated Neoprene Boot",
+      "musteri_deneyimi": "Yorum 1, 4: Botlar 3 hafta içinde neopren iç topuğunda delindi, ön kısımda kauçuk ile neopren ayrıldı, dikişlerden ve topuklardan çözüldü; ürün çok kısa ömürlü.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki 'Durable' ifadesini kaldırın; ürünün hafif kullanım (ör. günde kısa süreli at besleme) için uygun olduğunu, yoğun günlük iş kullanımında iç topuk ve dikiş bölgelerinde aşınma/ayrılma bildirildiğini belirten kullanım notu ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+ASIN:         B001LDIX5E
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Görsel, Eksik Bilgi
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 8, 10 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 7, 11 | sayfa iddiası: '100% Leather'
+  - Görsel: yorum 8 | sayfa iddiası: 'bilgi yok'
+  - Eksik Bilgi: yorum 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada 100% deri gibi malzeme iddiaları var, ancak kullanıcılar kalitenin kötüleştiğini belirtiyor; ayrıca ürünün nerede üretildiği hakkında bilgi yok.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün bedeni hakkında daha net bilgi verin.
+      sayfa: 'bilgi yok' | müşteri: Ayakkabının bedeni önceki New Balance ayakkabılardan farklı; Yorum 3, 8, 10.
+  - [Malzeme | değiştir] Kalite kontrol süreçlerini gözden geçirin ve malzeme kalitesini artırın.
+      sayfa: '100% Leather' | müşteri: Ayakkabının kalitesi önceki modellere göre kötüleşmiş; Yorum 7, 11.
+  - [Görsel | ekle] Ürün görsellerini güncelleyerek gerçek rengi ve görünümünü yansıtın.
+      sayfa: 'bilgi yok' | müşteri: Ayakkabının rengi ve görünümü beklenenden kötü; Yorum 8.
+  - [Eksik Bilgi | ekle] Üretim yeri bilgisini sayfaya ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Ürünün nerede üretildiği hakkında bilgi yok; Yorum 14.

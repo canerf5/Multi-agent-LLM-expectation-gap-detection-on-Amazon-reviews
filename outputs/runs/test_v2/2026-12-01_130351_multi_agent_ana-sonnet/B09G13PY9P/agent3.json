@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "The dark green and pink jacket great fit all women of all ages."
+    }
+  ],
+  "ana_risk": "Sayfa ceketin 'great fit all women of all ages' olduğunu söylüyor, ancak müşteriler ürünün küçük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The dark green and pink jacket great fit all women of all ages.",
+      "musteri_deneyimi": "Yorum 2, 3: Ürün küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Great fit all women of all ages' ifadesini kaldırıp yerine kalıbın küçük olduğunu belirten bir uyarı yaz: 'Kalıp küçük gelmektedir; bir beden büyük almanız önerilir.' Ayrıca sayfaya beden tablosu ekle."
+    }
+  ]
+}

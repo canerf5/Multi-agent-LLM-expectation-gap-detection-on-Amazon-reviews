@@ -1,0 +1,10 @@
+ASIN:         B078X374WW
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'Top Step Socks are made to last, they are constructed using a high quality, 144 Needle thread count to provide just the right amount of compression for a perfect fit every time.'
+ana_risk:     Sayfa, çorapların yüksek kaliteli olduğu iddiasında bulunuyor; ancak müşteriler dikişlerde delikler ve iplik sarkmaları olduğunu bildiriyor.
+öneriler:
+  - [Kalite | değiştir] Ürün sayfasında kalite kontrol süreçleri hakkında bilgi verin ve dikiş kalitesinin nasıl sağlandığını açıklayın.
+      sayfa: 'Top Step Socks are made to last, they are constructed using a high quality, 144 Needle thread count to provide just the right amount of compression for a perfect fit every time.' | müşteri: Yorum 1: Paketinden çıktığında dikişlerde delikler var; Yorum 4: İç kısımda çok fazla iplik sarkması var.

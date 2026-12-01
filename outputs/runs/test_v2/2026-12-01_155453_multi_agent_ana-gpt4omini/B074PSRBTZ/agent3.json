@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "52% Polyester, 34% Viscose, 12% Nylon, 2% Spandex"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "features comfort toe seams, reinforced toes and the trusted craftsmanship of the GOLDTOE brand."
+    }
+  ],
+  "ana_risk": "Sayfa, malzeme kalitesi olarak %52 polyester, %34 viskon, %12 naylon ve %2 spandeks içerdiğini belirtirken, müşteriler ürünün çok ince olduğunu belirtiyor; ayrıca kalite iddiası olan dikişlerin açılması da şikayet konusu.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "52% Polyester, 34% Viscose, 12% Nylon, 2% Spandex",
+      "musteri_deneyimi": "Yorum 1, 4: Çok ince geldi",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesinin ince olduğu bilgisini ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "features comfort toe seams, reinforced toes and the trusted craftsmanship of the GOLDTOE brand.",
+      "musteri_deneyimi": "Yorum 2, 3: Kötü kalite, dikişler açılıyor",
+      "islem": "değiştir",
+      "duzeltme": "Dikişlerin kalitesi hakkında daha net bilgi verin."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B0773M17N2
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'It is thin stretchy soft and comfortable to wear all the year around.'
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ince ve rahat bir kumaş iddiasında bulunuyor; ancak müşteriler ince kumaşın vücut hatlarını belli ettiğini ve kalıbın küçük olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın ince olduğunu belirtin ve 'vücut hatlarını belli edebilir' uyarısı ekleyin.
+      sayfa: 'It is thin stretchy soft and comfortable to wear all the year around.' | müşteri: Yorum 1, 4: Kumaş çok ince, vücut hatlarını belli ediyor.
+  - [Beden/Kalıp | ekle] Kalıp hakkında 'normalden küçük kalıp; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4: Kalıp küçük ve uzun, 5 inç kısaltmak zorunda kaldım.

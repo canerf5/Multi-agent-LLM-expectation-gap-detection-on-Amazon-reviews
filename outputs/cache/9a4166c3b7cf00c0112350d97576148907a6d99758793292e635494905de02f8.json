@@ -1,0 +1,151 @@
+{
+  "tag": "agent2:B0BSZ74WW4",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5386,
+    "output_tokens": 1187,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0153935,
+  "sure_sn": 11.271,
+  "created": "2026-12-01T11:02:10+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Returned — I loved the look and style! I wanted to love them … but, the first time I wore them on a walk I got a blister and had to get them off my feet. I was so sad to have to return them but they clearly didn’t work for me.\n\n2) [2★] Super slim and snug. — I wanted these so bad! Was so disappointed at how uncomfortable they are. Fit so small and tight. Super disappointed.\n\n3) [2★] No arch support and run small! — Used to own the older version of these so I wanted to try the newer ones. Big mistake I’m giving them away after my second wear. There is no arch support at all. They are much smaller than their older version I cannot even wear socks with them. The tongue does move which makes them tighter which could be fine but they run so small. The top is much more see through than the old style also so it’s more visible if you have a sock on or have bare feet The old version is much thicker and felt way more sturdy while Still being lightweight. Overall size up and if you have high arches do not buy at all\n\n4) [1★] Narrow fit — These shoes run narrow...if you have wide feet.\n\n5) [2★] I did not like — I work in a dental office I'm on my feet for 9 hours a day these Crocs have l they have little bumps of the bottom of the foot part I did not like that at all the only thing they did for me was hurt my feet badly I sent them back. I'm not used to Crocs though it might just be me\n\n6) [1★] Horrible and painful — I was so disappointed in these. I had really high hopes, but there was a seam inside the shoes that kept stabbing my feet. I’m not sure if it was a defect. Would have been very painful even if wearing socks.\n\n7) [1★] Lace Holes Ripped — NO👎: Literide 👎360👎 YES👍: original Literide Only three months after first wear, four top lace holes are ripped with one of them being torn to the point of being USELESS. My other style of laced crocs with raised lace holes are still in tact after two years of almost daily use! I would recommend only buying Crocs Women's Literide Pacer Lace-up Sneakers, if you want to try lace-up Crocs.\n\n8) [1★] Not good — I wear a size eight, I got a size 8, they are very large. The inner ridge of the shoe has sharp plastic that nearly literally cut my ankle the first 2 steps I took. They are also surprisingly heavy. I love the literide sandals, they are perfect disney world shoes. I was hoping to repeat that but with sneakers and that is not happening! Will be returning.\n\n9) [1★] Come 2 size to large. — Did use tried to return but didn't see have a way to print a label and all the places near me said they could not print labels either.So I was just stuck with them.\n\n10) [1★] Most uncomfortable shoe I’ve ever owned — I’m no spring chicken. I’ve worn a LOT of shoes in my lifetime. $240 shoes, $15 shoes from Walmart, you name it. And these are the winners - winners of the WORST SHOE EVER award. If you thought, like I did, that these would feel something like Crocs, think again. They are nothing like crocs. Nor are they sneakers, as they claim to be. They have worse than zero padding, because I have worn minimalist shoes and I have worn bare feet on pavement, and both of those are more padded than these shoes. These also have grippy things inside that stick to your socks so when you try to slide your foot into the shoe, your sock doesn’t slide with it. Your toes end up scrunched. Imagine that someone took a piece of wood, then sprinkled little baby teeth on it, then taped your socks to it and made you stand there on that little teeth-board. I would rather walk a mile in my ski boots.\n\n11) [1★] Plastic back piece makes them unwearable — Great fit and light weight but they have a hard plastic piece on the back that digs into skin, even with 2 pairs of socks. Had to return them.\n\n12) [2★] Rough edges — Was very sad because the quality looked good and they were very light, but they were rough edges on the inside of the shoe even when wearing socks\n\n13) [2★] Poor design of laces. Broke after a month’s wear. — I was excited to have a croc tennis shoe. Unfortunately the sole is very thin, nothing like a croc. The main problem is that the lace pattern is awful. Hard to loosen and tighten and, because the holes are not reinforced, the lace pulled through bottom holes making the shoes unwearable. Very disappointed.\n\n14) [1★] Someone stretched one of the shoes. — These are unisex shoes and are too wide for my feet.\n\n15) [1★] It's not very good — cheap quality product, its like a rigid shoe, I have no idea how it qualifies as a sneaker.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabı küçük/dar ve sıkı geliyor, bir beden büyük alınmalı",
+        "yorum_numaralari": [
+          2,
+          3,
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabı büyük geliyor (1-2 numara büyük)",
+        "yorum_numaralari": [
+          8,
+          9
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "İç kısımda sert plastik, keskin kenar, kabaca dikiş/kenar ayağı kesiyor ve acıtıyor",
+        "yorum_numaralari": [
+          6,
+          8,
+          11,
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Taban ince, dolgu/yastıklama yok, sert ve rahatsız; kemer desteği yok",
+        "yorum_numaralari": [
+          3,
+          5,
+          10,
+          13,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Bağcık delikleri kısa sürede yırtıldı/bağcık delikleri takviyesiz olduğu için koptu",
+        "yorum_numaralari": [
+          7,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Üst kısım daha şeffaf ve ince, eski modele göre daha az sağlam",
+        "yorum_numaralari": [
+          3
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabı ayağa dar/uygun değil, yürürken su toplaması (kabarma) oluştu",
+        "yorum_numaralari": [
+          1
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Unisex ayakkabı ayak için fazla geniş, ayakkabı esnetilmiş gibi",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Genel olarak ucuz kalite ürün",
+        "yorum_numaralari": [
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "İade etiketi basılamadı, iade süreci sorunlu",
+        "yorum_numaralari": [
+          9
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "satıcı/iade"
+      },
+      {
+        "tip": null,
+        "ozet": "Crocs'a alışkın olmama, kişisel rahatsızlık; tabandaki çıkıntıları beğenmedi",
+        "yorum_numaralari": [
+          5
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kişisel zevk"
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Taban içindeki tırtıklı yapı çoraba yapışıyor, ayak kayarak girmiyor",
+        "yorum_numaralari": [
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Ayakkabı beklenenden ağır",
+        "yorum_numaralari": [
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

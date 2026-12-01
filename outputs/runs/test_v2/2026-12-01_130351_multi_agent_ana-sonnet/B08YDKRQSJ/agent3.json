@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "The style is ankle length.The inseam length is about 30 inch."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        6,
+        7,
+        13
+      ],
+      "sayfa_iddiasi": "81%Polyester 13%Cotton 6%Spandex"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        11
+      ],
+      "sayfa_iddiasi": "Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort."
+    }
+  ],
+  "ana_risk": "Sayfa bilek boyu paça ve yaklaşık 30 inç iç boy vaat ederken müşteriler paçanın çok kısa geldiğini, kumaşın da chino beklentisine göre ince olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The style is ankle length.The inseam length is about 30 inch.",
+      "musteri_deneyimi": "Yorum 5, 9, 10: Paça boyu çok kısa geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Paça boyu ifadesini 'paça boyu kısa gelebilir; daha uzun paça isteyenler bir beden büyük almalı' notuyla değiştir. Boy ölçüsü bilgisini müşteri deneyimine uygun biçimde yeniden kontrol edip güncelle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "81%Polyester 13%Cotton 6%Spandex",
+      "musteri_deneyimi": "Yorum 3, 13: Kumaş ince, eşofman/tayt gibi, chino beklentisini karşılamıyor. Yorum 6, 7: Kumaş ince, cepler dışarıdan görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş içeriğinin yanına 'ince ve esnek kumaş, klasik kalın chino kumaşı değildir; açık renklerde cepler dışarıdan görünebilir' notunu ve kumaş kalınlığı/gramaj bilgisini ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.",
+      "musteri_deneyimi": "Yorum 4, 11: Ürün ucuz yapılmış, genel kalite düşük.",
+      "islem": "kaldır",
+      "duzeltme": "'Work made better... ensure quality, fit, and comfort' genel kalite vaadi cümlesini sayfadan kaldır; yerine ürüne özgü doğrulanabilir bilgiler (kumaş yapısı, kalıp notu) koy."
+    }
+  ]
+}

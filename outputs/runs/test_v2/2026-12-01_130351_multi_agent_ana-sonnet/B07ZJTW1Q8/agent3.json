@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "M - Chest : 40 / Shoulder : 17 / Sleeve : 24.5 / Length : 32.5"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "MACHINE WASH COLD WITH LIKE COLORS. DO NOT BLEACH. TUMBLE DRY LOW. DO NOT IRON."
+    }
+  ],
+  "ana_risk": "Sayfa M beden için Sleeve : 24.5 gibi ölçüler veriyor, ancak müşteriler kolların kısa ve ürünün beklenenden küçük geldiğini, kısa sürede dikişlerin söküldüğünü ve parçaların koptuğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "M - Chest : 40 / Shoulder : 17 / Sleeve : 24.5 / Length : 32.5",
+      "musteri_deneyimi": "Yorum 2, 3, 4: Kollar kısa geliyor, ürün beklenenden kısa ve küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Ölçü tablosunun yanına 'Kollar kısa gelebilir, ürün küçük bir kalıba sahiptir; kol boyu önemliyse bir beden büyük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "MACHINE WASH COLD WITH LIKE COLORS. DO NOT BLEACH. TUMBLE DRY LOW. DO NOT IRON.",
+      "musteri_deneyimi": "Yorum 6, 7: Yıkamada bir taraf koptu, dikişler kısa sürede söküldü, fermuar halkaları çıktı, aksesuarlar birkaç kullanımda kötüleşti.",
+      "islem": "değiştir",
+      "duzeltme": "Bakım talimatının yanına 'Yıkamada dikişlerin sökülmesi ve fermuar halkalarının çıkması yönünde kullanıcı geri bildirimi vardır; hassas yıkayın' uyarısını ekle."
+    }
+  ]
+}

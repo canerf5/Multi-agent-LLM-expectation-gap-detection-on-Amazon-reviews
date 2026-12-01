@@ -1,0 +1,5 @@
+ASIN:         B003YLJ1NY
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

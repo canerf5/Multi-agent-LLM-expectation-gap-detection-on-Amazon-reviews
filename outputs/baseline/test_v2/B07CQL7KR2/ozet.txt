@@ -1,0 +1,16 @@
+ASIN:         B07CQL7KR2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 7, 11, 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 4, 10, 12, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 5, 6, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında beden kalıbı, kalite ve malzeme hakkında bilgi yok, ancak müşteriler ayakkabıların kalıbının yanlış olduğunu ve kalitesiz malzemeden yapıldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında bilgi ekleyin; 'Kalıp dar, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 7, 11, 13, 14: Ayakkabılar kalıbı yanlış, büyük veya dar geliyor.
+  - [Kalite | ekle] Kalite ile ilgili bilgi ekleyin; 'Kalite düşük, dikkatli kullanın.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 10, 12, 15: Kalite çok düşük, ayakkabılar hemen bozuluyor.
+  - [Malzeme | ekle] Malzeme kalitesi hakkında bilgi ekleyin; 'Ucuz malzemeden yapılmıştır, dikkatli kullanın.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5, 6, 12: Ucuz malzemeden yapılmış, dayanıklı değil.

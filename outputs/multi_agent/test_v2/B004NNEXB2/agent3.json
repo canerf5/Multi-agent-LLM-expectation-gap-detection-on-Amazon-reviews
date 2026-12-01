@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Trotter's develops a separate last (the form around which the leather is shaped) for each size and width."
+    }
+  ],
+  "ana_risk": "Sayfada 'her beden ve genişlik için ayrı kalıp geliştirilmiştir' iddiası var, ancak müşteriler ayakkabının geniş olduğunu ve numarasının doğru olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Trotter's develops a separate last (the form around which the leather is shaped) for each size and width.",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 5: Ayakkabı numarası doğru değil, ayak kayıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında kalıp genişliği hakkında bilgi verin; 'Bu model normalden geniş kalıp olarak tasarlanmıştır' notunu ekleyin."
+    }
+  ]
+}

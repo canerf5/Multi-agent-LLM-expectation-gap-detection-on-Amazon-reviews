@@ -1,0 +1,16 @@
+ASIN:         B002OHE4D6
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 13 | sayfa iddiası: '100% Leather'
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'Available in wide widths'
+  - Kalite: yorum 11, 15 | sayfa iddiası: 'APMA accepted: promotes good foot health'
+ana_risk:     Sayfada '100% Leather' ve 'APMA accepted: promotes good foot health' iddiaları var, ancak müşteriler iç tabanların rahatsız olduğunu ve ayakkabıların kısa sürede bozulduğunu bildiriyor.
+öneriler:
+  - [Malzeme | değiştir] İç tabanların kalitesi hakkında bilgi verin; 'İç tabanlar yüksek konfor için tasarlanmıştır' ifadesini ekleyin.
+      sayfa: '100% Leather' | müşteri: Yorum 1: İç tabanları çok rahatsız ve ağrı yapıyor; Yorum 13: Kullanımda 1.5 haftada iç tabanlar bozuldu.
+  - [Beden/Kalıp | değiştir] Beden seçimi konusunda daha net bilgi verin; 'Beden seçerken bir beden küçük almanız önerilir' ifadesini ekleyin.
+      sayfa: 'Available in wide widths' | müşteri: Yorum 3, 5: Ayakkabılar çok büyük geliyor.
+  - [Kalite | değiştir] Kalite hakkında daha fazla bilgi verin; 'Ürünlerimiz yüksek kalite standartlarına uygundur' ifadesini ekleyin.
+      sayfa: 'APMA accepted: promotes good foot health' | müşteri: Yorum 11, 15: Sadece 8 ayda tabanı koptu; ayakkabılar 1 yıl içinde kendiliğinden parçalanıyor.

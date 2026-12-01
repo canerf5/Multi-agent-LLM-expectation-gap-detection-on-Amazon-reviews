@@ -1,0 +1,16 @@
+ASIN:         B0B3XHL88X
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 3, 10 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 3, 4, 8, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu iddia ediyor; ancak müşteriler strapların sık sık kırıldığını ve kalitenin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: Dar ve rahatsız geliyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha net bilgi verin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 10: Kalite çok düşük, straplar çabuk kırılıyor.
+  - [Dayanıklılık | ekle] Ürün açıklamasında dayanıklılık garantisi verin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 8, 11: Straplar kısa sürede kırılıyor.

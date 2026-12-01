@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada dayanıklılık konusunda bilgi yok; müşteriler kısa süre kullanımda delik, yırtılma ve boncuklanma yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 5, 6: Kısa süre kullanımda uyluk, popo ve kasık bölgelerinde delik, yırtılma ve boncuklanma oluşuyor (ilk giyim, bir hafta, dört ay).",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına dayanıklılık uyarısı ekle: uyluk, popo ve kasık gibi sürtünme bölgelerinde kısa kullanımda delik, yırtılma ve boncuklanma bildirildiğini belirt; yoğun spor için uygunluğunu ve yıkama/bakım talimatlarını yaz."
+    }
+  ]
+}

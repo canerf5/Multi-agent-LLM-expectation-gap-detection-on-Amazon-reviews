@@ -1,0 +1,10 @@
+ASIN:         B014EC0OJG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden kalıbı ile ilgili bilgi vermiyor; müşteriler ayakkabıların dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ayakkabıların dar kalıp olduğu ve rahat bir oturuş için bir beden büyük alınması gerektiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Ayakkabılar dar ve rahatsız.

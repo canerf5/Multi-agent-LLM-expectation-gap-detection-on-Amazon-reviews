@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        8,
+        12
+      ],
+      "sayfa_iddiasi": "Adjustable straps for a comfortable, secure fit, easy on and off"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa ayarlanabilir bantlarla rahat ve güvenli oturuş vaat ediyor, ancak müşteriler sandaletin dar/küçük geldiğini, kısa sürede bozulduğunu ve ciltte tahriş yaptığını yaşıyor; sayfada dayanıklılık ve cilt hassasiyeti konusunda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 6: Ürün kısa sürede bozuluyor; plajda bir günde patladı, 2 ayda yapışkanlaşıp parçalar ayrıldı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kullanım ve dayanıklılık notu ekle: sandaletin plaj/su ve yoğun kullanımdaki ömrü, uzun süreli ıslak/güneşli kullanımda tabanda yapışma ve parça ayrılması şikayetleri olabileceği ve bakım/kullanım önerileri."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Adjustable straps for a comfortable, secure fit, easy on and off",
+      "musteri_deneyimi": "Yorum 2, 8, 12: Ayakkabı dar geliyor, ayak yanlardan taşıyor; kalıp yaklaşık 2 numara küçük çalışıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Rahat oturuş vurgusunu kalıp uyarısıyla değiştir: 'Kalıp dar ve küçük çalışabilir; bir beden büyük almanız önerilir. Bantlar ayarlanabilir ama taban genişliğini değiştirmez.' Beden tablosu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 11: Tabanda aşındırıcı his, ciltte kızarıklık ve döküntü oluyor.",
+      "islem": "ekle",
+      "duzeltme": "Taban ve bant malzemesinin içeriğini ve cilde temas eden yüzeylerin yapısını ekle; hassas ciltliler için çıplak ayakla uzun kullanımda kızarıklık/tahriş olabileceği uyarısını ekle."
+    }
+  ]
+}

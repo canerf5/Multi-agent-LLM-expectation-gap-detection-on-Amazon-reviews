@@ -1,0 +1,10 @@
+ASIN:         B076WY6MVB
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Size Chart & Garment Care: Pls check the size table on 2nd picture; Always hang on when you do not wear it.'
+ana_risk:     Sayfa, beden kalıbı için doğru ölçü bilgisi veriyor ancak müşteriler beklenenden küçük ve büyük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında daha net bilgi verin; 'Bir beden küçük almanız önerilir' notunu ekleyin.
+      sayfa: 'Size Chart & Garment Care: Pls check the size table on 2nd picture; Always hang on when you do not wear it.' | müşteri: Yorum 2: Beklenenden büyük geldi; Yorum 3: Beklenenden küçük geldi.

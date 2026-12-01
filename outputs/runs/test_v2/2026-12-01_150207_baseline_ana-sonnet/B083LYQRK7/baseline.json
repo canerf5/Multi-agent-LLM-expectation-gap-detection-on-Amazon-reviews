@@ -1,0 +1,76 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        8,
+        12
+      ],
+      "sayfa_iddiasi": "▶Adjustable straps for a comfortable, secure fit, easy on and off"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        11
+      ],
+      "sayfa_iddiasi": "▶Mens outdoor sandals made of textile upper, breathable and quick drying"
+    }
+  ],
+  "ana_risk": "Sayfa \"Adjustable straps for a comfortable, secure fit, easy on and off\" diyor, ancak müşteriler sandaletin dar ve küçük geldiğini, ayağın yanlardan taştığını belirtiyor; kalite, dayanıklılık ve malzeme konularında ise sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "▶Adjustable straps for a comfortable, secure fit, easy on and off",
+      "musteri_deneyimi": "Yorum 2, 12: Ayak yanlardan dışarı taşıyor, kalıp dar. Yorum 8: Yaklaşık 2 beden küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Comfortable, secure fit\" ifadesini kaldırıp kalıp uyarısı yaz: kalıp dar ve küçük geliyor, geniş ayaklar için bir veya daha fazla beden büyük alınması önerilir. Beden tablosu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Sol sandalet eğri duruyor, sağ normal. Yorum 10: Dikiş sökülmüş geldi, yenisinde de aynı sorun çıktı.",
+      "islem": "ekle",
+      "duzeltme": "Dikiş ve montaj detaylarını gösteren yakın çekim görseller ekle. Sandaletin iki ayağının simetrik durduğunu gösteren bir fotoğraf koy."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1: Plajda bir günde bozuldu. Yorum 6: Yapıştırıcı tutmadı, 2 ayda parçalar ayrıldı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya taban ve üst parçanın birleşim yöntemini (yapıştırma/dikiş) yaz. Plaj ve su kullanımı için dayanıklılık beklentisini belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "▶Mens outdoor sandals made of textile upper, breathable and quick drying",
+      "musteri_deneyimi": "Yorum 5: Malzeme ayak tabanında aşındırıcı geliyor. Yorum 11: Ciddi döküntü/kaşıntı yaptı.",
+      "islem": "ekle",
+      "duzeltme": "Tabanlık ve iç yüzey malzemesini yaz. Hassas ciltler için tahriş uyarısı ve çorapla kullanım notu ekle."
+    }
+  ]
+}

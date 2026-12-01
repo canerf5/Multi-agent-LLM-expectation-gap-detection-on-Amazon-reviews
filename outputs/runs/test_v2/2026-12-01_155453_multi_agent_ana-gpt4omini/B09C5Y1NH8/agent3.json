@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        9,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Size from 14W-50W."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "Mainly made of Rayon."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Ürün beden ve kalıp iddiası ile uyumsuz; müşteriler ürünün beklenenden büyük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size from 14W-50W.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 5, 9, 14, 15: Ürün beklenenden büyük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerini gözden geçirerek daha doğru bilgi verin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Mainly made of Rayon.",
+      "musteri_deneyimi": "Yorum 4, 6: Kumaş kalitesi düşük, ince ve ucuz.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'ince ve ucuz' ifadesini kaldırın."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 12, 13: Ürün fotoğraftaki gibi görünmüyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün gerçek görünümünü yansıtan fotoğraflar ekleyin."
+    }
+  ]
+}

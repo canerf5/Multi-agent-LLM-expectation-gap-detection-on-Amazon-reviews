@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "82% Nylon, 12% Elastane",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Hook and Eye closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "MINIMIZER BRA: Work to reduce the appearance of your bust, added stretch helps you feel more comfortable throughout the day.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "FULL COVERAGE CUPS: Full figure bra keeps you natural coverage, featuring wide straps with cushioned lining.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "featuring wide straps with cushioned lining",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "WIREFREE BRA: Ensuring comfort in your everyday wear, with a non-wired elastic stretch underband provide good support.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "non-wired elastic stretch underband",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "NON PADDED BRA: Shape with brilliantly comfortable pad to keep you feeling your best around the clock.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Finished with a floral pattern and bright in color to create a feminine look.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "bright in color",
+      "iddia_turu": "genel"
+    }
+  ]
+}

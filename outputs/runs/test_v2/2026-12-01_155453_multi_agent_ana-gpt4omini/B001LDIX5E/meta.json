@@ -1,0 +1,32 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: tip_gerekceleri içinde birden fazla kayıt",
+    "Görsel: en az 2 farklı destekleyen yorum gerekli, 1 var [8]",
+    "Eksik Bilgi: tip_gerekceleri içinde kaydı yok",
+    "tek konu kuralı: yorum 8 hem Beden/Kalıp hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 10 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 15 hem Malzeme hem Kalite için sayılmış",
+    "öneri 4: sayfada iddia yokken islem 'değiştir' olamaz ('ekle' olmalı)",
+    "öneri 5: sayfada iddia yokken islem 'değiştir' olamaz ('ekle' olmalı)"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Görsel: en az 2 farklı destekleyen yorum gerekli, 1 var [8]",
+    "Eksik Bilgi: en az 2 farklı destekleyen yorum gerekli, 1 var [14]",
+    "tek konu kuralı: yorum 8 hem Beden/Kalıp hem Görsel için sayılmış"
+  ],
+  "parent_asin": "B001LDIX5E",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 8 birden fazla ilgili grupta (grup 1 ve 4)",
+    "yorum 14 birden fazla ilgili grupta (grup 1 ve 5)",
+    "yorum 10 birden fazla ilgili grupta (grup 1 ve 6)",
+    "yorum 15 birden fazla ilgili grupta (grup 2 ve 6)"
+  ],
+  "sure_duvar_sn": 27.891,
+  "time": "2026-12-01T13:33:13+00:00"
+}

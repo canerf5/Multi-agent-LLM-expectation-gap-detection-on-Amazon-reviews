@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Supima Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Supima Cotton is a luxury fiber grown in the United States characterized by extra-long staple fibers which produce fabrics that are softer, smoother, stronger and brighter.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Classic Fit: updated take on a classic silhouette with relaxed Fit across the shoulders, chest, armhole, and sleeves with a shaped waist.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Available in 72 sizes for a more precise Fit, including Big & Tall",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Long-sleeve check pattern non-iron dress shirt featuring pocket at chest, offered in variety of collar types",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Satisfaction Guarantee: If you are not completely satisfied with your Buttoned Down shirt at any time, we are happy to give you a full refund",
+      "iddia_turu": "genel"
+    }
+  ]
+}

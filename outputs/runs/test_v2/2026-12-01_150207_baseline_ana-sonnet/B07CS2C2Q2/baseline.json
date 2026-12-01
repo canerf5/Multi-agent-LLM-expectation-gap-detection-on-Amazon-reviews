@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Vintage Fit (50% Cotton / 50% Polyester)"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca \"Vintage Fit (50% Cotton / 50% Polyester)\" ifadesini kullanırken müşteriler tişörtün beklenenden küçük ve dar kesim geldiğini, erkek/unisex beden beklentisini karşılamadığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Vintage Fit (50% Cotton / 50% Polyester)",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5: Tişört küçük geliyor, dar kesimli ve kadın kalıbı gibi; Yorum 4'e göre yıkamada daha da küçüldü.",
+      "islem": "değiştir",
+      "duzeltme": "\"Vintage Fit\" ifadesini kalıbın küçük ve dar geldiğini belirten bir uyarıyla değiştir (ör. \"Kalıp dar ve küçük gelir; bir beden büyük almanız önerilir\"), ayrıca beden tablosu ve boy/yaka ölçülerini ekle."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        8,
+        11
+      ],
+      "sayfa_iddiasi": "Slip on them to relax your feet and you'll feel like walking on pillows."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "These slippers are perfect for indoor, walking around the house, walking the dog and picking up mails."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "Padded wiht high-density memory foam and cushioning EVA insole."
+    }
+  ],
+  "ana_risk": "Sayfa, 'yastık gibi rahatlık' vaat ediyor ama müşteriler kalıp ve konfor sorunları yaşıyor; ayrıca kalite ile ilgili ciddi şikayetler var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slip on them to relax your feet and you'll feel like walking on pillows.",
+      "musteri_deneyimi": "Yorum 8: 13 numara ayakkabı giyen biri için dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp dar; 1 beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "These slippers are perfect for indoor, walking around the house, walking the dog and picking up mails.",
+      "musteri_deneyimi": "Yorum 4, 10, 15: Kalite düşük, çabuk bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesini artırmak için daha dayanıklı malzemeler kullanıldığına dair bilgi ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Padded wiht high-density memory foam and cushioning EVA insole.",
+      "musteri_deneyimi": "Yorum 3, 12, 13: Yeterli destek yok, yürürken rahatsız ediyor.",
+      "islem": "değiştir",
+      "duzeltme": "Yastıklama ve destek özelliklerini gözden geçirin ve daha net bilgi verin."
+    }
+  ]
+}

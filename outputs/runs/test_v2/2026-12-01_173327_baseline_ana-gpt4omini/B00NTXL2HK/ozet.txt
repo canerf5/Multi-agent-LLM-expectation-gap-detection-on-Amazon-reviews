@@ -1,0 +1,10 @@
+ASIN:         B00NTXL2HK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'SIZE NOTICE: Asian sizes are 1-2 sizes smaller than EU or US. Please refer to the detailed size chart on the left'
+ana_risk:     Sayfa, beden ölçüleri hakkında bilgi veriyor ancak müşteriler ürünün beklenenden çok daha küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin yanı sıra, 'Bu ürün 1-2 beden küçük geliyor; bir beden büyük almanız önerilir.' notunu ekleyin.
+      sayfa: 'SIZE NOTICE: Asian sizes are 1-2 sizes smaller than EU or US. Please refer to the detailed size chart on the left' | müşteri: Yorum 1, 2, 3: Ürün bedeni beklenenden çok küçük geliyor.

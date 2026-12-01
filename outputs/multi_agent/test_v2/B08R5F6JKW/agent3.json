@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "88% Polyester, 12% Lycra Spandex"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün malzeme kalitesi ve kayma yapmaması konusunda iddialarda bulunuyor; ancak müşteriler ürünün rahat olmadığını ve kayma yaptığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "88% Polyester, 12% Lycra Spandex",
+      "musteri_deneyimi": "Yorum 2, 4: Ürün rahat değil ve kayma yapıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kayma yapmaması için daha iyi bir malzeme kullanıldığına dair bilgi ekleyin."
+    }
+  ]
+}

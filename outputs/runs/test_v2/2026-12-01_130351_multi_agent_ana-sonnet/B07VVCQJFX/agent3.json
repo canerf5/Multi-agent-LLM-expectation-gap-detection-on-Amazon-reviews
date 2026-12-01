@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        10,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "Polysester+cotton, warm enough, super soft and comfy, sleeveless, short vest, lightweight, breathable and comfortable"
+    }
+  ],
+  "ana_risk": "Sayfa 'gerçek gri leopar rengi, sarı kahverengi değil' ve 'warm enough' diye vaat ediyor, oysa müşteriler farklı bir renk geldiğini, yeleğin aşırı kabarık olduğunu ve sıcak tutmadığını söylüyor; beden/kalıp konusunda ise sayfada bilgi yok ve ürün 1-2 beden küçük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 8, 10, 14: Ölçü tablosuna rağmen beden 1-2 beden küçük geliyor, kalça ve vücuda uymuyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasının başına kalıp uyarısı ekle: 'Kalıp dardır, normalde giydiğiniz bedenden bir beden büyük almanız önerilir.' Ölçü tablosunu bu uyarıyla uyumlu hale getir."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.",
+      "musteri_deneyimi": "Yorum 1, 5: Gelen renk ürün fotoğrafındakinden farklı (farklı renk, pembe vb.).",
+      "islem": "değiştir",
+      "duzeltme": "'Gerçek gri leopar rengi, sarı kahverengi değil' ifadesini kaldırıp yerine gerçek ürünün rengini yansıtan bir renk açıklaması yaz. Fotoğrafları gerçek ürün rengiyle güncelle ve 'ekran ayarlarına göre renk tonu farklılık gösterebilir' notunu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Polysester+cotton, warm enough, super soft and comfy, sleeveless, short vest, lightweight, breathable and comfortable",
+      "musteri_deneyimi": "Yorum 11, 12: Yelek çok kabarık duruyor ve sıcak tutmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'warm enough' ve 'lightweight' ifadelerini kaldır. Yerine sherpa dolgunun kabarık durduğunu ve sıcak tutma seviyesinin sınırlı olduğunu belirten bir not yaz. Kumaş kalınlığı ve kabarıklık bilgisini ekle."
+    }
+  ]
+}

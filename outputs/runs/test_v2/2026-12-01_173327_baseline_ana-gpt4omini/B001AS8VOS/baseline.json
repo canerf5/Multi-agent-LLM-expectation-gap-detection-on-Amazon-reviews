@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Each pair is ASTM F2892-11 EH Rated and is great for those with foot or ankle problems."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "Ariat excels in advanced technologies to deliver products that outperform in various conditions."
+    }
+  ],
+  "ana_risk": "Kalite ve dayanıklılık iddiaları var, ancak müşteriler ürünün kısa sürede bozulduğunu ve dayanıklılığının yetersiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Each pair is ASTM F2892-11 EH Rated and is great for those with foot or ankle problems.",
+      "musteri_deneyimi": "Yorum 1, 4: Dikişler ve metal parçalar kısa sürede bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında kalite kontrolü ve dayanıklılık garantisi hakkında bilgi ver."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Ariat excels in advanced technologies to deliver products that outperform in various conditions.",
+      "musteri_deneyimi": "Yorum 2, 5: Ürün bir yıldan az sürede bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında dayanıklılık testleri ve garanti süresi hakkında bilgi ekle."
+    }
+  ]
+}

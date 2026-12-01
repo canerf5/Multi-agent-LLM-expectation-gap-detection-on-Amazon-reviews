@@ -1,0 +1,10 @@
+ASIN:         B00LK1BB10
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'Extra Long - 40"-42"'
+ana_risk:     Sayfa, 'Extra Long - 40"-42"' iddiasında bulunuyor ancak müşteriler kısa ve belin bol olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında bedenin kısa olduğu bilgisini ekleyin.
+      sayfa: 'Extra Long - 40"-42"' | müşteri: Yorum 1, 2, 3: Kısa ve belin bol olması

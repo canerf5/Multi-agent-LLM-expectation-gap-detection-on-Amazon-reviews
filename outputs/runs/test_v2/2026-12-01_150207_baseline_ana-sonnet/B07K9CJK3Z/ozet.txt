@@ -1,0 +1,18 @@
+ASIN:         B07K9CJK3Z
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 4, 8, 9, 10, 12, 13, 15 | sayfa iddiası: 'this exceptionally durable compound is 50% more durable than standard ASICS High Abrasion Rubber'
+  - Malzeme: yorum 7, 14 | sayfa iddiası: 'The SOLYTE midsole provides lightweight cushioning with excellent bounce-back and durability'
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "this exceptionally durable compound is 50% more durable than standard ASICS High Abrasion Rubber" diyerek üstün dayanıklılık vaat ediyor, ancak müşteriler ayakkabının haftalar veya birkaç ay içinde yırtıldığını, deliklendiğini, yassılaştığını ve kaymaya başladığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Tüm ayakkabının çok dayanıklı olduğu izlenimini veren ifadeleri kaldır; %50 daha dayanıklı iddiasını yalnızca dış taban kauçuğuyla sınırla ve sık oynayanlar için üst kısım, logo ve tabanlık aşınabilir notu ekle.
+      sayfa: 'this exceptionally durable compound is 50% more durable than standard ASICS High Abrasion Rubber' | müşteri: Yorum 15: 12 günde burun kısmında delik; Yorum 13: birkaç ay sonra topuk yırtıldı; Yorum 8: tek turnuvada logo söküldü; Yorum 12: kırmızı şeritler gevşedi; Yorum 9: 3 ayda tabanlık yırtıldı; Yorum 4: 2,5 ayda yastıklama yassılaştı; Yorum 10: bir aydan kısa sürede kortta kayma.
+  - [Dayanıklılık | değiştir] "excellent bounce-back and durability" ifadesini kaldır, yerine ara taban yastıklamasının kullanım süresine göre azalabileceğini belirten bir not koy.
+      sayfa: 'The SOLYTE midsole provides lightweight cushioning with excellent bounce-back and durability' | müşteri: Yorum 4: ara tabanın 2,5 ayda yassılaştığı; Yorum 9: 3 ayda tabanlığın yırtıldığı belirtiliyor.
+  - [Malzeme | değiştir] "excellent bounce-back" ifadesini kaldır, yerine ara taban ve tabanlığın sert/az yastıklı hissedilebildiğini, hassas ayaklar için ek tabanlık gerekebildiğini belirt.
+      sayfa: 'The SOLYTE midsole provides lightweight cushioning with excellent bounce-back and durability' | müşteri: Yorum 7: jel tabana rağmen yeterince rahat değil, ek tabanlık gerekiyor; Yorum 14: ayakkabının içi sert.
+  - [Beden/Kalıp | ekle] Ürün açıklamasına kemer desteğinin düşük olduğunu, kemer desteği isteyen kullanıcılar için ek tabanlık gerekebileceğini ve dış kenardaki destek bölgesinin bazı kullanıcılarda ağrı yapabildiğini yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: ayak dış kenarındaki kemer desteği çok acı verdi; Yorum 5: kemer desteği yok, bir saat sonra ayaklar ağrıyor.

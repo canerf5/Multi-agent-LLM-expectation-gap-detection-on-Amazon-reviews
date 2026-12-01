@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "EXCELLENT FIT – made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot."
+    }
+  ],
+  "ana_risk": "Sayfa \"EXCELLENT FIT – made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot.\" diyerek genel bir uyum vaadi veriyor, ancak müşteriler çoraplerın aşırı dar geldiğini, giyilemediğini ve bacakta sıktığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "EXCELLENT FIT – made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot.",
+      "musteri_deneyimi": "Yorum 3, 4: Çoraplar çok dar geliyor; biri giyemedi, diğerinde bacakta sıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"EXCELLENT FIT\" ifadesini yumuşatın ve kalıbın dar geldiğini belirten bir not ekleyin: \"Kalıp dar olabilir; geniş bacak yapısı olanlar için uygun olmayabilir.\""
+    }
+  ]
+}

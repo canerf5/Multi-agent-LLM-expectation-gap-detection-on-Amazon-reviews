@@ -1,0 +1,16 @@
+ASIN:         B08P565SXK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 6, 7, 11, 14 | sayfa iddiası: 'Classic Fit is similar to a Relaxed or Regular Fit.'
+  - Malzeme: yorum 2, 8, 13 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 4, 9, 12, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'Classic Fit' iddiasında bulunuyor; ancak müşteriler, bedenin uyumsuzluğu ve kalitenin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden uyumu hakkında daha net bilgi ver; 'Kalıp, standart beden ölçülerine göre tasarlanmıştır; ancak bazı kullanıcılar için uyumsuzluk yaşanabilir.' gibi bir not ekle.
+      sayfa: 'Classic Fit is similar to a Relaxed or Regular Fit.' | müşteri: Yorum 5, 6, 7, 11, 14: Kollar çok kısa ve beden uyumsuzluğu var.
+  - [Malzeme | ekle] Kumaş kalitesi hakkında bilgi ekle; 'Kumaş, hafif Supima pamuk olup, bazı kullanıcılar tarafından ince bulunabilir.' gibi bir not ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 8, 13: Kumaş kalitesi ince ve polyester gibi hissediliyor.
+  - [Kalite | ekle] Kalite kontrol süreçleri hakkında bilgi ekle; 'Ürünlerimiz, kalite standartlarına uygun olarak üretilmektedir; herhangi bir sorun yaşarsanız, iade sürecimiz kolaydır.' gibi bir not ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 9, 12, 15: Ürün kalitesi düşük, dikişler kötü, iade süreci zor.

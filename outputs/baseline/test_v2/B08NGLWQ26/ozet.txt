@@ -1,0 +1,16 @@
+ASIN:         B08NGLWQ26
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 10, 11, 13 | sayfa iddiası: 'inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.'
+  - Kalite: yorum 4, 5, 7, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 9, 12, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri yanlış beden gönderildiğini ve kalıbın dar olduğunu belirtiyor; kalite ile ilgili de olumsuz yorumlar mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu güncelleyerek, 'kalıp dar; bir beden büyük almanız önerilir' notunu ekleyin.
+      sayfa: 'inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.' | müşteri: Yorum 6, 10, 11, 13: Yanlış beden gönderimi ve kalıbın dar olması.
+  - [Kalite | ekle] Ürün sayfasına kalite kontrol bilgisi ekleyin ve 'kalite sorunları yaşanabilir' uyarısı yapın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 7, 14: Kalite sorunları, konfor eksikliği ve kötü yapım.
+  - [Malzeme | ekle] Malzeme kalitesi hakkında bilgi ekleyin; 'iç astar çıkabilir, dikkatli kullanın' notunu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 9, 12, 15: İç astarın çıkması ve malzeme kalitesinin düşük olması.

@@ -1,0 +1,10 @@
+ASIN:         B095VWTWST
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'One Side Zipper: comes with an easy to use flip, zip and go zipper-closure, complete with an attractive adjustable lace-up for a perfect fit.'
+ana_risk:     Sayfa, 'kolay giyilebilir' iddiasında bulunuyor ancak müşteriler çocuklar için giyilmesinin zor olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Çocuklar için giyilmesi zor olabilir; uygun beden seçimi yapın' uyarısını ekleyin.
+      sayfa: 'One Side Zipper: comes with an easy to use flip, zip and go zipper-closure, complete with an attractive adjustable lace-up for a perfect fit.' | müşteri: Yorum 2, 3: Çocuk için giyilmesi çok zor; çok küçük geliyor.

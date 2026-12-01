@@ -1,0 +1,16 @@
+ASIN:         B0BJ2MR82V
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: '2 in 1 Swim Trunks---these swim trunks are built in comfortable compression liner which is 4 way stretch, lightweight, and very soft, solid construction, more supportive but not feel tight, it can protect your leg against friction and sand in, it is great for beach and pool.'
+  - Kalite: yorum 4, 6 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında kalıp ve destek iddiaları var, ancak müşteriler kalıbın çok küçük olduğunu ve destek sağlamadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp küçük; 1 beden büyük almanız önerilir.
+      sayfa: '2 in 1 Swim Trunks---these swim trunks are built in comfortable compression liner which is 4 way stretch, lightweight, and very soft, solid construction, more supportive but not feel tight, it can protect your leg against friction and sand in, it is great for beach and pool.' | müşteri: Yorum 2, 3: Kalıp çok küçük, 1 beden büyük alınmalı.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha fazla bilgi verin; hasarlı ürün gönderimi hakkında uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6: Kalite düşük, hasarlı ürün geldi.
+  - [Malzeme | ekle] Ürün iç astarının varlığı ve destek özellikleri hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: İç astar yok, destek sağlamıyor.

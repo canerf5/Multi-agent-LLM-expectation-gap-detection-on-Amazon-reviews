@@ -1,0 +1,13 @@
+ASIN:         B01G87QMQ4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'NOTICE: Small, Medium, Large, X-Large, XX-Large, 3X-Large, 4X-Large available; Before order, please refers to the Size Chart on the Product Pictures (Not the Amazon size chart)'
+  - Malzeme: yorum 3, 4 | sayfa iddiası: 'Material: 95% cotton + 5% Spandex, breathable fabric, comfortable and healthy for skin'
+ana_risk:     Sayfa S-4XL beden aralığı sunup ürün görsellerindeki beden tablosuna yönlendirirken müşteriler elbisenin çok küçük geldiğini, kumaşın ise ince, sert ve şeffaf olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden uyarısına 'Kalıp dar/küçük geliyor; bir beden büyük almanız önerilir' notunu ekle ve beden tablosunu açıklama metninde de göster.
+      sayfa: 'NOTICE: Small, Medium, Large, X-Large, XX-Large, 3X-Large, 4X-Large available; Before order, please refers to the Size Chart on the Product Pictures (Not the Amazon size chart)' | müşteri: Yorum 1, 2: Elbise bedene uymuyor, çok küçük geliyor; yetişkin bir müşteriye olmadı, daha küçük bedenli kişilere uydu.
+  - [Malzeme | değiştir] 'comfortable and healthy for skin' ifadesini kaldır veya yumuşat; kumaş kalınlığı ve astar/şeffaflık bilgisini ekle, koyu renk iç çamaşırı veya astar önerisini belirt.
+      sayfa: 'Material: 95% cotton + 5% Spandex, breathable fabric, comfortable and healthy for skin' | müşteri: Yorum 3, 4: Kumaş ince, sert, kaba ve şeffaf; ucuz çarşaf kumaşı gibi hissettiriyor.

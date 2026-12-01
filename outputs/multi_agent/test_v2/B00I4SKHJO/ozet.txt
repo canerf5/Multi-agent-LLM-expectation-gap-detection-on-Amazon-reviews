@@ -1,0 +1,13 @@
+ASIN:         B00I4SKHJO
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 4, 5, 8, 9, 15 | sayfa iddiası: 'Tough nylon upper acts like a gaiter when using the top collar toggle closure'
+  - Beden/Kalıp: yorum 1, 2, 3, 6, 7, 10, 11, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Dayanıklılık iddiası var, ancak kullanıcılar kar altında kayma ve kar birikmesi sorunları yaşıyor; beden kalıbı ile ilgili de çok sayıda şikayet var.
+öneriler:
+  - [Dayanıklılık | değiştir] Kar altında kayma ve kar birikmesi sorununu önlemek için daha iyi bir alt taban tasarımı gerektiğini belirtin.
+      sayfa: 'Tough nylon upper acts like a gaiter when using the top collar toggle closure' | müşteri: Yorum 4, 5, 8, 9, 15: Kar altında kayma ve kar birikmesi sorunu var
+  - [Beden/Kalıp | ekle] Beden seçiminde bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 6, 7, 10, 11, 13: Çok küçük geliyor

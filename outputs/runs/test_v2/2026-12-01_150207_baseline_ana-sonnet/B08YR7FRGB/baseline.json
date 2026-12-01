@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "S------|-----------S----------|---27.6-32.3''/70-82cm---"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        10
+      ],
+      "sayfa_iddiasi": "Good quality fabric, soft, lightweight and breathable, comfortable to wear"
+    }
+  ],
+  "ana_risk": "Sayfadaki beden tablosu (S: \"S------|-----------S----------|---27.6-32.3''/70-82cm---\") ve önerilen beden bilgisi müşterilerin yaşadığı gerçekle çelişiyor; ürün çok küçük ve esnemeyen bir kalıpta geliyor, ayrıca dantel 2 yıkama/kullanımda söküldüğü için \"Good quality fabric, soft, lightweight and breathable, comfortable to wear\" iddiası zayıf kalıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "S------|-----------S----------|---27.6-32.3''/70-82cm---",
+      "musteri_deneyimi": "Yorum 1, 3, 4, 5, 7, 8, 9: Beden tablosuna ve sayfadaki öneriye göre alınan beden çok küçük geliyor, kumaş neredeyse hiç esnemiyor, 'true to size' değil.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına 'Kalıp çok dar ve kumaş neredeyse esnemiyor; bir beden büyük sipariş etmeniz önerilir' uyarısı ekle; tablodaki ölçüleri bu geri bildirime göre gözden geçirip güncelle ve büyük bedenler için uygun olmadığını belirt.Seçilen S bedeni için sayfadaki önerinin geçerli olmadığını açıkça yaz.'Skinny Fit' ifadesini 'çok dar kalıp' olarak netleştir."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Good quality fabric, soft, lightweight and breathable, comfortable to wear",
+      "musteri_deneyimi": "Yorum 2, 10: Dantel 2 kullanım/2 yıkama sonrası alt kısımdan söküldü.",
+      "islem": "değiştir",
+      "duzeltme": "'Good quality fabric' genel ifadesini kaldırıp yerine 'Dantel süsleme hassastır; yıkamada elde ve nazikçe yıkayın, dantel kenarlar kısa sürede sökülebilir' şeklinde bakım ve dantel uyarısı ekle."
+    }
+  ]
+}

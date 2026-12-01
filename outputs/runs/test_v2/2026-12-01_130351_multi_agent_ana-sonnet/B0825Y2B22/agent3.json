@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Short front and long back design by handmade crochet craft,the beach cover ups featuring hollow out sexy style and slits at sides,elegant and cute"
+    }
+  ],
+  "ana_risk": "Sayfa kısa önlü uzun arkalı, tığ işi, yanları yırtmaçlı şık bir plaj cover-up tasarımı vaat ederken müşteriler dikdörtgen gömlek gibi, cover-up görünümünde olmayan bir ürün aldıklarını ve beden tablosuna göre çok bol geldiğini söylüyor; kalıp konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5: Ürün beden tablosuna göre çok büyük geliyor, normal bedenden çok bol.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: ürün bol kesimdir, beden tablosuna göre normalden çok büyük gelmektedir; bir küçük beden tercih edilmesi önerilir."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Short front and long back design by handmade crochet craft,the beach cover ups featuring hollow out sexy style and slits at sides,elegant and cute",
+      "musteri_deneyimi": "Yorum 2, 4: Fotoğraftakinden farklı; yanları açık, dikdörtgen gömlek gibi, plaj elbisesi/cover-up görünümünde değil.",
+      "islem": "değiştir",
+      "duzeltme": "Tasarım ifadesini ürünün gerçek kesimine göre düzelt: yanları açık, dikdörtgen gömlek formunda olduğunu belirt; ürünü gerçek görünümüyle gösteren fotoğraflar (ön, arka, yan) kullan."
+    }
+  ]
+}

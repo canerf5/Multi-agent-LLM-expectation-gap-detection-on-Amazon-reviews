@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        7,
+        8,
+        9,
+        10,
+        14
+      ],
+      "sayfa_iddiasi": "the secret may be out, but thanks to our hidden, shaping panel, you're all in."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        5,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "Lee has been making quality, dependable denim."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesini ve doğru bedeni vaat ediyor; ancak müşteriler, ürünlerin kalitesiz olduğunu ve bedenlerin yanlış olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "the secret may be out, but thanks to our hidden, shaping panel, you're all in.",
+      "musteri_deneyimi": "Yorum 2, 7, 8, 9, 10, 14: Bedenler yanlış, kalıp uyumsuz.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında bedenlerin doğru ölçülerinin belirtildiğinden emin olun."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Lee has been making quality, dependable denim.",
+      "musteri_deneyimi": "Yorum 1, 5, 12, 15: Ürün kalitesi düşük, kötü koku var.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrol süreçlerinin iyileştirildiğine dair bilgi ekleyin."
+    }
+  ]
+}

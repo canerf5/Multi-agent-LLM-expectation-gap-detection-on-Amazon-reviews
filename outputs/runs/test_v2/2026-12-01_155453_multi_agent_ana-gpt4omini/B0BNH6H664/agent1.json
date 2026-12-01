@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Full Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "This flower dress is made of high-quality fabric to provide you with comfortable wearing experience.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "It is breathable and comfortable, with good drape, and the lining will not penetrate.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Floral texture chiffon fabric and short bubble sleeves add romantic and sweet flavor, making you look elegant and eye-catching.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "The high waist detail design fully shows the charming waist line.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Occasions: The summer elegant dress is perfer for casual, daily, beach, holiday, wedding guest, family gathering, outdoor, travel, homecoming, party, shopping, dinner date and other events.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "You will love this midi maxi dress.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Washing Instruction: Machine wash with a laundry bag, hand washes cold, and do not bleach.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

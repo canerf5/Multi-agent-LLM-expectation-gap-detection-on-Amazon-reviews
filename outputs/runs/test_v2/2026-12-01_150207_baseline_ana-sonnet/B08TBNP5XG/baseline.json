@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Microfiber Leather:Lightweight materials.Comfortable to wear."
+    }
+  ],
+  "ana_risk": "Sayfa 'Microfiber Leather:Lightweight materials.Comfortable to wear.' diye genel bir ifade kullanırken, müşteriler ayakkabının ucuz görünümlü, kötü işçilikli ve yapıştırılmış gibi geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Microfiber Leather:Lightweight materials.Comfortable to wear.",
+      "musteri_deneyimi": "Yorum 1, 2: Ayakkabı ucuz görünümlü, kötü işçilikli ve yapıştırılmış gibi geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Genel kalite ve konfor ifadelerini sadeleştir; ürünün gerçek yapısını (mikrofiber malzeme, yapıştırmalı yapı) ve fiyat seviyesine uygun bir işçilik beklentisini sayfada net belirt, gerçek ürün fotoğrafları ekle."
+    }
+  ]
+}

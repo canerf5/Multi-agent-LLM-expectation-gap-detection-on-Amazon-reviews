@@ -1,0 +1,13 @@
+ASIN:         B07V7KB75X
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5, 6, 9, 11, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 8 | sayfa iddiası: 'ultra-soft and comfortable lining, cushioned footbed'
+ana_risk:     Sayfa "ultra-soft and comfortable lining, cushioned footbed" vaat ederken müşteriler tabanın sert olduğunu ve minder hissi vermediğini söylüyor; ayrıca sayfada kalıbın büyük geldiğine dair bilgi yok ve birçok müşteri ayakkabıyı büyük buluyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: "Kalıp büyük geliyor; normal numaranızdan yarım beden veya bir beden küçük almanız önerilir." Ayrıca numara bazlı iç taban uzunluğu tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4, 5, 6, 9, 11, 15: Ayakkabı numarasından büyük geliyor, gevşek duruyor ve bir beden kadar büyük kalabiliyor; bazı müşteriler bir numara küçük sipariş etmesine rağmen yine büyük bulmuş.
+  - [Malzeme | kaldır] "ultra-soft and comfortable lining, cushioned footbed" ifadesini sayfadan kaldır. Yerine taban/astar malzemesinin gerçek yapısını (dolgu olup olmadığı, tabanın sertliği) yaz.
+      sayfa: 'ultra-soft and comfortable lining, cushioned footbed' | müşteri: Yorum 3, 8: Ayakkabı ilk andan itibaren rahatsız edici, tabanda hiç minder yok ve çok sert hissediliyor.

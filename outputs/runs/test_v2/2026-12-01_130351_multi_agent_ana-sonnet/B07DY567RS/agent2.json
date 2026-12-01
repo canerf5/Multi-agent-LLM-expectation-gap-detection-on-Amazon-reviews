@@ -1,0 +1,73 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden çok küçük geliyor, kalıp normalden küçük (siparişteki bedenden 1-2 beden küçük)",
+      "yorum_numaralari": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok ince ve şeffaf, içini gösteriyor",
+      "yorum_numaralari": [
+        4,
+        5,
+        6,
+        8,
+        11,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş yumuşak değil; plastik hissi veren, sert ve kaşındıran kumaş, giyip çıkarması zor",
+      "yorum_numaralari": [
+        1,
+        6,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel kalite düşük, ucuz",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftakine benzemiyor",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Teslimat çok geç geldi",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

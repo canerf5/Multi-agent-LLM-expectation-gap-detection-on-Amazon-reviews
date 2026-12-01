@@ -1,0 +1,13 @@
+ASIN:         B0827YL891
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 7, 8 | sayfa iddiası: 'Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion.'
+  - Görsel: yorum 4, 6 | sayfa iddiası: 'Casual women mid rise jean shorts, raw frayed hem ripped denim shorts, comfortable and stretchy.'
+ana_risk:     Sayfa 'Slim fit stretchy skinny short jeans' diyerek genel bir kalıp tarif ederken müşteriler şortların çok küçük geldiğini, ayrıca ürünün fotoğraftakinden farklı göründüğünü bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıbın dar/küçük geldiğini belirten bir uyarı ekle (ör. 'Kalıp küçük gelir; bir beden büyük almanız önerilir') ve beden tablosu ekle.
+      sayfa: 'Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion.' | müşteri: Yorum 7, 8: Şortlar çok küçük geliyor; 8 beden giyen kız çocuğu sığmadı, bir beden büyük (2x) sipariş eden müşteriye çocuk bedeni gibi geldi.
+  - [Görsel | değiştir] Ürün görsellerini gerçek ürünün püskül/yırtık detaylarını ve kumaş görünümünü yansıtacak şekilde güncelle; yakın çekim gerçek ürün fotoğrafları ekle.
+      sayfa: 'Casual women mid rise jean shorts, raw frayed hem ripped denim shorts, comfortable and stretchy.' | müşteri: Yorum 4, 6: Ürün fotoğraftakine benzemiyor; kenar püskülü fotoğraftaki gibi değil, ürün resimdekinden çok farklı geldi.

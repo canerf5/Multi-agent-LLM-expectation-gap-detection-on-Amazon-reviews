@@ -1,0 +1,13 @@
+ASIN:         B00DVZPROA
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 4, 6, 7, 8, 9, 11, 12 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 1, 5 | sayfa iddiası: 'Shaft measures approximately 5" from arch'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler botun derisinin kısa sürede soyulup çatladığını ve tabanın ayrıldığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya dayanıklılık bölümü ekle: dış deri yüzeyin ve taban bağlantısının kullanım ömrü ile bakım bilgisini yaz. Kısa kullanımda yüzeyin soyulabildiği ve tabanın ön kısımdan ayrılabildiği yönündeki müşteri deneyimini gerçekçi biçimde belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6, 7, 11, 12: Botun dış yüzeyi/derisi kısa sürede soyuluyor, çatlıyor veya dağılıyor. Yorum 8, 9: Taban kısa kullanımda ön kısımdan veya yapıştırıcıdan ayrılıyor.
+  - [Beden/Kalıp | değiştir] Konça ölçüsü ifadesinin yanına bilek çevresinde sürtme yapabileceği uyarısını ekle. Bilek bölgesinin oturuşunu ve ilk kullanımda rahatsızlık olabileceğini açıkça yaz.
+      sayfa: 'Shaft measures approximately 5" from arch' | müşteri: Yorum 1, 5: Bilek çevresinde sürtüyor, rahatsız ediyor ve acıtıyor.

@@ -1,0 +1,13 @@
+ASIN:         B07HHZP8DR
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa beden ve kalıp hakkında bilgi vermiyor, ancak müşteriler ürünün beklenenden küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden tablosu ve kalıp hakkında daha net bilgi ver; 'Bu ürün normalden küçük kalıp ile üretilmiştir, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Ürün beklenenden küçük, beden tablosu yanıltıcı.
+  - [Kalite | ekle] Ürün açıklamasına kalite kontrol bilgisi ekle; 'Ürünlerimiz kalite kontrolünden geçmektedir, ancak herhangi bir sorunla karşılaşırsanız lütfen bizimle iletişime geçin.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 6: Üründe dikiş hatası var, arka panelde çekme var.

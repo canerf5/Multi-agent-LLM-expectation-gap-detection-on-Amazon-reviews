@@ -1,0 +1,13 @@
+ASIN:         B07BLYLRBW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5, 6, 7, 8 | sayfa iddiası: 'Covered elastic waist stretches for non-binding fit.'
+  - Malzeme: yorum 3, 9 | sayfa iddiası: '100% Cotton'
+ana_risk:     Beden kalıbı ile ilgili iddia var, ancak kullanıcılar beden ölçülerinin yanlış olduğunu ve çok büyük veya çok küçük geldiğini belirtiyor; kumaş kalitesi ile ilgili de şikayetler mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin doğru olduğu ve esnek bel kısmının rahat bir oturuş sağladığı bilgisi eklenmeli.
+      sayfa: 'Covered elastic waist stretches for non-binding fit.' | müşteri: Yorum 1, 2, 5, 6, 7, 8: Beden ölçüsü yanlış, çok büyük veya çok küçük geliyor.
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha fazla bilgi verilmeli; '100% pamuk olduğu ve kaliteli bir his verdiği' vurgulanmalı.
+      sayfa: '100% Cotton' | müşteri: Yorum 3, 9: Kumaş kalitesi düşük, ucuz hissettiriyor.

@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "High quality fabric makes you feel comfortable and breathable when wearing.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Please note that we are from an Asian country, so the sizes run smaller than normal US sizes",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "featuring cowl-neck which can be converted into hoodie or simple neck warmer.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

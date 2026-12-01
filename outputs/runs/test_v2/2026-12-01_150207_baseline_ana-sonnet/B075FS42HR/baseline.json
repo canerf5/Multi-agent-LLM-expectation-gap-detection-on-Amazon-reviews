@@ -1,0 +1,67 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        12
+      ],
+      "sayfa_iddiasi": "Fabric has some stretch; Please refer to the size measurement below"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        9
+      ],
+      "sayfa_iddiasi": "Materials: 65% Polyester, 30% Soft Fabric, 5% Spandex"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"Fabric has some stretch; Please refer to the size measurement below\" diyerek ölçü tablosuna yönlendiriyor, ancak müşteriler ürünün çok küçük ve kısa geldiğini, kumaşın ince/ucuz hissettirdiğini ve sayfada kalite konusunda bilgi olmadığı için hem ve leke gibi işçilik kusurları yaşadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Fabric has some stretch; Please refer to the size measurement below",
+      "musteri_deneyimi": "Yorum 1, 3, 5, 7, 8, 12: Ürün küçük ve kısa geliyor; belden yukarıda ve kaburga altında kalıyor, göğüs ve karında dar, L ile XL aynı oturuyor, 6\" daha uzun olması gerekiyordu.",
+      "islem": "değiştir",
+      "duzeltme": "Ölçü tablosunu görünür yap ve ürün kalıbının küçük ve kısa olduğunu belirt: \"Kalıp küçük ve kısa; bir beden büyük almanız önerilir\". Modelin boyu ve bedenini gösteren görsel ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Materials: 65% Polyester, 30% Soft Fabric, 5% Spandex",
+      "musteri_deneyimi": "Yorum 2, 4, 9: Kumaş ince, sıcak tutmuyor, içini gösteriyor ve ucuz hissettiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Soft Fabric\" ifadesini gerçek kumaş cinsiyle değiştir. Kumaş kalınlığı ve ince/hafif yapısı hakkında not ekle: \"Kumaş ince yapıdadır, kışlık kalın sweatshirt değildir; açık renklerde içini gösterebilir\"."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 10, 11, 13, 14, 15: Ürün ucuz yapılmış hissi veriyor, hem kenarı kötü, sarı leke var, kalite ve kesim zayıf.",
+      "islem": "ekle",
+      "duzeltme": "Scalloped kenar/hem detayının yakın çekim görsellerini ve kenarın nasıl yapıldığını açıklayan bilgiyi ekle. Fiyat seviyesine uygun kalite beklentisini belirten bir not ekle."
+    }
+  ]
+}

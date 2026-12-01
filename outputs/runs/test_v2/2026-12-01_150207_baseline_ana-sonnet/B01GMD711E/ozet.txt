@@ -1,0 +1,10 @@
+ASIN:         B01GMD711E
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'will give comfortable and fashion'
+ana_risk:     Sayfa 'will give comfortable and fashion' diyerek rahatlık vaat ediyor, ancak müşteriler telden çıkan ve batan, rahatsız edici underwire sorunu yaşıyor.
+öneriler:
+  - [Kalite | değiştir] 'will give comfortable and fashion' genel rahatlık vaadini kaldırıp yerine underwire'ın hissedilebileceği ve bazı kullanıcılarda tel çıkması/batma yaşandığına dair bir uyarı notu ekle.
+      sayfa: 'will give comfortable and fashion' | müşteri: Yorum 2, 3: Underwire ilk kullanımda dışarı çıkıp batıyor, teller hissediliyor ve giymek çok rahatsız.

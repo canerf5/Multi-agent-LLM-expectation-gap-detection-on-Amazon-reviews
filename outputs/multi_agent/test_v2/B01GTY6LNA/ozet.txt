@@ -1,0 +1,13 @@
+ASIN:         B01GTY6LNA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 6 | sayfa iddiası: 'NOTE:This is Asia size,We are 1 or 2 sizes smaller than European and American people.'
+  - Malzeme: yorum 1 | sayfa iddiası: 'Material:Cotton blend'
+ana_risk:     Sayfa, Asya beden ölçülerinin daha küçük olduğunu belirtirken, müşteriler ürünün bedeninin büyük geldiğini ve kumaşın ince olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ayarlama bilgisi daha net ifade edilmeli; 'Asya beden ölçüleri, Avrupa ve Amerikan bedenlerinden 1-2 beden küçüktür. Lütfen bedeninizi seçerken dikkate alınız.'
+      sayfa: 'NOTE:This is Asia size,We are 1 or 2 sizes smaller than European and American people.' | müşteri: Yorum 2, 3, 4, 6: Ürün beden olarak büyük geliyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha fazla bilgi verilmeli; 'Kumaş kalitesi: %100 pamuk karışımı, ince yapıda.'
+      sayfa: 'Material:Cotton blend' | müşteri: Yorum 1: Kumaş ince ve kalitesiz.

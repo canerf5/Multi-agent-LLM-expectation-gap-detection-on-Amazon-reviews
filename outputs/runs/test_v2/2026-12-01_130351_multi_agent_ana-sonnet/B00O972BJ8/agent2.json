@@ -1,0 +1,31 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Belirtilen beden gerçek bedenle uyuşmuyor; 2XL alınan ürün medium giyen biri için bile olmadı (aşırı küçük)",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Başlıkta iç cep yazmasına rağmen ceplerin içeride değil ceketin dışında olması; ilanla ürün uyuşmuyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel olarak çok kötü kalite; ceketin iç tarafındaki üst cebiyle ilgili sorun",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

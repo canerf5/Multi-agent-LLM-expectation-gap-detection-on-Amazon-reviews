@@ -1,0 +1,13 @@
+ASIN:         B07TS924VV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 7 | sayfa iddiası: 'STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather.'
+  - Dayanıklılık: yorum 2, 6, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa gövde için "A roomy fit throughout the body" vaat ediyor ancak müşteriler kolların çok bol olduğunu ve manşet bulunmadığını söylüyor; ayrıca sayfada dayanıklılık/boncuklanma konusunda bilgi yok, müşteriler birkaç yıkama veya kullanımda yoğun boncuklanma yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp açıklamasına kolların bol kesim olduğunu ve kol ağızlarında manşet bulunmadığını ekle; kalıbın önceki Gordon Lyons modelinden farklı olabileceğini belirt; manşetsiz kolları gösteren bir görsel ekle.
+      sayfa: 'STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather.' | müşteri: Yorum 3, 5, 7: Kalıp kutu gibi, kollar çok bol/hacimli, kolda manşet yok; ceketin altına sığmıyor ve eski Gordon Lyons modelinden farklı.
+  - [Dayanıklılık | ekle] Bakım bölümüne geri dönüşümlü kumaş karışımında yıkamadan sonra boncuklanma (pilling) görülebileceği notunu ekle; yıkama talimatlarını (ters çevirip soğuk ve narin programda yıkama) ayrıntılı yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6, 8: İlk yıkamadan veya birkaç kullanımdan sonra yoğun boncuklanma oluşuyor, ceket eski ve yıpranmış görünüyor.

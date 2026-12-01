@@ -1,0 +1,74 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "62% Cotton, 35% Rayon, 3% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Our Secretly Shapes Regular Fit Straight Leg Jean features a patented tummy panel for a slimmer, trimmer look & feel.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fit Type: Regular",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Rise: 10 inches, leg opening: 15 inches, n: short: 29 inches, medium: 31 inches, long: 33 inches",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Product Measurements were taken using size 10 medium.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "We are committed to designing clothing that conforms to your body, allowing you to move through life freely.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Zipper fly with button closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Lee makes quality, stylish jeans, khakis, dresses, skirts, jackets, belts, shorts, shirts, uniforms and more!",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "For over 100 years, Lee has been making quality, dependable denim.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "TRUSTED QUALITY: The quality craftsmanship and design of Lee jeans will keep your whole family looking great.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "For over 100 years, Lee has been making quality, dependable denim.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "STYLISH DESIGNS: Lee's full line of women's shorts, women's jeans, women's skirts, women's jackets & more provide you with a stylish wardrobe all year round.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B084T8MBKQ
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'Premium long lasting flexible outsole'
+  - Beden/Kalıp: yorum 3, 5, 6, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "Premium long lasting flexible outsole" diyerek uzun ömür vaat ederken müşteriler ayakkabının iki kullanımda ya da birkaç ayda parçalandığını yaşıyor; ayrıca kalıbın dar ve küçük olduğu konusunda sayfada bu konuda bilgi yok.
+öneriler:
+  - [Dayanıklılık | değiştir] "Premium long lasting" ifadesini kaldırıp tabanın malzemesini ve kullanım amacını (günlük hafif kullanım gibi) doğru şekilde belirten nötr bir ifade yaz.
+      sayfa: 'Premium long lasting flexible outsole' | müşteri: Yorum 1, 2: Ayakkabı çok kısa sürede (iki kullanım, birkaç ay) parçalanıyor, ayrılıyor
+  - [Beden/Kalıp | ekle] Beden bölümüne "Kalıp dardır ve küçük gelir; bir buçuk beden büyük almanız önerilir; geniş ayaklar için uygun değildir" uyarısını ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5, 6, 7: Kalıp dar ve küçük geliyor, bir buçuk beden büyük almak gerekiyor; geniş ayaklara olmuyor, ayağa girmiyor

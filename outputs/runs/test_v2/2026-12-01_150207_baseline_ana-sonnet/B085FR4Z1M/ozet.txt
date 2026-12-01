@@ -1,0 +1,16 @@
+ASIN:         B085FR4Z1M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 9, 10 | sayfa iddiası: 'SIZING: Made with you in mind, we offer sizes ranging from small (size 5) to 3X-large (size 11) to accommodate a wide variety of body types.'
+  - Dayanıklılık: yorum 2, 3, 5, 11 | sayfa iddiası: 'Our underwear is made of ultra soft, high quality nylon and spandex that provides comfort and support from day to night.'
+  - Malzeme: yorum 12, 15 | sayfa iddiası: 'SEAMLESS BUT STRETCHY: Our seamless fabrication is breathable and lightweight for a “barely there” wear.'
+ana_risk:     Sayfa small (size 5) ile 3X-large (size 11) arası beden aralığını vaat ederken müşteriler ürünün belirtilen bedenden çok daha küçük ve dar geldiğini, ayrıca birkaç yıkama veya kullanımda dikişlerin ve lastiğin söküldüğünü bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ifadesine 'Kalıp küçük geliyor; bir beden büyük almanız önerilir' uyarısını ekleyin ve 'wide variety of body types' kapsayıcılık vaadini bu uyarıyla düzeltin.
+      sayfa: 'SIZING: Made with you in mind, we offer sizes ranging from small (size 5) to 3X-large (size 11) to accommodate a wide variety of body types.' | müşteri: Yorum 4, 9, 10: Ürün etiketteki bedenden küçük ve dar geliyor, size 10 plus size gibi durmuyor, eski modellerden daha kısa.
+  - [Dayanıklılık | değiştir] 'high quality' ifadesini kaldırın; dikiş ve lastiğin ilk yıkamalarda sökülebildiğini belirten bir not ekleyin ve yıkama talimatına 'hassas yıkama önerilir' bilgisini yazın.
+      sayfa: 'Our underwear is made of ultra soft, high quality nylon and spandex that provides comfort and support from day to night.' | müşteri: Yorum 2, 3, 5, 11: Bel lastiği, bacak girişleri ve iç astar bir yıkama veya birkaç kullanımda söküldü.
+  - [Malzeme | değiştir] Kumaşın çok esnek ve ince olduğunu belirtin; kumaş kalınlığı ve esneme düzeyi bilgisini sayfaya ekleyin.
+      sayfa: 'SEAMLESS BUT STRETCHY: Our seamless fabrication is breathable and lightweight for a “barely there” wear.' | müşteri: Yorum 12, 15: Kumaş aşırı esniyor ve ince, eski ürünlerle aynı kumaş değil.

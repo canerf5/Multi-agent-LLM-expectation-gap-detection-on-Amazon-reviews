@@ -1,0 +1,21 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 14 hem Beden/Kalıp hem Renk için sayılmış",
+    "tek konu kuralı: yorum 1 hem Renk hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 13 hem Renk hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 5 hem Renk hem Görsel için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 1 hem Renk hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 13 hem Renk hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 5 hem Renk hem Görsel için sayılmış"
+  ],
+  "parent_asin": "B07VVCQJFX",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 17.956,
+  "time": "2026-12-01T14:42:00+00:00"
+}

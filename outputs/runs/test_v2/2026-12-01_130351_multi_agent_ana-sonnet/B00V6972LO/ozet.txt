@@ -1,0 +1,10 @@
+ASIN:         B00V6972LO
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'They design them to fit.'
+ana_risk:     Sayfa genel olarak "They design them to fit." diyerek uyum vaat ederken, müşteriler (Yorum 1, 2) ayakkabının çok dar olduğunu ve ayağı sıktığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel "They design them to fit." ifadesini kaldırıp yerine kalıbın dar olduğunu belirten bir uyarı yaz: "Kalıp dardır; ayağınız genişse bir beden büyük almanız önerilir."
+      sayfa: 'They design them to fit.' | müşteri: Yorum 1, 2: Ayakkabı çok dar, ayağı sıkıyor.

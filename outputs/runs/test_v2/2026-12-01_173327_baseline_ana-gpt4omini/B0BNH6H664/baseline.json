@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18). This flower dress is made of high-quality fabric to provide you with comfortable wearing experience."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "This flower dress is made of high-quality fabric to provide you with comfortable wearing experience."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün bedeninin doğru olduğu ve yüksek kaliteli kumaştan yapıldığı iddiasında bulunuyor; ancak müşteriler, bedenin küçük olduğunu ve kalitenin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18). This flower dress is made of high-quality fabric to provide you with comfortable wearing experience.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Beden küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenin küçük geldiğine dair uyarı ekleyin; 'Beden küçük gelmektedir, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "This flower dress is made of high-quality fabric to provide you with comfortable wearing experience.",
+      "musteri_deneyimi": "Yorum 2, 4, 5: Kalite düşük.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili daha net bilgi verin; 'Ürün kalitesi bazı müşteriler tarafından düşük bulunmuştur.'"
+    }
+  ]
+}

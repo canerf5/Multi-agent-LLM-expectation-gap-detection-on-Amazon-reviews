@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Heavyweight ring-spun cotton (Ash = 99% cotton/1% polyester; Light Steel = 90% cotton/10% polyester; Charcoal Heather & Oxford Gray = 60% cotton/40% polyester)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Ultra-soft premium cotton feels great against your skin",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Today it's better than ever, offering even greater durability and fit.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Full cut provides roomier fit",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "Medium and Wide Fit"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "MESH AND MAN-MADE UPPERS: Each pair of women's sneakers is made using soft yet durable materials and a flexible, removable, textile-covered EVA orthotic insole."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        8
+      ],
+      "sayfa_iddiasi": "soft yet durable materials"
+    }
+  ],
+  "ana_risk": "Sayfa \"Medium and Wide Fit\" seçenekleri sunuyor, ancak müşteriler geniş numaraya rağmen ayakkabının çok dar geldiğini ve ayağın girmediğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Medium and Wide Fit",
+      "musteri_deneyimi": "Yorum 1, 5, 7: Ayakkabı çok dar/sıkı geliyor, geniş (wide) numara olmasına rağmen ayak girmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Medium and Wide Fit\" ifadesinin yanına kalıp uyarısı ekle: kalıp dar geliyor, geniş numarada bile sıkabiliyor; ayağı geniş olanların bir beden büyük alması önerilir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "MESH AND MAN-MADE UPPERS: Each pair of women's sneakers is made using soft yet durable materials and a flexible, removable, textile-covered EVA orthotic insole.",
+      "musteri_deneyimi": "Yorum 3, 4: Ayakkabı sert/katı, yumuşak değil ve rahatsız edici.",
+      "islem": "değiştir",
+      "duzeltme": "\"soft\" ve \"flexible\" vurgusunu kaldır veya yumuşatılmış hâlde yaz; üst malzemenin ve tabanın sertlik/esneklik düzeyini, ayakkabının ilk kullanımda sert hissedilebileceği notunu ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "soft yet durable materials",
+      "musteri_deneyimi": "Yorum 2, 8: Plastik/parçalar ilk gün veya bir hafta gibi çok kısa sürede dökülüyor ya da ayrılıyor.",
+      "islem": "kaldır",
+      "duzeltme": "\"soft yet durable materials\" ifadesini sayfadan kaldır; yerine plastik/ayrılabilen parçaların hangi malzemeden yapıldığını ve bu parçalar için kullanım ya da bakım uyarısını yaz."
+    }
+  ]
+}

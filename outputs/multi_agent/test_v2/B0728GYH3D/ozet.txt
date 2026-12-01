@@ -1,0 +1,13 @@
+ASIN:         B0728GYH3D
+gap_var:      Evet
+gap_tipleri:  Malzeme, Görsel
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 6, 7 | sayfa iddiası: '100% Cotton'
+  - Görsel: yorum 4, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, %100 pamuk iddiasında bulunuyor ancak müşteriler tişörtün ince ve kaşındırdığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Tişörtün ince olduğu ve kaşındırabileceği bilgisi eklenmeli.
+      sayfa: '100% Cotton' | müşteri: Tişört çok ince ve kaşındırıyor; Yorum 2, 6, 7.
+  - [Görsel | ekle] Ürün sayfasında tişörtün gerçek görüntüsü ile ilgili daha fazla bilgi ve gerçek fotoğraflar eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Tişörtteki marka logosu fotoğraflardaki gibi değil; Yorum 4. Tişörtteki yazılar fotoğraflarda görünmüyor; Yorum 8.

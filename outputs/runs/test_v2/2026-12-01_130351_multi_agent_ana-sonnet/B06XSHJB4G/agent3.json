@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada dayanıklılık konusunda bilgi yok; müşteriler sandaletin bir ay veya üç kullanımda bozulduğunu, taban içinin ayrılıp parçalandığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4: Sandalet kısa sürede (bir ay, üç kullanım) bozuluyor; taban içi ayrılıyor, parçalanıyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya taban ve iç tabanın dayanıklılığıyla ilgili bir kullanım notu ekle: bazı müşteriler bir ay veya üç kullanım sonrası taban içinin ayrıldığını ve parçalandığını bildiriyor; sık veya yoğun yürüyüş kullanımı için bu durumun beklenebileceğini belirt."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B08Y1M9DXX
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3 | sayfa iddiası: '100% Polyester.Lightweight, soft and breathable tank top for women.'
+ana_risk:     Sayfa, ürünün %100 polyester ve hafif olduğunu iddia ediyor; ancak müşteriler kumaşın kalitesinin kötü ve sert olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi verin; 'sert ve rahatsız' ifadesini göz önünde bulundurun.
+      sayfa: '100% Polyester.Lightweight, soft and breathable tank top for women.' | müşteri: Yorum 1, 2, 3: Kumaş kalitesi kötü, sert ve rahatsız.

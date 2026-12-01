@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Size: Medium"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Lightweight, flexible top hand fabrics offer maximum comfort & performance"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında 'Medium' bedene dair bir iddia var, ancak müşteriler bu bedeni çok küçük buluyor; ayrıca malzeme kalitesi ile ilgili şikayetler var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size: Medium",
+      "musteri_deneyimi": "Yorum 2, 3: Beden çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının küçük olduğu bilgisi eklenmeli; 'Beden kalıbı küçük, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Lightweight, flexible top hand fabrics offer maximum comfort & performance",
+      "musteri_deneyimi": "Yorum 1, 2: Malzeme kalitesi düşük.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verilmeli; 'Malzeme kalitesi düşük, beklentiyi karşılamayabilir.'"
+    }
+  ]
+}

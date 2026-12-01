@@ -1,0 +1,13 @@
+ASIN:         B01M18M1O9
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 4, 5, 9, 10, 15 | sayfa iddiası: 'Strong warm and cozy fabric with a full wide cut for easy movement and maximum comfort.'
+  - Beden/Kalıp: yorum 7, 13 | sayfa iddiası: 'Please Note : These Flannel Pajamas are sized big to allow 5% shrinkage.'
+ana_risk:     Sayfa kumaşı "Strong warm and cozy fabric" ve flanel olarak vaat ederken müşteriler kumaşı çok ince, şeffaf, sıcak tutmayan ve flanel hissi vermeyen bir malzeme olarak yaşıyor; ayrıca beden "sized big" denmesine rağmen küçük geliyor.
+öneriler:
+  - [Malzeme | değiştir] "Strong warm and cozy fabric" ifadesini kaldırıp kumaşın hafif ve ince dokulu olduğunu, yazlık/ılık havalar için uygun olduğunu belirt; kumaş ağırlığı ve kalınlığı bilgisini ekle.  Flanel fırçalama seviyesini açıkla.
+      sayfa: 'Strong warm and cozy fabric with a full wide cut for easy movement and maximum comfort.' | müşteri: Yorum 1, 2, 4, 5, 9, 10, 15: Kumaş çok ince, şeffaf, hafif; flanel gibi kalın ve fırçalı değil, daha çok yaz kıyafeti veya çarşaf gibi.
+  - [Beden/Kalıp | değiştir] "Sized big" notunu kaldır veya düzelt; kalıbın dar/küçük geldiğini, bir beden büyük alınması gerektiğini yaz ve beden ölçü tablosu ekle.
+      sayfa: 'Please Note : These Flannel Pajamas are sized big to allow 5% shrinkage.' | müşteri: Yorum 7, 13: Large iki beden küçük geldi, 3X bile 2X'e uymadı.

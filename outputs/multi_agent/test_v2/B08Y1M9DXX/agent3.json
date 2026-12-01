@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "100% Polyester.Lightweight, soft and breathable tank top for women."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün %100 polyester ve hafif olduğunu iddia ediyor; ancak müşteriler kumaşın kalitesinin kötü ve sert olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Polyester.Lightweight, soft and breathable tank top for women.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Kumaş kalitesi kötü, sert ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha net bilgi verin; 'sert ve rahatsız' ifadesini göz önünde bulundurun."
+    }
+  ]
+}

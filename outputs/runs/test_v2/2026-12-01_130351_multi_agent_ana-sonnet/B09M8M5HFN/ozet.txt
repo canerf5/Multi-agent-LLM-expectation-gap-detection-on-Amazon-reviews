@@ -1,0 +1,10 @@
+ASIN:         B09M8M5HFN
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok, müşteriler ise ürünün standart bedene göre küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: "Kalıp küçüktür; bir beden büyük almanız önerilir." Ayrıca beden tablosunu ekle ve tablonun ceket ve pantolon ölçülerini ayrı ayrı göstermesini sağla.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Ürün küçük geliyor, kalıp standart bedene uymuyor (ör. 2XL ve L olarak alınan beden daha küçük geldi, ceket çok küçük).

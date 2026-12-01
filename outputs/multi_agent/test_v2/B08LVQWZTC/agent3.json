@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Size S:Bust(84 cm/33.1 inch), Waist(68 cm/26.8 inch), Hip(86 cm/33.86 inch), Length(101 cm/39.8 inch)"
+    }
+  ],
+  "ana_risk": "Sayfada beden ölçüleri verilmişken, kullanıcılar kalıbın uyumsuz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size S:Bust(84 cm/33.1 inch), Waist(68 cm/26.8 inch), Hip(86 cm/33.86 inch), Length(101 cm/39.8 inch)",
+      "musteri_deneyimi": "Yorum 2, 3: Kalıp uyumsuz, kesim garip.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve kesim hakkında daha net bilgi ver; 'Kalıp normalden dar/bol' gibi bir not ekle."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B07HQGX677
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 8, 11, 13, 2, 3, 1, 12 | sayfa iddiası: 'tight fit is seamless invisle under clothing and make you feel comfortable'
+  - Malzeme: yorum 5, 6 | sayfa iddiası: 'This black arm shaper sleeve is made with silky, sofy,high elastic material'
+ana_risk:     Sayfa rahat ve gizli bir sıkı kalıp vaat ederken müşteriler ürünün küçük geldiğini, omuzdan düştüğünü ve kollara dar kaldığını, ayrıca beklenen sıkıştırma desteğini vermediğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel 'rahat tight fit' ifadesini kaldırıp kalıp uyarısı yaz: 'Kalıp küçük; normal bedeninizden 1-2 beden büyük almanız önerilir.' Ayrıca kolun kısa/dar geldiği ve omuz kısmının bazı kullanıcılarda yerinde durmadığı notunu ekle.
+      sayfa: 'tight fit is seamless invisle under clothing and make you feel comfortable' | müşteri: Yorum 4, 8, 11, 13: Beden küçük geliyor, normal bedenden 1-2 beden büyük alınmalı. Yorum 2, 3: Üst kısım omuzda durmuyor, düşüyor. Yorum 1, 12: Kol boyu kısa, kollara dar geliyor.
+  - [Malzeme | değiştir] Sıkıştırma gücünü abartan ifadeleri yumuşat; kumaşın esnek ve yumuşak olduğunu, sıkıştırma/destek seviyesinin hafif olabileceğini açıkça belirt ve kumaş esneklik bilgisini ekle.
+      sayfa: 'This black arm shaper sleeve is made with silky, sofy,high elastic material' | müşteri: Yorum 5, 6: Ürün göğüs ve kollara beklenen destek/sıkıştırmayı sağlamıyor.

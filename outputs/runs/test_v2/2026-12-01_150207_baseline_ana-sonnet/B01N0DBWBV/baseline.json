@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Tailored fit with immersive sound."
+    }
+  ],
+  "ana_risk": "Sayfa \"Tailored fit with immersive sound.\" diyerek kulağa uyum vaat ediyor, ancak müşteriler verilen kulaklık uçlarının hiçbirinin kulağa oturmadığını ve kulaklıkların kolayca düştüğünü söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Tailored fit with immersive sound.",
+      "musteri_deneyimi": "Yorum 2, 3: Kutudaki kulaklık uçlarının hiçbiri kulağa uymuyor, güvenli oturmuyor ve kulaklıklar kolayca düşüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Tailored fit\" ifadesini kaldırıp yerine kutuda farklı boyutlarda kulaklık uçları bulunduğunu ve bazı kullanıcılar için uçların kulağa tam oturmayıp kulaklığın kolayca düşebildiğini belirten bir not yaz; uçların boyut seçeneklerini gösteren bir görsel ekle."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B0758DSN3T
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'If your size is just somewhere between two yards, the greater one will be more suitable for you'
+  - Malzeme: yorum 2, 3, 6, 9 | sayfa iddiası: 'Fully lined to keep warm and comfort, slim fit and lightweight fashion vest for women'
+  - Kalite: yorum 1, 2, 3, 4, 6, 7, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu ve uygun beden önerisi sunduğunu belirtirken, müşteriler kalitesiz ve ince bir malzeme ile hatalı beden uyumu yaşadıklarını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Beden uyumu sorunlu; göğüs kısmı dar gelebilir, bir beden büyük almanız önerilir." ekleyin.
+      sayfa: 'If your size is just somewhere between two yards, the greater one will be more suitable for you' | müşteri: Yorum 3, 5: Beden uyumu sorunlu, göğüs kısmı dar geliyor.
+  - [Malzeme | değiştir] "Malzeme ince; soğuk havalarda yeterli sıcaklık sağlamayabilir." ekleyin.
+      sayfa: 'Fully lined to keep warm and comfort, slim fit and lightweight fashion vest for women' | müşteri: Yorum 2, 3, 6, 9: Malzeme çok ince ve kalitesiz.
+  - [Kalite | ekle] "Ürün kalitesi hakkında daha fazla bilgi verin; dikişlerin kalitesi ve malzeme dayanıklılığı hakkında açıklama ekleyin."
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4, 6, 7, 9: Ürün kalitesi düşük, dikişler kötü, malzeme kalitesiz.

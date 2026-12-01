@@ -1,0 +1,13 @@
+ASIN:         B07BLYLRBW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5, 7, 8 | sayfa iddiası: 'Covered elastic waist stretches for non-binding fit.'
+  - Kalite: yorum 3, 9, 10 | sayfa iddiası: 'High-stitch density, so it lasts longer, without pilling.'
+ana_risk:     Beden ve kalite ile ilgili ciddi sorunlar var; sayfa, esnek bel bandı ile rahat bir oturuş vaat ediyor ama müşteriler bu konuda şikayetçi.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu gözden geçirip doğru ölçüleri ekleyin.
+      sayfa: 'Covered elastic waist stretches for non-binding fit.' | müşteri: Yorum 1, 2, 5, 7, 8: Bedenler çok büyük veya çok küçük geliyor.
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha net bilgi verin ve dikişlerin dayanıklılığına dair güvence ekleyin.
+      sayfa: 'High-stitch density, so it lasts longer, without pilling.' | müşteri: Yorum 3, 9, 10: Kalite düşük, dikişler kötü ve ürün çabuk yıpranıyor.

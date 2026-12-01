@@ -1,0 +1,10 @@
+ASIN:         B07R38WR53
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 3 | sayfa iddiası: 'Breathable Mesh Upper Provides Great Breathability And Durability, Keeping Your Feet Cool When You Sporting'
+ana_risk:     Sayfada malzeme kalitesi ile ilgili iddia var, ancak kullanıcılar ayakkabılarda destek ve konfor eksikliği yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] Ürün sayfasında 'Destekleyici malzeme ile tasarlanmıştır' ifadesini ekleyin.
+      sayfa: 'Breathable Mesh Upper Provides Great Breathability And Durability, Keeping Your Feet Cool When You Sporting' | müşteri: Yorum 1, 3: Ayakkabılarda destek yok, konfor eksikliği var.

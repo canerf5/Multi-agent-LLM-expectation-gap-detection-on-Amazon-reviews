@@ -1,0 +1,11 @@
+ASIN:         B082HHK2D8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 5, 7, 8 | sayfa iddiası: 'Shaping Petite Fit, Classic Skinny Legging'
+  - Görsel: yorum 1 | sayfa iddiası: "They're not real jeans but looks exactly like a pair of skinny jeans."
+ana_risk:     Sayfa 'Shaping Petite Fit, Classic Skinny Legging' diyerek standart kadın bedeni ima ederken müşteriler ürünün çok küçük, çocuk/genç bedeni gibi geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıbın küçük geldiği uyarısını ekle: 'Kalıp dardır, normal bedeninizden bir beden büyük alın'; beden tablosunu başlığın yanında ve açıklamada belirgin göster.
+      sayfa: 'Shaping Petite Fit, Classic Skinny Legging' | müşteri: Yorum 2, 3, 4, 5, 7, 8: Ürün beden etiketinden çok küçük geliyor; büyük beden (L) bile dar, 10-12 beden giyenlere olmuyor, çocuk/genç bedeni gibi.

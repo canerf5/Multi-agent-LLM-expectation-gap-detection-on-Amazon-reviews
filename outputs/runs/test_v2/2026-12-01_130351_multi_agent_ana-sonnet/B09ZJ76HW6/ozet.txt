@@ -1,0 +1,10 @@
+ASIN:         B09ZJ76HW6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5 | sayfa iddiası: '5-9 US, Please refer to the size chart below carefully before purchase.'
+ana_risk:     Sayfa 5-9 US beden aralığı verip beden tablosuna bakılmasını söylerken, müşteriler ayakkabının geniş ve yarım numara büyük geldiğini, ayak içinde kaydığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosu uyarısının yanına şu notu ekle: "Kalıp geniştir ve yarım numara büyük gelir; yarım beden küçük almanız önerilir."
+      sayfa: '5-9 US, Please refer to the size chart below carefully before purchase.' | müşteri: Yorum 1, 2, 5: Ayakkabı geniş ve yarım numara büyük geliyor, ayak içinde kayıyor.

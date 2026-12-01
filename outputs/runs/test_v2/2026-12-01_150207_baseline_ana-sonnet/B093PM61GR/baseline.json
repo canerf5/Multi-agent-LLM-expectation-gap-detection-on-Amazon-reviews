@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18)."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        8,
+        11,
+        13,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Skin-friendly, and breathable."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        12
+      ],
+      "sayfa_iddiasi": "Hand Wash Only"
+    }
+  ],
+  "ana_risk": "Sayfa \"Skin-friendly, and breathable.\" kumaş ve \"Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18)\" beden tablosu vaat ederken müşteriler kumaşı sert, kalın, kaşındırıcı ve nefes almayan, elbiseyi ise göğüs/omuzda beden tablosundan küçük buluyor ve yıkamada çekiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).",
+      "musteri_deneyimi": "Yorum 6, 7, 9: Elbise göğüste ve omuzda dar, beden tablosuna göre küçük geliyor; L bedeni giyilemedi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına \"Kalıp küçük gelebilir, göğüs ve omuz kısmı dardır; bir beden büyük almanız önerilir\" notu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Skin-friendly, and breathable.",
+      "musteri_deneyimi": "Yorum 8, 11, 13, 14, 15: Kumaş sert, kalın, kaşındırıyor ve nefes almıyor; nakış kısmı rahatsız edici.",
+      "islem": "değiştir",
+      "duzeltme": "\"Skin-friendly, and breathable\" ifadesini kaldır veya yumuşat; kumaşın kalın ve sert hissettirebileceğini, nakışlı ön kısmın sert/kaşındırıcı olabileceğini belirt ve kumaş kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Hand Wash Only",
+      "musteri_deneyimi": "Yorum 3, 12: Yıkama sonrası elbise çok çekti, kurutucuya atılınca çocuk bedenine döndü.",
+      "islem": "değiştir",
+      "duzeltme": "Bakım bilgisine \"Makinede yıkamayın, kurutucuda kurutmayın; yıkamada çekebilir\" uyarısını ekle ve bakım talimatını tek tutarlı biçimde yaz."
+    }
+  ]
+}

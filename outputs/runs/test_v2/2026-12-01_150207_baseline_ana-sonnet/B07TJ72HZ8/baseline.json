@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Designed to protect kids body from injury. Effectively protect your shoulders, chest, ribs & back in sports activities."
+    }
+  ],
+  "ana_risk": "Sayfa \"Designed to protect kids body from injury. Effectively protect your shoulders, chest, ribs & back in sports activities.\" diyerek koruma vaat ediyor, ancak müşteriler dolgunun birkaç yıkama veya kullanım sonrası parçalanıp topaklandığını ve ürünün sezon boyunca dayanmadığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 5: Dolgular birkaç yıkamada, bir el yıkamasında veya iki antrenmanda parçalanıyor, içeride topaklanıyor; ürün sezonu çıkarmıyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya yıkama ve bakım uyarısı ekle: dolgular sık yıkamada parçalanıp topaklanabilir; sık kullanımda ürünün ömrünün kısa olabileceği ve dolgu dayanıklılığına dair bilgi belirtilsin."
+    }
+  ]
+}

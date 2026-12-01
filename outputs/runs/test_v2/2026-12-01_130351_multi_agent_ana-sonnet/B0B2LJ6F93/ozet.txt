@@ -1,0 +1,10 @@
+ASIN:         B0B2LJ6F93
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler elbisenin etiket bedeninden yaklaşık 2 beden küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasına kalıp uyarısı ekle: 'Kalıp küçük geliyor, yaklaşık 2 beden küçük; bir veya iki beden büyük sipariş etmeniz önerilir.' Ayrıca gerçek ölçüleri içeren bir beden tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Elbise beden etiketinden çok daha küçük geliyor, yaklaşık 2 beden küçük; 2X sipariş edilen elbise 12 yaşındaki bir çocuğa zor oluyor.

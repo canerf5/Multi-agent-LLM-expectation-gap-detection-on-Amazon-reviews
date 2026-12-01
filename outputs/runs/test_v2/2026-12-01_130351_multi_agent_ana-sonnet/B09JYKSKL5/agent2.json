@@ -1,0 +1,110 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Büst/üst kısım desteksiz; büyük göğüslü (D, DD, 36D) kullanıcılar için taşıma/destek yok, göğüsler yanlara kayıyor",
+      "yorum_numaralari": [
+        1,
+        5,
+        7,
+        10,
+        12,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Alt kısım/bacak açıklıkları ve bel bölgesi uymuyor; bacaklar dar veya alt kısım fazla büyük, elastik yetersiz",
+      "yorum_numaralari": [
+        4,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Sipariş edilen bedene uymuyor, genel beden uyumsuzluğu (küçük beden çok büyük geldi, sipariş edilen beden uymadı)",
+      "yorum_numaralari": [
+        2,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kötü dikiş, üst kısmın yan tarafında büyük boşluk",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Giyilmiş/kullanılmış mayo gönderilmiş",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": null,
+      "ozet": "Eşi beğenmedi, iade etti; iade kolaydı",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Üst kısımda kumaş çok ince",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Islanınca kumaş çok ağır oluyor",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Renkler düzgün yıkamaya rağmen çabuk soluyor",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Üst kısmın büst alanı çok küçük",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bir taraf iyi oturuyor diğeri oturmuyor (asimetrik oturuş)",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

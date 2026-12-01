@@ -1,0 +1,13 @@
+ASIN:         B081ZZSVK1
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4 | sayfa iddiası: 'can accommodate most leather boots, cowboy boots, snow boots, etc.'
+  - Kalite: yorum 2, 6 | sayfa iddiası: 'Made of high quality non-woven fabric - waterproof and durable.'
+ana_risk:     Sayfa 'can accommodate most leather boots, cowboy boots, snow boots, etc.' diyerek uzun botlara uyduğunu vaat ederken, müşteriler çantanın dar geldiğini, erkek botlarına ve uzun botlara sığmadığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'most leather boots, cowboy boots, snow boots' ifadesini kaldırıp 'dar kalıp; kadın botları için uygundur, erkek botlarına ve uzun botlara uymayabilir, botunuzun ölçüsünü kontrol edin' şeklinde değiştir; uzun bot görselini gerçek kullanımı yansıtan görselle güncelle.
+      sayfa: 'can accommodate most leather boots, cowboy boots, snow boots, etc.' | müşteri: Yorum 1, 3, 4: Kadın botlarına dar geliyor, erkek botuna (erkek 10 numara) sığmıyor veya zor sığıyor; uzun botlar yerine sadece bilekli botlara uyuyor.
+  - [Kalite | kaldır] 'high quality' ve 'durable' ifadelerini sayfadan kaldır; malzemeyi sadece nötr biçimde (non-woven kumaş) tanımla.
+      sayfa: 'Made of high quality non-woven fabric - waterproof and durable.' | müşteri: Yorum 2, 6: Ürün paketten çıkar çıkmaz bozuk/kırık geldi; plastik kısımda boya dökülmüş gibi, kalitesiz görünümlü ürün geldi.

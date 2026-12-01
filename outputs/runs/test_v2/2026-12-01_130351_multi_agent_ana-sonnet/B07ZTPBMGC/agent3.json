@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5,
+        7,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        9,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa derin topuk yuvası, üstün ön ayak yastıklaması ve 'ultimate arch support' vaat ediyor, ancak müşteriler kemer desteğini yetersiz bulup ayaklarının ağrıdığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.",
+      "musteri_deneyimi": "Yorum 4, 5, 7, 10, 13: Kemer (arch) desteği yetersiz, Vionic'ten beklenen destek yok, ayak ağrıtıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'ultimate arch support' ve 'superior forefoot cushioning' gibi abartılı ifadeleri kaldırıp yerine taban/ayak yatağının gerçek yapısını ve kemer desteği seviyesini açıkça anlatan ifade yaz; ağrı hassasiyeti olan kullanıcılar için kemer desteğinin sınırlı olabileceğini belirt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9, 15: Bir ay içinde taban parçalanıyor, keçe benzeri taban soyuluyor ve kıvrılıyor. Yorum 11: topuk kısmı bir haftada aşındı.",
+      "islem": "ekle",
+      "duzeltme": "Taban ve topuk malzemesinin aşınma özelliğini sayfaya ekle; günlük yoğun kullanımda taban ve topuğun birkaç hafta içinde aşınabileceği ya da soyulabileceği uyarısını ve kullanım önerisini yaz."
+    }
+  ]
+}

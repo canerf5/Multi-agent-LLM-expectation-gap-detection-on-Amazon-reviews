@@ -1,0 +1,26 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 10 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 13 hem Beden/Kalıp hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 4 hem Malzeme hem Görsel için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B09C5Y1NH8",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [
+    "beklenti 2: iddia sayfada birebir geçmiyor: 'Soft and comfortable, a soft-skin care & stretch well fabric'",
+    "beklenti 4: iddia sayfada birebir geçmiyor: 'A plain t shirts for women feature side twist knot, plus siz'"
+  ],
+  "agent2_uyarilari": [
+    "yorum 10 birden fazla ilgili grupta (grup 1 ve 2)",
+    "yorum 13 birden fazla ilgili grupta (grup 1 ve 4)",
+    "yorum 4 birden fazla ilgili grupta (grup 2 ve 4)",
+    "yorum 12 birden fazla ilgili grupta (grup 3 ve 4)"
+  ],
+  "sure_duvar_sn": 20.165,
+  "time": "2026-12-01T13:49:32+00:00"
+}

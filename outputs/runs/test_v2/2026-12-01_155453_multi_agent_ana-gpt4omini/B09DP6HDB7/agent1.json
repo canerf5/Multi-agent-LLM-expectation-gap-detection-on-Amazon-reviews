@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "sexy low cut square neckline, full sleeve, solid color slinky style, shape your figure, elegant and feminine.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "shape your figure",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Suitable for spring, fall, winter, vacation, travel, going out, shopping, dating, party, school, home daily.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Perfect to pair with necklaces, high waist shorts and skirts, skinny jeans, sandals, high heels, pumps or flats.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

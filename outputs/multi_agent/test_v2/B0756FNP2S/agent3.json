@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        7,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "ATTENTION: The sizes of these Shirts aren't like the standard EU-Sizes."
+    }
+  ],
+  "ana_risk": "Sayfada ürünlerin kalitesinin yüksek olduğu iddiası var, ancak müşteriler kötü kalite kontrol ve dikişlerin kalitesiz olduğunu belirtiyor; ayrıca bedenlerin standart EU bedenlerinden farklı olduğu iddia ediliyor, fakat müşteriler 2-3 beden büyük alınması gerektiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Kötü kalite kontrol, dikişler ve düğmeler kalitesiz.",
+      "islem": "ekle",
+      "duzeltme": "Ürünlerin kalite kontrol süreçleri hakkında bilgi ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "ATTENTION: The sizes of these Shirts aren't like the standard EU-Sizes.",
+      "musteri_deneyimi": "Ürünler çok küçük, normal bedenden 2-3 beden büyük alınmalı.",
+      "islem": "değiştir",
+      "duzeltme": "Beden önerisini güncelleyerek, 'Normal bedenden 2-3 beden büyük almanız önerilir.' ifadesini ekleyin."
+    }
+  ]
+}

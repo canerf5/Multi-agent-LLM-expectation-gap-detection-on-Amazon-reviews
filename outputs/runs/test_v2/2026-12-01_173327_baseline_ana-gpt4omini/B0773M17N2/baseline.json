@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "It is thin stretchy soft and comfortable to wear all the year around."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ince ve rahat bir kumaş iddiasında bulunuyor; ancak müşteriler ince kumaşın vücut hatlarını belli ettiğini ve kalıbın küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "It is thin stretchy soft and comfortable to wear all the year around.",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş çok ince, vücut hatlarını belli ediyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince olduğunu belirtin ve 'vücut hatlarını belli edebilir' uyarısı ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4: Kalıp küçük ve uzun, 5 inç kısaltmak zorunda kaldım.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında 'normalden küçük kalıp; bir beden büyük almanız önerilir' notu ekleyin."
+    }
+  ]
+}

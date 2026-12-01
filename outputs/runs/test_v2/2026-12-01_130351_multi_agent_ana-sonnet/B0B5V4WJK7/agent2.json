@@ -1,0 +1,45 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün etiketteki bedene göre çok küçük geliyor; bacak delikleri ve genel ölçü dar, 1-2 beden büyük alınması gerekiyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ürün kısa sürede bozuluyor; birkaç kullanımda iç bacak alt dikişinde delikler oluşuyor, beklenen kadar dayanmıyor",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "'Ride up yok' iddiasına rağmen ürün yukarı sıvrılıyor ve bacaklarda fazla sıkı",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ön açıklık küçük bir el için yapılmış gibi, yetişkin eli sığmıyor",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

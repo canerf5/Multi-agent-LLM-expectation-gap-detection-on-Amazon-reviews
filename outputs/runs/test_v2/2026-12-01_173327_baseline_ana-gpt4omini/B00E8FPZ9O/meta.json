@@ -1,0 +1,17 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'the fit is narrow, no arch support'",
+    "Malzeme: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'these do not provide that support'",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'the fit is narrow, no arch support'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'these do not provide that support'"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B00E8FPZ9O",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 6,
+  "sure_duvar_sn": 9.956,
+  "time": "2026-12-01T15:13:07+00:00"
+}

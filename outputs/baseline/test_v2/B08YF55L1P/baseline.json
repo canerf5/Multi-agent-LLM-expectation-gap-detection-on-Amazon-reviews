@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesine dair bir iddia sunmuyor; ancak müşteriler dikiş ve yapım kalitesinden şikayet ediyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Dikişler ve yapım kalitesi kötü; dikişler açılıyor ve yapıştırıcı lekeleri var.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında bilgi ekleyin; 'Daha iyi yapım kalitesi beklenmektedir.'"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4: Ürün beklenen bedenden büyük.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbı hakkında bilgi ekleyin; 'Bedeninizden bir beden küçük almanız önerilir.'"
+    }
+  ]
+}

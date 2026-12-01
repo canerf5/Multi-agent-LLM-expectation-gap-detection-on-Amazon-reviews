@@ -1,0 +1,16 @@
+ASIN:         B0B93RX2XF
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5, 6, 7, 9 | sayfa iddiası: 'Slim fit but not too tight.'
+  - Kalite: yorum 4, 11 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 10 | sayfa iddiası: 'breathable, fast wicking and quick dry'
+ana_risk:     Sayfa, 'Slim fit but not too tight' iddiasında bulunuyor; ancak birçok müşteri bedenin küçük olduğunu ve sıkı oturduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin küçük ve dar oturduğu bilgisi eklenmeli.
+      sayfa: 'Slim fit but not too tight.' | müşteri: Yorum 1, 3, 5, 6, 7, 9: Beden küçük ve dar geliyor.
+  - [Kalite | ekle] Ürünün dikiş kalitesi hakkında bilgi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 11: Ürün kalitesiz, dikişleri hatalı.
+  - [Malzeme | değiştir] Kumaşın kalın olduğu bilgisi eklenmeli.
+      sayfa: 'breathable, fast wicking and quick dry' | müşteri: Yorum 2, 10: Kumaş kalın ve ağır.

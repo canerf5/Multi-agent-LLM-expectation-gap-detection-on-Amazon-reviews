@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Synthetic",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Quick-dry webbing made from recycled plastic using traceable, verifiable REPREVE polyester yarn by Unifi",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Vegan footwear, created using synthetic and plant-based materials",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "these sandals save 1 plastic bottles from ending up in landfills",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "the Voyage flip combines the foot-forming comfort of our famed mush top sole and an array of one-of-a-kind strap designs",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Mush topsole cushions and forms to your foot for amazing comfort",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "A lightweight EVA-foam outsole keeps you light on your feet",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Best for: All-day wear , Getting around town",
+      "iddia_turu": "genel"
+    }
+  ]
+}

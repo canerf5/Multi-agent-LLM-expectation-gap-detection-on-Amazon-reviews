@@ -1,0 +1,13 @@
+ASIN:         B08DFDP2XH
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 10, 11 | sayfa iddiası: 'you’ll find a great-fitting lady pajama set from our wide size range of S-3X.'
+  - Malzeme: yorum 4, 8, 13 | sayfa iddiası: '100% Cotton'
+ana_risk:     Sayfa, 'S-3X beden aralığı' sunuyor ancak müşteriler 'küçük geldi' ve 'yıkandığında daha da küçülüyor' diyor; ayrıca '100% pamuk' iddiası var ama 'kumaş kalitesi kötü, ince ve ucuz' şikayetleri var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük geldiğini belirtin; 'Bir beden büyük almanız önerilir.'
+      sayfa: 'you’ll find a great-fitting lady pajama set from our wide size range of S-3X.' | müşteri: Yorum 1, 2, 3, 10, 11: Küçük geldi, yıkandığında daha da küçülüyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha fazla bilgi verin; 'Kumaşın ince ve ucuz olduğu belirtilmeli.'
+      sayfa: '100% Cotton' | müşteri: Yorum 4, 8, 13: Kumaş kalitesi kötü, ince ve ucuz.

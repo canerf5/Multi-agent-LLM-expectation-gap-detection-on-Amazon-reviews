@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        10
+      ],
+      "sayfa_iddiasi": "90% Polyester, 10% Spandex."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Kumaş kalitesi iddiası var, ancak müşteriler kumaşı ince ve kalitesiz buluyor; ayrıca beden kalıbı da küçük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "90% Polyester, 10% Spandex.",
+      "musteri_deneyimi": "Yorum 2, 10: Kumaş çok ince ve kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha net bilgi ver; 'Kumaş ince ve kalitesiz' ifadesini ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 7: Ürün soğuk tutuyor, bekleneni karşılamıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün soğuk tutma özelliği hakkında bilgi ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 9: Çok küçük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbı hakkında bilgi ekle; 'Beden kalıbı normalden küçük' notunu ekleyin."
+    }
+  ]
+}

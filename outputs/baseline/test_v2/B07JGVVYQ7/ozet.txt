@@ -1,0 +1,13 @@
+ASIN:         B07JGVVYQ7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'we recommend referring to the size chart in the photo gallery so that you can choose the most suitable size.'
+  - Görsel: yorum 3 | sayfa iddiası: 'quality graphic apparel, durable to endure regular wear and frequent washings.'
+ana_risk:     Ürün sayfasında beden uyumu ile ilgili bilgi var, ancak müşteriler ürünün büyük geldiğini belirtiyor; ayrıca baskı kalitesi ile ilgili de şikayet var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden uyumu hakkında daha net bilgi ver; 'Bedenler normalden büyük, bir beden küçük almanız önerilir' notu ekle.
+      sayfa: 'we recommend referring to the size chart in the photo gallery so that you can choose the most suitable size.' | müşteri: Yorum 1, 2, 4: Ürün büyük geldi.
+  - [Görsel | değiştir] Baskı kalitesi hakkında daha net bilgi ver; 'Baskı kalitesi yüksek, ancak bazı renklerde şeffaflık olabilir' notu ekle.
+      sayfa: 'quality graphic apparel, durable to endure regular wear and frequent washings.' | müşteri: Yorum 3: Baskı kalitesi düşük, pembe görünüyor.

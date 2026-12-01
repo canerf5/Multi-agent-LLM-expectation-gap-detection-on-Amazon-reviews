@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "The Ricky is True Religion classic slim straight fit that will be your go-to style."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 'classic slim straight fit' iddiasında bulunuyor ancak müşteriler kalıbın dar olduğunu ve bekledikleri gibi oturmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The Ricky is True Religion classic slim straight fit that will be your go-to style.",
+      "musteri_deneyimi": "Yorum 2, 5, 7: Kalıp dar, beklenenden küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp dar; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3, 4, 6, 8: Ürün kalitesi düşük, sahte ürün şikayetleri var.",
+      "islem": "ekle",
+      "duzeltme": "Ürünlerin kalitesi hakkında daha fazla bilgi verin ve sahte ürün uyarısı ekleyin."
+    }
+  ]
+}

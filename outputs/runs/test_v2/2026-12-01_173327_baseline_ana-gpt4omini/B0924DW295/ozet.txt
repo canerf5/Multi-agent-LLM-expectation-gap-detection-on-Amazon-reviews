@@ -1,0 +1,13 @@
+ASIN:         B0924DW295
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'bilgi yok'
+  - Görsel: yorum 3 | sayfa iddiası: 'Capped sleeves and a V-neckline give it a fashion-forward look worthy of any museum tour or upscale restaurant.'
+ana_risk:     Sayfa, ürünün kalıbının rahat ve konforlu olduğunu iddia ediyor; ancak müşteriler kalıbın çok küçük ve rahatsız olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının küçük olduğu ve bir beden büyük almanın önerildiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Küçük geldi, bedenimden bir büyük aldım ama yine de çok küçük.
+  - [Görsel | değiştir] Ürünün görünümünün fotoğraftaki gibi olmayabileceği ve kumaşın esnek yapıda olduğu bilgisi eklenmeli.
+      sayfa: 'Capped sleeves and a V-neckline give it a fashion-forward look worthy of any museum tour or upscale restaurant.' | müşteri: Yorum 3: Tarzı fotoğraftaki gibi değil, kumaşı sıkı ve esnek bir rayon tipi malzeme.

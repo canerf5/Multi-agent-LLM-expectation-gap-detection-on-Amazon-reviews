@@ -1,0 +1,104 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çoraplar fazla büyük/bol geliyor, topuk ayak bileğine kayıyor, ayakta dönüyor ve sarkıyor",
+      "yorum_numaralari": [
+        1,
+        3,
+        4,
+        6,
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çoraplar bacakta/baldırda fazla sıkı geliyor",
+      "yorum_numaralari": [
+        13,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Çorap çok ince",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tabanı çok kalın, ayakları aşırı terletiyor",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Çoraplar kısa sürede yırtılıyor, delik oluyor veya dağılıyor (1 yıkama, 60-90 gün, 8 ay)",
+      "yorum_numaralari": [
+        7,
+        8,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkamadan sonra çorap beden olarak aşırı genişliyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Orijinal Dickies değil gibi, taklit/sahte ürün geldi; ayak ucunda Dickies yazısı yok, poly karışımı",
+      "yorum_numaralari": [
+        2,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz/taklit gibi, beklenen kalitede değil",
+      "yorum_numaralari": [
+        4,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Dickies müşteri hizmetleri yanıt vermeyi kesti, değişim yapılmadı",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "İade süresi geçmişti, iade edilemedi",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

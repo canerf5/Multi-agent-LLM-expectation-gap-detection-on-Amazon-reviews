@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "MEN'S SIZE GUIDE: Small fits men's size 7-8, Medium fits 9-10, Large fits 11-12 and X-Large fits 13-14. If you are between sizes, please consider the next size up."
+    }
+  ],
+  "ana_risk": "Sayfa \"Medium fits 9-10\" gibi somut bir beden tablosu vaat ederken, müşteriler ürünün çok küçük geldiğini ve ayağa zor girdiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "MEN'S SIZE GUIDE: Small fits men's size 7-8, Medium fits 9-10, Large fits 11-12 and X-Large fits 13-14. If you are between sizes, please consider the next size up.",
+      "musteri_deneyimi": "Yorum 2, 3, 4: Ürün beklenenden küçük geliyor, ağız açıklığı dar olduğu için ayak zor giriyor ve ayakkabı sıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden rehberine kalıbın dar/küçük olduğunu belirten bir uyarı ekle ve normal numaranızın bir beden büyüğünü almanız önerildiğini yaz; ayrıca ağız açıklığının dar olduğunu belirt."
+    }
+  ]
+}

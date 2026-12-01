@@ -1,0 +1,68 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        5,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürün kalitesi hakkında bilgi vermiyor, ancak müşteriler ürün kalitesinin bekleneni karşılamadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Bedenleri küçük veya büyük geliyor; Yorum 1, 2, 3, 4, 6, 7, 8, 10, 13, 15.",
+      "islem": "ekle",
+      "duzeltme": "Beden seçimi için 'Bedenleri küçük veya büyük geliyor; bir beden büyük almanız önerilir' notunu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Ürün kalitesi bekleneni karşılamıyor; Yorum 2, 5, 12.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında daha net bilgi verin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Ürün rengi fotoğraftakinden farklı; Yorum 9, 11.",
+      "islem": "ekle",
+      "duzeltme": "Ürün rengi hakkında daha net bilgi verin."
+    }
+  ]
+}

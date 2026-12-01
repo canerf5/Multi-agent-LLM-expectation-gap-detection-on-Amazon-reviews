@@ -1,0 +1,12 @@
+ASIN:         B0C96SM2W9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'Ultra-light wearing experience, lighter than common safety shoes, reducing your fatigue after a day of work.'
+  - Kalite: yorum 2 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların hafifliği ve konforu hakkında iddialarda bulunuyor, ancak müşteriler ayakkabıların büyük geldiğini ve konforunun kısa sürede azaldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'Beden ölçüleri standart kalıptan biraz büyük olabilir, bir beden küçük almanız önerilir.'
+      sayfa: 'Ultra-light wearing experience, lighter than common safety shoes, reducing your fatigue after a day of work.' | müşteri: Yorum 1: Yarım beden büyük geliyor ve uzun süreli kullanımda rahatsızlık veriyor.

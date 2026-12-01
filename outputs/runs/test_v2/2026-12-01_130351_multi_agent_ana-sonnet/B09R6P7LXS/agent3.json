@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "Preventing holes, it makes leggings last until she outgrows them."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "Our leggings come in a classic slim fit with extra stretchy spandex"
+    }
+  ],
+  "ana_risk": "Sayfa dizdeki takviyenin 'no-show no-feel' olduğunu ve tayt çocuk büyüyene kadar delinmeden dayanacağını vaat ederken müşteriler dizdeki plastik/kauçuk gibi rahatsız edici astarı ve birkaç ay içinde açılan delikleri yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric.",
+      "musteri_deneyimi": "Yorum 2, 4, 5: Dizlerin içindeki plastik/kauçuk gibi yapışkan takviye astarı rahatsız edici hissettiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "'No-show no-feel' ifadesini kaldır; diz takviyesinin kumaşın iç yüzüne yapıştırılmış ayrı bir katman olduğunu ve bazı kullanıcılarca plastik/kauçuk gibi hissedilebildiğini açıkça yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Preventing holes, it makes leggings last until she outgrows them.",
+      "musteri_deneyimi": "Yorum 3, 6, 8: Birkaç ay içinde dizlerde delik açılıyor veya diz takviyesi sökülüyor.",
+      "islem": "kaldır",
+      "duzeltme": "'Çocuk büyüyene kadar dayanır' ve delik oluşmasını önlediği iddiasını sayfadan kaldır; yerine diz bölgesinin kullanım ve yıkama ile aşınabileceğine dair gerçekçi bir bakım/kullanım notu koy."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Our leggings come in a classic slim fit with extra stretchy spandex",
+      "musteri_deneyimi": "Yorum 7, 10: Belirtilen bedene göre küçük/dar geliyor, 1-2 beden büyük almak gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp açıklamasına 'kalıp dar geliyor; bir beden büyük almanız önerilir' uyarısını ekle ve 'extra stretchy' ifadesini bu uyarıyla birlikte düzelt."
+    }
+  ]
+}

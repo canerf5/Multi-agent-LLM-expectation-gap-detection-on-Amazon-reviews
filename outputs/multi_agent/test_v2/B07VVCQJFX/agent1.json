@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "The vest is made of high quality sherpa material, not easy to shed",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Polysester+cotton, warm enough, super soft and comfy",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "please shake it when you receive it, it will not shed anymore when you wash it",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "sleeveless, short vest",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "the leopard side is more smooth than the solid sherpa side",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "easy to put on and off",
+      "iddia_turu": "genel"
+    }
+  ]
+}

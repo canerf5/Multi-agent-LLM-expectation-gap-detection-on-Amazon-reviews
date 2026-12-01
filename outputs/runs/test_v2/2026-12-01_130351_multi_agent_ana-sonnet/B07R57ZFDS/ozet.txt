@@ -1,0 +1,16 @@
+ASIN:         B07R57ZFDS
+gap_var:      Evet
+gap_tipleri:  Malzeme, Renk, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 3, 8 | sayfa iddiası: 'Material: 65%Rayon+35%Polyester. Just Like a Chiffon.'
+  - Renk: yorum 4, 10 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 1, 5, 9 | sayfa iddiası: 'Loose Fit'
+ana_risk:     Sayfa kumaşı "Just Like a Chiffon" olarak tanıtırken müşteriler kumaşı çok ince/şeffaf, ucuz, sert ve plastik gibi hissettiğini söylüyor.
+öneriler:
+  - [Malzeme | değiştir] "Just Like a Chiffon" ifadesini kaldırıp kumaşın ince ve yarı şeffaf olabileceğini, dokunuşta hafif sert/kıtır hissedebileceğini belirt; kumaş kalınlığı bilgisini ve iç astar önerisini ekle.
+      sayfa: 'Material: 65%Rayon+35%Polyester. Just Like a Chiffon.' | müşteri: Yorum 2, 3, 8: Kumaş çok ince ve şeffaf, ucuz ve sert/kıtır hissediyor, plastik gibi.
+  - [Renk | ekle] Her renk seçeneği için net renk adını yaz, gerçek ürün fotoğrafları ekle ve ekran farkından dolayı tonun değişebileceğine (beyazın krem görünebileceğine) dair not ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 10: Gelen renk sipariş edilenden farklı (beyaz yerine krem, haki yerine pembe).
+  - [Beden/Kalıp | değiştir] "Loose Fit" ifadesini "Kalıp bol ve büyük geliyor; bir beden küçük almanız önerilir" notuyla değiştir ve beden ölçü tablosu ekle.
+      sayfa: 'Loose Fit' | müşteri: Yorum 1, 5, 9: Ürün gerçek bedenden büyük geliyor, bol ve şekilsiz duruyor.

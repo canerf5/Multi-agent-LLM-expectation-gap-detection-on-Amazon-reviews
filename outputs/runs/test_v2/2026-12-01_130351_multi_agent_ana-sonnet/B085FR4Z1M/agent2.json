@@ -1,0 +1,84 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkama veya birkaç kullanımdan sonra dikişler, bel lastiği ve bacak ağzı sökülüyor, dağılıyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        5,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni üründe ilk günden bel bandı sökülmüş ve delik var",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor, kalıp dar ve kısa kesilmiş, eski modellerden küçük",
+      "yorum_numaralari": [
+        4,
+        8,
+        9,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Naylon/spandex kumaş nefes aldırmıyor, pamuk astar yok",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş değişmiş; fazla esniyor, ince, daha az rahat ve tüylenip topaklanıyor",
+      "yorum_numaralari": [
+        12,
+        15,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kadın bağı/pedler ve ped astarları iç çamaşırına yapışmıyor",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bacak etrafındaki bant cildi sıkıyor, rahatsız ediyor ve pantolonun altından belli oluyor",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Kullanılmış, yeniden paketlenmiş ürün gönderilmiş",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    }
+  ]
+}

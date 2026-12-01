@@ -1,0 +1,13 @@
+ASIN:         B01CF4A8GY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 7 | sayfa iddiası: 'S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10'
+  - Malzeme: yorum 3, 4, 5 | sayfa iddiası: "92% Nylon 8% Spandex Full Length Women's Basic Nylon Spandex Leggings - Multi Size in S/M or M/L"
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri ürünün çok küçük olduğunu ve gerçek leggings değil, tayt gibi olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden bilgisi güncellenmeli; 'Kalıp dar, bir beden büyük almanız önerilir.' şeklinde not eklenmeli.
+      sayfa: 'S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10' | müşteri: Yorum 2, 6, 7: Çok küçük geliyor.
+  - [Malzeme | değiştir] Malzeme açıklamasına 'Ürün tayt benzeri ince bir yapıya sahiptir; dikkatli giyilmesi önerilir.' notu eklenmeli.
+      sayfa: "92% Nylon 8% Spandex Full Length Women's Basic Nylon Spandex Leggings - Multi Size in S/M or M/L" | müşteri: Yorum 3, 4, 5: Malzeme tayt gibi, çok ince ve şeffaf.

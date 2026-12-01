@@ -1,0 +1,30 @@
+ASIN:         B0BLVSW8KS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 12, 13, 14 | sayfa iddiası: 'Heel height: 0.51" , Shoe Height: 13.19", Boot opening of size 8 : 16.14"'
+  - Malzeme: yorum 2, 5 | sayfa iddiası: 'Synthetic Leather'
+ana_risk:     Beden kalıbı ile ilgili iddia var, ancak kullanıcılar bedenlerin çok büyük geldiğini belirtiyor; ayrıca malzeme iddiası var ama kışın ayakları sıcak tutmadığı şikayet ediliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının daha dar olduğu bilgisi eklenmeli; 'Bedenler normalden büyük, bir beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'Heel height: 0.51" , Shoe Height: 13.19", Boot opening of size 8 : 16.14"' | müşteri: Yorum 1, 4, 12, 13, 14: Bedenler çok büyük geliyor
+  - [Malzeme | değiştir] Kışın sıcak tutma özelliği ile ilgili daha net bilgi verilmeli; 'Kış aylarında daha iyi sıcak tutması için kalın çorap önerilir' notu ekleyin.
+      sayfa: 'Synthetic Leather' | müşteri: Yorum 2, 5: Kışın ayakları sıcak tutmuyor
+
+ASIN:         B00MDU0XCA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5, 7, 8, 13 | sayfa iddiası: 'Heel measures approximately 2"'
+  - Kalite: yorum 2, 15 | sayfa iddiası: 'bilgi yok'
+  - Eksik Bilgi: yorum 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada 'Heel measures approximately 2"' iddiası var, ancak müşteriler ayakkabıların çok küçük ve dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin daha net bir şekilde belirtildiği bir ifade ekleyin; 'Ayakkabılar normalden küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'Heel measures approximately 2"' | müşteri: Yorum 3, 4, 5, 7, 8, 13: Ayakkabılar çok küçük geliyor.
+  - [Kalite | ekle] Ürün sayfasına kalite garantisi veya malzeme dayanıklılığı hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 15: Ayakkabıların kalitesi çok kötü, hemen kırıldı.
+  - [Eksik Bilgi | ekle] Ürün açıklamasına beden bilgisi ve ürünün yeni olup olmadığına dair net bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 9: Ürün açıklamasında doğru beden bilgisi yok.

@@ -1,0 +1,16 @@
+ASIN:         B0BWHWGB3N
+gap_var:      Evet
+gap_tipleri:  Görsel, Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2 | sayfa iddiası: 'Soft Material:The High-Quality Chiffon Material Makes The square neck dress Lightweight and soft, Which Keeps From Rubbing Your Skin.'
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'SIZE - S/M/L/XL/XXL for Choice.Due to manual measurement,please allow a certain error in the size of the clothes.'
+ana_risk:     Ürün sayfasında görselin yüksek kalitede olduğu iddia ediliyor, ancak müşteriler ürünün görseldekiyle uyuşmadığını belirtiyor; ayrıca kalitesinin düşük olduğunu ve kısa boylu kullanıcılar için uygun olmadığını ifade ediyor.
+öneriler:
+  - [Görsel | ekle] Ürün görselinin gerçek ürünü daha iyi yansıtması için güncellenmesi gerektiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Deseni görseldekiyle uyuşmuyor.
+  - [Kalite | değiştir] Ürün kalitesinin artırılması gerektiği bilgisi eklenmeli.
+      sayfa: 'Soft Material:The High-Quality Chiffon Material Makes The square neck dress Lightweight and soft, Which Keeps From Rubbing Your Skin.' | müşteri: Yorum 2: Kalitesi ucuz ve dikişleri kötü.
+  - [Beden/Kalıp | ekle] Kısa boylu kullanıcılar için kalıp uyarısı eklenmeli; 'Kısa boylu kullanıcılar için bu elbise uzun gelebilir.'
+      sayfa: 'SIZE - S/M/L/XL/XXL for Choice.Due to manual measurement,please allow a certain error in the size of the clothes.' | müşteri: Yorum 3: Kısa boylu biri için çok uzun.

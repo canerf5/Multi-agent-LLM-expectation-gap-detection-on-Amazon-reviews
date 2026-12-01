@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Elastic panel offers great comfort and fit"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Elastic panel offers great comfort and fit' iddiasında bulunuyor, ancak kullanıcılar bacak kısmının dar olduğunu ve uymadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Elastic panel offers great comfort and fit",
+      "musteri_deneyimi": "Yorum 1, 2: Bacak kısmı dar, uymuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının dar olduğu bilgisini ekleyin."
+    }
+  ]
+}

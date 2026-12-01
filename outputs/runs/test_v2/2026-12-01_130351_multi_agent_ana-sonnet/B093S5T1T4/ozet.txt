@@ -1,0 +1,13 @@
+ASIN:         B093S5T1T4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalıp hakkında bilgi yok, müşteriler dar kalıp olarak gördükleri ayakkabının çok geniş geldiğini ve kötü oturduğunu yaşıyor; ayrıca sayfada işçilik kalitesi konusunda bilgi yok ve müşteriler ayakkabıyı kalitesiz buluyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Dar (narrow) kalıp olarak listelense de müşteriler ayakkabıyı geniş buluyor ve oturuşu garip geliyor; sipariş vermeden önce bu duruma dikkat edin.' Ayrıca kalıp genişliğini gösteren bir beden/kalıp tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Dar (narrow) kalıp olarak satılan ayakkabı çok geniş geliyor, kalıp garip oturuyor.
+  - [Kalite | ekle] Sayfaya ayakkabının dikiş, taban yapıştırma ve topuk metal ek parçasının yakın çekim fotoğraflarını ekle, böylece işçilik gerçek haliyle görülsün.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4: Ayakkabı kalitesiz, iyi yapılmamış.

@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "High-quality and quick-drying fabrics, which are softer and more comfortable than normal fabrics, sewing well with four threads flatlock stitch."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, yüksek kaliteli kumaş iddiasında bulunuyor ancak müşteriler, fermuarın sık sık bozulduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "High-quality and quick-drying fabrics, which are softer and more comfortable than normal fabrics, sewing well with four threads flatlock stitch.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Fermuar bozuldu.",
+      "islem": "değiştir",
+      "duzeltme": "Fermuarın kalitesi hakkında daha net bilgi ver."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4: Fermuar kısa sürede bozuldu.",
+      "islem": "ekle",
+      "duzeltme": "Fermuarın dayanıklılığı hakkında bilgi ekle."
+    }
+  ]
+}

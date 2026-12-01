@@ -1,0 +1,10 @@
+ASIN:         B09JYKSKL5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 7, 10, 12, 15 | sayfa iddiası: 'Push up tankini tops with molded cups'
+ana_risk:     Sayfa kalıplı kupalarla push up üst vaat ederken müşteriler büyük göğüslerde (D, DD, 36D) üstün destek vermediğini ve göğüslerin yanlara kaydığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Push up ve destek vurgusunu kaldırıp yerine uyarı yaz: 'Büyük göğüslü (D, DD, 36D) müşteriler için destek sınırlıdır; göğüsler yanlara kayabilir.' Ayrıca ürün açıklamasına kupa desteğinin hafif/orta düzeyde olduğunu ekle.
+      sayfa: 'Push up tankini tops with molded cups' | müşteri: Yorum 1, 5, 7, 10, 12, 15: Üst kısım desteksiz, büyük göğüslü (D, DD, 36D) kullanıcılarda göğüsler yanlara kayıyor.

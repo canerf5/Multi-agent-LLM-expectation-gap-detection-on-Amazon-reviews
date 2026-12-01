@@ -1,0 +1,10 @@
+ASIN:         B07HSRBS9V
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'Fleece'
+ana_risk:     Sayfa ürünü "Fleece" olarak tanıtıyor, ancak müşteriler polar kumaşın ince ve ucuz hissettirdiğini söylüyor.
+öneriler:
+  - [Malzeme | değiştir] "Fleece" ifadesini kumaşın ince yapısını yansıtacak şekilde değiştir (ör. "ince dokulu polar") ve kumaş kalınlığı/gramaj bilgisini ekle; kalın ve yoğun bir kumaş beklentisi yaratacak ifadeleri kaldır.
+      sayfa: 'Fleece' | müşteri: Yorum 1, 2: Polar/kumaş ince ve ucuz hissettiriyor.

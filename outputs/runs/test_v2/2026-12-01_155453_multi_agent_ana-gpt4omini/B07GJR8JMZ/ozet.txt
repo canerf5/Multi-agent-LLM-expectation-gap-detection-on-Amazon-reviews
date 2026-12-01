@@ -1,0 +1,10 @@
+ASIN:         B07GJR8JMZ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Runs true to size.'
+ana_risk:     Sayfa, 'Runs true to size.' iddiasında bulunuyor; ancak müşteriler ürünün çok büyük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Beden kalıbı büyük; bir beden küçük almanız önerilir.' ifadesini ekleyin.
+      sayfa: 'Runs true to size.' | müşteri: Yorum 1, 2: Çok büyük geldi.

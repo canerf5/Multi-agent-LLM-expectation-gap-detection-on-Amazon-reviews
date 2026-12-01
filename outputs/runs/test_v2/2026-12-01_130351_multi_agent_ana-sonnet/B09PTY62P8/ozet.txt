@@ -1,0 +1,10 @@
+ASIN:         B09PTY62P8
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3 | sayfa iddiası: 'Cotton lining'
+ana_risk:     Sayfa pamuk astar (Cotton lining) vaat ediyor, ancak müşteriler elbisenin tamamen şeffaf olduğunu ve astarsız geldiğini, astar olmadan giyilemediğini söylüyor.
+öneriler:
+  - [Malzeme | değiştir] 'Cotton lining' ifadesini kaldırıp yerine gerçek durumu yaz: elbise astarsızdır ve şeffaftır, altına ayrı bir astar/jüpon giyilmesi gerekir. Ürün görsellerine şeffaflık durumunu gösteren bir fotoğraf ekle.
+      sayfa: 'Cotton lining' | müşteri: Yorum 1, 2, 3: Elbise tamamen şeffaf, astarsız; astar olmadan giyilemiyor.

@@ -1,0 +1,10 @@
+ASIN:         B0BS127MY6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Custom Made: We help custom-make size for free.'
+ana_risk:     Sayfada özel beden yapımı vaadi var, ancak müşteriler elbisenin çok küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden seçiminde dikkat edilmesi gerektiğini belirten bir not ekleyin.
+      sayfa: 'Custom Made: We help custom-make size for free.' | müşteri: Yorum 2, 3: Kızım için sipariş ettiğim elbise çok küçük geldi.

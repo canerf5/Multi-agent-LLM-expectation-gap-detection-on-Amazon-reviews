@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "sayfa_iddiasi": "Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa nefes alabilen, nem çeken file üst yüzey vaat ederken müşteriler ayakların terlediğini ve sıcak tuttuğunu söylüyor; ayrıca sayfada kalıp/beden konusunda bilgi yok ve ayak girişi dar, ürün küçük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day.",
+      "musteri_deneyimi": "Yorum 3, 10: Çok sıcak tutuyor, nefes almıyor, ayaklar çok terliyor.",
+      "islem": "değiştir",
+      "duzeltme": "'moisture-wicking' ve 'keep your feet comfortable all the day' ifadelerini kaldırıp malzemenin sıcak tutabildiğini ve çorapsız kullanımda terleme olabileceğini belirten bir not ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 12, 14: Ayak girişi dar ve giymesi zor; ayak parmaklarını sıkıyor, bir beden büyük alınması öneriliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: ayak girişi dar, kalıp küçük; bir beden büyük alınması önerilir. Beden tablosu ekle."
+    }
+  ]
+}

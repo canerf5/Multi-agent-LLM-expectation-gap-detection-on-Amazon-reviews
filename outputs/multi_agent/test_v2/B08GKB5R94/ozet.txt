@@ -1,0 +1,16 @@
+ASIN:         B08GKB5R94
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 6, 9, 12, 13, 15 | sayfa iddiası: "Size Recommendation: Please refer to size chart which we provide image (not amazon's)"
+  - Malzeme: yorum 4, 7, 8, 11 | sayfa iddiası: '100% Polyester'
+  - Görsel: yorum 10, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında 'Beden/Kalıp' ve 'Malzeme' ile ilgili somut iddialar var, ancak müşteriler bu iddialarla çelişen sorunlar yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu daha net bir şekilde belirtin ve 'bir beden büyük almanız önerilir' notunu ekleyin.
+      sayfa: "Size Recommendation: Please refer to size chart which we provide image (not amazon's)" | müşteri: Yorum 3, 5, 6, 9, 12, 13, 15: Çok küçük geldi
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha fazla bilgi verin ve 'kumaşın kalitesi ile ilgili şikayetler var' notunu ekleyin.
+      sayfa: '100% Polyester' | müşteri: Yorum 4, 7, 8, 11: Kumaş kalitesi kötü
+  - [Görsel | ekle] Ürün görsellerinin gerçek ürünü yansıtması için açıklama ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 10, 14: Ürün görseldeki gibi değil

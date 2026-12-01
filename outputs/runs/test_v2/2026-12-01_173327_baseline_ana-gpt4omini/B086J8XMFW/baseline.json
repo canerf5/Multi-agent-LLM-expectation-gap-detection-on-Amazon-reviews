@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        5,
+        6,
+        8,
+        9,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "The hidden elastic gore provides optimal fit."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        13
+      ],
+      "sayfa_iddiasi": "Fashionable slippers from Toms."
+    }
+  ],
+  "ana_risk": "Sayfa, 'optimal fit' iddiasında bulunuyor ancak birçok müşteri ayakkabıların kalıbının küçük olduğunu ve yanlış renk geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The hidden elastic gore provides optimal fit.",
+      "musteri_deneyimi": "Yorum 2, 5, 6, 8, 9, 12, 15: Ayakkabılar kalıbı küçük, doğru bedeni bulmak zor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp hakkında '1/2 beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Fashionable slippers from Toms.",
+      "musteri_deneyimi": "Yorum 1, 13: Yanlış renk geldi ve iç tasarım farklıydı.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün görsellerinin güncellenmesi ve açıklamada renk varyasyonları hakkında bilgi verilmesi."
+    }
+  ]
+}

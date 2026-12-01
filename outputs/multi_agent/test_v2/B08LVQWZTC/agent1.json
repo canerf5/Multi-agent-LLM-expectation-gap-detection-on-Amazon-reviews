@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size S:Bust(84 cm/33.1 inch), Waist(68 cm/26.8 inch), Hip(86 cm/33.86 inch), Length(101 cm/39.8 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size M:Bust(90 cm/35.43 inch), Waist(74 cm/29.1 inch), Hip(92 cm/36.2 inch), Length(102 cm/40.16 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size L:Bust(96 cm/37.8 inch), Waist(80 cm/31.5 inch), Hip(100 cm/39.4 inch), Length(103 cm/40.6 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size XL:Bust(103 cm/40.6 inch), Waist(86 cm/33.86 inch), Hip(108 cm/42.5 inch), Length(104 cm/41 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size XXL:Bust(110 cm/43.3 inch), Waist(94 cm/37 inch), Hip(114 cm/44.9 inch), Length(105 cm/41.34 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "the fabrics have elastic, you can stretch 5 cm or 1.96 inch space",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Not Shrink or Fade after Wash",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Dress Color: Black Solid, Burgundy Solid, Blue Solid (3 colors available)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Classic Faux Wrap Dress is Great Choice for Cocktail Party, Business Wear to Work, Wedding, Night Out, Date, Casual Outdoor",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "specific sparkly leather",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Specific Sparkly Leather Blend Upper,Comfort Fabric Lining",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Lightweight Soft Bottom Sole is Good for Infant's Feet feel the Ground Naturally and Growth Healthy.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Please Measure Baby's Feet to Match the Shoes Length.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "If Your Baby has a Tiny Feet,You May need to Choose a Size Down",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Cute Sparkling Crib Shoes suits for any Occasions like Wedding,Birthday Party,Photography.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B01MXKY0JD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 6 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 5, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp, kumaş kalınlığı/opaklık ve dayanıklılık konusunda bilgi yok; müşteriler ürünün küçük geldiğini, kumaşın ince ve şeffaf olduğunu ve yıkamada dikiş söküldüğünü ya da delik oluştuğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya beden tablosu ve 'Kalıp küçük geliyor; bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4, 6: Ürün küçük geliyor, bir beden büyük alınması öneriliyor ve sürekli yukarı çekmek gerekiyor.
+  - [Malzeme | ekle] Kumaş kompozisyonu, kalınlığı ve opaklık bilgisini ekle; açık renk/şeffaflık uyarısı ya da eğilme testi görseli ekle; 'bir beden büyük almak şeffaflığı artırabilir' notunu yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 10, 11: Kumaş çok ince, şeffaf; etiketler bile dışarıdan görünüyor ve eğilmeden içi görünüyor.
+  - [Dayanıklılık | ekle] Sayfaya yıkama ve bakım talimatını ekle (yıkama sıcaklığı, kurutma) ve bel bandı dikişlerinin yıkamada gevşeyebildiğine dair kullanım notu yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 8: Bel bandı ilk yıkamada söküldü; birkaç ay yıkama sonrası delik oluştu.

@@ -1,0 +1,37 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler numaranın küçük geldiğini, topuğun kısa kaldığını ve ayağın arkadan çıkıp kaydığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5: Belirtilen numara (6) çocuğa küçük geliyor, kalıp numaraya uymuyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına kalıp uyarısı ekle: 'Kalıp numaraya göre küçük geliyor; bir üst numara almanız önerilir.' Ayrıca numaralara karşılık gelen ayak/iç taban ölçülerini içeren bir beden tablosu ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Ayak arkadan/içinden çıkıyor, topuk kısmı kısa, yürürken ürün ileri kayıyor.",
+      "islem": "ekle",
+      "duzeltme": "Açıklamaya topuk kısmının kısa olduğunu ve yürürken ayağın arkadan çıkıp ürünün kayabileceğini belirten bir oturuş notu ekle; ürünün ayağa nasıl oturduğunu anlatan kalıp bilgisi yaz."
+    }
+  ]
+}

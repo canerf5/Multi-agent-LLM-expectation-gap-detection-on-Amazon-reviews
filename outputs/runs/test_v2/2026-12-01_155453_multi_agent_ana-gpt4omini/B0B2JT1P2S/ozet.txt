@@ -1,0 +1,10 @@
+ASIN:         B0B2JT1P2S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'this shirt is small than regular, please take one size up according to your usual size'
+ana_risk:     Sayfada bu gömleğin normalden küçük olduğu iddiası var, ancak müşteriler ürünün küçük geldiğini ve 3X bedenin aslında M veya L gibi göründüğünü belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Bu gömlek normalden küçük, lütfen alıştığınız bedenden bir beden büyük alın' ifadesini güncelleyin.
+      sayfa: 'this shirt is small than regular, please take one size up according to your usual size' | müşteri: Yorum 2, 4: Ürün küçük geldi, iki beden büyük alınmalı; 3X bedeni aslında M veya L gibi görünüyor.

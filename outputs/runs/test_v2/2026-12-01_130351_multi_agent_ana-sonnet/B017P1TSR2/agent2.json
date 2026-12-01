@@ -1,0 +1,31 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Ürünün Çin'de üretildiği bilgisi açıklamada belirtilmemiş",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çorap rahatsız edecek kadar küçük geliyor, topuk kısmı ayağın altına kayıyor (kadın 8 numara ayak)",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Yün olduğu iddia ediliyor ama gerçek merino yünü değil; ince ve yeterince sıcak tutmuyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

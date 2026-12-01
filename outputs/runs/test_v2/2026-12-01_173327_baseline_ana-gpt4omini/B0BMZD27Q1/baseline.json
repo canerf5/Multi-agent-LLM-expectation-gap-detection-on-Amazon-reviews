@@ -1,0 +1,81 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        6,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        5,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        11,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        7,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve kalıp hakkında bilgi yok, ancak müşteriler ürünün çok küçük ve dar olduğunu belirtiyor; ayrıca malzeme kalitesi ile ilgili ciddi şikayetler var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3, 6, 12: Çok küçük ve dar geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'normalden 1 beden küçük' uyarısı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4, 5, 11: Malzeme çok ince ve kalitesiz görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi ver; 'malzeme ince, yaz ayları için uygun' notu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 11, 5: Kalite düşmüş, dayanıklılık sorunları var.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında daha net bilgi ver; 'önceki modellerle kıyaslandığında kalite düşmüş olabilir' notu ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 7, 10, 13: Yanlış renk gönderimi ve yanıltıcı görseller var.",
+      "islem": "ekle",
+      "duzeltme": "Ürün görsellerinin yanıltıcı olabileceğine dair uyarı ekle."
+    }
+  ]
+}

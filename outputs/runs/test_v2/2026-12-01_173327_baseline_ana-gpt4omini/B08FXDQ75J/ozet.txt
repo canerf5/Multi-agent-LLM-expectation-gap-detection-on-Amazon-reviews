@@ -1,0 +1,13 @@
+ASIN:         B08FXDQ75J
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 9, 12, 15 | sayfa iddiası: 'The womens slippers have 3 sizes for you to choose from - Small (5-6), Medium (7-8), Large (9-10); Before you place order, please check the image of sizechart in products image.'
+  - Kalite: yorum 2, 4, 5, 6, 10, 14 | sayfa iddiası: "Don't doubt the quailty of the fur slipper."
+ana_risk:     Sayfa, ürünün kalitesine dair somut bir iddia sunuyor ancak müşteriler kalitesiz ve konforsuz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Küçük ve dar kalıp uyarısı ekleyin; 'Eğer ayaklarınız genişse, bir beden büyük almanız önerilir.'
+      sayfa: 'The womens slippers have 3 sizes for you to choose from - Small (5-6), Medium (7-8), Large (9-10); Before you place order, please check the image of sizechart in products image.' | müşteri: Yorum 1, 9, 12, 15: Slipperlar çok küçük ve dar geliyor.
+  - [Kalite | değiştir] Kalite ile ilgili iddiaları gözden geçirin ve daha gerçekçi bir ifade ekleyin.
+      sayfa: "Don't doubt the quailty of the fur slipper." | müşteri: Yorum 2, 4, 5, 6, 10, 14: Ürün kalitesiz ve konforsuz.

@@ -1,0 +1,31 @@
+{
+  "zaman": "2026-12-01T16:09:40+00:00",
+  "altin_standart": {
+    "dosya_sha256": "2b71048fc65956e3ad03852dae1df8daaaeec1e8cbaf18be33f8c52a19b59fdf",
+    "urun": 400,
+    "surum_etiketi": "v0.4-data"
+  },
+  "kosular": {
+    "multi_agent": {
+      "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini+2026-12-01_190833_multi_agent_ana-yedek-gpt4omini",
+      "split": "test_v2",
+      "model": "gpt-4o-mini-2024-07-18",
+      "git_commit": "267a675fb7da2e4e4aa9c7ad6bef79d9efed412e",
+      "prompt_hash": "7e81fcc7f726d3f5c9b10e8b9f80ed46609216fbe291e8608a2f32aa465520da"
+    },
+    "baseline": {
+      "run_id": "2026-12-01_173327_baseline_ana-gpt4omini+2026-12-01_190916_baseline_ana-yedek-gpt4omini",
+      "split": "test_v2",
+      "model": "gpt-4o-mini-2024-07-18",
+      "git_commit": "267a675fb7da2e4e4aa9c7ad6bef79d9efed412e",
+      "prompt_hash": "afcd0444d25e31961f2cf9bffad164bd2983b49e01e99a8334c853f01a18e7ff"
+    }
+  },
+  "bootstrap": {
+    "tekrar": 1000,
+    "tohum": 42,
+    "yontem": "eşleştirilmiş, ürünler yerine koyarak; %95 yüzdelik güven aralığı; fark = multi_agent - baseline"
+  },
+  "tanimsiz_sinif_kurali": "TP + FP + FN = 0 olan sınıf o örneklemde macro ortalamaya katılmaz",
+  "uyarilar": []
+}

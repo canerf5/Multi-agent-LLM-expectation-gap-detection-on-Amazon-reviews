@@ -1,0 +1,16 @@
+ASIN:         B07PYYWLMT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 6, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 10 | sayfa iddiası: 'Soft EVA Molded Sandal'
+  - Kalite: yorum 8, 14 | sayfa iddiası: 'EVA comfort footbed Sandal with +Comfort'
+ana_risk:     Sayfa "Soft EVA Molded Sandal" diyerek yumuşak bir taban vaat ediyor, ancak müşteriler tabanın içinin (footbed) sert olduğunu ve kemer desteğinin rahatsız ettiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasına kalıp uyarısı ekle: "Kalıp dar ve burun kısmı sivrice; geniş ayaklılar bir beden büyük almayı değerlendirmeli."
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 6, 13: Ayakkabı dar, burun kısmı sivri ve dar kalıplı.
+  - [Malzeme | değiştir] "Soft" ifadesini kaldırıp taban içinin sert yapılı, kemer desteği bulunan bir yapıya sahip olduğunu yaz; kemer desteğinin konumunu belirten bir taban görseli ekle.
+      sayfa: 'Soft EVA Molded Sandal' | müşteri: Yorum 3, 10: Taban içi rahatsız ediyor; kemer desteği sert ve yanlış yerde, topuk önü yerine yükselti var.
+  - [Kalite | değiştir] Genel "+Comfort" rahatlık vaadini kaldır; yerine ürünün gerçek yapısını (EVA kalıplı taban, taban içi özellikleri) ve yürürken ses çıkarabileceği notunu yaz.
+      sayfa: 'EVA comfort footbed Sandal with +Comfort' | müşteri: Yorum 8, 14: Ucuz yapılmış hissi, garip oturuş ve ayak altında sıkışma sesi.

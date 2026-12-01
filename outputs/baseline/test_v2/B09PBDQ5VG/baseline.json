@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Family swimsuit is made of high quality smooth fabric, stretchy, comfortable and durable, soft shell."
+    }
+  ],
+  "ana_risk": "Beden ve kalıp iddiası var, ancak birçok müşteri ürünün küçük geldiğini belirtiyor; kalite iddiası da çelişiyor, çünkü bazı kullanıcılar kalitesiz olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 9, 11: Ürün çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalıbının küçük geldiğine dair uyarı ekleyin; 'Kalıp küçük, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Family swimsuit is made of high quality smooth fabric, stretchy, comfortable and durable, soft shell.",
+      "musteri_deneyimi": "Yorum 7, 8: Kalite düşük, tasarım plajda ilk kullanımda silindi.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili daha net bilgi verin; 'Ürün kalitesi plajda ilk kullanımda bozulabilir.'"
+    }
+  ]
+}

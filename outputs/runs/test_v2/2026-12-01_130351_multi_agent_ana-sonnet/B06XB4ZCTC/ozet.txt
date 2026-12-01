@@ -1,0 +1,10 @@
+ASIN:         B06XB4ZCTC
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalite/işçilik konusunda bilgi yok; müşteriler yeni mayonun üretim hatalı (altın halkaların altında kumaş birleşmemiş) veya yırtık/hasarlı geldiğini bildiriyor.
+öneriler:
+  - [Kalite | ekle] Bağcık geçişli altın halkaların ve üst ön kısmın yakın çekim fotoğraflarını ve bu bölgelerin dikiş/birleşim detayını açıklayan bir not ekle; hasarlı veya defolu ürün gelirse değişim yapılacağını ürün sayfasında belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Mayo yeni olarak hasarlı geldi; bağcıkların geçtiği altın halkaların altında kumaş birleşmemiş, üst ön kısım yırtık.

@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        8,
+        9,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "NDurance rubber outsole with removable FTS 3.0 Pulsar spikes"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        6,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        11
+      ],
+      "sayfa_iddiasi": "REVlite 10mm drop* midsole provides lightweight cushioning & premium responsiveness"
+    }
+  ],
+  "ana_risk": "Sayfa dayanıklı bir \"NDurance rubber outsole\" vaat ederken müşteriler tabanın kısa kullanımda ayrıldığını veya yapışkanın dağıldığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "NDurance rubber outsole with removable FTS 3.0 Pulsar spikes",
+      "musteri_deneyimi": "Yorum 1, 8, 9, 10, 13: Taban/dış taban kısa süre kullanımdan sonra ayrılıyor veya yapışkan dağılıyor",
+      "islem": "değiştir",
+      "duzeltme": "Dış tabanın dayanıklılığını ima eden \"NDurance\" vurgusunu kaldırıp ifadeyi yalnızca taban malzemesini tanımlayacak şekilde düzelt; sayfaya tabanın kısa kullanımda ayrılabildiğine dair müşteri geri bildirimi notu ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 6, 12: Ayakkabı burun ve orta ayakta dar geliyor, geniş kalıp (W) gerekebilir",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına \"Kalıp burun ve orta ayakta dardır; geniş ayaklar için geniş kalıp (W) tercih edin veya bir beden büyük almanız önerilir\" uyarısı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "REVlite 10mm drop* midsole provides lightweight cushioning & premium responsiveness",
+      "musteri_deneyimi": "Yorum 7, 11: Taban çok ince, krampon ayakta hissediliyor; esneklik ve dolgu yetersiz, rahatsız",
+      "islem": "değiştir",
+      "duzeltme": "\"Premium responsiveness\" ve yastıklama vurgusunu yumuşat; taban ince olduğundan krampon uçlarının ayakta hissedilebileceği ve dolgunun sınırlı olduğu notunu ekle."
+    }
+  ]
+}

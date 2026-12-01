@@ -1,0 +1,16 @@
+ASIN:         B01GPRMEDC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'Please refer to the last image or the size measurement below before ordering.'
+  - Kalite: yorum 5, 6, 7 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2 | sayfa iddiası: 'Comfortable and Breathable to wear.'
+ana_risk:     Beden ve kalıp iddiası var, ancak müşteriler ürünün dar ve küçük olduğunu belirtiyor; kalite ile ilgili ciddi sorunlar yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin daha net ve açıklayıcı bir şekilde belirtilmesi.
+      sayfa: 'Please refer to the last image or the size measurement below before ordering.' | müşteri: Yorum 3: Ürün, 0 beden için tasarlanmış gibi; büyük beden almasına rağmen uymadı.
+  - [Kalite | ekle] Ürünün kalitesi hakkında daha fazla bilgi ekleyin; örneğin, 'Ürün ilk kullanımda dikkatli kullanılmalıdır.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 6, 7: Ürün kalitesi çok düşük; dikişler kötü, kumaşta yırtıklar var.
+  - [Malzeme | değiştir] Kumaşın şeffaf olduğu ve altına bir slip giyilmesi gerektiği bilgisi eklenmeli.
+      sayfa: 'Comfortable and Breathable to wear.' | müşteri: Yorum 2: Ürün şeffaf ve altına bir şey giymeden giyilemez.

@@ -1,0 +1,13 @@
+ASIN:         B08N1HMQH2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden kalıbı ve kalite ile ilgili bilgi vermiyor; müşteriler ise ürünün kalıbının çok küçük olduğunu ve kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden kalıbının küçük olduğu ve bir beden büyük almanız gerektiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Beden kalıbı çok küçük; büyük almanız önerilir.
+  - [Kalite | ekle] Ürünün kalitesi hakkında bilgi eklenmeli; örneğin, 'Ürün kalitesi hakkında dikkatli olunması önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Kalite düşük; ürünün kalitesiz olduğu belirtiliyor.

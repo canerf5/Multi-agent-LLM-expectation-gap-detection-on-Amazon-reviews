@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "sayfa_iddiasi": "Material: cotton, polyester, spandex."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "good quality, soft and comfortable"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün malzeme kalitesinin yüksek olduğunu iddia ediyor; ancak müşteriler ince ve kalitesiz malzeme kullandığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: cotton, polyester, spandex.",
+      "musteri_deneyimi": "Malzeme ince ve kalitesiz, soğuk havalarda uygun değil; Yorum 2, 6.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesinin düşük olduğunu belirtin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "good quality, soft and comfortable",
+      "musteri_deneyimi": "Ürün kalitesi çok düşük, dikişler kötü ve ince malzeme kullanılmış; Yorum 1, 3, 4.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesinin düşük olduğunu belirtin."
+    }
+  ]
+}

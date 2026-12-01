@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        5,
+        10,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        6,
+        7,
+        13
+      ],
+      "sayfa_iddiasi": "These Flannel Pajamas are sized big to allow 5% shrinkage."
+    }
+  ],
+  "ana_risk": "Sayfa, %100 pamuk iddiasında bulunuyor ancak müşteriler kumaşın kalitesinin düşük olduğunu ve ince olduğunu belirtiyor; ayrıca beden kalıbının beklenenden küçük olduğunu ifade ediyorlar.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Yorum 1, 2, 5: Kumaş kalitesi düşük, ince ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi yüksek, %100 pamuk' ifadesini ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "These Flannel Pajamas are sized big to allow 5% shrinkage.",
+      "musteri_deneyimi": "Yorum 3, 7, 13: Beden kalıbı beklenenden küçük; Yorum 4, 6: Beden çok büyük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi verin; 'Beden kalıbı normalden küçük, bir beden büyük almanız önerilir' ifadesini ekleyin."
+    }
+  ]
+}

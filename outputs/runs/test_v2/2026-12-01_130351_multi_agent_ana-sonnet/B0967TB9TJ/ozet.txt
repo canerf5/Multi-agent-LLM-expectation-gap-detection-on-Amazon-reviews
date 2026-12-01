@@ -1,0 +1,12 @@
+ASIN:         B0967TB9TJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 6, 1, 11 | sayfa iddiası: 'Elastic wasitband with drawstring for a adjustable fit.'
+ana_risk:     Sayfa "Elastic wasitband with drawstring for a adjustable fit." diyerek ayarlanabilir bir oturuş vaat ediyor, ancak müşteriler ürünün 1-2 beden küçük geldiğini ve paçaların kısa boylular için çok uzun olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ayarlanabilir oturuş ifadesinin yanına kalıp uyarısı ekle: "Kalıp dar; bir beden büyük almanız önerilir." ve beden tablosu koy.
+      sayfa: 'Elastic wasitband with drawstring for a adjustable fit.' | müşteri: Yorum 4, 6: Beden küçük geliyor, kalıp gerçek bedene uymuyor (1-2 beden küçük).
+  - [Beden/Kalıp | değiştir] Paça ifadesine boy uyarısı ekle: "Paçalar uzun geliyor, kısa boylular için uygun olmayabilir." ve beden tablosuna iç bacak boyu bilgisini ekle.
+      sayfa: 'Stretchy ankle cuffs for a sporty look and easy wear' | müşteri: Yorum 1, 11: Paçalar/boy çok uzun, ayak bileğine kadar iniyor, kısa boylular için uygun değil.

@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        9
+      ],
+      "sayfa_iddiasi": "Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm"
+    }
+  ],
+  "ana_risk": "Sayfa her çiftin 5–10 numara ayakkabıya hassas biçimde uyduğunu vaat ederken müşteriler çorapların çok dar/küçük olduğunu, ayağa ve topuğa geçmediğini ve çiftler arasında ölçü tutarsızlığı olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 7, 8, 10: çoraplar çok küçük/dar, ayak bileği ve topuktan geçmiyor; Yorum 6, 13: çiftler arasında ölçü tutarsız, bazı çiftler hiç giyilemiyor; Yorum 8: 8-9 numara ayağa uymuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Fit shoe sizes from 5 to 10' ifadesini kaldırıp kalıbın dar olduğunu, ağzın/ayak bileği bölümünün sıkı olduğunu, büyük ayaklar (ör. 8-9 numara) için uymayabileceğini ve çiftler arasında ölçü farkı olabileceğini belirten bir uyarı yaz; çorapların çocuk/küçük ayak ölçüsüne yakın olduğunu not et."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm",
+      "musteri_deneyimi": "Yorum 5, 9: çoraplar kalın değil, yün çorap için çok ince.",
+      "islem": "değiştir",
+      "duzeltme": "'Super Thick' ifadesini kaldır; çorapların orta/ince kalınlıkta olduğunu belirt ve kumaş kalınlığı bilgisini ekle."
+    }
+  ]
+}

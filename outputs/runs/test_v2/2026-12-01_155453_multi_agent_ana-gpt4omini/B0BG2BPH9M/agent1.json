@@ -1,0 +1,59 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "95% Polyester, 5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "made of superbly textured faux fur fabric, which is soft and warm",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Elastic cuffs and hemlines keep clothes from stretching, and better protection against cold winds.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "loose casual and fashionable shape, adapt to all kinds of body",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "pleasing form and roomy fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "looks great with your favorite leggings to go-to pair of denim pants",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "two drop-in hand pockets, this hoody keeps your hands warm on chilly days while providing storage space for your phone and keys",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "a hood offers further protection that could protect your head and ears in the cold",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "ideal for simple wear or layering",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "ideal for the spring, autumn, and winter seasons",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "appropriate for work, the office, a date, or a homecoming",
+      "iddia_turu": "genel"
+    }
+  ]
+}

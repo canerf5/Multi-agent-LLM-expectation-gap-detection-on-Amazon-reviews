@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün beden etiketine göre çok küçük geldiğini ve kalıbın dar olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ürün beden etiketine göre çok küçük geliyor (5T crop/yüksek paça gibi, 12-18 ay 9 aylık bebeğe küçük, 2T küçük); kalıp dar.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına kalıp uyarısı ekle: 'Kalıp dar ve beden etiketine göre küçük gelir; bir beden büyük almanız önerilir.' Ayrıca beden tablosuna ölçüleri ekle."
+    }
+  ]
+}

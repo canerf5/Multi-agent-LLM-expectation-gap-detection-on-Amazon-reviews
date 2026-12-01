@@ -1,0 +1,16 @@
+ASIN:         B0BBF1JG9R
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 7 | sayfa iddiası: 'Mens Casual Shorts Elastic Waist 7" Inseam with Drawstring Slim Fit Summer Pants with Pockets'
+  - Renk: yorum 1, 10 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 12, 14 | sayfa iddiası: 'This cool classic designed cotton cargo jersey shorts has seersucker linen like fabric while retaining its sturdiness and softness.'
+ana_risk:     Sayfa "7" Inseam" ve "Slim Fit" diyor, ancak müşteriler paçanın 7 inçten çok daha uzun (diz altı) ve kalıbın çok bol olduğunu bildiriyor; ayrıca renk konusunda sayfada bilgi yok ve kumaş "softness" vaadine rağmen sert ve pürüzlü bulunuyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Başlıktaki 7" Inseam ve Slim Fit ifadelerini gerçek ölçüyle düzelt veya kaldır; bedenin bol ve uzun geldiği notunu ekle, gerçek paça ve bel ölçülerini içeren beden tablosunu sayfaya koy.
+      sayfa: 'Mens Casual Shorts Elastic Waist 7" Inseam with Drawstring Slim Fit Summer Pants with Pockets' | müşteri: Yorum 4, 7: 7 inç paça iddiasına rağmen şort 9-10 inç gibi, diz altına inecek kadar uzun ve belirtilen bedene göre çok bol geliyor.
+  - [Renk | ekle] Her renk seçeneği için gerçek renk adını yaz, fotoğrafları doğal ışıkta çekilmiş gerçek ürün görüntüleriyle güncelle ve renk tonunun ekranda farklı görünebileceği notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 10: Renk fotoğraftakinden farklı geliyor; biri aşırı sarı, diğeri açık mavi yerine parlak neon mavi buldu.
+  - [Malzeme | değiştir] "softness" ifadesini kaldır; kumaşın dokusunu (keten benzeri, sert/pürüzlü hissedebilir) doğru şekilde tanımla ve ilk yıkamadan sonra yumuşadığına dair bir bilgi yoksa bunu yazma.
+      sayfa: 'This cool classic designed cotton cargo jersey shorts has seersucker linen like fabric while retaining its sturdiness and softness.' | müşteri: Yorum 12, 14: Kumaş çok sert ve pürüzlü, kaba keten gibi; yumuşaklık vaadi karşılanmıyor.

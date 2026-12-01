@@ -1,0 +1,13 @@
+ASIN:         B09DP6HDB7
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 5, 6, 10, 11 | sayfa iddiası: 'Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.'
+  - Beden/Kalıp: yorum 2, 4, 7, 9, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, kumaşın %95 pamuk ve %5 spandeks olduğunu iddia ediyor, ancak müşteriler kumaşın kalitesinin kötü olduğunu ve plastik gibi hissettirdiğini belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın kalitesinin düşük olduğunu belirtin; 'Kumaşın kalitesi kötü, plastik gibi hissediliyor.' ifadesini ekleyin.
+      sayfa: 'Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.' | müşteri: Yorum 1, 5, 6, 10, 11: Kumaşın kalitesi kötü, plastik gibi hissediliyor.
+  - [Beden/Kalıp | ekle] Bedenlerin küçük olduğu ve beklenenden dar geldiği bilgisini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4, 7, 9, 12: Bedenler çok küçük, beklenenden dar.

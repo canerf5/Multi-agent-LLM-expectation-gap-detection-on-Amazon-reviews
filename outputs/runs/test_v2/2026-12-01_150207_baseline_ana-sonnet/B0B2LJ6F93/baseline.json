@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "This long maxi dress is versatile for all ages and body types"
+    }
+  ],
+  "ana_risk": "Sayfa elbisenin tüm yaş ve vücut tiplerine uyduğunu vaat ederken müşteriler elbisenin beden etiketinden çok daha küçük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This long maxi dress is versatile for all ages and body types",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Elbise 2 beden küçük geliyor; 2X sipariş edilen elbise 12 beden bir kıza zor oldu.",
+      "islem": "değiştir",
+      "duzeltme": "'Tüm vücut tiplerine uygun' ifadesini kaldırıp kalıbın küçük olduğunu belirt; 'kalıp küçük geliyor, 2 beden büyük almanız önerilir' notu ve ölçü tablosu ekle."
+    }
+  ]
+}

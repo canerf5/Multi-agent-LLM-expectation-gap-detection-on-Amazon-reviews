@@ -1,0 +1,16 @@
+ASIN:         B0BFQC247F
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 8, 9, 11 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 7, 12, 15 | sayfa iddiası: 'Padded wiht high-density memory foam and cushioning EVA insole.'
+  - Dayanıklılık: yorum 4, 10, 13 | sayfa iddiası: 'The durable rubber outsole with anti-skid traction preventing slips and falls.'
+ana_risk:     Sayfa yüksek yoğunluklu memory foam ve yastıklamalı EVA tabanlık vaat ederken müşteriler tabanda destek ve yastıklama olmadığını, zemini hissettiklerini söylüyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp dardır, 13-14 numara için küçük gelebilir; bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 8, 9, 11: Terlik dar ve küçük geliyor, ayak sığmıyor (13-14 numara küçük geliyor, kalıp beklenenden sıkı).
+  - [Malzeme | değiştir] Yüksek yoğunluklu memory foam ve yastıklamalı EVA tabanlık ifadesini kaldırıp gerçek taban yapısını yaz; tabanın ince olduğunu ve sınırlı topuk desteği sunduğunu belirt.
+      sayfa: 'Padded wiht high-density memory foam and cushioning EVA insole.' | müşteri: Yorum 3, 7, 12, 15: Tabanda destek ve yastıklama yok, zemin hissediliyor, topuk desteği yok, rahatsız.
+  - [Dayanıklılık | değiştir] 'Durable' ifadesini yalnızca kauçuk tabanla sınırla; dikiş ve şeklin kısa sürede bozulabileceğine dair bakım ve kullanım notu ekle.
+      sayfa: 'The durable rubber outsole with anti-skid traction preventing slips and falls.' | müşteri: Yorum 4, 10, 13: Kısa sürede dağılıyor, dikişler sökülüyor, şekil bozuluyor ve esniyor.

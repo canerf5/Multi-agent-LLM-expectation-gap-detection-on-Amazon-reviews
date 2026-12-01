@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Womens Satin Dresses Size is different from the normal size, Please refer our size information."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "100% Polyester with Glitter Yarns, Soft woven satin fabric, similar to the silk feel."
+    }
+  ],
+  "ana_risk": "Sayfa, bedenin normalden farklı olduğunu belirtiyor ancak müşteriler ürünün çok küçük geldiğini söylüyor; ayrıca sayfa, kumaşın şeffaf olduğunu belirtmiyor, oysa yorumda bu sorun dile getiriliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Womens Satin Dresses Size is different from the normal size, Please refer our size information.",
+      "musteri_deneyimi": "Yorum 2, 3: Ürün çok küçük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenin normalden küçük olduğunu belirtin; 'Kalıp dar, bir beden büyük almanız önerilir.' ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Polyester with Glitter Yarns, Soft woven satin fabric, similar to the silk feel.",
+      "musteri_deneyimi": "Yorum 1: Kumaş çok ince ve şeffaf.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın şeffaf olduğunu belirtin; 'Kumaş ince ve şeffaf, dikkatli giyinilmesi önerilir.' ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "365 DAY GUARANTEE"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6,
+        10
+      ],
+      "sayfa_iddiasi": "The thick padding soles make them very cushiony to walk in"
+    }
+  ],
+  "ana_risk": "Sayfa \"365 DAY GUARANTEE\" vaat ederken müşteriler terliklerin bir hafta ile bir ay içinde dikişlerinden söküldüğünü ve yırtıldığını, tabanların ise \"very cushiony\" ifadesine rağmen taş gibi sert olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "365 DAY GUARANTEE",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5, 7, 8, 11, 12, 13: Terlikler bir hafta ile bir ay içinde dikişlerinden sökülüyor, yırtılıyor veya delik açılıyor; gülen yüz kısmı ve taban dikişleri ayrılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Garanti ifadesinin yanına kapsamı açıkça yaz: dikiş sökülmesi, yırtılma ve taban ayrılması durumunda değişim veya iade yapıldığını belirt; ayrıca dikişlerin yoğun kullanımda ayrılabildiğini ve bu durumda garanti başvurusunun nasıl yapılacağını ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "The thick padding soles make them very cushiony to walk in",
+      "musteri_deneyimi": "Yorum 6, 10: Tabanlar taş gibi sert ve rahat değil; açıklamadaki yumuşak ve pelüş ifadesiyle uyuşmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Very cushiony\" ifadesini kaldırıp taban için gerçekçi bir tanım yaz (ör. taban sert/sağlam yapıdadır, yumuşaklık sadece iç astardadır) ve taban malzemesinin sertliğini açıkça belirt."
+    }
+  ]
+}

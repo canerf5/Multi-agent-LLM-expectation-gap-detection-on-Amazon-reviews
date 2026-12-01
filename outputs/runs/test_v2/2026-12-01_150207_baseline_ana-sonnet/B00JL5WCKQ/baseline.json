@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "This means that no matter what path you take, Dunham fits."
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca genel bir uyum vaadi veriyor (\"Dunham fits\") ve kalıp uyarısı içermiyor; müşteriler ayakkabının 2-3 beden kadar büyük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This means that no matter what path you take, Dunham fits.",
+      "musteri_deneyimi": "Yorum 2, 6, 8: Ayakkabı çok büyük/uzun geliyor (2-3 beden büyük, 'enormous', 'about 2 sizes too long'); birden fazla beden denenip iade edilmiş.",
+      "islem": "değiştir",
+      "duzeltme": "Genel 'Dunham fits' uyum vaadini kaldırıp yerine kalıp notu yaz: 'Bu model bazı müşterilerce büyük bulunmuştur; normal ölçünüzden daha küçük beden seçmeniz veya mağazada denemeniz önerilir.' Ayrıca ayak uzunluğuna göre beden tablosu ekle."
+    }
+  ]
+}

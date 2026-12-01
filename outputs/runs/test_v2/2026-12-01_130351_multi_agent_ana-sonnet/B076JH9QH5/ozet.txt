@@ -1,0 +1,10 @@
+ASIN:         B076JH9QH5
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 3, 4 | sayfa iddiası: 'Sumptuous Thick Lambswool Inner with Wool Cuff for Warmth and Comfort'
+ana_risk:     Sayfa iç astarın ve manşetin kalın kuzu yünü olduğunu vaat ederken müşteriler bunların sentetik, plastik gibi yapay malzeme olduğunu yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] İç astar ve manşet için gerçek kuzu yünü ifadesini kaldırıp gerçek malzeme içeriğini yaz (örn. sentetik astar/manşet ise bunu belirt) ve malzeme bileşimi bilgisini ekle.
+      sayfa: 'Sumptuous Thick Lambswool Inner with Wool Cuff for Warmth and Comfort' | müşteri: Yorum 2, 3, 4: İç astar ve manşet gerçek kuzu yünü/koyun postu değil, sentetik ve plastik gibi yapay malzeme.

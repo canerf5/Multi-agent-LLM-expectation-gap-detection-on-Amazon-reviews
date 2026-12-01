@@ -1,0 +1,10 @@
+ASIN:         B00LK1BB10
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Extra Long - 40"-42"'
+ana_risk:     Sayfa "Extra Long - 40"-42"" uzunluk vaat ederken, müşteriler (özellikle 5'10 boyundaki) etekin boylarına göre kısa geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Extra Long" ifadesini kaldırıp uzunluğun belden itibaren 40"-42" olduğunu belirt ve uzun boylu müşteriler (ör. 5'10) için kısa kalabileceği notunu ekle; modelin boyunu ve etek boyunu gösteren görsel/ölçü tablosu ekle.
+      sayfa: 'Extra Long - 40"-42"' | müşteri: Yorum 1, 2: Etek boy için kısa geliyor; 5'10 boyundaki müşteri çok kısa buldu.

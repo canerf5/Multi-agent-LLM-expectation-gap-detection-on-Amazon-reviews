@@ -1,0 +1,13 @@
+ASIN:         B003BNZ472
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden ve kalıp uyumu hakkında bilgi vermiyor; müşteriler yanlış beden ve rahatsızlık sorunları yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Bedenlerin tutarsızlığı hakkında bilgi ekleyin; örneğin, 'Bedenler standart ölçülerden farklılık gösterebilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Bedenler tutarsız, 36 beden 34 veya 32 gibi geliyor.
+  - [Kalite | ekle] Kullanıcıların rahatlık deneyimlerini artırmak için 'Bandın boyutu normalden küçük olabilir; rahat bir oturuş için bir beden büyük almanız önerilir.' ifadesini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: Bandın boyutu normalden küçük, arka kısımdaki kancalar cilde batıyor.

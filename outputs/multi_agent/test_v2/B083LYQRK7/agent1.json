@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "made of textile upper, breathable and quick drying",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Adjustable straps for a comfortable, secure fit, easy on and off",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "grooves on the footbed and outsole for increased traction and anti-slip",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "MD midsole and rubber outsole features lightweight and flexible",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "this athletic beach sandals for men are all about comfort and functionality",
+      "iddia_turu": "genel"
+    }
+  ]
+}

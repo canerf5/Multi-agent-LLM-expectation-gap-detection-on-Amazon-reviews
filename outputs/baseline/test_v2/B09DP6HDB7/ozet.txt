@@ -1,0 +1,16 @@
+ASIN:         B09DP6HDB7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 9, 12 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 5, 6 | sayfa iddiası: '95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.'
+  - Kalite: yorum 3, 4, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, %95 pamuk iddiasında bulunuyor ancak müşteriler kumaşın kalitesiz ve sentetik olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'normal bedeninizden bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 9, 12: Çok küçük geliyor.
+  - [Malzeme | değiştir] Kumaşın içeriği hakkında daha net bilgi verin; 'kumaşın %95 pamuk olduğu belirtiliyor ancak bazı kullanıcılar sentetik hissettiğini belirtiyor' notu ekleyin.
+      sayfa: '95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.' | müşteri: Yorum 1, 5, 6: Kumaş kalitesi kötü, sentetik gibi hissediliyor.
+  - [Kalite | ekle] Ürünün kalitesi hakkında daha net bilgi verin; 'bazı kullanıcılar kalitenin beklenenden düşük olduğunu belirtiyor' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 11: Kalite düşük, bekleneni karşılamıyor.

@@ -1,0 +1,10 @@
+ASIN:         B079VWRQRQ
+gap_var:      Evet
+gap_tipleri:  Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 1, 2, 3, 4, 5, 6, 7, 9, 10, 11 | sayfa iddiası: 'Sequins flip for toddler sizes'
+ana_risk:     Sayfa payetlerin çevrilebildiğini (flip) vaat ederken müşteriler payetlerin çevrilmediğini, sabit dikilmiş sıradan payet olduğunu bildiriyor.
+öneriler:
+  - [Görsel | kaldır] 'Sequins flip for toddler sizes' ifadesini sayfadan kaldır; payetlerin sabit dikilmiş olduğunu ve çevrilemediğini belirt, ürün görsellerinden ve videolardan payetlerin renk değiştirdiği izlenimi veren kareleri çıkar.
+      sayfa: 'Sequins flip for toddler sizes' | müşteri: Yorum 1-7, 9-11: Payetler çevrilmiyor, sabit dikilmiş sıradan payet olarak geliyor.

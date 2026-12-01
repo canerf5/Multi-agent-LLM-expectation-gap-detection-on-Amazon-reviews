@@ -1,0 +1,19 @@
+ASIN:         B0758DSN3T
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 8 | sayfa iddiası: 'If your size is just somewhere between two yards, the greater one will be more suitable for you'
+  - Renk: yorum 1, 6 | sayfa iddiası: 'Wine'
+  - Malzeme: yorum 7, 9 | sayfa iddiası: 'Fully lined to keep warm and comfort, slim fit and lightweight fashion vest for women'
+  - Kalite: yorum 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa başlıkta 'Wine' rengini vaat ederken müşteriler ürünün şarap rengi değil parlak kırmızı geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıbın göğüs bölgesinde dar olduğunu belirt ve 'Göğüs ölçüsü geniş olanlar ile ara bedende olanlar için bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'If your size is just somewhere between two yards, the greater one will be more suitable for you' | müşteri: Yorum 3, 5, 8: Göğüs bölgesi dar geliyor, fermuar kapanmıyor ve daha büyük beden alınması gerektiği belirtiliyor.
+  - [Renk | değiştir] Başlıktaki 'Wine' ifadesini gerçek ürün rengine (parlak kırmızı) göre düzelt ve ürün görsellerini gerçek renkle değiştir.
+      sayfa: 'Wine' | müşteri: Yorum 1, 6: Renk yanlış geldi; ürün şarap rengi değil, parlak kırmızı.
+  - [Malzeme | değiştir] 'Keep warm' vurgusunu kaldır; kumaşın ince olduğunu, kışlık tek başına kullanımdan çok katmanlı kullanıma uygun olduğunu belirt ve kumaş kalınlığı bilgisini ekle.
+      sayfa: 'Fully lined to keep warm and comfort, slim fit and lightweight fashion vest for women' | müşteri: Yorum 7, 9: Kumaş çok ince, ışığa tutulunca içi görünüyor.
+  - [Kalite | ekle] Sayfaya dikiş ve kenar işçiliğinin ekonomik segmentte olduğunu, dikişlerde sarkan iplik veya sökülme görülebildiğini belirten bir not ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4: Dikiş iplikleri sarkıyor ya da eksik, koltuk altı kumaşı sökülüyor.

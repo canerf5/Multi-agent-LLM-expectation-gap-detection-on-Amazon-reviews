@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "If you like loose fit/relaxed fit, please buy one size up.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "these cargo shorts are made from pure cotton twill fabric. You can wear these shorts to do any exercise and outdoor activities, they are very breathable and wearproof.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "We pay attention to detail on every garment, including easy care wrinkle resistant fabrics, roomy pockets & sturdy zippers & buttons.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

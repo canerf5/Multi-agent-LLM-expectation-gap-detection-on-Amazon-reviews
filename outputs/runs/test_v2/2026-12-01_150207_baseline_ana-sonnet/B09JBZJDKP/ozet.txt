@@ -1,0 +1,10 @@
+ASIN:         B09JBZJDKP
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3, 4, 13, 15 | sayfa iddiası: 'Material: 100% High Quality Polyester, this blazer is made of soft velvet fabric which lets you gentle and unique'
+ana_risk:     Sayfa "Material: 100% High Quality Polyester, this blazer is made of soft velvet fabric which lets you gentle and unique" diyerek yüksek kalite ve yumuşak kadife vaat ediyor, ancak müşteriler kumaşı ucuz, ince, dökümsüz ve yapısız (tişört/velur gibi, plastik parlaklıkta) buluyor.
+öneriler:
+  - [Malzeme | değiştir] "High Quality" ifadesini kaldırın; kumaşı hafif ve ince dokulu, yapısız (astarsız sert ara katman olmayan) bir polyester kadife olarak tanımlayın, kumaş kalınlığı/ağırlığı bilgisini ve kumaşın yakın çekim fotoğrafını ekleyin.
+      sayfa: 'Material: 100% High Quality Polyester, this blazer is made of soft velvet fabric which lets you gentle and unique' | müşteri: Yorum 1, 3, 4: kumaş ucuz görünüyor ve ucuz hissettiriyor; Yorum 2, 13: kumaş çok ince ve hafif, tişört gibi; Yorum 15: ceket yapısız, velur gibi ve plastik parlaklığı var.

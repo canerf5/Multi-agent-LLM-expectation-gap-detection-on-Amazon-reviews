@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        8,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        7,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "Padded wiht high-density memory foam and cushioning EVA insole."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "The durable rubber outsole with anti-skid traction preventing slips and falls."
+    }
+  ],
+  "ana_risk": "Sayfa yüksek yoğunluklu memory foam ve yastıklamalı EVA tabanlık vaat ederken müşteriler tabanda destek ve yastıklama olmadığını, zemini hissettiklerini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 8, 9, 11: Terlik dar ve küçük geliyor, ayak sığmıyor (13-14 numara küçük geliyor, kalıp beklenenden sıkı).",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp dardır, 13-14 numara için küçük gelebilir; bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Padded wiht high-density memory foam and cushioning EVA insole.",
+      "musteri_deneyimi": "Yorum 3, 7, 12, 15: Tabanda destek ve yastıklama yok, zemin hissediliyor, topuk desteği yok, rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Yüksek yoğunluklu memory foam ve yastıklamalı EVA tabanlık ifadesini kaldırıp gerçek taban yapısını yaz; tabanın ince olduğunu ve sınırlı topuk desteği sunduğunu belirt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "The durable rubber outsole with anti-skid traction preventing slips and falls.",
+      "musteri_deneyimi": "Yorum 4, 10, 13: Kısa sürede dağılıyor, dikişler sökülüyor, şekil bozuluyor ve esniyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Durable' ifadesini yalnızca kauçuk tabanla sınırla; dikiş ve şeklin kısa sürede bozulabileceğine dair bakım ve kullanım notu ekle."
+    }
+  ]
+}

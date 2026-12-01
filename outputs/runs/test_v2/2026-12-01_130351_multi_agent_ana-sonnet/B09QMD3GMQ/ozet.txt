@@ -1,0 +1,10 @@
+ASIN:         B09QMD3GMQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 9, 13 | sayfa iddiası: '3/4 oversized sleeves，elastic waist with a belt，high slit to lined，maxi length，loose fit'
+ana_risk:     Sayfa 'loose fit' ve 'elastic waist with a belt' diyor; müşteriler ise kalıbın kutu gibi olduğunu, belde fazla kumaşın toplanıp hacim yaptığını ve elbisenin şekilsiz durduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'loose fit' ifadesini somutlaştır: 'Kalıp bol ve kutu gibidir; belde kumaş toplanıp hacim yapabilir, vücut hattını belirgin göstermez.' Belin lastik ve kemerle nasıl durduğunu gösteren bir beden üstü fotoğraf ekle.
+      sayfa: '3/4 oversized sleeves，elastic waist with a belt，high slit to lined，maxi length，loose fit' | müşteri: Yorum 9, 13: Kalıp kutu gibi, belde fazla kumaş toplanıp hacim yapıyor ve elbise şekilsiz gösteriyor.

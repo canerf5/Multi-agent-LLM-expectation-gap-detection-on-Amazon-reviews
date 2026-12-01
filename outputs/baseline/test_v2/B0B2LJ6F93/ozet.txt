@@ -1,0 +1,13 @@
+ASIN:         B0B2LJ6F93
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'This summer dress for women is made of lightweight, soft and breathable cotton fabric, more cool and comfortable for hot summer and humid days.'
+ana_risk:     Beden ile ilgili bir iddia yok, ancak müşteriler ürünün kalıbının küçük olduğunu belirtiyor; kumaşın ince olduğunu da şikayet ediyorlar.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Beden küçük geliyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi ver; 'Kumaş ince, dikkatli yıkanması önerilir.'
+      sayfa: 'This summer dress for women is made of lightweight, soft and breathable cotton fabric, more cool and comfortable for hot summer and humid days.' | müşteri: Yorum 2, 3: Kumaş ince ve kalitesiz görünüyor.

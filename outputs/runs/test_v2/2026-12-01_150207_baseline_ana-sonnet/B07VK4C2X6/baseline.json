@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "non-wired elastic stretch underband provide good support"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        11,
+        6,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa elastik alt bandın iyi destek sağladığını söylüyor, ancak müşteriler sütyenin hiç destek vermediğini bildiriyor; ayrıca sayfada beden/kalıp konusunda bilgi yok ve müşteriler normal bedenlerinde sütyeni ya çok büyük ya da çok küçük buluyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "non-wired elastic stretch underband provide good support",
+      "musteri_deneyimi": "Yorum 1, 7, 13, 15: Sütyen destek vermiyor, çok gevşek ve yumuşak; pijama üstü gibi kullanılıyor, fotoğraftaki görünümü vermiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'provide good support' ifadesini kaldırıp yerine telsiz ve dolgusuz yapıda hafif destek sunduğunu, yumuşak ve esnek kumaşından dolayı rahatlık odaklı olduğunu belirten bir ifade yaz; güçlü destek arayanlar için uygun olmayabileceğini ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4, 11: Normal bedende kap ve/veya bant 2 beden kadar büyük geliyor. Yorum 6, 8, 10: Bant ve kaplar çok küçük geliyor, etiket bedenine uymuyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya bant ve kap ölçülerini içeren detaylı beden tablosu ekle; kalıp konusunda müşteri geri bildirimlerinin tutarsız olduğunu (bazılarında büyük, bazılarında küçük geldiğini) belirten bir not ve ölçü alarak beden seçme uyarısı koy."
+    }
+  ]
+}

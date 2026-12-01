@@ -1,0 +1,56 @@
+{
+  "tag": "agent2:B0BHZMK2CY",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 3038,
+    "output_tokens": 164,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.0005541,
+  "sure_sn": 2.819,
+  "created": "2026-12-01T14:17:25+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] See Through - Not compression — Thin and see through! whoever said these where compression pants, have no idea what that means! That is the problem with trying to buy clothes on Amazon. You can read a description and the reviews and hope the product matches. Not here. I actually took a picture of these near the lamp to illustrate that you can see the light or anything else for that matter!\n\n2) [1★] If these were sized better they'd be great — If these were sized better they'd be great. I had to squeeze into them and they definitely aren't appropriately sized as listed. The material seems well & all.\n\n3) [2★] Second Pair — Loved the first pair and glad I got them. UPDATE I ordered a second pair and they are much shorter. The picture shows how the first pair fit, but the second pair is way shorter and keeps sliding back up to the knee. I have lymph-edema in my right leg and have to use compression wraps and I use these capri pants to protect my other leg from the velcro of the wraps. The full length are too tight at the ankle to cover the wraps so I have to use the capri, but the newer ones are way shorter and barely cover the top part of the wrap. It allows for other clothes to slide on easily over the capri. When I got the first pair you could easily see they were the proper capri length as shown in the product picture, but the new ones, when I took them out of the bag, I almost started crying. I could see they were not the same length s they looked like the knee length and that is how they feel. I am constantly pulling down on the legs to keep them from creeping up. It feels like the material might have changed a little bit. The new pair feels like it doesn't want to slide freely like the old ones did and do. The new ones, when you walk, want to cling at the inner thighs and not be smooth/slippery. Not quite as glossy. Definately a change and not for the better. I need to remove a couple of stars. Downgrading from 5 to 3. We'll see how the second pair wear and see if washing and wear help with the length and feeling of the fabric. It feels brushed, not silky now. I'll probably order one more pair later to see if this pair is just a bad one and will update if there are changes. :( UPDATE: Definitely not the same material as the first pair. One of the things that was great when they were made from the glossy shiny material is that I used them for pajama bottoms and they would slide on the sheets, allowing me to turn over easily. The new ones don't and they just cling/stick to the sheet/bed making it difficult to turn over. I can't stand the shorter legs constantly creeping up. I need to find a different manufacturer that makes this type of capri, but with the material from the first pair. I think when manufacturers change things like this, they should mention it so the consumer knows that he isn't getting what he bought the first time. I took away another star and will not be buying these any more. Too expensive to take the risk. The first pair it didn't mention tricot, now it does and that is where the brushed finish is coming from. To say I am disappointed is an understatement. I am crushed.\n\n4) [2★] Not good for exercise — the material was not smooth and made noise when you walked. You could feel the threat count. I returned mine\n\n5) [1★] too small — these run waaaaaaay small and whe you do finally get them on. they bunch at the knee. suckiest pair of capries I have ever purchased.\n\n6) [1★] description says it helps as compression pants... ... — description says it helps as compression pants...they dont. material is too thin. as others have mentioned the waist is way too big. had to return them.\n\n7) [2★] No Thank You — Thought there would be some compression, shiny and shows cellulite bumps. They state compression in title of product...none\n\n8) [2★] Sent back — I sent these back because the sizing was weird and they just didn't feel all that comfortable once I tried them on. I have other compression shorts/pants that I prefer more.\n\n9) [2★] Two Stars — The cut does not fit as snug at it should.\n\n10) [1★] One Star — too big was unabale to use them. still in pkg\n\n11) [2★] Two Stars — Fits nice and snug until you get to the knee. Knee is baggy and loose.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Bedenleri çok küçük veya yanlış ölçüde geliyor.",
+        "yorum_numaralari": [
+          2,
+          5,
+          6,
+          8,
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş ince ve kalitesiz, beklenen özellikleri taşımıyor.",
+        "yorum_numaralari": [
+          1,
+          4,
+          7,
+          9,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Görsel",
+        "ozet": "Ürün görseldeki gibi değil, beklenen görünümde değil.",
+        "yorum_numaralari": [
+          3
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

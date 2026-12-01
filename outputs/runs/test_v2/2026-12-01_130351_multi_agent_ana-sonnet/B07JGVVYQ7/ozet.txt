@@ -1,0 +1,10 @@
+ASIN:         B07JGVVYQ7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'casual and standard fit ideal for hot or cold seasons.'
+ana_risk:     Sayfa 'casual and standard fit ideal for hot or cold seasons.' diyerek standart kalıp vaat ediyor, ancak müşteriler ürünün beklenenden bir veya birkaç beden büyük ve çok geniş geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Standard fit' ifadesini kaldırıp yerine 'Kalıp büyük geliyor; bir beden küçük almanız önerilir' uyarısını yaz ve bu uyarıyı beden tablosunun yanında da göster.
+      sayfa: 'casual and standard fit ideal for hot or cold seasons.' | müşteri: Yorum 1, 2, 4: Ürün beklenenden büyük geliyor, kalıp bir veya birkaç beden büyük, çok geniş ve bedene uymuyor.

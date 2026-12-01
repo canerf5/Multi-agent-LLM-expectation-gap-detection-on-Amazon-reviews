@@ -1,0 +1,13 @@
+ASIN:         B082HHK2D8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 5, 6, 8 | sayfa iddiası: 'The elastic waistband provides you a comfortable fit and holds up waist area well.'
+  - Görsel: yorum 1, 4 | sayfa iddiası: "They're not real jeans but looks exactly like a pair of skinny jeans."
+ana_risk:     Beden ve görünüm iddiaları var, ancak müşteriler ürünün kalıbının ve görünümünün beklentileri karşılamadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu daha net ve detaylı hale getir; kalıp hakkında 'normalden küçük' uyarısı ekle.
+      sayfa: 'The elastic waistband provides you a comfortable fit and holds up waist area well.' | müşteri: Yorum 2, 4, 5, 6, 8: Bedenler küçük, kalıp uyumsuz.
+  - [Görsel | değiştir] Ürün açıklamasında görünümün yanıltıcı olabileceğine dair uyarı ekle.
+      sayfa: "They're not real jeans but looks exactly like a pair of skinny jeans." | müşteri: Yorum 1, 4: Ürün görünümü jeans gibi değil.

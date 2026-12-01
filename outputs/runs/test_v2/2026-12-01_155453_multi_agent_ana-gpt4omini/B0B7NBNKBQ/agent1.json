@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Thermoplastic Elastomers sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "The walking shoes soles are designed according to the foot lines and perfectly fit the feet, giving you cozy wearing experience.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "The hollow and curved EVA + MD outsole is versatile, which can provide stable support and best shock absorption for sports.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "The upper and inner lining material allows your feet to breathe freely when running or walking.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "It is soft and protective and can cushion your every step.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Fashion and Unique Design, it is your ideal choice to match any occasion: casual, walking, indoor, outdoor, basketball playing, workout, the streets and so on.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "This pair of men's fashionable sneakers are suitable for walking, running, exercise, nursing, sports, jogging, fitness, tennis, cycling, hiking, school, office",
+      "iddia_turu": "genel"
+    }
+  ]
+}

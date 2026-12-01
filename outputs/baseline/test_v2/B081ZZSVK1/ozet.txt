@@ -1,0 +1,13 @@
+ASIN:         B081ZZSVK1
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4 | sayfa iddiası: 'Please check if the size of the boot cover fits your boots'
+  - Kalite: yorum 2, 5, 6 | sayfa iddiası: 'Made of high quality non-woven fabric - waterproof and durable.'
+ana_risk:     Ürün, 'boot cover fits your boots' iddiasıyla sunulmuşken, müşteriler ürünün küçük olduğunu ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında, 'Kadın botları için uygun, erkek botları için uygun olmayabilir' notu ekleyin.
+      sayfa: 'Please check if the size of the boot cover fits your boots' | müşteri: Yorum 1, 3, 4: Küçük, erkek botlarına uymuyor.
+  - [Kalite | değiştir] Ürün açıklamasında, 'Ürün kalitesi ile ilgili dikkatli olun; bazı kullanıcılar kalite sorunları bildirmiştir' notu ekleyin.
+      sayfa: 'Made of high quality non-woven fabric - waterproof and durable.' | müşteri: Yorum 2, 5, 6: Kalite düşük, ürün hasarlı geldi.

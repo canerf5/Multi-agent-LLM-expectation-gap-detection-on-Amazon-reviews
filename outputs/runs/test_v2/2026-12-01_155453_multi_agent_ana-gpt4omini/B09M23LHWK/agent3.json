@@ -1,0 +1,76 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık",
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6,
+        11
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada 100% Leather iddiası var, ancak müşteriler kullanılan malzemenin kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Yorum 6, 11: Kullanılan malzeme kalitesiz ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'kalitesiz malzeme' ifadesini kaldırın."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3, 7: Ürün birkaç gün içinde parçalandı.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün dayanıklılığı hakkında bilgi ekleyin; 'Ürün birkaç gün içinde parçalanabilir' uyarısını ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 12: Ayakkabılar çok küçük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbı hakkında bilgi ekleyin; 'Ayakkabılar normalden küçük kalabilir' uyarısını ekleyin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 8, 10: Gelen ürün, sipariş edilenle aynı değil.",
+      "islem": "ekle",
+      "duzeltme": "Görselin gerçek ürünü yansıtması gerektiği hakkında bilgi ekleyin; 'Görseldeki ürün ile gelen ürün arasında farklılık olabilir' uyarısını ekleyin."
+    }
+  ]
+}

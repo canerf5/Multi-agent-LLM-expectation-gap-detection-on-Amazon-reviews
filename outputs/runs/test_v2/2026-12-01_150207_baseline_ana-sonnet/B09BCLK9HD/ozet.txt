@@ -1,0 +1,13 @@
+ASIN:         B09BCLK9HD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5 | sayfa iddiası: 'Open boot design: With widened top and back opening, these designs prevent the shaft from slipping down'
+  - Dayanıklılık: yorum 6, 8 | sayfa iddiası: 'TPR outsole brings good wear resistance and durability'
+ana_risk:     Sayfa "these designs prevent the shaft from slipping down" diye vaat ederken müşteriler konçun diz üstünde durmadığını, aşağı kayıp katlandığını bildiriyor; ayrıca "TPR outsole brings good wear resistance and durability" iddiasına rağmen topuk ilk giyişte kopuyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "prevent the shaft from slipping down" ifadesini kaldır; yerine konçun yürürken aşağı kayabileceği, üst kısmın katlanabileceği ve kalın uyluklarda diz hizasında kalabileceği notunu ekle.
+      sayfa: 'Open boot design: With widened top and back opening, these designs prevent the shaft from slipping down' | müşteri: Yorum 1, 2, 5: Çizmeler diz üstünde durmuyor, yürürken aşağı kayıyor ve üst kısım katlanıyor; yorum 1'de dizde bitiyor, kalın uyluklarda yüksek gelmiyor.
+  - [Dayanıklılık | kaldır] "good wear resistance and durability" ifadesini sayfadan kaldır; topuğun yoğun veya uzun süreli kullanımda dayanıklılığına dair garanti verilmeyen, hafif kullanıma uygun olduğunu belirten bir not ekle.
+      sayfa: 'TPR outsole brings good wear resistance and durability' | müşteri: Yorum 6, 8: Topuk ucu ilk giyişte koptu, bir saat giyimden sonra topuk kırıldı.

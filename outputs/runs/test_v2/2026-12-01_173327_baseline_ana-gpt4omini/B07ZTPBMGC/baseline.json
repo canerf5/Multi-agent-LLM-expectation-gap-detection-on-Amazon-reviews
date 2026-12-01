@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "YOUR NEW FAVORITE WOMEN'S SNEAKERS: Super soft and fashion-frayed slip-on, Malibu is made with nautral materials, making womens shoes very light and comfortable."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        9,
+        10,
+        11,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        9,
+        15
+      ],
+      "sayfa_iddiasi": "The innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün rahat ve destekleyici olduğu iddiasında bulunuyor; ancak müşteriler, ayakkabıların destekleyici olmadığını ve kalitesiz malzemeden yapıldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "YOUR NEW FAVORITE WOMEN'S SNEAKERS: Super soft and fashion-frayed slip-on, Malibu is made with nautral materials, making womens shoes very light and comfortable.",
+      "musteri_deneyimi": "Yorum 1, 7: Ayakkabılar çok geniş ve küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp geniş; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 9, 10, 11, 13, 14: Malzeme kalitesiz ve destekleyici değil.",
+      "islem": "ekle",
+      "duzeltme": "Kullanılan malzeme kalitesini artırın ve daha iyi destek sağlayacak bir iç taban ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "The innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.",
+      "musteri_deneyimi": "Yorum 2, 9, 15: Kalite düşük, ayakkabılar kısa sürede bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesini artırın ve dayanıklılık testleri yapıldığını belirtin."
+    }
+  ]
+}

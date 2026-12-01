@@ -1,0 +1,10 @@
+ASIN:         B07ZZZJD7J
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 5, 6 | sayfa iddiası: "Men's sizing."
+ana_risk:     Men's sizing iddiası var, ancak 5 farklı yorum ayakkabıların çok dar ve küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Bedeninizi bir beden büyük almanız önerilir.' ifadesi eklenecek.
+      sayfa: "Men's sizing." | müşteri: Yorum 2, 3, 4, 5, 6: Çok dar ve küçük geliyor.

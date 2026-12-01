@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Because of the different measurement methods, the data will have a deviation about 1-3cm, The size char is only reference."
+    }
+  ],
+  "ana_risk": "Sayfa beden tablosunun yalnızca referans olduğunu ve 1-3cm sapma olabileceğini söylüyor, ancak müşteriler elbisenin kızlarına uymadığını, hatta 3 beden büyük sipariş edilmesine rağmen küçük geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Because of the different measurement methods, the data will have a deviation about 1-3cm, The size char is only reference.",
+      "musteri_deneyimi": "Yorum 2: 3 beden büyük sipariş verilmesine rağmen elbise çok küçük geldi. Yorum 3: elbise kızına uymadı, fotoğraftan neyin uyacağını anlamak imkansızdı.",
+      "islem": "değiştir",
+      "duzeltme": "Belirsiz 'size chart is only reference' ifadesini değiştir: beden tablosunun yanına 'Bazı müşteriler elbisenin küçük geldiğini, hatta 3 beden büyük sipariş etmelerine rağmen uymadığını bildirdi; bu nedenle standart beden yerine bust, waist, hips ve boy ölçülerinizi vererek ücretsiz özel ölçü (custom made) sipariş etmeniz önerilir' notunu ekle."
+    }
+  ]
+}

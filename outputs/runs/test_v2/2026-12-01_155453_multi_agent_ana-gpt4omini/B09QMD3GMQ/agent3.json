@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        15
+      ],
+      "sayfa_iddiasi": "Size：S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18), XXL=US(20-22)"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        10,
+        14
+      ],
+      "sayfa_iddiasi": "shell - 100% polyester， lining - 96% polyester + 4% spandex"
+    }
+  ],
+  "ana_risk": "Beden kalıbı ile ilgili somut iddialar var, ancak bazı müşteriler ürünün çok küçük veya büyük geldiğini belirtiyor; ayrıca kumaş kalitesi ile ilgili de şikayetler mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size：S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18), XXL=US(20-22)",
+      "musteri_deneyimi": "Yorum 4, 15: Çok küçük geldi",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının daha doğru bir şekilde belirtildiği bir not ekleyin; 'Beden kalıbı normalden küçük, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "shell - 100% polyester， lining - 96% polyester + 4% spandex",
+      "musteri_deneyimi": "Yorum 3, 10, 14: Kumaş kalitesiz ve ince",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş ince ve hafif, yaz ayları için idealdir.'"
+    }
+  ]
+}

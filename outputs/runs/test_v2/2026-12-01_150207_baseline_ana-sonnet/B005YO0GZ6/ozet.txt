@@ -1,0 +1,10 @@
+ASIN:         B005YO0GZ6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Straight-leg jean featuring whiskered front and hidden elastic waistband'
+ana_risk:     Sayfa düz paça (straight-leg) kesim vaat ederken müşteriler pantolonun normal bedenlerine göre küçük ve daha dar paçalı geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp uyarısı ekle: pantolon küçük geliyor, bir beden büyük alınması önerilir; paça kalıbının yorumlarda beklenenden daha dar bulunduğunu belirt.
+      sayfa: 'Straight-leg jean featuring whiskered front and hidden elastic waistband' | müşteri: Yorum 2, 3: Pantolon normal bedene göre küçük geliyor; 8 beden yerine 4 beden ve dar paçalı gibi duruyor.

@@ -1,0 +1,13 @@
+ASIN:         B014WBPQ2O
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 6, 8, 9 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 4, 5 | sayfa iddiası: '100% Peruvian Pima cotton'
+ana_risk:     Sayfa, %100 Pima pamuk iddiasında bulunuyor ancak kullanıcılar ürünün kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının büyük olduğu ve bir beden küçük alınması gerektiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 6, 8, 9: Ürün kalıbı çok büyük, bir beden küçük alınmalı.
+  - [Kalite | değiştir] Ürün sayfasında kalitenin Pima pamuk ile aynı seviyede olmadığına dair bir uyarı eklenmeli.
+      sayfa: '100% Peruvian Pima cotton' | müşteri: Yorum 4, 5: Ürün kalitesi düşük, Pima pamuk gibi hissettirmiyor.

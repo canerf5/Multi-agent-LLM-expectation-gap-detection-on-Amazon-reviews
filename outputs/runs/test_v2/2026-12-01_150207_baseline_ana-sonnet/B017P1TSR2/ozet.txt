@@ -1,0 +1,5 @@
+ASIN:         B017P1TSR2
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

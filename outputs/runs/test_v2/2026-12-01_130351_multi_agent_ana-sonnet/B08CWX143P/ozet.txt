@@ -1,0 +1,13 @@
+ASIN:         B08CWX143P
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'Manufactured with a lightweight and opaque four way stretch fabric'
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'SUPERIOR CRAFTSMANSHIP'
+ana_risk:     Sayfa kumaşın opak (şeffaf olmayan) olduğunu vaat ederken müşteriler kumaşın çok ince ve şeffaf olduğunu, squat testini geçmediğini bildiriyor.
+öneriler:
+  - [Malzeme | değiştir] "Opaque" ifadesini sayfadan kaldır; kumaşın ince olduğunu ve eğilme/çömelme hareketlerinde şeffaflaşabileceğini belirten bir uyarı notu ekle, kumaş kalınlığı bilgisini ekle.
+      sayfa: 'Manufactured with a lightweight and opaque four way stretch fabric' | müşteri: Yorum 1, 4: Kumaş çok ince ve şeffaf, squat testini geçmiyor.
+  - [Kalite | kaldır] "SUPERIOR CRAFTSMANSHIP" başlığını sayfadan kaldır veya işçilik hakkında abartısız, doğrulanabilir bir ifadeyle değiştir.
+      sayfa: 'SUPERIOR CRAFTSMANSHIP' | müşteri: Yorum 2, 3: Yanlış birleştirilmiş parçalar, dikişte delik ve kalite kontrol eksikliği var.

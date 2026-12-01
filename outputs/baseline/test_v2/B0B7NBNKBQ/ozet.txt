@@ -1,0 +1,13 @@
+ASIN:         B0B7NBNKBQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 5, 8, 9, 10, 12 | sayfa iddiası: 'The walking shoes soles are designed according to the foot lines and perfectly fit the feet, giving you cozy wearing experience.'
+  - Kalite: yorum 4, 6, 7, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların ayak hatlarına uygun olduğu ve rahat bir deneyim sunduğunu iddia ediyor; ancak müşteriler, ayakkabıların dar ve rahatsız olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'The walking shoes soles are designed according to the foot lines and perfectly fit the feet, giving you cozy wearing experience.' | müşteri: Yorum 1, 2, 3, 5, 8, 9, 10, 12: Ayakkabılar dar ve rahat değil.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekleyin; 'Ürünlerin dayanıklılığı konusunda dikkatli olun, bazı kullanıcılar kısa sürede bozulduğunu belirtti.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6, 7, 11: Kalite düşük, çabuk bozuluyor.

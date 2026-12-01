@@ -1,0 +1,13 @@
+ASIN:         B09QMD3GMQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 15 | sayfa iddiası: 'Size：S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18), XXL=US(20-22)'
+  - Malzeme: yorum 3, 10, 14 | sayfa iddiası: 'shell - 100% polyester， lining - 96% polyester + 4% spandex'
+ana_risk:     Beden kalıbı ile ilgili somut iddialar var, ancak bazı müşteriler ürünün çok küçük veya büyük geldiğini belirtiyor; ayrıca kumaş kalitesi ile ilgili de şikayetler mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının daha doğru bir şekilde belirtildiği bir not ekleyin; 'Beden kalıbı normalden küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'Size：S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18), XXL=US(20-22)' | müşteri: Yorum 4, 15: Çok küçük geldi
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş ince ve hafif, yaz ayları için idealdir.'
+      sayfa: 'shell - 100% polyester， lining - 96% polyester + 4% spandex' | müşteri: Yorum 3, 10, 14: Kumaş kalitesiz ve ince

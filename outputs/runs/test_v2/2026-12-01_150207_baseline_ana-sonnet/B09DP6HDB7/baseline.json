@@ -1,0 +1,76 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Görsel",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "stretchy well"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "Sexy low cut square neckline"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"95% Cotton + 5% Spandex, comfy against the skin, soft and breathable\" vaat ederken müşteriler kumaşın pamuk değil, mayo/plastik hissi veren sentetik bir kumaş olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.",
+      "musteri_deneyimi": "Yorum 1, 5: Kumaş mayo/plastik gibi hissettiriyor, pamuk içermiyor gibi, sıkı spandeks hissi veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş bileşimini gerçek içerikle doğrulayıp güncelle; doğrulanamıyorsa \"95% Cotton\", \"soft and breathable\" ifadelerini kaldır ve kumaşın sıkı, mayo benzeri sentetik hissi olduğunu belirt."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "stretchy well",
+      "musteri_deneyimi": "Yorum 2, 9, 12: Ürün çok küçük geliyor, XS gibi oturuyor, esneklik çok az, kollar dar.",
+      "islem": "değiştir",
+      "duzeltme": "\"stretchy well\" ifadesini kaldır; kalıp dar, bir veya daha fazla beden büyük alın notu ve kollar için beden/ölçü tablosu ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Sexy low cut square neckline",
+      "musteri_deneyimi": "Yorum 7, 10: Yaka fotoğraftaki gibi düşük kare yaka değil, daha çok U yaka ve yüksek; malzeme fotoğraftaki gibi görünmüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Gerçek ürünü gösteren fotoğraflar koy, yaka derinliği ifadesini gerçeğe göre düzelt ve kumaş dokusunu gösteren yakın çekim ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 11: Kalite iyi değil, ucuz görünüyor ve hissettiriyor, tek başına giyilmez.",
+      "islem": "ekle",
+      "duzeltme": "Kumaşın kalın/ince olduğunu ve yoruma göre tek başına değil, üstte veya altta katman olarak kullanıma uygun olabileceğini sayfaya ekle."
+    }
+  ]
+}

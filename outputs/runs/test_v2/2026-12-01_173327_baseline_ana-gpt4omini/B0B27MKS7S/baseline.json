@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "Hand-me-down lasting quality"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "Prewashed fabric for added softness and minimal shrinkage"
+    }
+  ],
+  "ana_risk": "Sayfa, 'dayanıklı kalite' iddiasında bulunuyor ancak müşteriler ürünün kalitesiz olduğunu ve çabuk yıprandığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Hand-me-down lasting quality",
+      "musteri_deneyimi": "Yorum 4, 5, 7: Ürün kalitesi düşük, dikişlerde ve kumaşta sorun var.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrolü yapıldığına dair bilgi ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Prewashed fabric for added softness and minimal shrinkage",
+      "musteri_deneyimi": "Yorum 4, 5, 7: Ürün çabuk yıpranıyor ve dayanıklı değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün dayanıklılığı hakkında daha net bilgi verin."
+    }
+  ]
+}

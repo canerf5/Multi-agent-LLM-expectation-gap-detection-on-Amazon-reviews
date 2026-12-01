@@ -1,0 +1,16 @@
+ASIN:         B07RL5HC47
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 7, 9, 11, 13, 14 | sayfa iddiası: 'wear-resistant'
+  - Malzeme: yorum 6, 10, 12 | sayfa iddiası: 'It is lightweight, flexible and has a wide round toe.'
+  - Kalite: yorum 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa ayakkabıyı "wear-resistant" olarak vaat ederken müşteriler tabanın birkaç ay içinde çatladığını veya ikiye bölündüğünü yaşıyor.
+öneriler:
+  - [Dayanıklılık | kaldır] "wear-resistant" ifadesini sayfadan kaldır; taban birkaç ay içinde çatlayabildiği için uzun ömür ima eden ifadeleri çıkar.
+      sayfa: 'wear-resistant' | müşteri: Yorum 7, 9, 11, 13, 14: Tabanlar ve ayakkabı birkaç ay içinde çatlıyor veya ikiye bölünüyor, ürün kısa sürede bozuluyor.
+  - [Malzeme | değiştir] "flexible" ifadesini kaldır; taban yapısını (sert/düz taban, sınırlı ayak desteği) açıkça yaz ve uzun süre ayakta kalanlar için destek sınırlı uyarısı ekle.
+      sayfa: 'It is lightweight, flexible and has a wide round toe.' | müşteri: Yorum 6, 10, 12: Tabanda destek yok, taban sert ve rahatsız, ayak desteği yetersiz.
+  - [Kalite | ekle] Sayfaya malzeme ve yapı bilgisini (dil bağlantısı, dikiş ve taban yapımı) ekle; ürünün bütçe sınıfı bir sneaker olduğunu belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5: Ürün ucuz görünüyor ve hissettiriyor, dil kolayca sökülebiliyor, genel kalite kötü.

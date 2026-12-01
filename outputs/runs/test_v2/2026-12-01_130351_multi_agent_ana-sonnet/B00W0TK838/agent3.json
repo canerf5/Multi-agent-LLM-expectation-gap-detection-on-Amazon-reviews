@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Women's Long Batwing Sleeve Mini V-Neck Irregular Hem Casual Loose Chiffon Dress"
+    }
+  ],
+  "ana_risk": "Sayfa ürünü yalnızca başlıkta 'Mini ... Loose' diye tanımlıyor, oysa müşteriler elbisenin fazla kısa olduğunu ve uzun boylu kişilere uymadığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Women's Long Batwing Sleeve Mini V-Neck Irregular Hem Casual Loose Chiffon Dress",
+      "musteri_deneyimi": "Yorum 2, 3: Ürün çok kısa geliyor, elbise olarak giyilemiyor; üst kısmı geniş ama boyu kısa, uzun boylu ve ince kişiye uygun değil.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki 'Mini' ifadesinin yanına açıklama ekle: 'Boy kısadır; uzun boylu kullanıcılar için elbise olarak değil, üst/tunik gibi giyilmeye uygundur.' Ayrıca boy ölçüsünü gösteren bir beden tablosu ve model boyu bilgisi ekle."
+    }
+  ]
+}

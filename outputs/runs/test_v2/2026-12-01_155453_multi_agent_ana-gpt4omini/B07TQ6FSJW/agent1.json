@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Ethylene Vinyl Acetate sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Contempt Demi combines youthful designs with performance benefits at an affordable price.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "PUMA is constantly pushing to be better than we were yesterday.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "FOREVER BETTER is our commitment to reduce our environmental impact and work together towards a sustainable future.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        7,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"high quality Chevy Corvette graphics embellished\" vaat ederken müşteriler logoların ince serigrafi baskı veya ucuz transfer gibi durduğunu, ürünün küçük geldiğini ve kol dikişi ile fermuarın kısa sürede söküldüğünü yaşıyor; sayfada beden ve dayanıklılık konusunda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 7, 9, 11: Ürün beklenenden çok küçük geliyor, en az bir beden büyük alınmalı (XL'nin M gibi olması).",
+      "islem": "ekle",
+      "duzeltme": "Beden bölümüne kalıp uyarısı ekle: \"Kalıp dardır; en az bir beden büyük almanız önerilir.\""
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.",
+      "musteri_deneyimi": "Yorum 2, 3: Logolar ince serigrafi baskı veya ucuz aplike/ütü transferi gibi; nakış değil, kalın değil.",
+      "islem": "değiştir",
+      "duzeltme": "\"high quality graphics embellished\" ifadesini kaldırıp logo tekniğini açıkça yaz (ör. baskı/transfer olduğunu, nakış olmadığını belirt)."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 8: Birkaç kullanımdan sonra kol dikişleri söküldü, fermuar alttan ayrıldı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya fermuar ve kol dikişi yapısı ile kullanım/bakım sınırları hakkında bilgi ekle; müşterilerin birkaç kullanımda kol dikişi söküldüğü ve fermuarın alttan ayrıldığı deneyimini göz önünde tutan bir bakım uyarısı yaz."
+    }
+  ]
+}

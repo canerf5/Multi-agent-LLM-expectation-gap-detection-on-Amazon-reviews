@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "This summer dress for women is made of lightweight, soft and breathable cotton fabric, more cool and comfortable for hot summer and humid days."
+    }
+  ],
+  "ana_risk": "Beden ile ilgili bir iddia yok, ancak müşteriler ürünün kalıbının küçük olduğunu belirtiyor; kumaşın ince olduğunu da şikayet ediyorlar.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Beden küçük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp dar; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "This summer dress for women is made of lightweight, soft and breathable cotton fabric, more cool and comfortable for hot summer and humid days.",
+      "musteri_deneyimi": "Yorum 2, 3: Kumaş ince ve kalitesiz görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi ver; 'Kumaş ince, dikkatli yıkanması önerilir.'"
+    }
+  ]
+}

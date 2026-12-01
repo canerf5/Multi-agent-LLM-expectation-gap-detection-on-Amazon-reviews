@@ -1,0 +1,10 @@
+ASIN:         B0056I5L50
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Sizes: L (9-11), XL (12-16), 2XL (17-21)'
+ana_risk:     Beden/Kalıp iddiası var, ancak 1-2 yorum bu konuda ürünün beklentiden küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerini gözden geçirerek daha doğru bilgi verin.
+      sayfa: 'Sizes: L (9-11), XL (12-16), 2XL (17-21)' | müşteri: Yorum 1, 2: Beklentiden küçük geldi

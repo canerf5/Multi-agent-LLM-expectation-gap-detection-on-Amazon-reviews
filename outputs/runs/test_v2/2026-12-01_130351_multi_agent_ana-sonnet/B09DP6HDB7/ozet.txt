@@ -1,0 +1,16 @@
+ASIN:         B09DP6HDB7
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 5 | sayfa iddiası: 'Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.'
+  - Beden/Kalıp: yorum 2, 9, 12 | sayfa iddiası: 'Basic Slim Fitted Solid Tops'
+  - Kalite: yorum 6, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa %95 pamuk ve %5 spandex içerikli, yumuşak ve rahat bir kumaş vaat ederken müşteriler kumaşı pamuk gibi değil, mayo benzeri sentetik ve plastik hissinde buluyor.
+öneriler:
+  - [Malzeme | değiştir] 'Soft and breathable, comfy against the skin' ifadelerini kaldır; kumaşın pamuk hissi vermeyebileceğini, sıkı ve spandex benzeri, mayo kumaşına yakın bir dokuda olduğunu açıkça yaz.
+      sayfa: 'Material: 95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.' | müşteri: Yorum 1, 5: Etikette %95 pamuk yazmasına rağmen kumaş pamuk gibi değil; mayo/sentetik, plastik hissi veren, sıkı spandex gibi.
+  - [Beden/Kalıp | değiştir] Kalıbın dar ve küçük olduğunu, esnekliğin az olduğunu, kolların uzun ve sıkı geldiğini belirten bir kalıp uyarısı yaz; bir beden büyük alınması önerilsin.
+      sayfa: 'Basic Slim Fitted Solid Tops' | müşteri: Yorum 2, 9, 12: Beden küçük ve dar geliyor, esneklik az; normal veya bir beden büyük alınsa bile çok küçük, kollar uzun ve sıkı.
+  - [Kalite | ekle] Ürün fotoğraflarına kumaş dokusunu ve duruşunu gösteren yakın çekim ile vücut üstü gerçek görsel ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 11: Ürün ucuz görünüyor ve ucuz hissettiriyor; kumaş ve şekil kötü.

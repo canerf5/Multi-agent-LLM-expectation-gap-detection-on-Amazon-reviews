@@ -1,0 +1,80 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "This heavyweight coat comes with a slightly longer silhouette and a loose fit."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        7,
+        10,
+        12
+      ],
+      "sayfa_iddiasi": "Full-length zipper closure with snap placket provides an extra protection for you closure"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        5,
+        9,
+        14
+      ],
+      "sayfa_iddiasi": "It's crafted from 100% durable cotton"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        8,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa gevşek (loose fit) bir kalıp vaat ederken müşteriler ürünün küçük geldiğini, bir beden büyük alınsa bile dar kaldığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This heavyweight coat comes with a slightly longer silhouette and a loose fit.",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Beden küçük geliyor, bir üst beden alınsa da dar; kollar katmanlı giyime yetmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Loose fit' ifadesini kaldır; yerine 'Kalıp dar geliyor; bir beden büyük alın, kollar kalın katmanlı giyime dar kalabilir' notunu yaz."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Full-length zipper closure with snap placket provides an extra protection for you closure",
+      "musteri_deneyimi": "Yorum 7, 10, 12: Fermuar ilk kullanımda veya hemen bozuldu/koptu.",
+      "islem": "değiştir",
+      "duzeltme": "Fermuarın ekstra koruma sağladığı vurgusunu kaldır; fermuarı ilk kullanımda zorlamadan kullanma uyarısı ve fermuar türü bilgisini ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "It's crafted from 100% durable cotton",
+      "musteri_deneyimi": "Yorum 3, 5: Fermuar birkaç hafta sonra bozuldu, alttan açılıyor. Yorum 9, 14: Düğme ve çıtçıtlar birkaç gün veya birkaç kullanımda koptu.",
+      "islem": "değiştir",
+      "duzeltme": "'Durable' ifadesini kaldır; fermuar, düğme ve çıtçıtların kullanım sonrası gevşeyebileceği veya kopabileceği uyarısını ve bakım/kullanım önerisini ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 8, 13, 15: Ürün fotoğraftan farklı geldi; yanlış ürün, yaka kabarık değil, göğüs şeridi koyu renkli.",
+      "islem": "ekle",
+      "duzeltme": "Fotoğrafları gerçek ürünü yansıtacak şekilde güncelle; yakanın gerçek kabarıklığını ve göğüs şeridinin koyu rengini gösteren yakın çekim görseller ekle."
+    }
+  ]
+}

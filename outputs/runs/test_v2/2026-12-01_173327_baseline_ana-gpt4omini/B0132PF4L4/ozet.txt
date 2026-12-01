@@ -1,0 +1,16 @@
+ASIN:         B0132PF4L4
+gap_var:      Evet
+gap_tipleri:  Renk, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Renk: yorum 1, 4, 8 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 10, 15 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 6, 7, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu iddia etmiyor; ancak müşteriler, ürünün kalitesiz olduğunu ve kısa sürede bozulduğunu belirtiyor.
+öneriler:
+  - [Renk | ekle] Ürün sayfasında renklerin gerçek görünümünü yansıtacak şekilde açıklama ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 8: Renk fotoğraftaki gibi değil, turuncu ve kırmızımsı tonlar var.
+  - [Kalite | ekle] Ürün sayfasında kalite ile ilgili daha net bilgi verin, malzeme kalitesi hakkında açıklama ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 10, 15: Kalite düşük, ucuz görünüyor.
+  - [Dayanıklılık | ekle] Ürün sayfasında dayanıklılık hakkında bilgi verin ve kullanıcıların beklentilerini karşılayacak şekilde uyarılar ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 7, 14: Ürün dayanıklı değil, kısa sürede bozuluyor.

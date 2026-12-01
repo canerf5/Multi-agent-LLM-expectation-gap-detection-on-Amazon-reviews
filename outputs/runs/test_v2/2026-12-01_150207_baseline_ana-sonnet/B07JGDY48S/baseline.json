@@ -1,0 +1,31 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "Length:75cm/29.5\", over knee high stretchable socks fit most of people."
+    }
+  ],
+  "ana_risk": "Sayfa \"over knee high stretchable socks fit most of people\" diye vaat ederken müşteriler çorapların diz üstüne ulaşmadığını, uyluk için dar/küçük geldiğini ve sadece ince bacaklara uyduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Length:75cm/29.5\", over knee high stretchable socks fit most of people.",
+      "musteri_deneyimi": "Yorum 1, 9: Düşündüklerinden kısa, 1,68 m boyunda biri için sadece dize kadar geliyor. Yorum 4, 5, 8, 11: Uyluklar için dar, sadece ince bacaklara veya çocuklara uygun, yeterince esnemiyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"fit most of people\" ifadesini kaldır; yerine \"Uzun boylu kullanıcılarda diz üstüne ulaşmayabilir, dize kadar gelebilir. Uyluk kısmı dardır, ince bacaklara uygundur; geniş bacaklar için uygun değildir\" notunu ekle."
+    }
+  ]
+}

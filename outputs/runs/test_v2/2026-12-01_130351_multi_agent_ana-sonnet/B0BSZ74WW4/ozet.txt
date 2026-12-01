@@ -1,0 +1,17 @@
+ASIN:         B0BSZ74WW4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size"
+  - Malzeme: yorum 3, 5, 10, 15 | sayfa iddiası: 'the plush LiteRide foam footbed delivers support and cushioning where your feet need it most'
+  - Dayanıklılık: yorum 7, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "the plush LiteRide foam footbed delivers support and cushioning where your feet need it most" diyerek destek ve yastıklama vaat ediyor, müşteriler ise tabanı ince, yastıksız ve sert buluyor; ayrıca ayakkabı dar ve küçük geliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Relaxed fit" ifadesini kaldır; yerine "Kalıp dar ve sıkı geliyor; bir beden büyük almanız önerilir" notunu yaz.
+
+      sayfa: "These women's shoes offer a relaxed fit and we recommend ordering a size up to the next largest whole size" | müşteri: Yorum 2, 4: Ayakkabı küçük/dar ve sıkı geliyor, bir beden büyük alınmalı.
+  - [Malzeme | değiştir] "Plush ... cushioning where your feet need it most" ifadesini kaldır; tabanın ince ve sert olduğunu, kemer desteğinin sınırlı olduğunu ve taban içindeki tırtıklı yapının çoraba yapışabildiğini belirten gerçekçi bir taban tarifi yaz.
+      sayfa: 'the plush LiteRide foam footbed delivers support and cushioning where your feet need it most' | müşteri: Yorum 3, 5, 10, 15: Taban ince, dolgu/yastıklama yok, sert ve rahatsız; kemer desteği yok.
+  - [Dayanıklılık | ekle] Bağcık deliklerinin takviyesiz olduğunu ve sık bağlamada kısa sürede yırtılabildiğini belirten bir kullanım uyarısı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 7, 13: Bağcık delikleri takviyesiz olduğu için kısa sürede yırtıldı/koptu.

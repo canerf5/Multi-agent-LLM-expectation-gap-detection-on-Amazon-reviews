@@ -1,0 +1,13 @@
+ASIN:         B00DVZPROA
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 6, 7, 12 | sayfa iddiası: '100% Leather'
+  - Kalite: yorum 1, 2, 5, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada '100% Leather' iddiası var, ancak müşteriler kötü malzeme kalitesi ve derinin soyulması gibi sorunlar yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesinin yüksek olduğu bilgisi eklenmeli.
+      sayfa: '100% Leather' | müşteri: Yorum 6, 7, 12: Kötü malzeme kalitesi, derisi soyuluyor.
+  - [Kalite | ekle] Ürünün işçilik kalitesi hakkında bilgi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 5, 9: Kötü işçilik, dikişler bozuk.

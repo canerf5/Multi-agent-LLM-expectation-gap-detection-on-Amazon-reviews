@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        9
+      ],
+      "sayfa_iddiasi": "QUALITY MATERIAL: Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm; 10% Spandex, Stretchable and Comfortable; 60% Polyester, Durable and Long-last Shape Keeping."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        7,
+        11
+      ],
+      "sayfa_iddiasi": "Around the Toes, the Stitching Is Dense and Soft, Getting Away From the Agony of Holes and Pain Caused By Poor Socks"
+    }
+  ],
+  "ana_risk": "Sayfa her çiftin 5-10 numara ayağa tam oturacak şekilde ölçüldüğünü vaat ederken müşteriler çorapların çok küçük/dar geldiğini, ayağa veya bileğe geçmediğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 8, 10: Çoraplar çok küçük/dar geliyor, ayak, topuk veya bilek üzerinden geçmiyor, yetişkine göre değil.",
+      "islem": "değiştir",
+      "duzeltme": "'Her çift 5-10 numara ayağa tam oturacak şekilde ölçülmüştür' ifadesini kaldırıp yerine 'Kalıp dar/küçük olabilir; ayağınıza tam geçmesi için büyük numara düşünün, çoraplar küçük ayak/çocuk ölçüsüne yakın olabilir' uyarısını yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "QUALITY MATERIAL: Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm; 10% Spandex, Stretchable and Comfortable; 60% Polyester, Durable and Long-last Shape Keeping.",
+      "musteri_deneyimi": "Yorum 5, 9: Çoraplar ince, yün çorap için yeterince kalın değil.",
+      "islem": "değiştir",
+      "duzeltme": "'Super Thick and Warm' ifadesini kaldır; çorabın ince/hafif yapıda olduğunu belirt ve kumaş kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Around the Toes, the Stitching Is Dense and Soft, Getting Away From the Agony of Holes and Pain Caused By Poor Socks",
+      "musteri_deneyimi": "Yorum 7, 11: Çoraplar ucuz yapılmış, kalitesiz hissettiriyor.",
+      "islem": "kaldır",
+      "duzeltme": "Parmak ucu dikişlerinin yoğun ve yumuşak olduğu ile delik/ağrıdan kurtulma vaadini sayfadan kaldır."
+    }
+  ]
+}

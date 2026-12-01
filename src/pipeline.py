@@ -52,14 +52,15 @@ def load_cfg():
 
 
 SPLITS = {"dev": ("dev",), "gold": ("gold",), "rest": ("rest",), "all": ("gold", "dev", "rest"),   # pilot (200)
-          "test_v2": ("test_v2",)}                                                                 # ana çalışma (400)
+          "test_v2": ("test_v2",),                                                                 # ana çalışma (400)
+          "reserve_v2": ("reserve_v2",)}             # ana çalışma yedekleri (yalnızca etiketlemede kullanılanlar için)
 V2_FILE = ROOT / "data" / "processed" / "products_v2.jsonl"
 
 
 def load_products(split):
-    if split == "test_v2":
+    if split in ("test_v2", "reserve_v2"):
         with open(V2_FILE, encoding="utf-8") as f:
-            return [p for p in map(json.loads, f) if p["split"] == "test_v2"]
+            return [p for p in map(json.loads, f) if p["split"] == split]
     cfg = load_cfg()
     with open(ROOT / "data" / "processed" / f"products_{cfg['n_products']}.jsonl", encoding="utf-8") as f:
         return [p for p in map(json.loads, f) if p["split"] in SPLITS[split]]
@@ -191,7 +192,7 @@ def select_products(args):
     """Kilit denetimi (gold içeren kümelerde) + ürün seçimi. 3 ajanlı sistem ve baseline için ortak."""
     if "gold" in SPLITS[args.split]:
         gold_lock()
-    if args.split == "test_v2":
+    if args.split in ("test_v2", "reserve_v2"):
         gold_lock_v2()
     products = load_products(args.split)
     if args.asin:

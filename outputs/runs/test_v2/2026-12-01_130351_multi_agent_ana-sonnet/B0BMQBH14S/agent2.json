@@ -1,0 +1,32 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Fermuar birkaç yıkama/kullanım sonrasında bozuldu veya koptu (ilk yıkamada, 3 haftada 5 kullanım ve 3 yıkamada)",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Normalde Large giyen kişiye aşırı dar, vücuda yapışacak kadar sıkı geldi",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ağır ve kalın, yoga veya golf için çok sıcak tutuyor; yeterince esnek değil, kırışıklık ve iç çamaşırı izi belli ediyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

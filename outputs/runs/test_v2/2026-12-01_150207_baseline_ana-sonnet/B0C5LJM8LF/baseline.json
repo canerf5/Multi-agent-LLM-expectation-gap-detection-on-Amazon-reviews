@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "All our Smiley Face Slippers go through rigorous inspection and testing to ensure our customers receive top quality Smiley Face Slippers ."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6,
+        10
+      ],
+      "sayfa_iddiasi": "The thick padding soles make them very cushiony to walk in, and the EVA midsole with waved texture offers you an anti-slip protection"
+    }
+  ],
+  "ana_risk": "Sayfa 'rigorous inspection and testing to ensure our customers receive top quality' diyerek kalite vaat ederken, müşteriler terliklerin bir hafta ile bir ay içinde dikişlerinden söküldüğünü, yırtıldığını ve delindiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "All our Smiley Face Slippers go through rigorous inspection and testing to ensure our customers receive top quality Smiley Face Slippers .",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5, 7, 8, 11, 12, 13: Terlikler bir hafta ile bir ay içinde dikişlerden söküldü, yırtıldı veya delindi; yüz/smiley kısmı ayrıldı.",
+      "islem": "değiştir",
+      "duzeltme": "'rigorous inspection and testing... top quality' ifadesini kaldırıp yerine gerçekçi bir ifade yaz; kısa süreli, hafif ev içi kullanım için uygun olduğunu ve dikişlerin özellikle smiley yüz ve taban kenarında yıpranabildiğini belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "The thick padding soles make them very cushiony to walk in, and the EVA midsole with waved texture offers you an anti-slip protection",
+      "musteri_deneyimi": "Yorum 6, 10: Tabanlar çok sert geldi, rahat değil; yumuşak ve pofuduk tanımı yanıltıcı bulundu.",
+      "islem": "değiştir",
+      "duzeltme": "'very cushiony' ifadesini düzelt; tabanın sert olabildiğini, ilk kullanımda sert hissedilebileceğini ve taban sertliğine dair gerçekçi bilgiyi ekle."
+    }
+  ]
+}

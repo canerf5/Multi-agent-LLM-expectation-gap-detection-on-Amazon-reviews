@@ -1,0 +1,13 @@
+ASIN:         B0825Y2B22
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 5 | sayfa iddiası: 'The Womens short sleeve bathing suit cover up is maded of special blended fabric,more lightweight and soft.'
+  - Kalite: yorum 3, 4 | sayfa iddiası: 'Superior in material and excellent in workmanship.'
+ana_risk:     Ürün sayfasında belirtilen 'üstün malzeme ve işçilik' iddiası var, ancak müşteriler kalitesiz malzeme ve kötü işçilikten şikayet ediyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'kalıp büyük, bir beden küçük almanız önerilir' notu ekle.
+      sayfa: 'The Womens short sleeve bathing suit cover up is maded of special blended fabric,more lightweight and soft.' | müşteri: Yorum 2, 3, 5: Çok büyük geliyor ve kalıbı kötü.
+  - [Kalite | ekle] Ürün sayfasına işçilik kalitesi hakkında bilgi ekle; 'dikişlerin kalitesi değişkenlik gösterebilir' gibi bir not ekle.
+      sayfa: 'Superior in material and excellent in workmanship.' | müşteri: Yorum 3, 4: İşçilik kötü, dikişler zayıf.

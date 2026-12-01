@@ -1,0 +1,19 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Elastic Ankle Strap - The sandals for women with elastic str'",
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Non-Slip Durable Sole - This flat sandal for women feature a'",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Elastic Ankle Strap - The sandals for women with elastic str'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Non-Slip Durable Sole - This flat sandal for women feature a'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "parent_asin": "B09YHG7PR6",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 5,
+  "sure_duvar_sn": 13.412,
+  "time": "2026-12-01T14:51:15+00:00"
+}

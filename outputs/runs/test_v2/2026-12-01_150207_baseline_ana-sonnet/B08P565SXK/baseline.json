@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        7,
+        14
+      ],
+      "sayfa_iddiasi": "Available in 72 sizes for a more precise Fit, including Big & Tall"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "Long-sleeve check pattern non-iron dress shirt featuring pocket at chest, offered in variety of collar types"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        9,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"non-iron dress shirt\" vaat ediyor, ancak müşteriler yıkamadan sonra gömleğin buruştuğunu ve ütüsüz kullanılamadığını söylüyor; ayrıca kol ve gövde boyu beklenenden kısa geliyor ve sayfada kalite kontrolüyle ilgili bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Available in 72 sizes for a more precise Fit, including Big & Tall",
+      "musteri_deneyimi": "Yorum 5, 7, 14: Kollar aynı beden ölçülerindeki diğer gömleklerden birkaç inç kısa; 35 kol seçeneğinde gövde boyu kısa; 5'6\" boyundaki biri gömleği pantolonun içine sokamadı.",
+      "islem": "değiştir",
+      "duzeltme": "72 beden için kol ve gövde boyu ölçülerini içeren bir beden tablosu ekle. \"Gövde boyu tüm kol uzunluklarında aynı olabilir, kollar ve gövde kısa gelebilir; uzun boylular için bir üst beden/uzunluk düşünün\" notunu yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Long-sleeve check pattern non-iron dress shirt featuring pocket at chest, offered in variety of collar types",
+      "musteri_deneyimi": "Yorum 3, 8: Talimata göre yıkandıktan sonra gömlek buruşuk çıkıyor, ütüsüz kullanılamıyor, \"non-iron\" özelliği yok.",
+      "islem": "değiştir",
+      "duzeltme": "\"non-iron\" ifadesini kaldır veya \"yıkamadan sonra hafif ütü gerekebilir\" diye değiştir. Bakım talimatına yıkama sonrası askıda kurutma/ütüleme önerisini ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 9, 12, 15: Kumaşta siyah mürekkep lekesi, yanık izleri, ucuz his ve kötü işlenmiş ilik/dikiş gibi ilk günden kusurlar.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına dikiş, ilik ve düğme işçiliği ile kumaş yüzeyini gösteren yakın çekim görseller ekle. Kusurlu ürün gelirse kullanılabilecek iade/değişim bilgisini sayfada belirt."
+    }
+  ]
+}

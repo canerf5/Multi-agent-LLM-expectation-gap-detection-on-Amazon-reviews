@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "decorated with sparkle rhinestone chain decoration",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "feature a soft, non-slip sole to provide stronger grip",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "elastic strap provides a secure fit that won't let your feet slide",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "makes the sandals more distinctive",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "fine workmanship",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "soft lining for an ultra-comfortable fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "inner cushioning has good resilience and comfort",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "fit with most of your outfits: dresses, jeans, shirts, shorts, etc.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "perfect for formal or casual occasions, such as wedding, banquet, shopping, dating, traveling, walking",
+      "iddia_turu": "genel"
+    }
+  ]
+}

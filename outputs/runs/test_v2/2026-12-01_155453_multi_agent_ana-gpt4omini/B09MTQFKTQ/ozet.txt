@@ -1,0 +1,13 @@
+ASIN:         B09MTQFKTQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'S size is suitable for height 145cm-158cm (4\'9"-5\'2"), M size is suitable for height 160cm-168cm (5\'3"-5\'6"), L size is suitable for height 170cm-178cm (5\'7"-5\'10"), XL size is suitable for the height of 178cm-187cm (5\'10-6\'2").'
+  - Görsel: yorum 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, bedenlerin uygun olduğunu iddia ediyor; ancak müşteriler bedenin küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük geldiği bilgisi düzeltilmeli.
+      sayfa: 'S size is suitable for height 145cm-158cm (4\'9"-5\'2"), M size is suitable for height 160cm-168cm (5\'3"-5\'6"), L size is suitable for height 170cm-178cm (5\'7"-5\'10"), XL size is suitable for the height of 178cm-187cm (5\'10-6\'2").' | müşteri: Beden küçük geldi; Yorum 3.
+  - [Görsel | ekle] Ürünün renklerinin birbirine karıştığı bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Renkler birbirine karışmış; Yorum 2.

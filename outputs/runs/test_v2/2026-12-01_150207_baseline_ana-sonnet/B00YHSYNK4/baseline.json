@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada dikiş dayanıklılığı hakkında bilgi yok; müşteriler kazağın birkaç gün giyildikten sonra (kol dikişinden) söküldüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 5, 6: Kazağın kol dikişi birkaç gün ile üçüncü giyimde söküldü; ayrıca bir düğme kırıldı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya dikiş ve düğme dayanıklılığı hakkında uyarı ekle: kol dikişlerinin ilk giyimlerde sökülebildiği ve nazik kullanım gerektiği belirtilsin; dikiş yapısı ve düğme bilgisi eklensin."
+    }
+  ]
+}

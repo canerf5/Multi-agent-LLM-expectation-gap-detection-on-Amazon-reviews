@@ -1,0 +1,51 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        6,
+        14,
+        3,
+        9,
+        10,
+        11,
+        13,
+        8
+      ],
+      "sayfa_iddiasi": "Rise: 10 inches, leg opening: 15 inches, n: short: 29 inches, medium: 31 inches, long: 33 inches"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        15,
+        5,
+        1
+      ],
+      "sayfa_iddiasi": "69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex"
+    }
+  ],
+  "ana_risk": "Sayfada belirtilen beden ölçüleri ile müşterilerin yaşadığı uyumsuzluklar var; bazıları uzun ve belde büyük boşluk olduğunu belirtiyor, bazıları ise malzemenin kötü koktuğunu ve toz çektiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Rise: 10 inches, leg opening: 15 inches, n: short: 29 inches, medium: 31 inches, long: 33 inches",
+      "musteri_deneyimi": "Yorum 2, 6, 14: Jeans are too long for a short with a huge gap in waistband at the back.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin daha net ve doğru bir şekilde belirtildiği bir ifade ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex",
+      "musteri_deneyimi": "Yorum 15, 5, 1: These jeans have a terrible odor; Black pants attract and enormous amount of lint; These attract EVERYTHING!",
+      "islem": "değiştir",
+      "duzeltme": "Kötü koku ve toz çekme sorunları hakkında bilgi verin; 'Bu ürünler kötü koku yapabilir ve toz çekebilir.' şeklinde bir uyarı ekleyin."
+    }
+  ]
+}

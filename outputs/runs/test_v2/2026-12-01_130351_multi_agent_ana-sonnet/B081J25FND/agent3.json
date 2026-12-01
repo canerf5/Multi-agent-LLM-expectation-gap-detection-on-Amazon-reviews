@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "Boot opening measures approximately 12\" around"
+    }
+  ],
+  "ana_risk": "Sayfa bot ağzı için yaklaşık 12\" çevre ölçüsü veriyor, ancak müşteriler botu baldır ve ayak bölgesinde beklenenden çok dar buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Boot opening measures approximately 12\" around",
+      "musteri_deneyimi": "Yorum 1, 3: Bot dar geliyor; geniş kalıp beklenirken baldır ve ayak bölgesinde çok dar.",
+      "islem": "değiştir",
+      "duzeltme": "Ölçü ifadesinin yanına kalıp uyarısı ekle: kalıp dardır, baldır ve ayak bölgesi dar gelebilir; geniş ayak veya geniş bacaklı müşteriler için bir beden büyük alınması önerilir."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": null,
+      "ozet": "Amazon'daki ilanlardaki ürünlerin stokta olmaması, doğru beden bulunamaması; satıcıya genel öfke",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün 39°F havada ayakları yeterince sıcak tutmadı, ayaklar çok üşüdü",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp küçük, bir beden büyük alınmalı; ayrıca alışma süresi gerektiriyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

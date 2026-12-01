@@ -1,0 +1,10 @@
+ASIN:         B005YO0GZ6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Straight-leg jean'
+ana_risk:     Sayfa düz paça (straight-leg) kalıp vaat ederken müşteriler normal bedeni aldıklarında pantolonun bir veya daha fazla beden küçük, dar ve paçanın skinny gibi geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Straight-leg jean" ifadesinin yanına kalıp uyarısı ekle: "Kalıp dar ve küçük gelmektedir, paça skinny gibi durur; normal bedeninizden bir beden büyük almanız önerilir.".
+      sayfa: 'Straight-leg jean' | müşteri: Yorum 2, 3: Normal beden alınmasına rağmen pantolon dar ve küçük geliyor (8 numara 4 numara gibi), paça skinny gibi.

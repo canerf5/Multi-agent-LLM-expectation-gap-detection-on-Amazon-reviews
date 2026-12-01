@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "designed for feet that require comfort, durability, and quality at all times."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        7,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "Dickies delivers the right work socks for every worker at every job."
+    }
+  ],
+  "ana_risk": "Sayfa, konfor ve kalite vaadinde bulunuyor; ancak müşteriler kalıbın büyük olduğunu ve kalitenin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "designed for feet that require comfort, durability, and quality at all times.",
+      "musteri_deneyimi": "Yorum 1, 5, 10, 11, 13: çok büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp büyük; 'Bir beden küçük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Dickies delivers the right work socks for every worker at every job.",
+      "musteri_deneyimi": "Yorum 7, 9, 12: kalite düşük, çabuk yıpranıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili daha net bilgi verin; 'Ürünlerimiz yüksek kalite standartlarına sahiptir' ifadesini gözden geçirin."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Taban katmanı birkaç hafta/ay içinde ayrılıyor, yapışkan dayanmıyor",
+      "yorum_numaralari": [
+        2,
+        7,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Bağlantı/kayış kısmı kısa sürede kopuyor veya yerinden çıkıyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Terlik 4 aylık kullanımdan sonra ortadan ikiye ayrıldı",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı küçük geliyor, ayak sığmıyor veya kayışlar çok sıkı",
+      "yorum_numaralari": [
+        4,
+        5,
+        9,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Terlik çok dar geliyor",
+      "yorum_numaralari": [
+        6,
+        10,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kayış/malzeme tahriş edici, tırmalayıcı veya dokunuşu rahatsız edici",
+      "yorum_numaralari": [
+        8,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban sert, kaba ve ağır; parmak arası rahatsız",
+      "yorum_numaralari": [
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+ASIN:         B0B9744LCX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 5, 6 | sayfa iddiası: 'Small for Height 3.3-4.3ft, Waist 31.9in, Medium for Height 4.3-5.3ft, Waist 34.3in, Large for Height 5.3-5.6ft, Waist 36.6in.'
+  - Kalite: yorum 4, 8 | sayfa iddiası: 'This ballet wrap skirt make of high-quality chiffon, soft and confortable.'
+ana_risk:     Sayfa boy ve bel ölçülerine göre bir beden tablosu vaat ediyor, ancak müşteriler eteğin çocuk bedeni olmadığını, daha büyük gençlik/küçük yetişkin bedeni olduğunu ve belin etrafına dolanmayacak kadar küçük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosundaki boy aralıklarını düzelt ve sayfaya 'Bu etek küçük çocuklar için değil, daha büyük gençlik/küçük yetişkin bedenine göre kesilmiştir' uyarısını ekle.
+      sayfa: 'Small for Height 3.3-4.3ft, Waist 31.9in, Medium for Height 4.3-5.3ft, Waist 34.3in, Large for Height 5.3-5.6ft, Waist 36.6in.' | müşteri: Yorum 2, 3: Çocuk bedeni sanıldı ama çocuklar için değil, daha büyük gençlik/küçük yetişkin bedeni.
+  - [Beden/Kalıp | değiştir] Beden tablosuna 'Kalıp küçük geliyor, bel çevresine tam dolanmayabilir; bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'Small for Height 3.3-4.3ft, Waist 31.9in, Medium for Height 4.3-5.3ft, Waist 34.3in, Large for Height 5.3-5.6ft, Waist 36.6in.' | müşteri: Yorum 5, 6: Çok küçük geliyor, belin etrafına dolanmıyor.
+  - [Kalite | değiştir] 'high-quality' ifadesini kaldır; açıklamaya 'Eteğin bağcıkları geçirecek ilik/halka yoktur, bağcıklar bağlansa da etek belde kayabilir' bilgisini ekle.
+      sayfa: 'This ballet wrap skirt make of high-quality chiffon, soft and confortable.' | müşteri: Yorum 4, 8: Bağcıklar bağlansa da etek sıkı durmuyor, belden kayıyor; bağları geçirecek ilik/halka yok.

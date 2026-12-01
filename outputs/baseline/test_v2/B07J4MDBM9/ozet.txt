@@ -1,0 +1,13 @@
+ASIN:         B07J4MDBM9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 10, 11, 12 | sayfa iddiası: 'High quality and soft material provide a comfortable wearing, waist band ensure a perfect fit.'
+  - Malzeme: yorum 2, 3, 9 | sayfa iddiası: 'High quality and soft material provide a comfortable wearing, waist band ensure a perfect fit.'
+ana_risk:     Sayfa, 'mükemmel uyum' iddiasında bulunuyor ama müşteriler kalıbın büyük olduğunu ve uyum sağlamadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi ver; 'kalıp büyük, bir beden küçük almanız önerilir' notu ekle.
+      sayfa: 'High quality and soft material provide a comfortable wearing, waist band ensure a perfect fit.' | müşteri: Yorum 4, 10, 11, 12: Kalıp büyük, uyum sağlamıyor.
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi ver; 'kumaş kalın ve ağırdır' notunu ekle.
+      sayfa: 'High quality and soft material provide a comfortable wearing, waist band ensure a perfect fit.' | müşteri: Yorum 2, 3, 9: Kumaş kalitesi düşük, ağır ve rahatsız.

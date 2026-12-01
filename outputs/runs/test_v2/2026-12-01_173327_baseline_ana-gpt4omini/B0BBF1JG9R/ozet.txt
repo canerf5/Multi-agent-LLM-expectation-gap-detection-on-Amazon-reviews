@@ -1,0 +1,16 @@
+ASIN:         B0BBF1JG9R
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 7, 14 | sayfa iddiası: 'Elastic waistband with adjustable internal drawstring for a custom fit.'
+  - Malzeme: yorum 2, 4, 11, 12 | sayfa iddiası: 'This chino short has comfortable lightweight cotton twill fabric with a flat front design, perfect for fishing, beach, golf, summer activities casual occasions and everyday wear.'
+  - Kalite: yorum 2, 3, 11, 14 | sayfa iddiası: 'Everyday made better: We listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu ve uygun bir beden ayarlaması yapılabileceğini vaat ediyor; ancak müşteriler kalitenin düşük olduğunu ve bedenlerin beklenenden büyük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin kalıbının büyük olduğunu belirtin; 'Bedenler normalden büyük, bir beden küçük almanız önerilir.'
+      sayfa: 'Elastic waistband with adjustable internal drawstring for a custom fit.' | müşteri: Yorum 4, 7, 14: Bedenler beklenenden büyük ve kalıp garip.
+  - [Malzeme | değiştir] Kumaş kalitesinin düşük olduğunu belirtin; 'Kumaş ince ve kalitesizdir.'
+      sayfa: 'This chino short has comfortable lightweight cotton twill fabric with a flat front design, perfect for fishing, beach, golf, summer activities casual occasions and everyday wear.' | müşteri: Yorum 2, 4, 11, 12: Kumaş kalitesi düşük ve ince.
+  - [Kalite | değiştir] Kalite ile ilgili iddiaları gözden geçirin; 'Ürün kalitesi ve dayanıklılığı hakkında daha net bilgi verin.'
+      sayfa: 'Everyday made better: We listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.' | müşteri: Yorum 2, 3, 11, 14: Ürün kalitesi düşük ve dayanıklılığı yetersiz.

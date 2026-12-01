@@ -1,0 +1,37 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        7,
+        8,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "This flat-front chino short features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities"
+    }
+  ],
+  "ana_risk": "Sayfa ayarlanabilir elastik belle rahat bir kalıp vaat ederken müşteriler şortun birkaç beden küçük geldiğini, bacak kısmının aşırı dar ve rahatsız edici olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This flat-front chino short features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities",
+      "musteri_deneyimi": "Yorum 4, 7, 8: Beden küçük geliyor, numara birkaç beden küçük çıkıyor, kesim çok dar.",
+      "islem": "değiştir",
+      "duzeltme": "'Comfortable fit' ifadesini kaldırıp yerine kalıp uyarısı yaz: 'Kalıp dar ve küçük geliyor; normal bedeninizden daha büyük bir beden almanız önerilir.'"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This flat-front chino short features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities",
+      "musteri_deneyimi": "Yorum 5, 6: Bacak kısmı çok dar ve rahatsız edici, bel ise bol geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Açıklamaya kalıp notu ekle: 'Bacak kısmı dardır, bel kısmı ise elastik sayesinde bol kalabilir; bacak genişliğine göre beden seçin.' Beden tablosuna bacak genişliği satırını ekle."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Rubber sole', 'Laser cut upper detail' ve 'Memory midsole' gibi malzeme iddialarında bulunuyor; ancak müşteriler ayakkabıların kalitesinin düştüğünü ve beden tutarsızlıkları yaşadıklarını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5, 7, 10, 11: Ayakkabılar parmaklarda çok sıkı, beden tutarsızlığı var, beden büyük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Beden tutarsızlığı hakkında bilgi ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 6: Ayakkabı kalitesi çok düştü, dikişler çarpık.",
+      "islem": "ekle",
+      "duzeltme": "Kalite ile ilgili sorunlar hakkında bilgi ekleyin."
+    }
+  ]
+}

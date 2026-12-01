@@ -1,0 +1,16 @@
+ASIN:         B01B9UA07C
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 9 | sayfa iddiası: 'PERFECT FIT: Medium width and true to size'
+  - Malzeme: yorum 2, 10, 11 | sayfa iddiası: '100% Leather'
+  - Kalite: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "Medium width and true to size" ve "100% Leather" diyor, ancak müşteriler ayakkabının küçük/dar geldiğini, malzemenin yumuşak olmayıp ucuz ve çabuk aşınan türde olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "True to size" ifadesini kaldır; "Kalıp küçük ve burun kısmı dar gelebilir, bir beden büyük almanız önerilebilir" notunu ekle ve burun genişliğini belirt.
+      sayfa: 'PERFECT FIT: Medium width and true to size' | müşteri: Yorum 3, 9: Ayakkabı küçük geliyor, burun kısmı dar olduğu için rahatsız ediyor ve bir beden büyük alınırsa da bol kalıyor.
+  - [Malzeme | değiştir] Derinin türünü ve yüzey işlemini (süet) net yaz, derinin dokusu ile sertliğini tarif et ve yakın çekim malzeme görseli ekle.
+      sayfa: '100% Leather' | müşteri: Yorum 2, 10, 11: Malzeme ucuz görünüyor, yumuşak ve esnek bir deri hissi vermiyor, burun ve taban ilk günde aşınıyor.
+  - [Kalite | ekle] Yüzey ve süet dokusunda doğal çizgi ve iz olabileceğini belirten bir uyarı ekle; ayrıca ürünün yakın çekim detay görsellerini ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: Yeni ayakkabıda çizik ve çizgi izi var, genel kalite beklentiyi karşılamıyor.

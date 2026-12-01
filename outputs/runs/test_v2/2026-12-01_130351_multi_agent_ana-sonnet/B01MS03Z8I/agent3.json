@@ -1,0 +1,75 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel",
+    "Beden/Kalıp",
+    "Renk",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Two back pockets with our signature horseshoe stitching"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        7
+      ],
+      "sayfa_iddiasi": "The Ricky is True Religion classic slim straight fit that will be your go-to style."
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        5,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa ürünü genel bir 'classic slim straight fit' ve imza cep dikişi olan orijinal True Religion olarak sunarken müşteriler ürünü çok dar, orijinalinden farklı görünümlü ve kötü dikişli buluyor; renk ve dikiş kalitesi konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Two back pockets with our signature horseshoe stitching",
+      "musteri_deneyimi": "Yorum 3, 4: Ürün orijinal True Religion gibi görünmüyor; fermuar, cepler, etiket ve logo orijinalinden farklı.",
+      "islem": "değiştir",
+      "duzeltme": "Cep, fermuar, etiket ve logo için yakın çekim detay fotoğrafları ekle ve ürünün orijinal True Religion olduğunu gösteren satıcı/yetkili bayi bilgisini yaz; gerçek üründe olmayan detay ifadesini kaldır."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The Ricky is True Religion classic slim straight fit that will be your go-to style.",
+      "musteri_deneyimi": "Yorum 2, 7: Kalıp çok dar/skinny geliyor, beklenen rahat kalıp yerine dar oturuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Classic slim straight fit' ifadesini 'dar kalıp' olarak düzelt ve 'Rahat kalıp tercih edenlerin bir beden büyük alması önerilir' notunu ekle."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 9: Renk fotoğraftakinden farklı geldi.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün gerçek renk adını yaz, doğal ışıkta çekilmiş renk fotoğrafı ekle ve rengin ekran/fotoğrafta farklı görünebileceği notunu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 8: Dikişler kötü, uçlar yıpranmış, perçinler kötü şekillendirilmiş.",
+      "islem": "ekle",
+      "duzeltme": "Dikiş, kenar uçları ve perçinlerin gerçek durumunu gösteren yakın çekim fotoğraflar ekle."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+ASIN:         B09QMD3GMQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 5, 9, 15 | sayfa iddiası: 'Size：S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18), XXL=US(20-22)'
+  - Görsel: yorum 3, 15 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 4, 5, 10, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 6, 10, 14 | sayfa iddiası: 'shell - 100% polyester， lining - 96% polyester + 4% spandex'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri bedenin büyük veya küçük olduğunu belirtiyor; ayrıca kalite ve görsel uyumsuzluk şikayetleri de mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının daha dar veya geniş olduğunu belirtin; 'Beden kalıbı normalden büyük/küçük olabilir, bir beden küçük/büyük almanız önerilir.'
+      sayfa: 'Size：S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18), XXL=US(20-22)' | müşteri: Yorum 2, 4, 5, 9, 15: Beden büyük veya küçük geliyor.
+  - [Görsel | ekle] Ürün açıklamasına 'Ürün görseldeki gibi olmayabilir, lütfen dikkat edin.' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 15: Ürün fotoğraftaki gibi görünmüyor.
+  - [Kalite | ekle] Ürün açıklamasına 'Ürün kalitesi hakkında daha fazla bilgi verin; 'Daha kaliteli bir dikiş ve malzeme kullanılmıştır.' gibi ifadeler ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 5, 10, 15: Kalite düşük, ucuz görünüyor.
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha fazla bilgi verin; 'Kumaş hafif ve akışkan, ancak bazı kullanıcılar için rahatsız edici olabilir.' gibi ifadeler ekleyin.
+      sayfa: 'shell - 100% polyester， lining - 96% polyester + 4% spandex' | müşteri: Yorum 6, 10, 14: Kumaş kalitesi düşük, rahatsız edici.

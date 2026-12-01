@@ -1,0 +1,15 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'This softshell jacket adopts 95% polyester and 5% spandex wi'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'This softshell jacket adopts 95% polyester and 5% spandex wi'"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B08HN11273",
+  "split": "test_v2",
+  "run_id": "2026-12-01_150207_baseline_ana-sonnet",
+  "n_reviews": 12,
+  "sure_duvar_sn": 23.018,
+  "time": "2026-12-01T12:51:47+00:00"
+}

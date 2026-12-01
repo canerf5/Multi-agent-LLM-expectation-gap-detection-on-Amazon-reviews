@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "Non-slip durable antiwear rubber outsole, with an ergonomically molded, shock absorption performance cushioning separated protective toe"
+    }
+  ],
+  "ana_risk": "Sayfa \"Non-slip durable antiwear rubber outsole, with an ergonomically molded, shock absorption performance cushioning separated protective toe\" diyerek dayanıklılık vurguluyor, ancak müşteriler ayakkabının ilk kullanımda yanlarından yırtıldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Non-slip durable antiwear rubber outsole, with an ergonomically molded, shock absorption performance cushioning separated protective toe",
+      "musteri_deneyimi": "Yorum 1, 3: Ayakkabı ilk kullanımda yanlarından yırtıldı.",
+      "islem": "değiştir",
+      "duzeltme": "Dayanıklılık ifadesinin yalnızca kauçuk taban için geçerli olduğunu belirt; kumaş üst kısmın (92% polyester+8% spandex) yanlarda yırtılabildiği ve dış mekan/açık su yüzmesi gibi zorlu kullanımlar için uygun olmayabileceği uyarısını ekle."
+    }
+  ]
+}

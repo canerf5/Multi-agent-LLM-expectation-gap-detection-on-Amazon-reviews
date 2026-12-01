@@ -1,0 +1,10 @@
+ASIN:         B09ZHYSZ8J
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada fermuarın dayanıklılığı konusunda bilgi yok, oysa müşteriler fermuarın 1-4 giyimde, yaklaşık 1 ay içinde bozulduğunu veya koptuğunu yaşadı.
+öneriler:
+  - [Dayanıklılık | ekle] Fermuarın birkaç kullanımda bozulabildiğine dair müşteri deneyimini yansıtan bir not ekle; fermuarın nasıl kullanılacağı ve nazikçe çekilmesi gerektiği uyarısını, fermuar tipi ve malzemesi bilgisini sayfaya yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4: Fermuar birkaç kullanım sonrasında (1-4 giyim, yaklaşık 1 ay) bozuldu veya koptu.

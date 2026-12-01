@@ -1,0 +1,10 @@
+ASIN:         B01GXEA9MK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4 | sayfa iddiası: 'HIGH FIT offers you actual COMPRESSION socks with ANATOMIC KINESIOLOGY-TAPE DESIGN & GRADUATED compression.'
+ana_risk:     Sayfa, doğru beden bilgisi veriyor ancak müşteriler ürünün kalıbının dar olduğunu ve belirtilen bedenin uygun olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının dar olduğu ve XL bedenin aslında M beden gibi hissettirdiği bilgisi eklenmeli.
+      sayfa: 'HIGH FIT offers you actual COMPRESSION socks with ANATOMIC KINESIOLOGY-TAPE DESIGN & GRADUATED compression.' | müşteri: Yorum 2, 3, 4: Ürün kalıbı dar; XL beden etiketine rağmen M beden gibi geliyor.

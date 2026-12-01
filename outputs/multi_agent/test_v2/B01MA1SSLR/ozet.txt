@@ -1,0 +1,10 @@
+ASIN:         B01MA1SSLR
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 9, 6 | sayfa iddiası: 'Roomy side pockets are well placed to avoid the sag other robes get in the middle'
+ana_risk:     Ürün sayfasında 'Roomy side pockets are well placed to avoid the sag other robes get in the middle' iddiası var, ancak müşteriler çok hacimli ve küçük bedene uygun olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının geniş olduğunu ve küçük bedenler için uygun olmadığını belirtin.
+      sayfa: 'Roomy side pockets are well placed to avoid the sag other robes get in the middle' | müşteri: Yorum 1, 5, 6, 9: Çok hacimli ve küçük bedene uygun değil.

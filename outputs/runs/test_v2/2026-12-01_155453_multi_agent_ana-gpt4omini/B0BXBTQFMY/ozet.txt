@@ -1,0 +1,10 @@
+ASIN:         B0BXBTQFMY
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 4, 6 | sayfa iddiası: 'Leather sole'
+ana_risk:     Sayfada 'Leather sole' iddiası var, ancak müşteriler kötü malzeme kalitesi ve çabuk bozulma sorunları yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Kötü malzeme kalitesi, çabuk bozuluyor' şeklinde bir uyarı ekleyin.
+      sayfa: 'Leather sole' | müşteri: Yorum 4, 6: Kötü malzeme kalitesi, çabuk bozuluyor.

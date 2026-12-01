@@ -1,0 +1,26 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [2]",
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Flexible and non-constricting, our baby shoes promote good b'",
+    "Dayanıklılık: en az 2 farklı destekleyen yorum gerekli, 1 var [3]",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Ultra soft, flexible leather upper with full suede non-slip '",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Flexible and non-constricting, our baby shoes promote good b'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Ultra soft, flexible leather upper with full suede non-slip '"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [2]",
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Flexible and non-constricting, our baby shoes promote good b'",
+    "Dayanıklılık: en az 2 farklı destekleyen yorum gerekli, 1 var [3]",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Ultra soft, flexible leather upper with full suede non-slip '",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Flexible and non-constricting, our baby shoes promote good b'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Ultra soft, flexible leather upper with full suede non-slip '"
+  ],
+  "parent_asin": "B009X4V3TQ",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 3,
+  "sure_duvar_sn": 12.591,
+  "time": "2026-12-01T14:52:34+00:00"
+}

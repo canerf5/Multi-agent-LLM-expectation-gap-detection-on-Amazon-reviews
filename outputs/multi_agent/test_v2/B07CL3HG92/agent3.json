@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "Faux Fur"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "If your feet is wider than normal, please choose one size up"
+    }
+  ],
+  "ana_risk": "Kumaş kalitesiz olduğu ve küçük numara geldiği belirtiliyor; sayfada ise kaliteli malzeme iddiası var.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Faux Fur",
+      "musteri_deneyimi": "Yorum 2, 4, 7: Kumaş kalitesiz ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'kalitesiz kumaş' ifadesini kaldırın."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "If your feet is wider than normal, please choose one size up",
+      "musteri_deneyimi": "Yorum 5, 8: Küçük numara geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden seçimi ile ilgili daha net bilgi verin; 'küçük numara geldi' sorununu belirtin."
+    }
+  ]
+}

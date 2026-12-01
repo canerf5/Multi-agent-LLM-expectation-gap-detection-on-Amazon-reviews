@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly."
+    }
+  ],
+  "ana_risk": "Sayfa, uzun torso mayo ile kusurları gizleyip mükemmel bir siluet oluşturduğunu iddia ediyor; ancak müşteriler mayo bedeninin çok küçük veya çok büyük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5: Çok küçük veya çok büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden seçiminde dikkat edilmesi gerektiğini belirten bir not ekleyin."
+    }
+  ]
+}

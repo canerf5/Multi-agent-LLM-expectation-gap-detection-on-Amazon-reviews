@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "100% Synthetic"
+    }
+  ],
+  "ana_risk": "Sayfada %100 sentetik malzeme iddiası var, ancak kullanıcılar strapların plastik gibi olduğunu ve rengin soyulduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Synthetic",
+      "musteri_deneyimi": "Yorum 1, 4: Renk soyuluyor ve straplar plastik gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme açıklamasına 'straplar plastik gibi' ifadesini ekleyin."
+    }
+  ]
+}

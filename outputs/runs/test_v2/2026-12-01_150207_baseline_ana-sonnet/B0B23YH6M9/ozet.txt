@@ -1,0 +1,10 @@
+ASIN:         B0B23YH6M9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 5, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün sipariş edilen bedene göre çok büyük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıbın büyük geldiğini belirten bir uyarı ekle: 'Kalıp büyük; normal bedeninizden küçük beden almanız önerilir.' Ayrıca beden ölçü tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 5, 6: Ürün çok büyük geliyor; biri large sipariş edince 3XL gibi olduğunu, biri ise çok daha küçük beden alınması gerektiğini söylüyor.

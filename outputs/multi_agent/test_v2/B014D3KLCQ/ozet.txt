@@ -1,0 +1,10 @@
+ASIN:         B014D3KLCQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot.'
+ana_risk:     Sayfa, beden kalıbı hakkında somut bir iddia sunuyor ancak ürünün çok küçük geldiği ve bacakta sıkı olduğu şikayetleri var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin küçük geldiği ve bacakta sıkı olduğu konusunda uyarı ekleyin.
+      sayfa: 'made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot.' | müşteri: Yorum 3, 4: Çok küçük geliyor; bacakta çok sıkı, rahatsız ediyor.

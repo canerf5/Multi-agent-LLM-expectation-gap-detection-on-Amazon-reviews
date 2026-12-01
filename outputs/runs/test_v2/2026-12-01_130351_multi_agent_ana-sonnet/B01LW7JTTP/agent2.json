@@ -1,0 +1,60 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bot/ayakkabı çok büyük geliyor, kalıp büyük (en az 2 numara büyük, çok geniş)",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğrafta kanvas malzeme gibi görünüyor ama ürün öyle değil",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Malzeme çok yumuşak ve dayanıksız görünüyor; ayak bileği çevresindeki malzeme çöküyor ve rahatsız ediyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün petrol gibi kötü bir kokuya sahip",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ayakkabılar poşet/baloncuklu naylon içinde kötü paketlenmiş, bot ezilmiş geldi",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Ayakkabıda numara yazmıyor, büyük kalıp olduğu belirtilmemiş",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

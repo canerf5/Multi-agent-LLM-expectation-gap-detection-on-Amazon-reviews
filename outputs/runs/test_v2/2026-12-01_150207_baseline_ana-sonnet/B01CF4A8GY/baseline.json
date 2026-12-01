@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10 - Model is wearing size S/M. Measurements are 34C x 24 x 36 and height is 5'9\" (175.3 cm)"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "The basic leggings are made from a superior quality nylon spandex fabric that is going to make designing quick outfits an easy thing."
+    }
+  ],
+  "ana_risk": "Sayfa \"S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10\" diye beden aralığı vaat ederken müşteriler ürünün çok küçük geldiğini, büyük beden alınca bile olmadığını, ayrıca kumaşın tayt gibi şeffaf olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10 - Model is wearing size S/M. Measurements are 34C x 24 x 36 and height is 5'9\" (175.3 cm)",
+      "musteri_deneyimi": "Yorum 1, 2, 6, 7: Ürün çok küçük geliyor, bir üst beden alınınca bile olmadı, sadece çok ince yapılılara uygun.",
+      "islem": "değiştir",
+      "duzeltme": "Beden aralığı ifadesini düzelt; kalıbın küçük olduğunu belirten bir uyarı ekle ve bir beden büyük almayı öner. Ayrıca açıklamadaki 'one size fit ... sizes 0 - 6' ifadesiyle madde arasındaki tutarsızlığı gider."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "The basic leggings are made from a superior quality nylon spandex fabric that is going to make designing quick outfits an easy thing.",
+      "musteri_deneyimi": "Yorum 4, 5: Kumaş çok şeffaf, pantolon gibi giyilemiyor, tayt (tights) gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince ve yarı şeffaf olabileceğini, özellikle açık/neon renklerde alt çamaşırı veya üst katman gerektirebileceğini belirten bir not ekle; 'superior quality' gibi genel ifadeyi kaldır ve kumaş kalınlığı/opaklık bilgisini yaz."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+ASIN:         B09SFCHBMW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 8, 9, 11, 15 | sayfa iddiası: 'LONGER - Full length to cover you from head to toe.'
+  - Malzeme: yorum 2, 5, 6, 14, 7, 10 | sayfa iddiası: 'THICKER - 2.5x thicker than the average fleece mens robe.'
+ana_risk:     Sayfa bornozu "2.5x thicker" diye vaat ediyor, oysa müşteriler kumaşı ince ve ucuz hissettiğini, tüy bıraktığını ve kolların kısa kaldığını söylüyor.
+öneriler:
+  - [Malzeme | kaldır] "2.5x thicker than the average fleece mens robe" ifadesini sayfadan kaldır; yerine doğrulanabilir kumaş kalınlığı/gramaj bilgisini yaz.
+      sayfa: 'THICKER - 2.5x thicker than the average fleece mens robe.' | müşteri: Yorum 7, 10: Kumaş önceki alıma göre daha ince ve ucuz hissettiriyor, ince battaniye poları gibi.
+  - [Malzeme | değiştir] Açıklamaya uyarı ekle: kumaş ilk kullanımlarda ve yıkamada tüy bırakabilir, topaklanabilir; ilk yıkamayı ayrı yapmayı öner.
+      sayfa: 'Soft Plush Fleece Hooded Bathrobe' | müşteri: Yorum 2, 5, 6, 14: Kumaş tüy/pamuk bırakıyor, yıkamada topaklanıyor ve her yeri tüy kaplıyor.
+  - [Beden/Kalıp | değiştir] "Full length ... head to toe" ifadesini kaldırıp kol boyunun kısa kaldığını, bedeni büyütmenin kol boyunu uzatmadığını ve kolların bileğin yaklaşık 5-6 inç üstünde bitebildiğini belirten bir kalıp uyarısı ve kol boyu ölçüsü ekle.
+      sayfa: 'LONGER - Full length to cover you from head to toe.' | müşteri: Yorum 3, 8, 9, 11, 15: Kollar kısa geliyor; beden büyütmek kol boyunu uzatmıyor, kol bileğin 5-6 inç üstünde kalıyor.

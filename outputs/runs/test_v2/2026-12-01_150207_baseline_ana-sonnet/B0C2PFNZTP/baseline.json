@@ -1,0 +1,94 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite",
+    "Beden/Kalıp",
+    "Dayanıklılık",
+    "Renk"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        8,
+        11
+      ],
+      "sayfa_iddiasi": "High quality velvet fabric, soft/comfortable to wear, breathable, flexible for all day, friendly to your skin."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        12
+      ],
+      "sayfa_iddiasi": "Velour hoodie & pants with 2 sides pockets, Half zip front, Color block design, 2 front half-kangaroo pockets, elastic sleeve and waist, Drawstring elastic waistband."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        9,
+        13
+      ],
+      "sayfa_iddiasi": "Machine wash/hand wash cold, do not bleach."
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "Comes in a variety of other colors to choose."
+    }
+  ],
+  "ana_risk": "Sayfa 'Velour hoodie & pants with 2 sides pockets, Half zip front, Color block design, 2 front half-kangaroo pockets, elastic sleeve and waist, Drawstring elastic waistband.' diyor, ancak müşteriler üst cepleri dikili geldiğini, kumaşın çok ince olduğunu, üstün kısa kaldığını ve yıkamada renklerin soldurduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "High quality velvet fabric, soft/comfortable to wear, breathable, flexible for all day, friendly to your skin.",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 8, 11: Kumaş çok ince, şekilsiz ve şeffaf; pijama gibi duruyor.",
+      "islem": "değiştir",
+      "duzeltme": "'High quality' ifadesini kaldır; kumaşın ince ve hafif olduğunu, kalın bir velur beklentisiyle uyuşmayabileceğini yaz ve kumaş kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Velour hoodie & pants with 2 sides pockets, Half zip front, Color block design, 2 front half-kangaroo pockets, elastic sleeve and waist, Drawstring elastic waistband.",
+      "musteri_deneyimi": "Yorum 3, 12: Üstteki cepler dikili halde geliyor, kullanılamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Cep ifadesini kontrol edilmiş ürüne uygun hale getir; cep ağızlarının dikili gelebildiği ve kullanmadan önce kontrol edilmesi gerektiği notunu ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 6: Üst kısa, kalçayı örtmüyor; kalıp küçük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden tablosuna üst boyu ölçüsünü ekle; üstün kısa olduğunu, kalçayı örtmeyebileceğini ve kalıbın küçük geldiğini, bir beden büyük alınmasının önerildiğini yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Machine wash/hand wash cold, do not bleach.",
+      "musteri_deneyimi": "Yorum 9, 13: Dikişler bir kullanımda sökülüyor/yırtılıyor.",
+      "islem": "ekle",
+      "duzeltme": "Bakım bölümüne dikişlerin ilk kullanımlarda sökülebildiği notunu ekle ve dikiş kontrolü yapılmasını öner."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "Comes in a variety of other colors to choose.",
+      "musteri_deneyimi": "Yorum 10, 15: Pembe-siyah üründe yıkamadan sonra pembe renk soldu, siyah renk bulaştı.",
+      "islem": "ekle",
+      "duzeltme": "Pembe/siyah gibi kontrast renkli modeller için yıkamada rengin solabileceği veya bulaşabileceği ve ayrı yıkanması gerektiği uyarısını ekle."
+    }
+  ]
+}

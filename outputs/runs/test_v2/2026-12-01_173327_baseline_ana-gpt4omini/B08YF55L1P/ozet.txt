@@ -1,0 +1,13 @@
+ASIN:         B08YF55L1P
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalitesine dair bir iddia sunmuyor; ancak müşteriler dikiş ve yapım kalitesinden şikayet ediyor.
+öneriler:
+  - [Kalite | ekle] Ürünün kalitesi hakkında bilgi ekleyin; 'Daha iyi yapım kalitesi beklenmektedir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Dikişler ve yapım kalitesi kötü; dikişler açılıyor ve yapıştırıcı lekeleri var.
+  - [Beden/Kalıp | ekle] Beden kalıbı hakkında bilgi ekleyin; 'Bedeninizden bir beden küçük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 4: Ürün beklenen bedenden büyük.

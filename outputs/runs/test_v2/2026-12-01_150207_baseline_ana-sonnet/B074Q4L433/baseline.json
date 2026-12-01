@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Love the soft feel probably wear it day and night nothing beats tshirts you can sleep in."
+    }
+  ],
+  "ana_risk": "Sayfa \"Love the soft feel probably wear it day and night nothing beats tshirts you can sleep in.\" diyerek yumuşak bir his vaat ederken, müşteriler tişörtün çok tahriş edici/kaşındırıcı olduğunu ve dokusunu beğenmediklerini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Love the soft feel probably wear it day and night nothing beats tshirts you can sleep in.",
+      "musteri_deneyimi": "Yorum 1, 4: Tişört çok kaşındırıyor (scratchy) ve kumaşın hissi beğenilmedi.",
+      "islem": "kaldır",
+      "duzeltme": "\"Love the soft feel probably wear it day and night nothing beats tshirts you can sleep in.\" ifadesini sayfadan kaldır; yerine kumaşın kaşındırıcı/sert hissettirebileceğini belirten gerçekçi bir kumaş hissi notu ekle ve kumaş ağırlığı/dokusu bilgisini yaz."
+    }
+  ]
+}

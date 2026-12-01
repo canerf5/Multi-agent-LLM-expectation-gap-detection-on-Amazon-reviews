@@ -1,0 +1,13 @@
+ASIN:         B07DY567RS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 5, 7, 8, 9, 14 | sayfa iddiası: 'Fits ture to size'
+  - Malzeme: yorum 4, 6, 11, 12, 15 | sayfa iddiası: 'Material:Cotton Blend'
+ana_risk:     Sayfa, bedenin tam oturduğunu iddia ediyor; ancak birçok müşteri ürünün çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir'.
+      sayfa: 'Fits ture to size' | müşteri: Yorum 2, 3, 5, 7, 8, 9, 14: Çok küçük geldi
+  - [Malzeme | değiştir] Kumaşın ince ve şeffaf olduğu bilgisini ekleyin.
+      sayfa: 'Material:Cotton Blend' | müşteri: Yorum 4, 6, 11, 12, 15: Kumaş ince ve şeffaf

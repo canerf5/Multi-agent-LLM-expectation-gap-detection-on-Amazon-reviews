@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "This super-soft hoodie completes the set when paired back with our beloved Grace jogger."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalitesinin yüksek olduğunu iddia ediyor ancak müşteriler kumaşın çabuk solduğunu ve ince olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "This super-soft hoodie completes the set when paired back with our beloved Grace jogger.",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Kumaş çabuk soluyor ve ince.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha net bilgi ver; 'kumaşın solma riski vardır' notu ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5: Şortlar eksik geldi, fotoğraf yanıltıcı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına 'Şortlar dahil değildir' uyarısı ekle."
+    }
+  ]
+}

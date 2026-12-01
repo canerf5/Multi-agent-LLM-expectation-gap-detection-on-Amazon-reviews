@@ -1,0 +1,21 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [2]",
+    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [3]"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Eksik Bilgi: en az 2 farklı destekleyen yorum gerekli, 1 var [1]"
+  ],
+  "parent_asin": "B017P1TSR2",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 3,
+  "agent1_uyarilari": [
+    "beklenti 2: iddia sayfada birebir geçmiyor: 'These Women / Girl socks come is a standard US SIZE that fit'"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 13.634,
+  "time": "2026-12-01T13:37:14+00:00"
+}

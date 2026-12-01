@@ -1,0 +1,31 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "160"
+    }
+  ],
+  "ana_risk": "Sayfa \"160\" beden bilgisini veriyor, ancak müşteriler ürünün belirtilen yaşa/bedene göre çok küçük ve dar geldiğini, beden tablosunun yanıltıcı olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "160",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 7, 8: Beden çok küçük geliyor, belirtilen yaşa/bedene göre kalıp dar; beden tablosu yanıltıcı.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu gerçek ürün ölçülerine göre güncelle ve \"160\" beden etiketinin yanına \"Kalıp dar/küçük; belirtilen yaşa göre daha büyük beden almanız önerilir\" uyarısını ekle."
+    }
+  ]
+}

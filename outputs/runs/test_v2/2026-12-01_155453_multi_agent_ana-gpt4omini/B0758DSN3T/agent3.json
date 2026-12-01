@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "Shell: 100% Polyester, Linning: 100% Polyester"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Malzeme iddiası var, ancak müşteriler ürünün çok ince ve kalitesiz olduğunu belirtiyor; Beden/Kalıp iddiası yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Shell: 100% Polyester, Linning: 100% Polyester",
+      "musteri_deneyimi": "Yorum 2, 3, 6, 9: Ürün çok ince ve kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi ver; 'Ürün ince ve kalitesiz' ifadesini ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5: Ürün göğüs kısmında dar.",
+      "islem": "ekle",
+      "duzeltme": "Ürün göğüs kısmının dar olduğu bilgisini ekle."
+    }
+  ]
+}

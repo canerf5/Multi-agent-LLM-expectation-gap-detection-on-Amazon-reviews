@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "Hand-me-down lasting quality"
+    }
+  ],
+  "ana_risk": "Sayfa \"Hand-me-down lasting quality\" vaat ederken müşteriler birkaç kullanım/yıkama sonrasında dikişte delik, yırtık ve çıtçıtların kopması yaşadıklarını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Hand-me-down lasting quality",
+      "musteri_deneyimi": "Yorum 4, 5, 7: Üçüncü kullanımda dikişte delik oluştu, 5 hafta sonra çıtçıtlar koptu, bir kullanım ve yıkamada yırtık oluştu.",
+      "islem": "kaldır",
+      "duzeltme": "\"Hand-me-down lasting quality\" ifadesini sayfadan kaldır; yerine dikiş ve çıtçıt dayanımıyla ilgili doğrulanabilir bir bilgi ve bakım uyarısı ekle."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ürün beklenenden çok küçük geliyor, en az bir beden büyük alınmalı (XL'nin M gibi olması vb.)",
+      "yorum_numaralari": [
+        4,
+        7,
+        9,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Logolar/armalar/aplikeler yıkamadan sonra dökülüyor veya kısa sürede bozulacak gibi görünüyor",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Logolar ince serigrafi baskı veya ucuz aplike/ütü transferi; nakış değil, kalın değil",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Birkaç kullanımdan sonra kol dikişleri söküldü, fermuar alttan ayrıldı",
+      "yorum_numaralari": [
+        6,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Tek yıkamada ürün bir bedenden fazla küçüldü, kollar kısaldı",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Fermuar kadın ceketi gibi sol tarafta (ters yönde)",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

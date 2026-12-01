@@ -1,0 +1,10 @@
+ASIN:         B01GXEA9MK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4 | sayfa iddiası: 'BREATHABLE FABRIC; ANTI-ODOUR & MOISTURE - keeps you dry and comfortable even all through your intense workout or at work'
+ana_risk:     Ürün sayfasında dar kalıp iddiası var, ancak müşteriler ürünün çok dar olduğunu ve XL etiketine uygun olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının dar olduğu ve XL bedenin standartlara uygun olmadığına dair uyarı ekleyin.
+      sayfa: 'BREATHABLE FABRIC; ANTI-ODOUR & MOISTURE - keeps you dry and comfortable even all through your intense workout or at work' | müşteri: Yorum 2, 3, 4: Ürün çok dar ve küçük, XL etiketine uygun değil.

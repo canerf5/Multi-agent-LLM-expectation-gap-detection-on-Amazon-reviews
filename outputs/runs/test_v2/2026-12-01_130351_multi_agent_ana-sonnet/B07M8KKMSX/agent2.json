@@ -1,0 +1,44 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Göğüs bölgesini kapatmıyor, destek vermiyor; bant olmadan yerinde durmuyor, göğüs yanlardan taşıyor",
+      "yorum_numaralari": [
+        1,
+        5,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Göğüs kısmı fazla bol/büyük geliyor, küçük göğüslüler için uygun değil",
+      "yorum_numaralari": [
+        2,
+        3,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Boyun kısmı çok dar, baştan geçmiyor",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş/bantlar çok ince, tuvalet kağıdı gibi",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

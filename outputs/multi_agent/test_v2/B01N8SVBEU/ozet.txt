@@ -1,0 +1,13 @@
+ASIN:         B01N8SVBEU
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Skinny-slim fit, mid-rise, tapered leg'
+  - Görsel: yorum 1, 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, skinny-slim fit iddiasında bulunuyor ancak müşteriler pantolonların büyük geldiğini ve bacaklarına oturmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerini gözden geçirerek daha doğru bir beden tablosu ekleyin.
+      sayfa: 'Skinny-slim fit, mid-rise, tapered leg' | müşteri: Yorum 2, 3: Pantolonlar büyük geliyor ve bacaklarıma oturmuyor.
+  - [Görsel | ekle] Ürün görsellerinin gerçek ürünü yansıtması için güncellenmesi gerektiğini belirtin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 5: Ürün fotoğraftaki gibi değil.

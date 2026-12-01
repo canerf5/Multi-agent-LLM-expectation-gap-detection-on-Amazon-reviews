@@ -1,0 +1,10 @@
+ASIN:         B078VR3PM8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4 | sayfa iddiası: 'generous fit for chubby feet'
+ana_risk:     Sayfa "generous fit for chubby feet" diyerek geniş kalıp vaat ederken müşteriler ayakkabının dar olduğunu ve çocuğun ayağına giydirilemediğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "generous fit for chubby feet" ifadesini kaldırıp yerine kalıbın dar olduğunu ve ayağa giydirmenin zor olabileceğini belirten bir not yaz; geniş ayaklı çocuklar için bir beden büyük alınması önerilsin.
+      sayfa: 'generous fit for chubby feet' | müşteri: Yorum 2, 3, 4: Ayakkabı dar, bot çocuğun ayağına giydirilemiyor, küçük geliyor.

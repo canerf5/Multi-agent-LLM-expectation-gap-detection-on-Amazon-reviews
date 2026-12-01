@@ -1,0 +1,110 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş içeriği ilandaki %88 pamuk/%12 elastan ile uyuşmuyor; etikette %54-58 polyester çıkıyor, nefes almıyor",
+      "yorum_numaralari": [
+        2,
+        6,
+        7,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel kalite kötü, ilanda belirtildiği gibi değil",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni üründe dikiş/kumaşta delik var (kıç bölgesinde delik, kötü onarılmış dikiş)",
+      "yorum_numaralari": [
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ince; iç çamaşırı çizgileri kolayca görünüyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "İki gün hafif kullanımda iç bacak arasında kumaş aşınması",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Belde dar, bacaklarda paraşüt gibi bol; kalıp garip",
+      "yorum_numaralari": [
+        4,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bel lastiği çok kalın ve sıkıcı, kalıp kısa belli",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Lacivert pantolon çok büyük geldi",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün köpek tüyü dolu geldi, yeni olması gerekirken kullanılmış görünüyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": null,
+      "ozet": "Kurutma makinesinde kurutulamıyor (etiket uyarısı)",
+      "yorum_numaralari": [
+        6,
+        7,
+        11
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Gri yerine lacivert renk geldi, ayrıca tüy topluyor",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        7,
+        9,
+        15
+      ],
+      "sayfa_iddiasi": "Please read the SIZE CHART we provide before you place an order."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca bir beden tablosuna yönlendirip kalıp hakkında net bir uyarı vermezken müşteriler kazağı slim fit olmayan, çok bol ve beden etiketinden büyük buluyor; ayrıca sayfada genel kalite konusunda bilgi yok ve müşteriler ürünü kalitesiz ve ucuz buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Polo Slim Fit Mens Clothe Business Casual Long Sleeve Turtleneck Sweater",
+      "musteri_deneyimi": "Yorum 1, 5, 7, 9, 15: Slim fit değil, bol ve büyük geliyor; bir beden büyük sipariş edenlere kazak çok büyük gelmiş, bir yorumda 2 beden küçük alınması düşünülmüş.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki 'Slim Fit' ifadesini kaldır veya değiştir; sayfaya 'Kalıp bol geliyor, normal bedeninizi alın veya bir beden küçük düşünün' notu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 10, 11, 13: Ürün kalitesiz, ucuz görünümlü, düzensiz/yumru şekilli geldi ve daha ilk gün boncuklanma (pilling) var.",
+      "islem": "ekle",
+      "duzeltme": "Gerçek ürün fotoğrafları ekle; örgü dokusu ve kumaşın yakından görünümü ile ürünün gerçek kalite seviyesini gösteren bilgi ekle."
+    }
+  ]
+}

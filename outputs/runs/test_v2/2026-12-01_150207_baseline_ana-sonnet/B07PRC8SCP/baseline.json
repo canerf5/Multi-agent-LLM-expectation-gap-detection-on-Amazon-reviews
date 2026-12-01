@@ -1,0 +1,100 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Görsel",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        8,
+        9,
+        13
+      ],
+      "sayfa_iddiasi": "This mini dress features short sleeve, A line, loose fit iand pleated detail along bust."
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        14
+      ],
+      "sayfa_iddiasi": "It’s made of breathable and soft fabric"
+    }
+  ],
+  "ana_risk": "Sayfa elbiseyi 'loose fit' olarak tanıtıyor ve beden tablosuna yönlendiriyor, ancak müşteriler elbiseyi beklenenden çok büyük buluyor; ayrıca renk ve görselin farklı, işçiliğin kötü, kumaşın ucuz ve rahatsız edici olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This mini dress features short sleeve, A line, loose fit iand pleated detail along bust.",
+      "musteri_deneyimi": "Yorum 1, 8, 9, 13: Elbise çok büyük ve bol geliyor; küçük beden alanlar bile çok büyük buldu.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıbın çok bol (balon gibi) olduğunu belirt ve 'bir beden küçük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please read Size Chart in description.",
+      "musteri_deneyimi": "Yorum 1, 8, 9, 13: Beden beklenenden çok büyük çıkıyor; açıklama bölümü boş olduğu için beden tablosu sayfada yok.",
+      "islem": "değiştir",
+      "duzeltme": "Açıklamada olmayan beden tablosuna yönlendiren ifadeyi düzelt; sayfaya beden tablosunu ekle ve göğüs ile elbise boyu ölçülerini ver."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 12, 15: Gelen renk fotoğraftakinden farklı; 'navy' renk kot mavisi gibi geldi.",
+      "islem": "ekle",
+      "duzeltme": "Her renk seçeneği için gerçek ürün fotoğrafı ekle ve Navy renginin kot mavisine yakın görünebildiğini not et."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 10, 11: Ürün fotoğraftakine benzemiyor; boy ve duruş farklı görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Fotoğrafları gerçek ürünle değiştir; elbisenin boyunu ve bolluğunu gösteren, farklı vücutlar üzerinde çekilmiş görseller ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 7: İşçilik kötü; büzgüler düzensiz ve topaklı görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Büzgü detayının yakın çekim gerçek fotoğrafını ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "It’s made of breathable and soft fabric",
+      "musteri_deneyimi": "Yorum 4, 14: Kumaş ucuz hissettiriyor; polyester/rayon gibi ve giyen için rahatsız edici, pamuk değil.",
+      "islem": "değiştir",
+      "duzeltme": "'Breathable and soft' ifadesini kaldır; kumaşın %100 polyester olduğunu, pamuk olmadığını ve kumaş kalınlığı bilgisini yaz."
+    }
+  ]
+}

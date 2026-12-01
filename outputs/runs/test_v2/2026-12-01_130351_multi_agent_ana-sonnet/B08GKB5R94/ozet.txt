@@ -1,0 +1,13 @@
+ASIN:         B08GKB5R94
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 6, 7, 8, 9, 12, 13, 15 | sayfa iddiası: "Size Recommendation: Please refer to size chart which we provide image (not amazon's)"
+  - Malzeme: yorum 1, 4, 11 | sayfa iddiası: 'Make of soft and stretchy comfortable fabric material'
+ana_risk:     Sayfa beden için görseldeki beden tablosuna yönlendirip kumaşı yumuşak ve esnek olarak tanıtırken müşteriler bedenin etiketten çok küçük geldiğini, kumaşın ince, sert ve esnemeyen yapıda olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden önerisi ifadesini 'Kalıp küçük gelir, Asya bedenidir; bir beden büyük almanız önerilir' şeklinde değiştir, büyük göğüslü alıcılar için de bu uyarıyı ekle ve beden tablosunu ürün açıklamasına yaz.
+      sayfa: "Size Recommendation: Please refer to size chart which we provide image (not amazon's)" | müşteri: Yorum 3, 5, 6, 7, 8, 9, 12, 13, 15: Beden etiketten çok küçük geliyor (XL orta/small gibi, çocuk/genç ya da Asya bedeni gibi), büyük göğüslü kişiler için sıkıcı.
+  - [Malzeme | değiştir] 'Soft and stretchy' ifadesini kaldırıp yerine kumaşın gerçek yapısını yaz: ince polyester kumaş, esnekliği sınırlı. Kumaş kalınlığı ve esneme bilgisini de ekle.
+      sayfa: 'Make of soft and stretchy comfortable fabric material' | müşteri: Yorum 1, 4, 11: Kumaş ince, ucuz, sert/kaşındırıcı ve esnemiyor, polyester hissi veriyor.

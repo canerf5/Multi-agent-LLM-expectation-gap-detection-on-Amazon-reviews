@@ -1,0 +1,10 @@
+ASIN:         B01BMYTBDY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'The perfect fit mid rise denim shorts for any wardrobe.'
+ana_risk:     Sayfa "The perfect fit mid rise denim shorts for any wardrobe." diyerek genel bir kalıp vaadi veriyor, ancak müşteriler şortların beklenenden büyük geldiğini, en küçük bedenin bile bol durduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Perfect fit" ifadesini kaldırıp yerine kalıbın bol geldiğini belirten bir not ekle (ör. "Kalıp bol; bir beden küçük almanız önerilir") ve beden tablosuna bel/kalça ölçülerini ekle.
+      sayfa: 'The perfect fit mid rise denim shorts for any wardrobe.' | müşteri: Yorum 1, 2, 3: Şortlar büyük geliyor; en küçük beden (small) bile bol, yaklaşık 5-6 beden gibi duruyor ve üzerinde asılı kalıyor.

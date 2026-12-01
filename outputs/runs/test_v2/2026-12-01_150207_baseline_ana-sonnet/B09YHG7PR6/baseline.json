@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "【Non-Slip Durable Sole】-This flat sandal for women feature a soft, non-slip sole to provide stronger grip, flat heel designs make these sandals light and stable."
+    }
+  ],
+  "ana_risk": "Sayfa 'Non-Slip Durable Sole' ve 'fine workmanship' ifadeleriyle sağlamlık vaat ederken, müşteriler taşların ilk giyimde düştüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "The flip flops for women decorated with sparkle rhinestone chain decoration, fine workmanship, which makes the sandals more distinctive.",
+      "musteri_deneyimi": "Yorum 1, 3: Rhinestone (taş) süslemeler ilk giyimde düştü, bir ayakkabının bir tarafındaki taşların çoğu kayboldu.",
+      "islem": "değiştir",
+      "duzeltme": "'fine workmanship' ifadesini kaldırıp taşların ilk giyimlerde düşebileceği uyarısını ekle; taşların nasıl tutturulduğu bilgisini yaz."
+    }
+  ]
+}

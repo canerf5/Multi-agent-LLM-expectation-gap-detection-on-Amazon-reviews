@@ -1,0 +1,122 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban/ayak yatağındaki siyah boya ayağa ve parmaklara bulaşıyor, ayakları karartıyor",
+      "yorum_numaralari": [
+        7,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban kaygan, tutuş yok, her zeminde kayıyor",
+      "yorum_numaralari": [
+        3,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Bantlar/askılar ayağın üstünü kesiyor, kaşındırıyor, kızarıklık ve tahriş yapıyor",
+      "yorum_numaralari": [
+        10,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kemer (ark) desteği yok veya yetersiz",
+      "yorum_numaralari": [
+        4,
+        11,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Beklenen konfor yok, ayakları yoruyor/ağrıtıyor, yumuşak taban vaadi karşılanmıyor",
+      "yorum_numaralari": [
+        5,
+        8,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Birkaç hafta/bir sezon içinde bant koptu veya ürün bozuldu",
+      "yorum_numaralari": [
+        13,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Dar/küçük geliyor, kalıp ayağı sıkıyor",
+      "yorum_numaralari": [
+        2,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Fotoğraftaki pastel renkler yerine koyu renkler geldi",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz yapılmış, genel kalite düşük, eski Teva'lara göre kötü",
+      "yorum_numaralari": [
+        1,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün ince/dayanıksız hissettiriyor (flimsy)",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Fiyat yüksek, parasının karşılığı değil",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Paketleme çok iyiydi, yalnızca konfor beğenilmedi (paketleme övgüsü)",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

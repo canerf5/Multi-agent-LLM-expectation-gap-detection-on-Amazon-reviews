@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Versatile durable rubber sport sole with sneaker traction prevents slipping on smooth tiles or hardwood; allows you to step outside the house to fetch the morning paper or check the mailbox without switching shoes."
+    }
+  ],
+  "ana_risk": "Sayfada 'Versatile durable rubber sport sole' iddiası var, ancak müşteriler dar kalıp yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Versatile durable rubber sport sole with sneaker traction prevents slipping on smooth tiles or hardwood; allows you to step outside the house to fetch the morning paper or check the mailbox without switching shoes.",
+      "musteri_deneyimi": "Yorum 1, 2: Küçük geliyor, dar kalıp.",
+      "islem": "ekle",
+      "duzeltme": "Sayfada 'dar kalıp; bir beden büyük almanız önerilir' ifadesi ekleyin."
+    }
+  ]
+}

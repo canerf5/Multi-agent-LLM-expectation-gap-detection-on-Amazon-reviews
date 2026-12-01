@@ -1,0 +1,13 @@
+ASIN:         B01IRHZTKS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 8, 9, 11 | sayfa iddiası: 'Silhouette is specially cut for your curves'
+  - Malzeme: yorum 2, 4, 5, 10 | sayfa iddiası: 'Lightweight and luxuriously soft'
+ana_risk:     Sayfa, ürünün kalıbının özel olarak kesildiğini ve rahat bir oturuş sunduğunu iddia ediyor; ancak müşteriler bu ürünün küçük geldiğini ve kalıbının beklenenden dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında kalıp hakkında 'dar kalıp; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Silhouette is specially cut for your curves' | müşteri: Yorum 3, 8, 9, 11: Ürün kalıbı dar, beklenenden küçük geliyor.
+  - [Malzeme | değiştir] Ürün sayfasında kumaş kalitesi hakkında 'kumaş ince; dikkatli yıkanması önerilir' notu ekleyin.
+      sayfa: 'Lightweight and luxuriously soft' | müşteri: Yorum 2, 4, 5, 10: Kumaş ince ve kalitesiz, çabuk yıpranıyor.

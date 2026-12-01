@@ -1,0 +1,13 @@
+ASIN:         B07BXLDHW6
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2 | sayfa iddiası: 'Lace Up closure'
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'Lace Up closure' iddiasında bulunuyor ancak müşteriler kumaşın şeffaf olduğunu belirtiyor; ayrıca beden kalıbı ile ilgili de sorunlar yaşanıyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın şeffaf olduğu bilgisi eklenmeli.
+      sayfa: 'Lace Up closure' | müşteri: Yorum 2: Kumaş şeffaf.
+  - [Beden/Kalıp | ekle] Beden kalıbı ile ilgili daha net bilgi verilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Ürün büyük geldi.

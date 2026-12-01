@@ -1,0 +1,23 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Bağcık delikleri/bağcık tutan kısımlar kısa sürede yırtıldı veya koptu (yaklaşık 5 kullanımda, ilk gün)",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ayakkabı ucuz yapılmış, orijinal değilmiş gibi hissettiriyor; genel kalite şikayeti",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B0825Y2B22
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'bilgi yok'
+  - Görsel: yorum 2, 4 | sayfa iddiası: 'Short front and long back design by handmade crochet craft,the beach cover ups featuring hollow out sexy style and slits at sides,elegant and cute'
+ana_risk:     Sayfa kısa önlü uzun arkalı, tığ işi, yanları yırtmaçlı şık bir plaj cover-up tasarımı vaat ederken müşteriler dikdörtgen gömlek gibi, cover-up görünümünde olmayan bir ürün aldıklarını ve beden tablosuna göre çok bol geldiğini söylüyor; kalıp konusunda sayfada bilgi yok.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: ürün bol kesimdir, beden tablosuna göre normalden çok büyük gelmektedir; bir küçük beden tercih edilmesi önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5: Ürün beden tablosuna göre çok büyük geliyor, normal bedenden çok bol.
+  - [Görsel | değiştir] Tasarım ifadesini ürünün gerçek kesimine göre düzelt: yanları açık, dikdörtgen gömlek formunda olduğunu belirt; ürünü gerçek görünümüyle gösteren fotoğraflar (ön, arka, yan) kullan.
+      sayfa: 'Short front and long back design by handmade crochet craft,the beach cover ups featuring hollow out sexy style and slits at sides,elegant and cute' | müşteri: Yorum 2, 4: Fotoğraftakinden farklı; yanları açık, dikdörtgen gömlek gibi, plaj elbisesi/cover-up görünümünde değil.

@@ -1,0 +1,19 @@
+ASIN:         B0BWF35RSH
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme, Renk, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 5, 6, 12 | sayfa iddiası: 'Durable double stitching trims sleeves and bottom hem'
+  - Malzeme: yorum 4, 9 | sayfa iddiası: 'Heavyweight ring-spun cotton'
+  - Renk: yorum 7, 11, 13, 15 | sayfa iddiası: 'bilgi yok'
+  - Görsel: yorum 3, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "Durable double stitching trims sleeves and bottom hem" ve "Heavyweight ring-spun cotton" diyor; müşteriler 1-2 yıkamada dikiş sökülmesi, büzülme ve delik oluşmasını, ayrıca kumaşın ağır değil hafif olduğunu bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Dayanıklılık iddiasını yumuşat veya kaldır. Bakım bölümüne yıkama uyarısı ekle: soğuk suda yıkayın, sıcak suda yıkamayın. Sıcak suda yıkamada ürünün belirgin şekilde küçüldüğünü belirt.
+      sayfa: 'Durable double stitching trims sleeves and bottom hem' | müşteri: Yorum 1, 5, 12: 1-2 yıkamada dikişler büzüldü veya söküldü, koltuk altında delik oluştu. Yorum 2, 6: yıkamadan sonra ürün çocuk bedenine veya çok daha küçük bir bedene dönecek kadar küçüldü.
+  - [Malzeme | değiştir] Kumaş gramajını (oz) sayfaya yaz. Heavyweight ifadesini gerçek gramaja uygun hale getir veya varyanta göre hangi serinin (Beefy / Comfortsoft) gönderildiğini belirt.
+      sayfa: 'Heavyweight ring-spun cotton' | müşteri: Yorum 4: XL beden 8.7 ounce geldi, hafif bir tişört gibi. Yorum 9: kalın değil, Beefy yerine Comfortsoft Heavyweight geldi.
+  - [Renk | ekle] Her varyant için renk adını ve gerçek ürün fotoğrafını sayfaya ekle. Renk seçimi ile gönderilen ürünün eşleştiğini doğrulayan net bir renk etiketi göster.
+      sayfa: 'bilgi yok' | müşteri: Yorum 7, 11, 13, 15: lime green sipariş edildi, mavi veya açık mavi geldi.
+  - [Görsel | ekle] Ürünün boyun etiketi bilgisini (etiketsiz/damgalı mı, dikili etiket mi) ve boyun içi görselini sayfaya ekle. Görseller gönderilen ürün modeliyle birebir aynı olsun.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 10: sayfadaki görselde etiketsiz (tagless), boyun içinde damgalı orijinal Beefy-T var; gelen üründe büyük, dikili etiket vardı.

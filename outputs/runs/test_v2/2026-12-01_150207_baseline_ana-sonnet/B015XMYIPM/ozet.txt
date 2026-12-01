@@ -1,0 +1,10 @@
+ASIN:         B015XMYIPM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalıp ve ayak ön kısmındaki genişlik hakkında bilgi yok; müşteriler ayakkabının burun bölümünde dar geldiğini ve dikişli dil yapısının oturuşu bozduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: burun bölümü dar/sıkı olabilir, ayakkabı geniş ayaklarda veya tabanlık kullanımında sıkabilir, yarım beden büyük ve geniş kalıp tercih edilmesi önerilir. Ayrıca dilin ayakkabıya dikili olduğunu ve ön kısmın ayarlanamadığını belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Ayak ön kısmı ve burun bölümü dar/sıkı geliyor, bağcık gevşetilse de ayak yanlarına sürtüyor. Yorum 1, 2: Dil kısmı ayakkabıya dikili olduğu için ayarlanamıyor ve oturuş rahatsız ediyor.

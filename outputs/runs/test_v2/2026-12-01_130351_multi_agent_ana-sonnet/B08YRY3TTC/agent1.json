@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Diğer",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fitted Y Neck 4-way stretch scrub top features contrasted color rib-fabric inset, double angled patch pockets with contrasted color pockets, waistband, fitted back, tag less neck, double-needle topstitching",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Drawstring 4-way stretch trouser scrub pants features elastic waistband with functional drawstring, 2 front pockets with straight leg",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "FS21035200 scrub set has a flattering fit design and reinforced double-needle stitching to provide you perfect fit, comfort and durability.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "reinforced double-needle stitching to provide you perfect fit, comfort and durability",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "4-way stretch",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "double-needle topstitching",
+      "iddia_turu": "somut"
+    }
+  ]
+}

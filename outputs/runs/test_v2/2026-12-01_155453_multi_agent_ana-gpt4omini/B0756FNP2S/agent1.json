@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "The material consists of 100% Terivoile.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Please note, that the material of our Shirts is much denser and has a higher quality compared to competitors in this price range.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "ATTENTION: The sizes of these Shirts aren't like the standard EU-Sizes.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "If your measurements are in between sizes, we recommend ordering the next Size larger.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "the material is more resistant.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "the Shirt with its bright colors is made of a soft and very light material and therefore it is optimal for hot sunny days.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "you can wear this Hawaiian-Shirt with a T-Shirt underneath and it will be a real eye-catcher.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Due to the small matching Front-Pocket on this Casual Button-Down Shirt, it is possible to carry small items without squeezing them in your pocket.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

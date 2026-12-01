@@ -1,0 +1,10 @@
+ASIN:         B01MAX67OD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5, 6, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün 1-2 beden küçük geldiğini, özellikle tişörtün çok dar ve kısa, pantolonun kısa olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Ürün küçük kalıplıdır; 1-2 beden büyük almanız önerilir.' Ayrıca tişört ve pantolon için beden-ölçü tablosu ekle ve tişörtün dar/kısa, pantolonun kısa kaldığı notunu yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4, 5, 6, 9: Ürün çok küçük geliyor; 2T, 3T ve hatta 4 beden çocuklara dar/kısa kaldı, tişört çok küçük, pantolon kısa. Yorum 1'de 2 beden büyük alınması öneriliyor.

@@ -1,0 +1,10 @@
+ASIN:         B07YT8J9YD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 6, 7 | sayfa iddiası: 'Available inYouth sizes XS-XL in 3 solid colors with 2 inset back pockets.'
+ana_risk:     Sayfa ürünü 'Available inYouth sizes XS-XL' olarak sunarken müşteriler yetişkin/erkek bedeni diye satılan ürünün aslında çocuk/genç bedeni geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Başlık, beden seçici ve açıklamada ürünün yalnızca çocuk/genç (Youth) bedenleri olduğunu net yaz; yetişkin/erkek bedeni olmadığını belirt ve yetişkinlerin bu ürünü yetişkin bedeni sanmaması için uyarı ekle.
+      sayfa: 'Available inYouth sizes XS-XL in 3 solid colors with 2 inset back pockets.' | müşteri: Yorum 2, 3, 6, 7: Yetişkin/erkek beden diye satılan ürün aslında çocuk/genç bedeni (youth medium/large, boys) geliyor.

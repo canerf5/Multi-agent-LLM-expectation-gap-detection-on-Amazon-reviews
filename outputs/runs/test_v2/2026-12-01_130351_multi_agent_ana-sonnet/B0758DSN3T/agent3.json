@@ -1,0 +1,75 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Kalite",
+    "Renk"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "Fully lined to keep warm and comfort"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "slim fit and lightweight fashion vest for women"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa yeleğin tamamen astarlı olup sıcak tuttuğunu vaat ediyor, müşteriler ise kumaşın çok ince olduğunu, sıcak tutmadığını ve ışığa tutulunca içinin göründüğünü söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Fully lined to keep warm and comfort",
+      "musteri_deneyimi": "Yorum 7, 9: Kumaş çok ince ve hafif, sıcak tutmuyor, ışığa tutulunca içi görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Sıcak tutar\" ifadesini kaldır; yerine kumaşın ince ve hafif olduğunu, soğuk havada tek başına yeterli sıcaklık sağlamayabileceğini ve ışığa tutulunca içinin görünebildiğini yaz, kumaş kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "slim fit and lightweight fashion vest for women",
+      "musteri_deneyimi": "Yorum 5, 8: Göğüs bölgesinde dar geliyor, kalıp küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp notu ekle: göğüs bölgesi dar geliyor, bir beden büyük alınması önerilir; beden tablosuna göğüs ölçüsünü ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Dikişler kötü; sarkan iplikler, eksik dikişler ve saçaklanan etek var.",
+      "islem": "ekle",
+      "duzeltme": "Dikişleri ve etek kenarını gösteren yakın çekim fotoğraflar ekle ve açıklamaya dikiş/etek işçiliğinin gerçek görünümünü yaz."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 6: Şarap rengi yerine parlak kırmızı geldi.",
+      "islem": "ekle",
+      "duzeltme": "Renk seçeneğinin gerçek adını yaz ve fotoğraftaki renk ile gerçek rengin (şarap rengi görseli parlak kırmızı gelebiliyor) farklı görünebileceği notunu ekle; fotoğrafı gerçek renge uygun şekilde güncelle."
+    }
+  ]
+}

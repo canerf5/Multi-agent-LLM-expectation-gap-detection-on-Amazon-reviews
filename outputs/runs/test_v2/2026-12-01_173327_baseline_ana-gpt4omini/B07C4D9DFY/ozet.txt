@@ -1,0 +1,13 @@
+ASIN:         B07C4D9DFY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'Tips - For your convenience, please pay attention to the choice of size.'
+  - Kalite: yorum 1, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden seçiminde dikkat edilmesi gerektiğini vurgularken, müşteriler ürünün kalitesiz olduğunu ve ilk kullanımda yırtıldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden seçiminde dikkat edilmesi gerektiği uyarısını, 'kalıp dar; bir beden büyük almanız önerilir' şeklinde güncelle.
+      sayfa: 'Tips - For your convenience, please pay attention to the choice of size.' | müşteri: Yorum 2: Çok küçük geldi.
+  - [Kalite | ekle] Ürünün kalitesiz olduğu yönündeki şikayetleri dikkate alarak, 'ilk kullanımda yırtılma riski vardır' uyarısını ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3: İlk kullanımda yırtıldı.

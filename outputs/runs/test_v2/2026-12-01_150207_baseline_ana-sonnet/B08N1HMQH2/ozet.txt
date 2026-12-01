@@ -1,0 +1,10 @@
+ASIN:         B08N1HMQH2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler kazağın etiket bedeninden çok daha küçük gelip daha büyük beden gerektirdiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp dar/küçük geliyor; normal bedeninizden daha büyük beden almanız önerilir.' Ayrıca bedenlere göre ölçü tablosunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Kazak etiket bedeninden çok küçük geliyor (3XL, XL gibi fit ediyor; Large, XXS gibi oturuyor).

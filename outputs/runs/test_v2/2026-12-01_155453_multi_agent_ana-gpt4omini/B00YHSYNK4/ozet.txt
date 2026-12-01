@@ -1,0 +1,13 @@
+ASIN:         B00YHSYNK4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'Medium'
+  - Kalite: yorum 2, 5, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada 'Medium' kalıp iddiası var, ancak kullanıcılar kalıbın küçük olduğunu ve tam oturmadığını belirtiyor; ayrıca dikiş kalitesi ile ilgili sorunlar yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında 'Medium' ifadesinin yanına 'Kalıp küçük, tam oturmuyor; bir beden büyük almanız önerilir' notunu ekleyin.
+      sayfa: 'Medium' | müşteri: Yorum 3, 4: Kalıp küçük, tam oturmuyor.
+  - [Kalite | ekle] Ürün sayfasına dikiş kalitesi hakkında bilgi ekleyin; 'Dikişlerin kalitesi ile ilgili sorunlar yaşanabilir' uyarısını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5, 6: Dikişler kalitesiz, dikiş yerinden yırtıldı.

@@ -1,0 +1,13 @@
+ASIN:         B078H7W8Z9
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3, 4, 7, 8, 9, 14, 15 | sayfa iddiası: 'Material: 10% Spandex and 90% Polyester.It is a very soft fabric with great elasticity.'
+  - Kalite: yorum 10, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa kumaşı "very soft fabric with great elasticity" diye tanıtırken müşteriler kumaşı ince ve şeffaf buluyor (özellikle beyaz renk içini gösteriyor), ayrıca boya çıkması konusunda sayfada bilgi yok.
+öneriler:
+  - [Malzeme | değiştir] Kumaş açıklamasına "kumaş ince yapıdadır ve şeffaflık yapabilir; özellikle beyaz renk içini gösterebilir, uygun bir iç çamaşırı veya astar ile giyilmesi önerilir" notunu ekle ve yalnızca "very soft" vurgusuyla yetinme.
+      sayfa: 'Material: 10% Spandex and 90% Polyester.It is a very soft fabric with great elasticity.' | müşteri: Yorum 1, 2, 3, 4, 7, 8, 9, 14, 15: Kumaş ince ve şeffaf, özellikle beyaz renk içini gösteriyor.
+  - [Kalite | ekle] Bakım bölümüne "ilk yıkamada çok boya çıkabilir; diğer çamaşırlardan ayrı yıkayın ve yıkama sırasında lavabo, tezgah gibi yüzeylerle temasından kaçının" uyarısını ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 10, 11: Kumaştaki boya lavaboyu, tezgahı ve tırnakları lekeliyor, aşırı boya çıkıyor.

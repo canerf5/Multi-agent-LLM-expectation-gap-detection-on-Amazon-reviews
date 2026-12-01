@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Synthetic",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "You can wear these super fashionable sneakers with leggings or an oversized shirt for a good look.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "These sneakers are comfortable, and you can style up a notch with them.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "These sneakers are made of smooth and breathable fabric which gives you feeling of freedom and comfort.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "They are non-slip, wear-resistant and lighter than you imagine.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "For ventilation and breathability, they contain a perforated arch.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "These sneakers can be worn in several occasions such as casual, driving, evening, going out, indoor, office, shopping, standing, walking, working, etc.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

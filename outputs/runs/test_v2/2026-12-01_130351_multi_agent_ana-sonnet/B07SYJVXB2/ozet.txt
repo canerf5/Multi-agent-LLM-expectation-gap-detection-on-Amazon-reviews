@@ -1,0 +1,10 @@
+ASIN:         B07SYJVXB2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: '11-12'
+ana_risk:     Sayfada yalnızca '11-12' beden bilgisi verilirken müşteriler normal numara ve bir üst numaranın bile küçük geldiğini, kalıbın dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] '11-12' ifadesini kalıp uyarısıyla tamamla: 'Kalıp dar/küçük geliyor; normal numaranızın bir üstünü almanız önerilir.' Beden seçimi için kalıp notunu beden seçiminin yanında göster.
+      sayfa: '11-12' | müşteri: Yorum 2, 3: Normal numara ve bir üst numara denendi, ikisi de küçük geldi; kalıp beklenenden dar/küçük.

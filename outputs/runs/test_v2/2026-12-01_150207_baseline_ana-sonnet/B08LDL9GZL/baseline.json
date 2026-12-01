@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        7,
+        11
+      ],
+      "sayfa_iddiasi": "Casual fit"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        5,
+        13
+      ],
+      "sayfa_iddiasi": "Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear."
+    }
+  ],
+  "ana_risk": "Sayfa kumaşı \"Warm and Stretchy\" olarak vaat ederken müşteriler kumaşı kağıt gibi ince ve sıcak tutmayan olarak, ürünü de çok bol ve uzun olarak yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Casual fit",
+      "musteri_deneyimi": "Yorum 1, 7, 11: Ürün çok büyük ve uzun geliyor; Large üst 3XL gibi, pantolon boyu çok uzun, bel bandı göbek üstüne çıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Casual fit\" ifadesini kaldırıp \"Kalıp bol ve pantolon boyu uzun; boyu kısa olanlar için uzun gelebilir, beden seçerken beden tablosuna bakın ve büyük beden almayın\" notunu yaz; beden tablosuna üst genişliği, pantolon boyu ve bel yüksekliği ölçülerini ekle.\""
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear.",
+      "musteri_deneyimi": "Yorum 2, 5, 13: Kumaş kağıt gibi ince, ucuz hissettiriyor ve sıcak tutmuyor; bel bandı çok sıkı.",
+      "islem": "değiştir",
+      "duzeltme": "\"Warm\" iddiasını kaldır; kumaşın ince ve hafif olduğunu belirt, kumaş kalınlığı/gramaj ve pamuk-polyester karışım oranını ekle, bel bandı esnekliği bilgisini yaz."
+    }
+  ]
+}

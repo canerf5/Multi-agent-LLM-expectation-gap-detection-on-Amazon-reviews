@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "sayfa_iddiasi": "Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility."
+    }
+  ],
+  "ana_risk": "Sayfa, 'Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility.' iddiasında bulunuyor ancak müşteriler kumaşın beklenenden farklı olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 5: Küçük geldi, yanlış kalıp.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında 'normalden bir beden büyük almanız önerilir' ifadesini ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility.",
+      "musteri_deneyimi": "Yorum 3, 7: Kumaş beklenenden farklı, spandeks var.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş içeriği hakkında daha net bilgi verin; 'Kumaş polyester ve spandeks karışımıdır' ifadesini ekleyin."
+    }
+  ]
+}

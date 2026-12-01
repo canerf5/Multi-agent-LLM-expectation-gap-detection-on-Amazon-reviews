@@ -1,0 +1,13 @@
+ASIN:         B00UD89YN8
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 3, 4, 5, 6, 7, 9, 10, 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 8, 12 | sayfa iddiası: '100% Synthetic'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler ise taban boyasının ve renginin hızla çıktığını, topuk ve tabanın haftalar veya aylar içinde koptuğunu bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürün açıklamasına dayanıklılık uyarısı ekle: taban boyası ve kahverengi yüzey yoğun veya günlük kullanımda hızla aşınabilir, topuk ve taban kopabilir; ürün aktif çocuklar veya çiftlik işi için değil, günlük şık kullanım için uygundur.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 4, 5, 6, 7, 9, 10, 13, 14: Taban boyası ve kahverengi renk ilk haftalarda aşınıyor, topuk ve taban kopuyor, dikişler açılıyor.
+  - [Malzeme | değiştir] Başlığa ve ilk özellik maddesine botun gerçek deri değil, suni deriden (faux leather, sentetik) yapıldığını açıkça yaz; görsellerin yanına 'Gerçek deri değildir' notu ekle.
+      sayfa: '100% Synthetic' | müşteri: Yorum 8, 12: Müşteriler botların gerçek deri olduğunu sanmış, deri olmadığını fark edince hayal kırıklığına uğramış.

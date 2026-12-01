@@ -1,0 +1,13 @@
+ASIN:         B084JBMVJ3
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 4, 5 | sayfa iddiası: 'Reinforced front and back seam, for durability'
+  - Beden/Kalıp: yorum 1, 6 | sayfa iddiası: 'Fitted, with soft flare at bottom'
+ana_risk:     Sayfa "Reinforced front and back seam, for durability" diyerek dayanıklılık vaat ederken müşteriler pantolonun birkaç ay veya birkaç yıkamada delindiğini ya da dağıldığını, ayrıca "Fitted, with soft flare at bottom" ifadesine rağmen beden olarak çok küçük geldiğini bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "Reinforced front and back seam, for durability" ifadesini kaldırıp yerine kullanıcı deneyimine uygun, abartısız bir bakım notu yaz: soğuk suda yıkayın, hafif deterjan kullanın, düşük ısıda kurutun veya asarak kurutun; birkaç ay ya da birkaç yıkama sonrası aşınma ve delik bildiren yorumlar olduğu için dayanıklılık vaadini yumuşat.
+      sayfa: 'Reinforced front and back seam, for durability' | müşteri: Yorum 2, 4, 5: Birkaç ay veya birkaç yıkama sonrası pantolonda delik oluşuyor, aşınma belirtileri görülüyor ve ürün dağılıyor.
+  - [Beden/Kalıp | değiştir] Kalıp açıklamasına "Beden küçük kesiyor; bir beden büyük almanız önerilir" notunu ekle ve beden tablosunu sayfaya koy.
+      sayfa: 'Fitted, with soft flare at bottom' | müşteri: Yorum 1, 6: Pantolon çok küçük/dar geliyor, kullanılamıyor.

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Shaft measures approximately not_applicable from arch"
+    }
+  ],
+  "ana_risk": "Sayfada 'Shaft measures approximately not_applicable from arch' iddiası var, ancak müşteriler ayakkabının büyük geldiğini ve rahat olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Shaft measures approximately not_applicable from arch",
+      "musteri_deneyimi": "Yorum 2, 3: Büyük geldi, 1/2 numara küçük alınmalı; tıpkı ayakkabı, rahat değil.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçüleri hakkında daha net bilgi verin; '1/2 numara küçük alınması önerilir' notunu ekleyin."
+    }
+  ]
+}

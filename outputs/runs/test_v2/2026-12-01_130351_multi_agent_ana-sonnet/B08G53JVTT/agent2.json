@@ -1,0 +1,85 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı küçük geliyor, bir veya iki numara büyük alınsa bile küçük kalıyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        9,
+        10,
+        13,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ayakkabılar simetrik değil, sol ayakkabının topuk kısmı sağdakinin yarısı kadar",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni ürün defolu geldi: yapışkan dışarı taşmış, tabanlık ayakkabıya yapışık değil",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ayakkabının iç tabanı topaklı ve pürüzlü, rahatsız edici",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Arkadaki elastik çok acıtıyor, ayağı sürtüyor",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "İç dikişler ayağı kesiyor ve çok sıkıyor, acı veriyor",
+      "yorum_numaralari": [
+        11,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Hot Pink olarak tanımlanan renk gerçekte morumsu pembe/mauve geldi",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Burun ve topuk yapısı kötü, giyilemiyor, kötü işçilik",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

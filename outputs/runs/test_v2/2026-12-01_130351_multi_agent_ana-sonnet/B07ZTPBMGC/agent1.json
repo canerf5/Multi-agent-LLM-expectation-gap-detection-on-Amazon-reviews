@@ -1,0 +1,64 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "fabric",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "TPR Outsole, Removable Twill Covered EVA, Vegan",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Super soft and fashion-frayed slip-on, Malibu is made with nautral materials, making womens shoes very light and comfortable.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "The colored canvas upper material have a casual air of elegance that makes them wearable in the office, school, or just about anywhere.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "The colored canvas upper material",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Always remove the orthotic insoles before adding them to the washing machine. Use cold water and air dry only.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "The extreme temperature may cause the shoes to shrink for lasting usage.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "on-trend fashion, unmatched fit, and feel-great wellness from the ground up",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "these women's casual vegan sneakers send a fashionable message that can match indoor and outdoor activities.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Vionic brings together style and science, combining innovative biomechanics with the most coveted trends.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% recyclable upper",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "waterproof rubber upper",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Pull-on waterproof rain boot with rubber upper, capped toe, and grippy outsole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "this sleek boot features a waterproof rubber upper, soft lining and a traction pattern on the outsole",
+      "iddia_turu": "genel"
+    }
+  ]
+}

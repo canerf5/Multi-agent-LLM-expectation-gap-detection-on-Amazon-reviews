@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        4,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, %95 pamuk iddiasında bulunuyor ancak müşteriler kumaşın kalitesiz ve sentetik olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 9, 12: Çok küçük geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'normal bedeninizden bir beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "95% Cotton + 5% Spandex, comfy against the skin, soft and breathable, stretchy well, comfortable to wear.",
+      "musteri_deneyimi": "Yorum 1, 5, 6: Kumaş kalitesi kötü, sentetik gibi hissediliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın içeriği hakkında daha net bilgi verin; 'kumaşın %95 pamuk olduğu belirtiliyor ancak bazı kullanıcılar sentetik hissettiğini belirtiyor' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 11: Kalite düşük, bekleneni karşılamıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında daha net bilgi verin; 'bazı kullanıcılar kalitenin beklenenden düşük olduğunu belirtiyor' notu ekleyin."
+    }
+  ]
+}

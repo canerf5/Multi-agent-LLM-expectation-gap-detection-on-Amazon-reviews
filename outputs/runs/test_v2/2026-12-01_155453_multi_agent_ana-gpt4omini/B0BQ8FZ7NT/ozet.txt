@@ -1,0 +1,10 @@
+ASIN:         B0BQ8FZ7NT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 8, 1, 5 | sayfa iddiası: 'features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities'
+ana_risk:     Sayfa, kalıbın rahat bir oturuş sunacağı iddiasında bulunuyor; ancak müşteriler kalıbın çok küçük ve rahatsız olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi verin; 'Kalıp dar, bir beden büyük almanız önerilir.'
+      sayfa: 'features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities' | müşteri: Yorum 4, 8: Kalıp çok küçük, gerçek bedenden daha dar.

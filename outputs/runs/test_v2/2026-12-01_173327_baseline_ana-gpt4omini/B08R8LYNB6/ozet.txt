@@ -1,0 +1,13 @@
+ASIN:         B08R8LYNB6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'It is large enough for the plus size. Size: 1X (16W Bust: 41.2"-45"), 2X (20W Bust: 45.1"-49"), 3X (24W Bust: 49.2"-53"), 4X (28W Bust: 53.1"-57"), 5X(32W Bust: 57.1"-60")'
+  - Dayanıklılık: yorum 2, 4, 5, 6 | sayfa iddiası: 'Washer and dryer accept, wash not shrink, not see-through'
+ana_risk:     Sayfa, ürünün yıkama sonrası küçülmeyeceğini vaat ediyor; ancak müşteriler yıkadıktan sonra elbisenin küçüldüğünü bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'kalıp büyük, bir beden küçük almanız önerilir' notu ekle.
+      sayfa: 'It is large enough for the plus size. Size: 1X (16W Bust: 41.2"-45"), 2X (20W Bust: 45.1"-49"), 3X (24W Bust: 49.2"-53"), 4X (28W Bust: 53.1"-57"), 5X(32W Bust: 57.1"-60")' | müşteri: Yorum 3: 3X bedeni büyük geldi
+  - [Dayanıklılık | değiştir] Yıkama sonrası küçülme olabileceğine dair uyarı ekle.
+      sayfa: 'Washer and dryer accept, wash not shrink, not see-through' | müşteri: Yorum 2, 4, 5, 6: Yıkandıktan sonra elbise küçüldü

@@ -1,0 +1,31 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Glitter hemen çıkıyor, kalitesi kötü.",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Küçük geliyor, bir veya iki numara büyük alınmalı.",
+      "yorum_numaralari": [
+        1,
+        9,
+        12,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

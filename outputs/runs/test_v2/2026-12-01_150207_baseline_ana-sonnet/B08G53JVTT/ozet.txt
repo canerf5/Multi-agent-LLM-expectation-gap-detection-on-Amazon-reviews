@@ -1,0 +1,16 @@
+ASIN:         B08G53JVTT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 9, 10, 13, 14, 15 | sayfa iddiası: 'RUNS SMALL, SIZE UP!! Rubber sole'
+  - Malzeme: yorum 3, 8 | sayfa iddiası: 'Canvas Shoes: Soft Terry cloth lining inside and Textile upper with elasticisized collar'
+  - Kalite: yorum 1, 6 | sayfa iddiası: 'Casual Sneakers: A flexible, lightweight vulcanized sneaker construction.'
+ana_risk:     Sayfa "RUNS SMALL, SIZE UP!! Rubber sole" diyerek bir beden büyük almayı öneriyor, ancak müşteriler bir beden büyük alsalar bile ayakkabıların hâlâ küçük geldiğini, 2 beden büyük gerekebileceğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "SIZE UP!!" ifadesini, bir beden büyük alınsa bile bazı müşterilerde küçük geldiği ve 2 beden büyük almanın gerekebileceği uyarısıyla değiştir; ayrıca ölçü tablosu ekle.
+      sayfa: 'RUNS SMALL, SIZE UP!! Rubber sole' | müşteri: Yorum 2, 9, 13: Bir beden büyük alınmasına rağmen hâlâ küçük geldi; Yorum 2: 2 beden büyük gerekebilir. Yorum 10, 14, 15: Ayakkabı küçük geliyor, numara standardına uymuyor.
+  - [Malzeme | değiştir] İç taban ve astar için "Soft" ifadesini kaldırıp iç tabanın yapısını ve dokusunu doğru anlatan bir açıklama yaz.
+      sayfa: 'Canvas Shoes: Soft Terry cloth lining inside and Textile upper with elasticisized collar' | müşteri: Yorum 3, 8: İç taban/iç kısım pütürlü ve tümsekli, rahatsız edici.
+  - [Kalite | değiştir] Üretim kusurlarına (simetri farkı, iç taban yapışması) dair şikayetleri yansıtacak şekilde sayfadaki yapı/işçilik ifadelerini yumuşat ve görsellere ayakkabıların topuk ve iç taban detay fotoğraflarını ekle.
+      sayfa: 'Casual Sneakers: A flexible, lightweight vulcanized sneaker construction.' | müşteri: Yorum 1: Sol ve sağ ayakkabının topuk kısmı simetrik değil. Yorum 6: İç tabanın yapışmadığı, yapışkan izleriyle defolu ürün geldi.

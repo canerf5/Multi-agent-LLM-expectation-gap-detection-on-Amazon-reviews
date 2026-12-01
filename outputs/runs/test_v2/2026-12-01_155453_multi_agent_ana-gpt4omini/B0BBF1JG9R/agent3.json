@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        11
+      ],
+      "sayfa_iddiasi": "comfortable lightweight cotton twill fabric"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        12
+      ],
+      "sayfa_iddiasi": "98.4% Cotton,1.6% Spandex"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        7,
+        8,
+        13
+      ],
+      "sayfa_iddiasi": "Elastic waistband with adjustable internal drawstring for a custom fit."
+    }
+  ],
+  "ana_risk": "Sayfa, kumaşın kalitesinin yüksek olduğunu iddia ediyor; ancak müşteriler kumaşın sert ve rahatsız olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "comfortable lightweight cotton twill fabric",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 11: Ürün kalitesi düşük, ince kumaş.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesinin düşük olduğunu belirtin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "98.4% Cotton,1.6% Spandex",
+      "musteri_deneyimi": "Yorum 4, 12: Kumaş kalitesi kötü, sert ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın sert olduğunu ve rahatsızlık verebileceğini belirtin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Elastic waistband with adjustable internal drawstring for a custom fit.",
+      "musteri_deneyimi": "Yorum 5, 7, 8, 13: Beden ölçüsü beklenenden büyük veya küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin standart ölçülerden farklı olabileceğini belirtin."
+    }
+  ]
+}

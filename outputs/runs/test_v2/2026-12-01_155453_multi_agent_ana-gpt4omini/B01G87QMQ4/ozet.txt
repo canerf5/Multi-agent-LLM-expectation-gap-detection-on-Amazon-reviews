@@ -1,0 +1,13 @@
+ASIN:         B01G87QMQ4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5 | sayfa iddiası: 'NOTICE: Small, Medium, Large, X-Large, XX-Large, 3X-Large, 4X-Large available; Before order, please refers to the Size Chart on the Product Pictures (Not the Amazon size chart)'
+  - Malzeme: yorum 3, 4 | sayfa iddiası: 'Material: 95% cotton + 5% Spandex, breathable fabric, comfortable and healthy for skin'
+ana_risk:     Beden/Kalıp iddiası var, ancak 3 farklı yorum küçük geldiğini belirtiyor; Malzeme iddiası var, fakat 2 yorum kumaşın ince ve kalitesiz olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük olduğu bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'NOTICE: Small, Medium, Large, X-Large, XX-Large, 3X-Large, 4X-Large available; Before order, please refers to the Size Chart on the Product Pictures (Not the Amazon size chart)' | müşteri: Yorum 1, 2, 5: Küçük geldi
+  - [Malzeme | değiştir] Kumaşın ince olduğu ve kalitesiz olduğu bilgisi eklenmeli; 'Kumaş ince, dikkatli kullanın' notu ekleyin.
+      sayfa: 'Material: 95% cotton + 5% Spandex, breathable fabric, comfortable and healthy for skin' | müşteri: Yorum 3, 4: Kumaş ince ve kalitesiz

@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "sayfa_iddiasi": "Fitted, with soft flare at bottom"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Reinforced front and back seam, for durability"
+    }
+  ],
+  "ana_risk": "Sayfa 'Reinforced front and back seam, for durability' ve 'Fitted, with soft flare at bottom' vaat ederken müşteriler pantolonun çok küçük geldiğini ve birkaç ay ya da birkaç yıkama sonra delik, sökülme ve aşınma oluştuğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Fitted, with soft flare at bottom",
+      "musteri_deneyimi": "Yorum 1, 6: Ürün çok küçük geliyor",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ifadesine 'kalıp dardır; bir beden büyük almanız önerilir' uyarısını ekle ve 'Fitted' ifadesini bu uyarıyla birlikte düzelt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Reinforced front and back seam, for durability",
+      "musteri_deneyimi": "Yorum 2, 4, 5: Birkaç ay veya birkaç yıkama sonrası delik, sökülme ve aşınma oluşuyor; eskisi kadar dayanmıyor",
+      "islem": "kaldır",
+      "duzeltme": "'for durability' vurgusunu sayfadan kaldır; yerine dikişlerin sadece ön ve arka dikişte takviyeli olduğunu belirt ve yıkama sonrası aşınma/delik oluşabileceği notunu ekle."
+    }
+  ]
+}

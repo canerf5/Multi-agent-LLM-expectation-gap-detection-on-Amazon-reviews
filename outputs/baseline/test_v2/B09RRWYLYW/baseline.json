@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "Relaxed/Generous fit means this is as comfortable as it gets, so go ahead - wrap yourself in a silk that makes even lazing around feel absolutely wonderful"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Content: Side 1: 100% Mulberry Silk Side 2: 80% Cotton 20% polyester"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün rahat ve geniş bir kalıba sahip olduğunu iddia ediyor; ancak müşteriler bu ürünün beklenenden küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Relaxed/Generous fit means this is as comfortable as it gets, so go ahead - wrap yourself in a silk that makes even lazing around feel absolutely wonderful",
+      "musteri_deneyimi": "Yorum 1, 3: Ürün kalıbı beklenenden küçük, rahat değil.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp hakkında daha net bilgi ver; 'Bu ürün geniş kalıp değildir, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Content: Side 1: 100% Mulberry Silk Side 2: 80% Cotton 20% polyester",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün kalitesi düşük, dikişler hemen açılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrol süreçleri hakkında bilgi ekle; 'Ürün, yüksek kalite standartlarına uygun olarak üretilmiştir.'"
+    }
+  ]
+}

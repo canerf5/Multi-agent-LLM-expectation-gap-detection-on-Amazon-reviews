@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "50% Cotton, 50% Modal",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Models are 5'10\" wearing a size S and XXL.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Loose-Fit: designed for comfort",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "This super-soft hoodie completes the set when paired back with our beloved Grace jogger.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

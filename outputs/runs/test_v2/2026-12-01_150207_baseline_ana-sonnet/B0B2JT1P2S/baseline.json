@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "this shirt is small than regular, please take one size up according to your usual size."
+    }
+  ],
+  "ana_risk": "Sayfa 'this shirt is small than regular, please take one size up according to your usual size.' diyerek bir beden büyük alınmasını öneriyor, ancak müşteriler gömleğin çok daha küçük geldiğini (iki beden büyük alınması gerektiğini, 3X'in Medium/Large gibi durduğunu) bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "this shirt is small than regular, please take one size up according to your usual size.",
+      "musteri_deneyimi": "Yorum 2, 4: Gömlek çok küçük geliyor; biri iki beden büyük alınmasını öneriyor, diğeri 3X bedenin Medium/Large gibi durduğunu belirtiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp uyarısını 'bir beden büyük alın' yerine 'kalıp çok dar; en az iki beden büyük almanız önerilir' olarak değiştir ve ABD bedenleriyle uyumlu olmadığını (3X'in Medium/Large gibi durabildiğini) belirten not ile ölçü tablosu ekle."
+    }
+  ]
+}

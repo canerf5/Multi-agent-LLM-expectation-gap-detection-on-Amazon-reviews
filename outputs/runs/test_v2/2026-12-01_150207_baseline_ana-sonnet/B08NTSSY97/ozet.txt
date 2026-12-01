@@ -1,0 +1,16 @@
+ASIN:         B08NTSSY97
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 11, 15 | sayfa iddiası: 'Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18). Please refer to the size measurement chart to find the best size before you purchase.'
+  - Görsel: yorum 4, 6, 10 | sayfa iddiası: 'Push-up design, make chest looks more upright.'
+  - Kalite: yorum 13, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa belirtilen beden aralıklarını (S, M, L, XL) vaat ederken müşteriler small, medium ve large bedenlerin çok büyük geldiğini, askılar sıkılsa bile boşluk kaldığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden bölümüne 'Kalıp geniş geliyor; bir beden küçük almanız önerilir' uyarısı ekle ve beden tablosunu bu uyarıyla uyumlu hale getir.
+      sayfa: 'Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18). Please refer to the size measurement chart to find the best size before you purchase.' | müşteri: Yorum 1, 5, 11, 15: Small, medium ve large bedenler büyük geliyor; askılar sıkılsa da yanlarda ve sırtta boşluk kalıyor, mayo sarkıyor.
+  - [Görsel | değiştir] Fotoğrafları gerçek ürünle değiştir: toka renk ve malzemesi, kumaşın parlaksız yüzeyi ile göğüs ve sırt kapsama alanı gerçeğe uygun görünsün; dolgunun iç yapısını gösteren bir görsel ekle.
+      sayfa: 'Push-up design, make chest looks more upright.' | müşteri: Yorum 4, 6, 10: Üründe fotoğraftaki parlaklık yok, tokası altın değil sarı plastik; göğüs kısmı ve sırt fotoğraftakinden daha kapalı; dolgu dışarıdan belli oluyor ve ürün fotoğrafa benzemiyor.
+  - [Kalite | ekle] Sayfaya, göğüs bölümünde iç destek dikişi/kenar izi bulunduğunu ve açık renklerde dışarıdan görünebileceğini belirten bir not ekle; bu dikişi gösteren yakın çekim görsel koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 13, 14: Göğüs altında tuhaf dikiş/kenar izi var; beyaz üründe dışarıdan görünüyor ve göğüs bölümü olduğundan farklı görünüyor.

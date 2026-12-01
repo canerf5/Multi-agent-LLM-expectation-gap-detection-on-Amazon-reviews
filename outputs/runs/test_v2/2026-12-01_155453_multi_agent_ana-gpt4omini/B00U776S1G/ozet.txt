@@ -1,0 +1,13 @@
+ASIN:         B00U776S1G
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 14 | sayfa iddiası: 'Size S Waist: Could cover approx.59cm-90cm /23.5"-36" Size:M Waist: Could cover approx.70cm-104cm /28"-41" Size:L Waist:Could cover approx.79cm-117cm /31"-46" Size:XL Waist:could cover approx.89cm-127cm/35"-50"'
+  - Malzeme: yorum 7, 8 | sayfa iddiası: 'inner material:lining:a synthetic fiber'
+ana_risk:     Sayfa, kumaşın sentetik olduğunu iddia ediyor ancak müşteriler ağır ve kötü bir kimyasal kokusu olduğunu belirtiyor; ayrıca beden ölçüleriyle ilgili de şikayetler var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerini gözden geçirerek daha doğru bilgiler verin.
+      sayfa: 'Size S Waist: Could cover approx.59cm-90cm /23.5"-36" Size:M Waist: Could cover approx.70cm-104cm /28"-41" Size:L Waist:Could cover approx.79cm-117cm /31"-46" Size:XL Waist:could cover approx.89cm-127cm/35"-50"' | müşteri: Yorum 5, 14: Beden çok büyük geldi.
+  - [Malzeme | değiştir] Kumaşın özellikleri hakkında daha net bilgi verin ve kimyasal kokunun sebebini açıklayın.
+      sayfa: 'inner material:lining:a synthetic fiber' | müşteri: Yorum 7, 8: Ürün çok kötü bir kimyasal kokuyor ve kumaş ağır ve nefes almıyor.

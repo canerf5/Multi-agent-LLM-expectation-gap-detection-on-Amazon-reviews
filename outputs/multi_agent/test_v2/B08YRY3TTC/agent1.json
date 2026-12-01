@@ -1,0 +1,19 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "has a flattering fit design",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Polyester Rayon blended Twill offers natural stretch, lightweight, breathable and all day comfort for better movement and mobility.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "reinforced double-needle stitching to provide you perfect fit, comfort and durability.",
+      "iddia_turu": "somut"
+    }
+  ]
+}

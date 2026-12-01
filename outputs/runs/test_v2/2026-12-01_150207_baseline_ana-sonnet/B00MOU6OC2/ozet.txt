@@ -1,0 +1,16 @@
+ASIN:         B00MOU6OC2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 7, 9, 4, 10 | sayfa iddiası: 'Calf Circumference Reg: 14 1/2-in'
+  - Malzeme: yorum 11, 13 | sayfa iddiası: 'Polyurethane Faux Leather'
+  - Kalite: yorum 3, 8, 15 | sayfa iddiası: 'At Brinley Co., our goal is to bring you high-quality, comfy shoes that you’ll love.'
+ana_risk:     Sayfa 'Polyurethane Faux Leather' diyor, ancak müşteriler botların faux leather'a benzemeyen, ucuz plastik/kauçuk gibi bir malzemeden olduğunu söylüyor; ayrıca bot baldırda çok bol, ayak kısmında ise küçük geliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Baldır ölçüsü bölümüne 'baldır kısmı bol ve sarkık durur, ince veya ortalama baldırlar için çok geniş olabilir' uyarısını ekle. Ayrıca 'ayak kısmı numaradan küçük gelebilir, bir beden büyük alın' notunu yaz.
+      sayfa: 'Calf Circumference Reg: 14 1/2-in' | müşteri: Yorum 1, 2, 7, 9: Baldır kısmı çok bol, sarkık ve dağınık görünüyor. Yorum 4, 10: Ayak kısmı numaradan küçük geliyor (10 numara 8.5 gibi).
+  - [Malzeme | değiştir] Malzeme açıklamasına yüzey dokusunu ve görünümünü (parlak, sert, plastiğimsi veya kauçuk hissi olup olmadığını) ekle. Gerçek faux leather görünümü vaadi yaratan ifadeleri bu bilgiye göre düzelt.
+      sayfa: 'Polyurethane Faux Leather' | müşteri: Yorum 11, 13: Malzeme faux leather'a benzemiyor; ucuz plastik veya kauçuk gibi görünüyor ve hissediliyor.
+  - [Kalite | kaldır] 'high-quality' ve 'finest materials available' gibi genel kalite ifadelerini sayfadan kaldır; yerine ürünün gerçek yapısını anlatan somut bilgi yaz.
+      sayfa: 'At Brinley Co., our goal is to bring you high-quality, comfy shoes that you’ll love.' | müşteri: Yorum 3, 8, 15: Ürün çizik/yıpranmış geldi, çok ucuz yapılmış, yürürken gürültü yapıyor.

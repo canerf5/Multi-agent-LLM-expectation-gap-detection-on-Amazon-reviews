@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "SIZING: Size 4-6: Height - 39\"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs."
+    }
+  ],
+  "ana_risk": "Sayfa, boy ve kilo aralıklarına göre net beden tablosu vaat ederken müşteriler tabloya uymasına rağmen ürünün çok küçük geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SIZING: Size 4-6: Height - 39\"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs.",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün çok küçük geliyor; beden tablosuna uyulmasına rağmen 6 yaşındaki çocuğa olmayacak kadar küçük kaldı.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu gerçek ürün ölçülerine göre güncelle ve 'Ürün beden tablosuna göre küçük geliyor; bir beden büyük almanız önerilir' uyarısı ekle. Ayrıca sayfadaki iki farklı beden tablosunu (başlık özelliklerindeki ve açıklamadaki) tek ve tutarlı hale getir."
+    }
+  ]
+}

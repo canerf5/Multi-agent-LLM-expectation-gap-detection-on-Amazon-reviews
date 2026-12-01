@@ -1,0 +1,10 @@
+ASIN:         B0773M17N2
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'It is thin stretchy soft and comfortable to wear all the year around.'
+ana_risk:     Sayfa kumaşı "It is thin stretchy soft and comfortable to wear all the year around." diye tanımlıyor, ancak müşteriler kumaşın aşırı ince olduğunu ve vücut hatlarını belli ettiğini yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] "Thin" ifadesini "çok ince kumaş; vücut hatları ve iç çamaşırı dikişleri görünebilir, astarsızdır" şeklinde netleştir ve "all the year around" ifadesini kumaşın inceliğini yansıtacak şekilde düzelt.
+      sayfa: 'It is thin stretchy soft and comfortable to wear all the year around.' | müşteri: Yorum 1, 4: Kumaş aşırı ince; vücut hatları ve dikişler iç çamaşırı/spanx altında bile görünüyor, polyester çok ince.

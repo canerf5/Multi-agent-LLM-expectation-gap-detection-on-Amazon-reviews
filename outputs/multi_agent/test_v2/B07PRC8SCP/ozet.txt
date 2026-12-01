@@ -1,0 +1,13 @@
+ASIN:         B07PRC8SCP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Loose design comes with short sleeve'
+  - Görsel: yorum 4, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Loose design iddiası var, ancak müşteriler bedenin çok büyük olduğunu belirtiyor; ayrıca ürün fotoğrafının gerçek üründen farklı olduğu şikayetleri var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının büyük olduğunu belirtin; 'Bedeninizden bir beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'Loose design comes with short sleeve' | müşteri: Yorum 1, 2: Beden çok büyük, hiç hoş durmuyor.
+  - [Görsel | ekle] Ürün fotoğrafının gerçek üründen farklı olabileceğine dair bir uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 10: Ürün fotoğraftakiyle aynı değil.

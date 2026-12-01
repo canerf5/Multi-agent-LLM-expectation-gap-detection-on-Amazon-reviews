@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kumaşın şeffaflığı ve işçilik kalitesi hakkında bilgi yok; müşteriler elbisenin içi gösterdiğini, dikişlerin söküldüğünü ve kumaşın yırtıldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4: Kumaş şeffaf, astar/slip olmadan içi gösteriyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına \"Kumaş şeffaftır, astar/slip olmadan giyildiğinde içi gösterebilir; altına slip giyilmesi önerilir\" notunu ve kumaşın şeffaflık durumunu gösteren bir görsel ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 7: Dikişler sökülmüş, kumaş yırtılmış, ürün genel olarak kalitesiz bulundu.",
+      "islem": "ekle",
+      "duzeltme": "Dikiş ve kumaş işçiliğiyle ilgili bilgiyi sayfaya ekle; ürünün kumaşının hassas olduğunu ve teslimde dikişlerin ve kumaşın kontrol edilmesi gerektiğini belirten bir uyarı yaz."
+    }
+  ]
+}

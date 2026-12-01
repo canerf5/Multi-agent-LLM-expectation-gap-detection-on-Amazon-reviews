@@ -1,0 +1,10 @@
+ASIN:         B078GFRZXQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'ATTENTION: THE FIT RUNS A BIT LARGE AFTER WE UPDATED THE BOOT DESIGN. PLEASE MIND THE SIZE CHART BEFORE BUYING TO ENSURE THE BOOTS FIT YOU.'
+ana_risk:     Sayfa kalıbın 'biraz büyük' olduğunu söyleyip beden tablosuna bakmayı öneriyor, ancak müşteriler botların belirgin biçimde büyük geldiğini ve beden tablosunun yanlış olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Biraz büyük' ifadesini kaldırıp 'Kalıp büyük geliyor; normal numaranızdan 1-2 numara küçük alın' uyarısını yazın ve yanlış olan beden tablosunu bu uyarıyla uyumlu olacak şekilde düzeltin.
+      sayfa: 'ATTENTION: THE FIT RUNS A BIT LARGE AFTER WE UPDATED THE BOOT DESIGN. PLEASE MIND THE SIZE CHART BEFORE BUYING TO ENSURE THE BOOTS FIT YOU.' | müşteri: Yorum 1, 2: Botlar büyük geliyor, beden tablosu yanlış; normal numaradan 1-2 numara küçük almak gerekiyor.

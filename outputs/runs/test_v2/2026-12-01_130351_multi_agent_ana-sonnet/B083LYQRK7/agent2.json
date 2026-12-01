@@ -1,0 +1,80 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ürün kısa sürede bozuluyor: plajda bir günde patlama, 2 ayda yapışkan/parçalar ayrılıyor",
+      "yorum_numaralari": [
+        1,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı dar geliyor; ayak yanlardan taşıyor, küçtoe yan açıklıktan dışarı çıkıyor",
+      "yorum_numaralari": [
+        2,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Sol sandalet eğik/çarpık geldi, kalite kontrol hatası",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Islak zeminlerde (güverte, asfalt) taban kaygan, tutuş zayıf",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Malzeme cilde zarar veriyor: tabanda aşındırıcı his, kızarıklık/döküntü",
+      "yorum_numaralari": [
+        5,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı büyük geliyor; yanlarda çok bol, normal numara çok büyük",
+      "yorum_numaralari": [
+        7,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp yaklaşık 2 numara küçük çalışıyor",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ayakkabıda dikiş sorunu, söküldü; değişim ürününde de aynı hata",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

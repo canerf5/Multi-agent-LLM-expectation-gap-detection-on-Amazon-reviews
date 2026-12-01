@@ -1,0 +1,10 @@
+ASIN:         B07QRMY4H9
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 4 | sayfa iddiası: 'featuring leather and herringbone knit detail'
+ana_risk:     Sayfa, kaliteli malzeme iddiasında bulunuyor ancak müşteriler malzeme kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'kalite düşük, ince ve dayanıksız' gibi ifadeleri göz önünde bulundurun.
+      sayfa: 'featuring leather and herringbone knit detail' | müşteri: Yorum 1, 2, 4: Malzeme kalitesi düşük, ince ve dayanıksız.

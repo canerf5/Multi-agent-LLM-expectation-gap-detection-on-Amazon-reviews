@@ -1,0 +1,10 @@
+ASIN:         B09PQP73J3
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'This summer tops is a little loose'
+ana_risk:     Sayfa, 'bu yaz bluz biraz bol' iddiasında bulunuyor, ancak müşteriler bluzun oturuşunun kadın gömleği gibi olmadığını ve kısa geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında 'Bu yaz bluz biraz bol' ifadesini 'Bu yaz bluz, normalden biraz daha kısa ve kadın gömleği gibi oturmuyor' şeklinde değiştirin.
+      sayfa: 'This summer tops is a little loose' | müşteri: Yorum 2, 3: Kadın gömleği gibi oturmuyor ve kısa geldi, beklediğim gibi değil.

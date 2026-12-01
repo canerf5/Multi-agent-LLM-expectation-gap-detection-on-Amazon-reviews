@@ -1,0 +1,10 @@
+ASIN:         B0B8BZVHRP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13 | sayfa iddiası: 'Fit most standard and wide foot sizes'
+ana_risk:     Sayfa, 'Çoğu standart ve geniş ayak numarasına uyum sağlar' iddiasında bulunuyor, ancak birçok müşteri ürünlerin çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Bir beden büyük almanız önerilir' ifadesi eklenmeli.
+      sayfa: 'Fit most standard and wide foot sizes' | müşteri: Ürünler çok küçük geliyor, bir beden büyük alınmalı.

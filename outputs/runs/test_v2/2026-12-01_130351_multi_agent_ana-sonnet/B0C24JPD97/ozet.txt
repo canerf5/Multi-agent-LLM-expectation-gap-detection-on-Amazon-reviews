@@ -1,0 +1,10 @@
+ASIN:         B0C24JPD97
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'The stretch fabric back and deerskin palm designed to fit most of the hands'
+ana_risk:     Sayfa eldivenin "fit most of the hands" olacak şekilde tasarlandığını söylüyor, ancak müşteriler eldivenin etiketteki bedene göre çok küçük geldiğini (X-Large etiketli eldivenin Medium gibi olduğunu) belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Designed to fit most of the hands" ifadesini kaldırıp yerine "Kalıp küçük; eldiven etiket bedeninden daha küçük oturuyor, bir beden büyük almanız önerilir" uyarısını yaz ve beden seçimi için bu notu beden bölümünde göster.
+      sayfa: 'The stretch fabric back and deerskin palm designed to fit most of the hands' | müşteri: Yorum 3, 4: Beden çok küçük geliyor; X-Large etiketli eldiven Medium gibi duruyor.

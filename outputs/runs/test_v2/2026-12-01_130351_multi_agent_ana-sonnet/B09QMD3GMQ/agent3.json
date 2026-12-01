@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        9,
+        13
+      ],
+      "sayfa_iddiasi": "3/4 oversized sleeves，elastic waist with a belt，high slit to lined，maxi length，loose fit"
+    }
+  ],
+  "ana_risk": "Sayfa 'loose fit' ve 'elastic waist with a belt' diyor; müşteriler ise kalıbın kutu gibi olduğunu, belde fazla kumaşın toplanıp hacim yaptığını ve elbisenin şekilsiz durduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "3/4 oversized sleeves，elastic waist with a belt，high slit to lined，maxi length，loose fit",
+      "musteri_deneyimi": "Yorum 9, 13: Kalıp kutu gibi, belde fazla kumaş toplanıp hacim yapıyor ve elbise şekilsiz gösteriyor.",
+      "islem": "değiştir",
+      "duzeltme": "'loose fit' ifadesini somutlaştır: 'Kalıp bol ve kutu gibidir; belde kumaş toplanıp hacim yapabilir, vücut hattını belirgin göstermez.' Belin lastik ve kemerle nasıl durduğunu gösteren bir beden üstü fotoğraf ekle."
+    }
+  ]
+}

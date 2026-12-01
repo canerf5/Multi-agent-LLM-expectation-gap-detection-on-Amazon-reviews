@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "FULL COVERAGE CUPS: Full figure bra keeps you natural coverage, featuring wide straps with cushioned lining."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        6,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, tam kapama ve destek vaat ediyor; ancak müşteriler bu ürünün destek sağlamadığını ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "FULL COVERAGE CUPS: Full figure bra keeps you natural coverage, featuring wide straps with cushioned lining.",
+      "musteri_deneyimi": "Yorum 2, 4, 10, 11: Beden büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının büyük olduğu bilgisi eklenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 6, 14: Kalite düşük, dikişler kötü.",
+      "islem": "ekle",
+      "duzeltme": "Kalite kontrolü yapıldığına dair bilgi eklenmeli."
+    }
+  ]
+}

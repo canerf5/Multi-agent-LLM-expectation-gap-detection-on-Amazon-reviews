@@ -1,0 +1,10 @@
+ASIN:         B00YHSYNK4
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 5, 6 | sayfa iddiası: 'Hand Wash Only'
+ana_risk:     Sayfa yalnızca elde yıkama talimatı veriyor, ancak müşteriler birkaç gün veya birkaç kullanımda kol dikişinin söküldüğünü, kumaşın yırtıldığını ve düğmenin kırıldığını yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Bakım bölümüne dikişlerin ve düğmelerin kısa sürede sökülebildiği/kırılabildiği uyarısını ekle; kol dikişi ve düğmelerin sık kullanımda zorlanabileceğini belirt ve dikkatli giyilmesini öner.
+      sayfa: 'Hand Wash Only' | müşteri: Yorum 2, 5, 6: Birkaç gün veya birkaç kullanım sonrası kol dikişi söküldü, yırtıldı, düğme kırıldı.

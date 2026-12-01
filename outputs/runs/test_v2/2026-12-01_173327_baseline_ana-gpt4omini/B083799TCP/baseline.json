@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, beden ve kalıp konusunda bilgi vermiyor; müşteriler ayakkabıların 1-2 beden küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: 1-2 beden küçük geliyor",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5: Kullanılmış ürün gönderildi ve ürün kalitesi bekleneni karşılamıyor",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'Ürün yeni ve kullanılmamış olarak gönderilecektir' uyarısı ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+ASIN:         B07CQL7KR2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Kalite, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 7, 8 | sayfa iddiası: 'Adjustible Strap'
+  - Dayanıklılık: yorum 4, 5, 10 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 6, 15 | sayfa iddiası: 'Stylish'
+  - Malzeme: yorum 9, 11, 12 | sayfa iddiası: '100% Synthetic'
+ana_risk:     Sayfa "Adjustible Strap" ifadesiyle ayarlanabilir bir bağ vaat ederken müşteriler topuk bağının ayakta durmadığını, malzemenin ucuz ve gevşek olduğunu, tabanın birkaç günde bozulduğunu ve işçilik hataları olduğunu bildiriyor; dayanıklılık konusunda sayfada bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Adjustible Strap" ifadesini, topuk bağının ince ve esnek olduğunu, bazı ayaklarda yerinde durmayabileceğini belirten bir notla değiştir; ayağa tam oturma beklentisi yaratma.
+      sayfa: 'Adjustible Strap' | müşteri: Yorum 2, 7, 8: Topuk bağı ne kadar sıkılırsa sıkılsın ayakta durmuyor, sandalet kolayca çıkıyor.
+  - [Dayanıklılık | ekle] Sayfaya taban ve bağların dayanıklılığıyla ilgili uyarı ekle: ürün düşük fiyatlıdır, hafif ve kısa süreli kullanım içindir, yoğun yürüyüşe uygun olmayabilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 10: Tabanın ilk gün soyulduğu, birkaç günde bozulduğu, 5-6 kullanımda ayrıldığı bildiriliyor.
+  - [Kalite | değiştir] "Stylish" gibi genel ifadeyi, ürünün ekonomik sınıfta olduğunu ve gerçek görünüm ile malzeme dokusunu yansıtan yakın çekim fotoğraflarla destekleyen açıklamayla değiştir.
+      sayfa: 'Stylish' | müşteri: Yorum 3, 6, 15: Toka delikleri düzgün hizalı değil, ürün ucuz görünüyor, bazı ürünler defolu ve bükük geliyor.
+  - [Malzeme | ekle] Malzeme bölümüne bağların ince ve esnek yapıda olduğunu, siyah modelin parlak suni rugan görünümde olduğunu ve arka bağın sürtebileceğini ekle.
+      sayfa: '100% Synthetic' | müşteri: Yorum 9, 11, 12: Bağlar aşırı esnek ve yapısız, siyah rugan ucuz görünüyor, arka bağ ayağı sürtüyor.

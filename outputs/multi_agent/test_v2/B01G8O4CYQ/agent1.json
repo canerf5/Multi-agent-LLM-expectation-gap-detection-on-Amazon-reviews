@@ -1,0 +1,19 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "made out of soft fabric, lightweight, smooth and comfortable",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Peacock and flower patterns all over the surface, pretty and appealing",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size: S,M,L,XL. Detail Size information reference product description. Please order 1-2 size up.",
+      "iddia_turu": "somut"
+    }
+  ]
+}

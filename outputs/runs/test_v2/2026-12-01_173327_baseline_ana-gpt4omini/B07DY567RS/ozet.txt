@@ -1,0 +1,13 @@
+ASIN:         B07DY567RS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 7, 8, 9, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 4, 6, 12, 15 | sayfa iddiası: 'Material:Cotton Blend'
+ana_risk:     Sayfa, beden kalıbı hakkında bilgi vermiyor; ancak birçok müşteri, ürünün beklenenden çok daha küçük olduğunu belirtiyor. Ayrıca, malzeme kalitesi hakkında da şikayetler var.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5, 7, 8, 9, 14: Ürün çok küçük geliyor.
+  - [Malzeme | değiştir] Kumaş ince; şeffaflık ve rahatsızlık konusunda uyarı ekleyin.
+      sayfa: 'Material:Cotton Blend' | müşteri: Yorum 1, 4, 6, 12, 15: Kumaş çok ince ve şeffaf, rahatsız edici bir his veriyor.

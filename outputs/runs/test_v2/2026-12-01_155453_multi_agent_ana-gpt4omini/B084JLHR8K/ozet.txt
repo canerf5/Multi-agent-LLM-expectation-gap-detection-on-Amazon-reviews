@@ -1,0 +1,10 @@
+ASIN:         B084JLHR8K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 8, 9, 12, 13, 2, 3, 10 | sayfa iddiası: 'adjustable DRing closure and straps that hold your foot in all the right places'
+ana_risk:     Sayfada 'ayak sığmadı' şikayetleri var, ancak sayfada kalıp ile ilgili somut iddialar mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar olduğu için bir beden büyük almanız önerilir.
+      sayfa: 'adjustable DRing closure and straps that hold your foot in all the right places' | müşteri: Yorum 4, 8, 9, 12, 13, 2, 3, 10: Sandalın kalıbı dar, ayak sığmadı.

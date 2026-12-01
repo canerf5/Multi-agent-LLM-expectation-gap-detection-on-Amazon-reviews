@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        5,
+        9,
+        15
+      ],
+      "sayfa_iddiasi": "All Terrain Grip outsole provides a specific lug pattern for ideal traction"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok ve müşteriler botların bir beden küçük geldiğini bildiriyor; ayrıca sayfa 'All Terrain Grip outsole provides a specific lug pattern for ideal traction' diyor, müşteriler ise tabanda kar birikmesi nedeniyle botların karda kaygan ve tehlikeli olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 6, 7, 10, 11, 13: botlar küçük geliyor, bir tam beden büyük alınması gerekiyor; Yorum 7 ve 10: geniş ayaklar için dar.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp küçük geliyor; bir beden büyük alın, geniş ayaklar için dar kalıp olabilir.' Ayrıca liner takılıyken ve çıkarılmışken iç hacim hakkında not ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "All Terrain Grip outsole provides a specific lug pattern for ideal traction",
+      "musteri_deneyimi": "Yorum 4, 5, 9, 15: taban desenine kar ve buz yapışıp birikiyor, karda yürümek kaygan ve tehlikeli hale geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "'ideal traction' ifadesini kaldır veya yumuşat; sayfaya 'Taban kar ve çamurda kar birikmesine yol açabilir; yağmur ve çamur için uygundur, yoğun karda dikkatli kullanın' uyarısı ekle."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "tag": "agent1:B00123O1WM",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4862,
+    "output_tokens": 973,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3551,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0127071,
+  "sure_sn": 7.37,
+  "created": "2026-12-01T11:08:31+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: Icebreaker Merino 200 Oasis Merino Wool Glove Liners, Unisex, Adult, Large, Black - Light Gloves for Men, Women for Added Warmth in Winter Conditions - Comfortable Liner Gloves for Skiing, Hiking\n\nFİYAT: $35.0\n\nÖZELLİKLER:\n• 100% Merino Wool\n• Imported\n• No Closure closure\n• Machine Wash\n• INSPIRED BY NATURE: Enjoy adventures even when it’s cold with the Icebreaker Merino Glove Liners! These unisex liner gloves for men and women are perfect for skiing, hiking, camping, and other outdoor activities when the weather starts to change.\n• READY FOR ANYTHING: Our wool gloves for men and women are made with 200GM Merino Wool jersey fabric, a renewable fiber that helps to naturally resist odor, lets your skin breathe, and keeps you warm when it’s cold and cool when it’s hot.\n• ALL DAY COMFORT: Enhanced with a touch of LYCRA for a better fit, these are the perfect glove liners for cold weather for women and men! Our lightweight gloves have an enhanced dry time, and provide additional warmth under gloves when it’s cold.\n• EASY TO CLEAN WOOL GLOVES: These ski gloves for men and women are available in X-Small, Small, Medium, Large and X-Large. Our glove liner can be machine washed in warm water with like colors, and line dried in shade. Use a warm iron if needed.\n• ICEBREAKER MERINO: At Icebreaker Merino, we want to create relationships between people and nature, and our glove liners for cold weather for men and women are designed to provide natural performance with quality materials.\n\nAÇIKLAMA: Always be ready for any cold weather adventure with the Unisex Adult 200 Oasis Women’s and Men’s Glove Liners from Icebreaker Merino! These liners for men’s and women’s gloves for winter will help keep you warm with an extra layer of insulation for your hands. These liners are perfect for skiing, camping, or hiking - they provide a lightweight, snug, close-to-body fit for low-bulk layering. These liners are made with 96% Merino wool, an annually renewable resource that naturally resists odors, keeps you cool when it’s hot and warm when it’s cool, and lets your skin breathe for all day, everyday comfort! Our wool glove liners for men and women feature 200GM jersey fabric for lasting comfort, and a touch of LYCRA for a stretchy, secure fit and enhanced dry time. Creating great warm winter gloves for women and men, our liners are machine washable in warm water with like colors. They should be line dried in shade, and they are dry cleanable. Always be ready for your next winter adventure with the 200 Oasis Glove Liners for women and men!\n\nDETAYLAR:\n- Brand: Icebreaker Merino\n- Material: Lycra,Merino Wool,Wool\n- Size: Large\n- Sport: Outdoor Lifestyle\n- Age Range (Description): Adult\n- Color: Black\n- Special Feature: Lightweight, Thermal\n- Hand Orientation: Right\n- Item Package Quantity: 1\n- Product Care Instructions: Machine Wash\n- Is Discontinued By Manufacturer: No\n- Product Dimensions: 14.37 x 11.22 x 1.18 inches; 1.41 Ounces\n- Item model number: IBM207\n- Department: unisex-adult\n- Date First Available: July 19, 2008\n- Manufacturer: Icebreaker Merino\n- Country of Origin: China\n- Domestic Shipping: Item can be shipped within U.S.\n- International Shipping: This item can be shipped to select countries outside of the U.S. Learn More",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Malzeme",
+        "iddia": "100% Merino Wool",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "made with 200GM Merino Wool jersey fabric, a renewable fiber that helps to naturally resist odor, lets your skin breathe, and keeps you warm when it’s cold and cool when it’s hot",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "These liners are made with 96% Merino wool",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Enhanced with a touch of LYCRA for a better fit",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Material: Lycra,Merino Wool,Wool",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "they provide a lightweight, snug, close-to-body fit for low-bulk layering",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "available in X-Small, Small, Medium, Large and X-Large",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "a touch of LYCRA for a stretchy, secure fit and enhanced dry time",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Size: Large",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Renk",
+        "iddia": "Color: Black",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Our lightweight gloves have an enhanced dry time, and provide additional warmth under gloves when it’s cold.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "These liners for men’s and women’s gloves for winter will help keep you warm with an extra layer of insulation for your hands.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "Our wool glove liners for men and women feature 200GM jersey fabric for lasting comfort",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "our glove liners for cold weather for men and women are designed to provide natural performance with quality materials",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "These unisex liner gloves for men and women are perfect for skiing, hiking, camping, and other outdoor activities when the weather starts to change.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "Our glove liner can be machine washed in warm water with like colors, and line dried in shade.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "Hand Orientation: Right",
+        "iddia_turu": "somut"
+      }
+    ]
+  }
+}

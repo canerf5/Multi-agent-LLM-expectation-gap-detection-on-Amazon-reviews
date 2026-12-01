@@ -1,0 +1,13 @@
+ASIN:         B00U776S1G
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 4, 8, 3, 6, 11 | sayfa iddiası: "Two layers and three tiered ORGANDY with plenty of gathers to hold the dress's shape,plus one Layer of lining to prevent scratching gentle sensitive skin"
+  - Beden/Kalıp: yorum 5, 14 | sayfa iddiası: 'Size S Waist: Could cover approx.59cm-90cm /23.5"-36" Size:M Waist: Could cover approx.70cm-104cm /28"-41" Size:L Waist:Could cover approx.79cm-117cm /31"-46" Size:XL Waist:could cover approx.89cm-127cm/35"-50"'
+ana_risk:     Sayfa bol kıvrımlı, şeklini koruyan iki katlı organze ve hassas cildi kaşındırmayan astar vaat ederken müşteriler kumaşı sert, ucuz, kırışan ve beklenenden az kabarık bulurken, bel ölçü aralığı verilen bedenin ise çok büyük geldiğini söylüyor.
+öneriler:
+  - [Malzeme | değiştir] 'plenty of gathers' ifadesini kaldırıp kumaşın sert/katı yapıda olduğunu, kolay kırıştığını ve nefes almadığını yaz. Kabarıklığın beklenenden az olabileceğini belirt. Kabarıklık derecesini gösteren gerçek bir giyilmiş fotoğraf ekle.
+      sayfa: "Two layers and three tiered ORGANDY with plenty of gathers to hold the dress's shape,plus one Layer of lining to prevent scratching gentle sensitive skin" | müşteri: Yorum 2, 4, 8: kumaş sert, ucuz hissettiriyor, kırışıklığı düzelmiyor ve nefes almıyor. Yorum 3, 6, 11: etek yeterince kabarmıyor, beklenen hacmi vermiyor.
+  - [Beden/Kalıp | değiştir] Bel ölçü tablosunun yanına 'bel kalıbı geniş geliyor, küçük bedenler için daraltma gerekebilir; ölçünüze en yakın küçük bedeni seçin' uyarısını ekle.
+      sayfa: 'Size S Waist: Could cover approx.59cm-90cm /23.5"-36" Size:M Waist: Could cover approx.70cm-104cm /28"-41" Size:L Waist:Could cover approx.79cm-117cm /31"-46" Size:XL Waist:could cover approx.89cm-127cm/35"-50"' | müşteri: Yorum 5, 14: beden çok büyük geliyor, belin daraltılması gerekti.

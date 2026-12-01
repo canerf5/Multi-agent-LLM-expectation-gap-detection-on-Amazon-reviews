@@ -1,0 +1,21 @@
+ASIN:         B07PRC8SCP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 9, 13, 2, 12 | sayfa iddiası: 'This mini dress features short sleeve, A line, loose fit iand pleated detail along bust.'
+  - Malzeme: yorum 4, 8 | sayfa iddiası: 'It’s made of breathable and soft fabric'
+  - Kalite: yorum 5, 7 | sayfa iddiası: 'We have newly upgraded the fabric and adjusted the version, just to get more customers a better shopping experience'
+  - Görsel: yorum 10, 11 | sayfa iddiası: 'Chic design with loose style and you will definitely love it!'
+ana_risk:     Sayfa "loose fit" bol kalıp vaat ederken müşteriler elbiseyi kimi zaman çok büyük, kimi zaman göğüs ve kollarda dar bulduğu için kalıp beklentisi tutmuyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Loose fit" ifadesinin yanına kalıbın çok bol olduğunu belirten not ekle: "Kalıp bol; küçük beden seçseniz bile büyük gelebilir."
+      sayfa: 'This mini dress features short sleeve, A line, loose fit iand pleated detail along bust.' | müşteri: Yorum 1, 9, 13: Beden çok büyük ve bol geliyor, küçük beden alınsa bile fazla büyük.
+  - [Beden/Kalıp | ekle] Göğüs ve kol bölgesinin dar kalabildiğini belirten uyarı ekle ve beden tablosuna göğüs ile kol ölçülerini yaz; geniş göğüs/kol yapısı olanlar için bu bölgelerin dar olabileceğini belirt.
+      sayfa: 'This mini dress features short sleeve, A line, loose fit iand pleated detail along bust.' | müşteri: Yorum 2, 12: Beden küçük geliyor, göğüs ve kollar dar, bir beden büyük alınsa bile olmuyor.
+  - [Malzeme | değiştir] "Breathable and soft" ifadesini kaldırıp gerçek kumaş hissini anlat: %100 polyester, dokusu ve kalınlığı. Yorumlara göre kumaşın ucuz görünüp rahatsız edebileceğini belirt.
+      sayfa: 'It’s made of breathable and soft fabric' | müşteri: Yorum 4, 8: Kumaş ucuz görünüyor ve rahatsız edici.
+  - [Kalite | kaldır] "Newly upgraded fabric" ifadesini sayfadan kaldır; pileli büzgü detayının elde dikim gibi düzensiz görünebileceğini belirten bir not ekle.
+      sayfa: 'We have newly upgraded the fabric and adjusted the version, just to get more customers a better shopping experience' | müşteri: Yorum 5, 7: Kötü işçilik, büzgüler düzensiz ve topaklı, genel kalite düşük.
+  - [Görsel | değiştir] "You will definitely love it" ifadesini kaldır; fotoğrafları ürünün gerçek duruşunu, bolluğunu ve kumaş dokusunu gösterecek şekilde değiştir ve gerçek ürün fotoğrafı ekle.
+      sayfa: 'Chic design with loose style and you will definitely love it!' | müşteri: Yorum 10, 11: Ürün fotoğraftakine benzemiyor.

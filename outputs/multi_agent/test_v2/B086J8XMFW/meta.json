@@ -1,0 +1,22 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Görsel: en az 2 farklı destekleyen yorum gerekli, 1 var [13]",
+    "tek konu kuralı: yorum 13 hem Görsel hem Kalite için sayılmış",
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B086J8XMFW",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "grup 5: ilgili = false ama ilgisiz_sebebi yok",
+    "grup 6: ilgili = false ama ilgisiz_sebebi yok",
+    "yorum 13 birden fazla ilgili grupta (grup 3 ve 4)"
+  ],
+  "sure_duvar_sn": 23.345,
+  "time": "2026-12-01T13:44:26+00:00"
+}

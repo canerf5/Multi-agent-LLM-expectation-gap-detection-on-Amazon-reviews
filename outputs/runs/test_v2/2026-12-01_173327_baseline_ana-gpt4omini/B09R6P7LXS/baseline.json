@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "Mightly girls' leggings come in affordable 2-packs that make it easy to shop when you need school clothes for kids or play clothes for toddlers."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        9
+      ],
+      "sayfa_iddiasi": "Mightly’s GOTS ID# is OT-034929."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "REINFORCED KNEES – Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric."
+    }
+  ],
+  "ana_risk": "Beden ve kalıp iddiası var, ancak birçok müşteri ürünün küçük geldiğini ve rahat olmadığını belirtiyor; ayrıca malzeme kalitesi ile ilgili de şikayetler var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Mightly girls' leggings come in affordable 2-packs that make it easy to shop when you need school clothes for kids or play clothes for toddlers.",
+      "musteri_deneyimi": "Yorum 5, 10: Bedenler küçük geliyor, 2 beden büyük alınması öneriliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasında 'Bedenlerin küçük geldiği belirtiliyor; bir beden büyük almanız önerilir.' notu ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Mightly’s GOTS ID# is OT-034929.",
+      "musteri_deneyimi": "Yorum 2, 4, 9: İç kısımda rahatsız edici bir malzeme var, organik olmasına rağmen konforlu değil.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme açıklamasında 'İç kısımda kullanılan malzeme, bazı kullanıcılar için rahatsız edici olabilir.' ifadesini ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "REINFORCED KNEES – Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric.",
+      "musteri_deneyimi": "Yorum 3, 6, 8: Ürünler kısa sürede yıpranıyor ve delik açılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Dayanıklılık ile ilgili açıklamada 'Ürünlerin dayanıklılığı konusunda bazı kullanıcılar olumsuz deneyimler yaşamıştır.' ifadesini ekleyin."
+    }
+  ]
+}

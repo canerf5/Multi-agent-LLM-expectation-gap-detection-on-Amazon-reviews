@@ -1,0 +1,16 @@
+ASIN:         B01LQU6ORU
+gap_var:      Evet
+gap_tipleri:  Görsel, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 4, 7 | sayfa iddiası: 'Nike Unisex Dri-Fit Cushioned Crew Socks 3 Pair-Black-Large'
+  - Dayanıklılık: yorum 3, 6 | sayfa iddiası: 'Machine Wash'
+ana_risk:     Sayfa ürünü "Nike Unisex Dri-Fit Cushioned Crew Socks 3 Pair-Black-Large" olarak yastıklı çorap diye sunarken müşteriler çorabın ince olduğunu ve yastıklama/dolgu bulunmadığını, ayrıca "Machine Wash" ifadesine rağmen ilk yıkamada söküldüğünü yaşıyor.
+öneriler:
+  - [Görsel | ekle] Fotoğrafları gerçek ürünün konç boyuyla değiştir ve açıklamaya çorabın kısa/düşük konçlu olduğunu, orta baldır boyunda olmadığını yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: Ürün fotoğraftaki orta baldır çorap gibi değil, çok kısa/düşük konçlu geliyor; gösterilen çorapla aynı değil.
+  - [Malzeme | değiştir] Başlıktaki "Cushioned" ifadesini kaldır veya yastıklama seviyesini gerçeğe uygun yaz; kumaş kalınlığı bilgisini ekle ve içerik oranını (polyester/naylon/elastan) açıkça belirt, "Cotton" ifadesini içeriğe göre düzelt.
+      sayfa: 'Nike Unisex Dri-Fit Cushioned Crew Socks 3 Pair-Black-Large' | müşteri: Yorum 2, 4, 7: Çorap ince, "max cushion" denmesine rağmen yastıklama/dolgu yok, destek vermiyor; yorum 2'ye göre içerik pamuk değil polyester/naylon/elastan.
+  - [Dayanıklılık | değiştir] "Machine Wash" ifadesini ayrıntılı bakım talimatıyla değiştir (ör. hassas program, düşük sıcaklık, ters çevirerek yıkama) ve ilk yıkamada dağılma şikayetlerine karşı bu uyarıyı bakım bölümüne ekle.
+      sayfa: 'Machine Wash' | müşteri: Yorum 3, 6: Çorap ilk yıkamada söküldü/dağıldı, çabuk bozuldu.

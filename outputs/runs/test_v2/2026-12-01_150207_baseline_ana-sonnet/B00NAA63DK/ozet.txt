@@ -1,0 +1,10 @@
+ASIN:         B00NAA63DK
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler çorapların ilk kullanımda veya birkaç saat içinde delindiğini ve dağıldığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Özellikler bölümüne örgü sıklığı ve dayanıklılık bilgisini ekle (ör. örgü yapısı, günlük kullanıma uygunluğu). Çorapların hediye veya hafif kullanım için uygun olduğunu, bazı müşterilerin ilk kullanımda delik bildirdiğini belirten bir not yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3: Çoraplar ilk kullanımda delindi veya birkaç saat giyildikten sonra dağıldı; dokuma gevşek olduğu için yıkamadan sonra delik ve sökülme riski olduğu belirtildi.

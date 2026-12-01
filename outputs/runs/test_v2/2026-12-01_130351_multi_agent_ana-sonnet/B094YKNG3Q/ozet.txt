@@ -1,0 +1,13 @@
+ASIN:         B094YKNG3Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 11, 15 | sayfa iddiası: 'Available in whole and half sizes in two widths'
+  - Dayanıklılık: yorum 2, 14 | sayfa iddiası: 'Rubber heel provides essential stability for everyday use'
+ana_risk:     Sayfa iki genişlikte (medium ve wide) tam ve yarım numara seçeneği vaat ederken müşteriler burun kısmının dar ve alçak olduğunu, geniş ayaklara sığmadığını ve parmaklarının sıkıştığını söylüyor; ayrıca sayfa kauçuk topuğun günlük kullanımda dayanıklı olduğunu vaat ederken müşteriler topuk ve tabanın kısa sürede aşındığını, delindiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] İfadeyi, iki genişlik seçeneğine rağmen burun kısmının dar ve alçak olduğunu belirten bir kalıp uyarısıyla tamamla; geniş ayaklı müşteriler için 'burun kısmı dar, parmaklar sıkışabilir; geniş ayaklar için bu modeli denemeden almayın veya bir üst genişliği/beden tercih edin' notu ekle.
+      sayfa: 'Available in whole and half sizes in two widths' | müşteri: Yorum 1, 4, 11, 15: Ayak/burun kısmı dar ve alçak; geniş ayaklara sığmıyor, parmaklar sıkışıyor.
+  - [Dayanıklılık | değiştir] 'Günlük kullanım için temel denge sağlar' vurgusunu yumuşat; topuk ve tabanın yoğun günlük kullanımda kısa sürede aşınabileceğini belirten bir kullanım/bakım notu ekle ve dayanıklılıkla ilgili kesin ifadeleri kaldır.
+      sayfa: 'Rubber heel provides essential stability for everyday use' | müşteri: Yorum 2, 14: Kısa sürede topuk ve tabanda aşınma, delik, deri soyulması; hızlı bozulma.

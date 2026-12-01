@@ -1,0 +1,10 @@
+ASIN:         B076WY6MVB
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'Classic Fit'
+ana_risk:     Sayfa genel olarak "Classic Fit" vaat ederken müşteriler takım elbisenin beden etiketine göre küçük geldiğini ve kalıbın dar (slim fit gibi) olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Classic Fit" ifadesini kaldırıp yerine "Kalıp dardır, beden etiketine göre küçük gelebilir; bir beden büyük almanız önerilir" notunu yaz ve beden tablosunun yanına ekle.
+      sayfa: 'Classic Fit' | müşteri: Yorum 3, 4: Takım elbise beden etiketine göre küçük geliyor, kalıp dar (36R sipariş edilen 32R gibi, slim fit ölçüsü).

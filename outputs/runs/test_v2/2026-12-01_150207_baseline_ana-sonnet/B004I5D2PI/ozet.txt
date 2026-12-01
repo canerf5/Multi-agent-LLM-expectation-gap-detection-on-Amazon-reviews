@@ -1,0 +1,13 @@
+ASIN:         B004I5D2PI
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 6, 8, 10, 12, 15 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 4, 7, 11, 14 | sayfa iddiası: 'Sophistication with down-to-earth appeal mean that these shoes are made to be lived in.'
+ana_risk:     Sayfada ayakkabının burun/genişlik kalıbı hakkında bilgi yok ve sayfa "these shoes are made to be lived in" diyor; müşteriler botun burnunun ve genel kalıbının dar geldiğini, taban ve topuğun kısa sürede ayrıldığını ya da çipleştiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: "Burun kısmı ve genel genişlik dar kalıptır; ayağı geniş veya normal olanlar bir beden büyük almalı ya da geniş (wide) seçeneğine bakmalı." Bunun yanında burun genişliği ölçüsünü de yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 6, 8, 10, 12, 15: burun kısmı ve genel genişlik dar geliyor, bazıları gerçek bedenden küçük hissettiğini söylüyor; bir yorumda geniş (wide) seçenek denenebileceği belirtiliyor.
+  - [Dayanıklılık | değiştir] "Made to be lived in" ifadesini sayfadan çıkar. Yerine taban ve topuk malzemesini açıkça yaz (topuğun plastik/yapay malzemeden olduğunu belirt) ve yoğun yürüyüşte taban ile topuğun hızlı aşınabileceği, topuğun çipleşebileceği uyarısını ekle.
+      sayfa: 'Sophistication with down-to-earth appeal mean that these shoes are made to be lived in.' | müşteri: Yorum 4, 7, 11, 14: taban birkaç ayda ayrıldı veya yarıldı, topuk kolayca çipleşti ve içindeki beyaz plastik göründü; bot bir ay civarı kullanımda yıpranmış göründü.

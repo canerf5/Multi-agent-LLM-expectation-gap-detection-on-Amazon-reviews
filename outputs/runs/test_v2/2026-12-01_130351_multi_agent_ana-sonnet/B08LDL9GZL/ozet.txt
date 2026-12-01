@@ -1,0 +1,13 @@
+ASIN:         B08LDL9GZL
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 7, 11 | sayfa iddiası: 'Casual fit'
+  - Malzeme: yorum 5, 13, 14 | sayfa iddiası: 'Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear.'
+ana_risk:     Sayfa yalnızca genel bir "Casual fit" ifadesi veriyor ve kumaşı yumuşak, hafif pamuk olarak tanıtıyor; müşteriler ürünü bedenine göre çok büyük/uzun, kumaşı ise ince, kağıt gibi ve ucuz hissettiren bir malzeme olarak yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Casual fit" ifadesini kaldırıp yerine "Kalıp büyük ve uzun; pantolon boyu kısa boylular için uzun gelebilir, bir beden küçük almanız önerilir" notunu yaz ve beden tablosunun yanına ekle.
+      sayfa: 'Casual fit' | müşteri: Yorum 1, 7, 11: Ürün bedenden büyük ve uzun geliyor; özellikle kısa boylular için pantolon çok uzun.
+  - [Malzeme | değiştir] Malzeme açıklamasındaki "Very soft to touch and wear" gibi abartılı ifadeleri çıkar; kumaşın ince yapıda olduğunu belirt ve kumaş kalınlığı/gramaj bilgisini ekle.
+      sayfa: 'Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear.' | müşteri: Yorum 5, 13, 14: Kumaş ince, kağıt gibi ve ucuz hissettiriyor.

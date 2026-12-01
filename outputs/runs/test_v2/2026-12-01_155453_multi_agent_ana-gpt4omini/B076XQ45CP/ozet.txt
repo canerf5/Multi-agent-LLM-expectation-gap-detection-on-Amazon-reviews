@@ -1,0 +1,13 @@
+ASIN:         B076XQ45CP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5, 7, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'Rubber sole', 'Laser cut upper detail' ve 'Memory midsole' gibi malzeme iddialarında bulunuyor; ancak müşteriler ayakkabıların kalitesinin düştüğünü ve beden tutarsızlıkları yaşadıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden tutarsızlığı hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 7, 10, 11: Ayakkabılar parmaklarda çok sıkı, beden tutarsızlığı var, beden büyük geldi.
+  - [Kalite | ekle] Kalite ile ilgili sorunlar hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6: Ayakkabı kalitesi çok düştü, dikişler çarpık.

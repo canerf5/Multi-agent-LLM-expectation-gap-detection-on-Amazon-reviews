@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Leather",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "ABZORB SBS is an engineered, non-cellular elastomer designed to provide optimal shock absorption and no compression set",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "ABZORB provides a superior blend of cushioning and compression set features with Dupont Engage and Isoprene rubber for the ultimate ride",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "C-CAP is a compression-molded EVA for superior midsole cushioning and flexibility",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "LIGHTNING DRY lining",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Sharp in its simplicity and impressive in its performance",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "designed for everyday wear",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "the Walking Strike Path in the outsole all help to provide comfort and stability",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B07L9WSQQJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 9, 10 | sayfa iddiası: 'Please Refer To The Size Chart in the description.'
+  - Malzeme: yorum 4, 5, 7 | sayfa iddiası: 'Soft, Lightweight and Thin Material. It can be Worn as Daily Wear as well as Nightgown.'
+ana_risk:     Sayfa 'Please Refer To The Size Chart in the description.' diyor ancak açıklama boş ve müşteriler ürünü özellikle alt kısımda çok bol buluyor; ayrıca 'Soft, Lightweight and Thin Material. It can be Worn as Daily Wear as well as Nightgown.' ifadesine rağmen kumaşı fazla ince ve ucuz hissettiren bulıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Açıklama boş olduğu için var olmayan beden tablosuna yönlendiren ifadeyi değiştirip gerçek bir beden tablosu ekle ve 'Kalıp bol geliyor, normal bedeninizden bir beden küçük almanız önerilir' notunu yaz.
+      sayfa: 'Please Refer To The Size Chart in the description.' | müşteri: Yorum 1, 3, 9, 10: Ürün özellikle alt kısımda çok bol, normal bedenden çok büyük geliyor ve kişiyi olduğundan daha iri gösteriyor.
+  - [Malzeme | değiştir] Kumaş içeriğini (pamuk içermediğini) ve kalınlığını açıkça yaz, kumaşın çok ince olduğunu ve iç çamaşırı izlerini gösterebileceğini belirt, ten rengi iç çamaşırı kullanılması notunu ekle.
+      sayfa: 'Soft, Lightweight and Thin Material. It can be Worn as Daily Wear as well as Nightgown.' | müşteri: Yorum 4, 5, 7: Kumaş çok ince ve ince yapısı nedeniyle sütyen ve iç çamaşırı izlerini gösteriyor; pamuk içermiyor.

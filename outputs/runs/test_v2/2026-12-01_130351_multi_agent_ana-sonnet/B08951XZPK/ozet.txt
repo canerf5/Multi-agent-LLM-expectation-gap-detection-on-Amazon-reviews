@@ -1,0 +1,13 @@
+ASIN:         B08951XZPK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 7, 11, 13 | sayfa iddiası: 'SLIM FIT: The ultra-light boxer briefs have a form fitting design'
+  - Malzeme: yorum 2, 3, 4, 8, 12 | sayfa iddiası: 'made from soft, moisture wicking fabric which is ideal for layering'
+ana_risk:     Sayfa kumaşın yumuşak ve nem çekici olduğunu vaat ederken müşteriler kumaşın ve pouch bölümünün sert, pürüzlü, plastik gibi olduğunu, kaşındırdığını ve nem çekmediğini yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] 'Soft, moisture wicking' ifadesini kaldırıp kumaşın polyester/naylon içerikli sentetik yapısını belirt; pouch ve iç kanat bölümlerinin kumaşının farklı ve daha sert hissedebileceğini, hassas ciltte kaşıntı yapabileceğini açıkça yaz.
+      sayfa: 'made from soft, moisture wicking fabric which is ideal for layering' | müşteri: Yorum 2, 3, 4, 8, 12: Kumaş ve Ballpark pouch/iç kanat kısmı sert, pürüzlü, plastik gibi; kaşındırıyor ve nem çekmiyor.
+  - [Beden/Kalıp | değiştir] Slim fit ifadesinin yanına 'Kalıp dar; normalden 1-2 beden küçük gelebilir, bir beden büyük almanız önerilir' uyarısını ekle ve bu yönde bir beden tablosu koy.
+      sayfa: 'SLIM FIT: The ultra-light boxer briefs have a form fitting design' | müşteri: Yorum 7, 11, 13: Aynı beden olmasına rağmen ürün 1-2 beden küçük ve fazla sıkı geliyor.

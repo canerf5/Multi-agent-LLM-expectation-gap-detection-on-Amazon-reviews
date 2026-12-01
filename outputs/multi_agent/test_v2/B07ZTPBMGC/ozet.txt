@@ -1,0 +1,13 @@
+ASIN:         B07ZTPBMGC
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 9, 13 | sayfa iddiası: 'fabric'
+  - Kalite: yorum 3, 4, 11, 14 | sayfa iddiası: 'the innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.'
+ana_risk:     Sayfa, kaliteli malzeme ve destek vaat ediyor; ancak müşteriler ucuz malzeme ve yetersiz destek şikayetinde bulunuyor.
+öneriler:
+  - [Malzeme | değiştir] Sayfada 'kaliteli kumaş' ifadesini 'yüksek kaliteli kumaş kullanılmaktadır' olarak değiştirin.
+      sayfa: 'fabric' | müşteri: Yorum 2, 9, 13: Ucuz malzeme, destek yok.
+  - [Kalite | değiştir] Sayfada 'üst düzey destek sağlanmaktadır' ifadesini 'destekleyici özellikler sunulmaktadır' olarak değiştirin.
+      sayfa: 'the innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.' | müşteri: Yorum 3, 4, 11, 14: Yetersiz destek, rahatsız.

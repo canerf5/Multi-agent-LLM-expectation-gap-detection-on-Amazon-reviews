@@ -1,0 +1,13 @@
+ASIN:         B09BD2NJ1T
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5, 7 | sayfa iddiası: 'Comfortable Walking Shoes That Relieve Heel Pain with Orthotic Insole with Built in Arch Support and Cushioned Outsole, Medium and Wide Fit'
+  - Kalite: yorum 2, 4, 8 | sayfa iddiası: 'Vionic Shoes offer stability, cushioning, arch support, and flexibility.'
+ana_risk:     Sayfa, geniş ve rahat bir kalıp sunduğunu iddia ediyor; ancak birçok müşteri ayakkabıların dar ve rahatsız olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve oturuş hakkında daha net bilgi ver; 'Dar kalıp, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'Comfortable Walking Shoes That Relieve Heel Pain with Orthotic Insole with Built in Arch Support and Cushioned Outsole, Medium and Wide Fit' | müşteri: Yorum 1, 3, 5, 7: Ayakkabılar dar ve rahat değil.
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha net bilgi ver; 'Ürün kalitesi ile ilgili sorunlar yaşanabilir' uyarısı ekle.
+      sayfa: 'Vionic Shoes offer stability, cushioning, arch support, and flexibility.' | müşteri: Yorum 2, 4, 8: Kalite sorunları var, bazı parçalar ilk günden itibaren bozuldu.

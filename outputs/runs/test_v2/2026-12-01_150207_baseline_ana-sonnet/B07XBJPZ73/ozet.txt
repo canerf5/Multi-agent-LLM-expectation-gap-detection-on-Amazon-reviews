@@ -1,0 +1,10 @@
+ASIN:         B07XBJPZ73
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4 | sayfa iddiası: 'Warm Tips: If you wear the L size in normal, please choose the XL, run one size up.'
+ana_risk:     Sayfa 'If you wear the L size in normal, please choose the XL, run one size up.' diyerek yalnızca bir beden büyük seçmeyi öneriyor, ancak müşteriler ürünün bundan da fazla küçük geldiğini (2XL'in XL gibi durması, kolların girmemesi) bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Run one size up' uyarısını, ürünün beden etiketinden belirgin şekilde küçük geldiğini ve bir beden büyük sipariş edilse bile dar kalabileceğini belirten bir nota çevir; sayfaya gerçek ölçü (göğüs, kol) içeren beden tablosu ekle.
+      sayfa: 'Warm Tips: If you wear the L size in normal, please choose the XL, run one size up.' | müşteri: Yorum 1, 2, 3, 4: Bir beden büyük sipariş edilmesine rağmen ürün küçük geldi; 2XL, XL gibi duruyor, kollar girmiyor, beden etiketi ile gerçek ölçü uyuşmuyor.

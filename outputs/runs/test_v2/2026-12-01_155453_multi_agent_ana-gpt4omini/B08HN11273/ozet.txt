@@ -1,0 +1,16 @@
+ASIN:         B08HN11273
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'This softshell jacket includes a drawcord adjustable hood, cuffs with loop fastener and a drawstring hem line, which can be freely to fit your needs.'
+  - Malzeme: yorum 2, 9 | sayfa iddiası: 'The softshell jacket adopts 95% polyester and 5% spandex with superior durability and resilience,a soft lining for warm and comfort.'
+  - Kalite: yorum 4, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ceket kalıbının ayarlanabilir olduğunu iddia ediyor, ancak müşteriler ceketlerin küçük geldiğini belirtiyor; ayrıca malzeme kalitesi ile ilgili sorunlar yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Ceket kalıbı küçük, bir beden büyük almanız önerilir.' ifadesini ekleyin.
+      sayfa: 'This softshell jacket includes a drawcord adjustable hood, cuffs with loop fastener and a drawstring hem line, which can be freely to fit your needs.' | müşteri: Yorum 1, 2: Ceket küçük geliyor, daha büyük beden sipariş edin.
+  - [Malzeme | değiştir] Sayfada 'Velcro manşetlerin dayanıklılığı ile ilgili sorunlar yaşanabilir.' ifadesini ekleyin.
+      sayfa: 'The softshell jacket adopts 95% polyester and 5% spandex with superior durability and resilience,a soft lining for warm and comfort.' | müşteri: Yorum 2, 9: Velcro manşetler tutmuyor ve hızlıca aşınıyor.
+  - [Kalite | ekle] Sayfada 'Fermuarın kalitesi ile ilgili sorunlar yaşanabilir.' ifadesini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5: Fermuar arızalı ve yapım kalitesi kötü.

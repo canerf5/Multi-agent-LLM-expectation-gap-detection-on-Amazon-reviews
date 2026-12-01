@@ -1,0 +1,23 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"it's cheaply made fast fashion - poor stitch quality\"",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"it's cheaply made fast fashion - poor stitch quality\"",
+    "tek konu kuralı: yorum 2 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 10 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 12 hem Kalite hem Dayanıklılık için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"it's cheaply made fast fashion - poor stitch quality\"",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: \"it's cheaply made fast fashion - poor stitch quality\""
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 2 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 10 hem Kalite hem Dayanıklılık için sayılmış"
+  ],
+  "parent_asin": "B0838WMMVJ",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 13,
+  "sure_duvar_sn": 17.752,
+  "time": "2026-12-01T15:20:48+00:00"
+}

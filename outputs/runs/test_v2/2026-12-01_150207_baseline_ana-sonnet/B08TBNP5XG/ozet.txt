@@ -1,0 +1,10 @@
+ASIN:         B08TBNP5XG
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'Microfiber Leather:Lightweight materials.Comfortable to wear.'
+ana_risk:     Sayfa 'Microfiber Leather:Lightweight materials.Comfortable to wear.' diye genel bir ifade kullanırken, müşteriler ayakkabının ucuz görünümlü, kötü işçilikli ve yapıştırılmış gibi geldiğini bildiriyor.
+öneriler:
+  - [Kalite | değiştir] Genel kalite ve konfor ifadelerini sadeleştir; ürünün gerçek yapısını (mikrofiber malzeme, yapıştırmalı yapı) ve fiyat seviyesine uygun bir işçilik beklentisini sayfada net belirt, gerçek ürün fotoğrafları ekle.
+      sayfa: 'Microfiber Leather:Lightweight materials.Comfortable to wear.' | müşteri: Yorum 1, 2: Ayakkabı ucuz görünümlü, kötü işçilikli ve yapıştırılmış gibi geliyor.

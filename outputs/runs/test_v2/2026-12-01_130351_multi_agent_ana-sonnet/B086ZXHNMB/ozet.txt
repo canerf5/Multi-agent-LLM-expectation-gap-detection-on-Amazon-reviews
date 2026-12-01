@@ -1,0 +1,19 @@
+ASIN:         B086ZXHNMB
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Görsel, Renk
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 9, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 7, 8 | sayfa iddiası: 'Material: soft material; Lightweight, soft and breathable.'
+  - Görsel: yorum 3, 6, 12, 14 | sayfa iddiası: 'Womens Kiss Leopard Lip T-Shirt Summer Sleeveless Round Neck Graphic Tees Tops'
+  - Renk: yorum 2, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalıp bilgisi yok ve kumaş 'soft, lightweight, breathable' diye anlatılıyor; müşteriler ürünü 1-2 beden küçük, kumaşı sert ve nefes almayan, baskıyı ucuz ütü transferi gibi, rengi de farklı buluyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden bilgisine 'Kalıp dar/küçük; bir beden büyük almanız önerilir' uyarısını ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5, 9, 10, 11: Ürün küçük geliyor, 1-2 beden küçük kalıplı.
+  - [Malzeme | değiştir] 'Soft, breathable' ifadesini kaldırıp gerçek kumaş cinsini ve kompozisyonunu (pamuk/polyester oranı), kalınlığını ve esneklik durumunu yaz.
+      sayfa: 'Material: soft material; Lightweight, soft and breathable.' | müşteri: Yorum 4, 7, 8: Kumaş ucuz, sert/kaba, esnemiyor ve nefes almıyor; normal tişört kumaşı değil.
+  - [Görsel | değiştir] Baskı tekniğini (ütü transferi/iron-on) açıkça belirt, fotoğrafları gerçek ürün görünümüyle (baskı yakın çekimi, eskitme efekti olmadığı) değiştir.
+      sayfa: 'Womens Kiss Leopard Lip T-Shirt Summer Sleeveless Round Neck Graphic Tees Tops' | müşteri: Yorum 3, 6, 12, 14: Baskı ütü transferi gibi ve plastik hissi veriyor, eskitme görünümü yok, fotoğraf ürünü olduğundan iyi gösteriyor.
+  - [Renk | ekle] Her renk seçeneği için gerçek ürün fotoğrafı ekle ve siyah seçeneğinin gri/soluk tonda görünebileceği notunu yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 13: Renkler farklı geliyor; siyah sipariş edilene gri geldi, ton beklenenden farklı.

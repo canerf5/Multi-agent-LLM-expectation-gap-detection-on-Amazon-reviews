@@ -1,0 +1,13 @@
+ASIN:         B07Y5ZYGC3
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 13 | sayfa iddiası: 'If Your Baby has a Tiny Feet,You May need to Choose a Size Down,Thanks'
+  - Malzeme: yorum 2, 4, 7, 9, 15 | sayfa iddiası: 'Specific Sparkly Leather Blend Upper,Comfort Fabric Lining'
+ana_risk:     Sayfa yalnızca "If Your Baby has a Tiny Feet,You May need to Choose a Size Down,Thanks" diyerek küçük ayaklar için bir beden küçük almayı öneriyor, oysa müşteriler ayakkabıların genel olarak büyük ve geniş geldiğini söylüyor; ayrıca "Specific Sparkly Leather Blend Upper,Comfort Fabric Lining" ifadesine rağmen simler dökülüp bebeğin cildine, saçına, ağzına ve eve bulaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden notunu 'Küçük ayaklı bebekler için' koşuluna bağlamadan, 'Kalıp büyük ve geniş geliyor; genel olarak bir beden küçük almanız önerilir' şeklinde değiştir.
+      sayfa: 'If Your Baby has a Tiny Feet,You May need to Choose a Size Down,Thanks' | müşteri: Yorum 1, 3, 13: Ayakkabılar bedene göre büyük ve geniş geliyor, bebeğe fazla büyük kalıyor ve iade ediliyor.
+  - [Malzeme | ekle] Özellikler bölümüne 'Parlak simli yüzey kullanım sırasında sim dökebilir; ağzına nesne alan bebekler için gözetim önerilir' uyarısı ekle ve simin kumaşa nasıl uygulandığını (yapıştırma/kaplama) açıkla.
+      sayfa: 'Specific Sparkly Leather Blend Upper,Comfort Fabric Lining' | müşteri: Yorum 2, 4, 7, 9, 15: Simler çok döküldü; bebeğin saçına, cildine ve ağzına, ayrıca eve ve mobilyalara bulaştı. Yorum 4'te ayakkabıyı paketten çıkarırken bile zemine sim saçıldı.

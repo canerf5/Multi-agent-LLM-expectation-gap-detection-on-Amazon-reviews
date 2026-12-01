@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Warm Tips: If you wear the L size in normal, please choose the XL, run one size up."
+    }
+  ],
+  "ana_risk": "Sayfa 'If you wear the L size in normal, please choose the XL, run one size up.' diyerek yalnızca bir beden büyük seçmeyi öneriyor, ancak müşteriler ürünün bundan da fazla küçük geldiğini (2XL'in XL gibi durması, kolların girmemesi) bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Warm Tips: If you wear the L size in normal, please choose the XL, run one size up.",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4: Bir beden büyük sipariş edilmesine rağmen ürün küçük geldi; 2XL, XL gibi duruyor, kollar girmiyor, beden etiketi ile gerçek ölçü uyuşmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Run one size up' uyarısını, ürünün beden etiketinden belirgin şekilde küçük geldiğini ve bir beden büyük sipariş edilse bile dar kalabileceğini belirten bir nota çevir; sayfaya gerçek ölçü (göğüs, kol) içeren beden tablosu ekle."
+    }
+  ]
+}

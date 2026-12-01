@@ -1,0 +1,13 @@
+ASIN:         B014D3KLCQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'EXCELLENT FIT – made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot.'
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'SOFT AND COMFORTABLE – Soft socks for all day comfort'
+ana_risk:     Sayfa, 'mükemmel uyum' ve 'yumuşaklık' vaat ediyor; ancak müşteriler kalıbın küçük olduğunu ve rahat olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden bilgisi ekleyin; 'Kalıp dar, bir beden büyük almanız önerilir.'
+      sayfa: 'EXCELLENT FIT – made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot.' | müşteri: Yorum 3, 4: Çok küçük geliyor ve bacakta çok sıkı duruyor.
+  - [Malzeme | değiştir] Yumuşaklık ve kalınlık hakkında daha net bilgi verin; 'Bu çoraplar ince yapıda, sıcak tutmayabilir.'
+      sayfa: 'SOFT AND COMFORTABLE – Soft socks for all day comfort' | müşteri: Yorum 1, 2: Çok ince ve rahat değil.

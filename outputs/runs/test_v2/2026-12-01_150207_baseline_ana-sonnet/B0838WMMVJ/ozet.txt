@@ -1,0 +1,16 @@
+ASIN:         B0838WMMVJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 6, 9 | sayfa iddiası: "This Ruffled Top Is US Standard Size, It's A Loose Fit And Flowy Camisole, Please Choose Your Normal Size Refer The Size Chart In Picture Or Description."
+  - Kalite: yorum 5, 12 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 2, 7, 10 | sayfa iddiası: 'Machine Wash'
+ana_risk:     Sayfa "Machine Wash" diyerek makinede yıkanabilirlik vaat ediyor, ancak müşteriler ürünün bir iki yıkama veya birkaç kullanım sonrası dikişlerinden söküldüğünü ve yırtıldığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "Machine Wash" ifadesini, yorumlardaki dikiş sökülmesi şikayetlerini yansıtan bir bakım uyarısıyla değiştir: "Dikişler hassas olabilir; hassas programda, filede yıkayın".
+      sayfa: 'Machine Wash' | müşteri: Yorum 2, 7, 10: Birkaç kullanım veya tek yıkama sonrası dikişler söküldü, ürün yırtıldı.
+  - [Kalite | ekle] Dikiş yapısı ve dikiş dayanıklılığı hakkında bilgi ekle ve ilk giyişte dikişlerin kontrol edilmesi gerektiğini belirten bir not koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 12: Dikişler ilk giyişte veya takarken söküldü.
+  - [Beden/Kalıp | değiştir] Kalıp açıklamasına, ürünün kısa ve geniş kesimli, belden oturmayan bol bir kalıp olduğunu ve vücut hattını vurgulamadığını yaz; gerçek ürün ölçülerini içeren beden tablosu ve bedende görsel ekle.
+      sayfa: "This Ruffled Top Is US Standard Size, It's A Loose Fit And Flowy Camisole, Please Choose Your Normal Size Refer The Size Chart In Picture Or Description." | müşteri: Yorum 1, 6, 9: Ürün kısa ve geniş, şekilsiz; hamile giysisi veya tüp elbise gibi duruyor, vücuda oturmuyor.

@@ -1,0 +1,16 @@
+ASIN:         B00MOU6OC2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 7, 9 | sayfa iddiası: 'Calf Circumference Reg: 14 1/2-in'
+  - Malzeme: yorum 11, 13 | sayfa iddiası: 'Polyurethane Faux Leather'
+  - Kalite: yorum 8, 15 | sayfa iddiası: 'HIGH-QUALITY BOOTS: Every women’s shoe in our collection of boots at Brinley Co. is created with the finest materials available.'
+ana_risk:     Sayfa baldır çevresini 'Calf Circumference Reg: 14 1/2-in' olarak ve malzemeyi 'Polyurethane Faux Leather' olarak vaat ederken müşteriler baldırın çok bol ve sarkık durduğunu, malzemenin ucuz plastik/kauçuk hissi verdiğini ve işçiliğin kötü olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Baldır ölçüsü bölümüne 'Baldır kısmı geniş ve bol oturuyor, ince baldırlarda sarkık durabilir' uyarısı ekle ve ölçü tablosundaki baldır değerlerini gerçek ölçülere göre düzelt.
+      sayfa: 'Calf Circumference Reg: 14 1/2-in' | müşteri: Yorum 1, 2, 7, 9: Baldır kısmı çok bol/geniş geliyor, sarkık ve dağınık görünüyor
+  - [Malzeme | değiştir] Malzeme açıklamasına yüzey dokusunu açıkça yaz: 'Yüzey plastik/kauçuk benzeri bir his verir, gerçek deri görünümü beklemeyin' ve görselde yakın çekim doku fotoğrafı ekle.
+      sayfa: 'Polyurethane Faux Leather' | müşteri: Yorum 11, 13: Malzeme suni deri gibi değil, ucuz plastik/kauçuk hissi veriyor
+  - [Kalite | kaldır] 'En iyi malzemelerle üretilmiştir / yüksek kalite' ifadesini sayfadan kaldır; yerine ürünün uygun fiyatlı bir model olduğunu belirten nötr bir açıklama koy.
+      sayfa: 'HIGH-QUALITY BOOTS: Every women’s shoe in our collection of boots at Brinley Co. is created with the finest materials available.' | müşteri: Yorum 8, 15: Ucuz yapılmış, kötü işçilik, yürürken gürültü yapıyor

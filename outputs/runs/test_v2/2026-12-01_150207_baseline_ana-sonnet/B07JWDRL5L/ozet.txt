@@ -1,0 +1,16 @@
+ASIN:         B07JWDRL5L
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 7, 10, 11, 14 | sayfa iddiası: 'Runs smaller: Half sizes order up'
+  - Kalite: yorum 8, 12, 15 | sayfa iddiası: 'They are 100% original high quality boots'
+  - Malzeme: yorum 3, 6 | sayfa iddiası: 'These special boots feature a long – lasting thick rubber outsole that is forgiving with every stride and step.'
+ana_risk:     Sayfa "Runs smaller: Half sizes order up" diyerek kalıbın küçük geldiğini vaat ediyor, ancak müşteriler botların normal ya da bir beden küçük alındığında bile büyük ve bol geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Runs smaller" ifadesini kaldırıp "Kalıp büyük ve geniş geliyor; müşteriler normal numarada bol, hatta bir beden küçük alınca bile büyük bulmuştur; yarım beden/bir beden küçük almanız önerilir" notunu yaz.
+      sayfa: 'Runs smaller: Half sizes order up' | müşteri: Yorum 4, 7, 10, 11, 14: Botlar büyük geliyor; normal numara bol, 9 numara 9,5-10 gibi, bir beden küçük alınca bile büyük, ayrıca genişlik fazla bol.
+  - [Kalite | kaldır] "100% original high quality boots" ve "Forget about cheap, low quality shoes" gibi kalite iddialarını sayfadan kaldır; yerine ürünün gerçek malzeme ve yapım özelliklerini yaz.
+      sayfa: 'They are 100% original high quality boots' | müşteri: Yorum 8, 12, 15: Ürün ucuz görünümlü, malzeme ve işçilik düşük kalitede, fiyatına değmiyor.
+  - [Malzeme | değiştir] Taban açıklamasına "Taban pürüzsüzdür, sert/kaygan zeminlerde tutuş sınırlıdır; en çok toprak zeminde kullanıma uygundur" uyarısını ekle.
+      sayfa: 'These special boots feature a long – lasting thick rubber outsole that is forgiving with every stride and step.' | müşteri: Yorum 3, 6: Taban pürüzsüz, sert zeminde hiç tutuş yok, çok kaygan ve yürümesi zor.

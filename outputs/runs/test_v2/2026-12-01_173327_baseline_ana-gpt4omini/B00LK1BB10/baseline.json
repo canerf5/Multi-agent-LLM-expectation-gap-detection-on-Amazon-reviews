@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Apx Length 40\"-42\""
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 40\"-42\" uzunluk iddiasında bulunuyor ancak müşteriler bu uzunluğun yeterli olmadığını belirtiyor; ayrıca malzeme kalitesi hakkında bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Apx Length 40\"-42\"",
+      "musteri_deneyimi": "Yorum 1, 2: Kısa geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün uzunluğunun 5'10 boyundaki kişiler için yeterli olmadığına dair uyarı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Malzeme kalitesi çok kötü.",
+      "islem": "ekle",
+      "duzeltme": "Kullanılan malzemenin kalitesi hakkında bilgi ekle."
+    }
+  ]
+}

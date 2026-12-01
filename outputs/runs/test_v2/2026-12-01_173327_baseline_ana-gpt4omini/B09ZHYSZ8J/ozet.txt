@@ -1,0 +1,13 @@
+ASIN:         B09ZHYSZ8J
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2, 3 | sayfa iddiası: 'High-quality and quick-drying fabrics, which are softer and more comfortable than normal fabrics, sewing well with four threads flatlock stitch.'
+  - Dayanıklılık: yorum 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, yüksek kaliteli kumaş iddiasında bulunuyor ancak müşteriler, fermuarın sık sık bozulduğunu bildiriyor.
+öneriler:
+  - [Kalite | değiştir] Fermuarın kalitesi hakkında daha net bilgi ver.
+      sayfa: 'High-quality and quick-drying fabrics, which are softer and more comfortable than normal fabrics, sewing well with four threads flatlock stitch.' | müşteri: Yorum 1, 2, 3: Fermuar bozuldu.
+  - [Dayanıklılık | ekle] Fermuarın dayanıklılığı hakkında bilgi ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4: Fermuar kısa sürede bozuldu.

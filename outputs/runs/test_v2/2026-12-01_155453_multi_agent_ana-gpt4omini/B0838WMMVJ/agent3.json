@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "Unique Design Makes This Blouse Shirt Always In Style And Standing Out In Crowded"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        7,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        10
+      ],
+      "sayfa_iddiasi": "60% Polyester, 35% Rayon, 5% Spandex"
+    }
+  ],
+  "ana_risk": "Sayfada malzeme kalitesi ile ilgili somut bir iddia var, ancak müşteriler ucuz hissettiğini ve çabuk yıprandığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Unique Design Makes This Blouse Shirt Always In Style And Standing Out In Crowded",
+      "musteri_deneyimi": "Yorum 3, 6, 9: Ürün fotoğraftaki gibi değil, çekici değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün fotoğrafının gerçek ürünü yansıtması için yeni ve gerçekçi fotoğraflar ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 7, 12: Dikişler ilk kullanımda açıldı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına dikiş kalitesi hakkında bilgi ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "60% Polyester, 35% Rayon, 5% Spandex",
+      "musteri_deneyimi": "Yorum 2, 10: Ucuz hissettiriyor, çabuk yıpranıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha fazla bilgi verin ve dayanıklılık konusunda uyarılar ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B00NNJJ5SS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 7, 13, 14 | sayfa iddiası: 'Please read detailed description about the size, in general, Asia will be small than the US, please messure will fit you, thank you'
+  - Malzeme: yorum 2, 6, 9, 11 | sayfa iddiası: "Its a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy"
+  - Kalite: yorum 1, 5, 12 | sayfa iddiası: "it's not cheap feeling at all"
+ana_risk:     Sayfa 'Asia will be small than the US' diye genel bir uyarı yapıyor ve 'it's not cheap feeling at all' diyor, ancak müşteriler ürünün beklenenden küçük geldiğini, kumaşın ince ve şeffaf olduğunu ve işçiliğin ucuz/kötü olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Belirsiz uyarıyı net bir kalıp notuyla değiştir: 'Kalıp küçük gelmektedir; bir beden büyük almanız önerilir.' Beden tablosunun yanına bu notu da ekle.
+      sayfa: 'Please read detailed description about the size, in general, Asia will be small than the US, please messure will fit you, thank you' | müşteri: Yorum 3, 4, 7, 13, 14: Ürün küçük geliyor; iki beden büyük alan da yine küçük bulmuş, bedenler etiketten daha küçük gibi gelmiş.
+  - [Malzeme | değiştir] Kumaşın ince ve şeffaf olduğunu açıkça yaz ve 'Altına atlet/cami giyilmesi gerekir' uyarısını ekle; 'not cheap feeling at all' ifadesini çıkar.
+      sayfa: "Its a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy" | müşteri: Yorum 2, 6, 9, 11: Kumaş çok ince ve şeffaf; altına atlet/cami giymek gerekiyor.
+  - [Kalite | kaldır] 'it's not cheap feeling at all' ifadesini sayfadan kaldır ve yerine ürünün basit/temel bir üst olduğunu belirten nötr bir tanım koy.
+      sayfa: "it's not cheap feeling at all" | müşteri: Yorum 1, 5, 12: Ürün ucuz işçilikli, kötü kalitede; bir tarafta iplikler daha giyilmeden çıkmış.

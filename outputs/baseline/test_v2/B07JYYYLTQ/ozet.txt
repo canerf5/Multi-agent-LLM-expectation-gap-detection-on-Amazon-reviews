@@ -1,0 +1,13 @@
+ASIN:         B07JYYYLTQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'Shaft measures approximately not_applicable from arch'
+  - Kalite: yorum 1 | sayfa iddiası: 'Handcrafted & Stitched'
+ana_risk:     Sayfa, ayakkabıların kalıbının standart olmadığına dair bir iddia sunuyor; ancak müşteriler ayakkabıların en az 1-1.5 beden büyük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfada, 'Beden standart değildir; bir beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'Shaft measures approximately not_applicable from arch' | müşteri: Yorum 1, 2, 3: Ayakkabılar en az 1-1.5 beden büyük geliyor.
+  - [Kalite | değiştir] Sayfada, 'Dikiş kalitesi değişkenlik gösterebilir; dikkatli inceleyin' uyarısı ekleyin.
+      sayfa: 'Handcrafted & Stitched' | müşteri: Yorum 1: Dikiş kalitesi düşük, eşit değil ve hatalar var.

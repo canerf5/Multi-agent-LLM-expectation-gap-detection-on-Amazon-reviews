@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "47% Polyester, 39% Cotton, 9% Nylon, 4% Rubber, 1% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "cotton-blend performance socks",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Heathered and ribbed",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "4 pack moisture wicking cushioned arch support",
+      "iddia_turu": "genel"
+    }
+  ]
+}

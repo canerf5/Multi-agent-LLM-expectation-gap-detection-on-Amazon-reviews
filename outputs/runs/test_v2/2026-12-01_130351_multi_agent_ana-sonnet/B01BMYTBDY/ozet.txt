@@ -1,0 +1,10 @@
+ASIN:         B01BMYTBDY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: '10.5"/27 cm Top to Bottom, 2.5"/6.5 cm Inseam (Model is 5\'5 and Wearing a Size Small)'
+ana_risk:     Sayfa, modelin Small beden giydiğini belirterek standart bir beden vaat ediyor; müşteriler ise en küçük bedenin bile çok bol geldiğini ve her yerinden sarktığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Model bilgisinin yanına kalıp uyarısı ekle: 'Kalıp bol geliyor; en küçük beden bile sarkabilir, normal bedeninizden daha küçük bir beden almanız önerilir.' Bu not, modelin Small bedenle ilgili ifadesinin yanında yer almalı.
+      sayfa: '10.5"/27 cm Top to Bottom, 2.5"/6.5 cm Inseam (Model is 5\'5 and Wearing a Size Small)' | müşteri: Yorum 1, 2, 3: Beden büyük geliyor; en küçük beden bile üzerinde sarkıyor, küçük beden 5-6 numara gibi, her yerinden bol.

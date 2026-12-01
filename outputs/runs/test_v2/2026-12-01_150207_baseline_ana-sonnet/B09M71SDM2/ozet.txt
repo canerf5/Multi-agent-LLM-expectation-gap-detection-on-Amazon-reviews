@@ -1,0 +1,10 @@
+ASIN:         B09M71SDM2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 9 | sayfa iddiası: 'Other sizes: please refer to the size table。'
+ana_risk:     Sayfa yalnızca "Other sizes: please refer to the size table。" diyerek beden tablosuna yönlendiriyor; müşteriler ise bacak/baldır kısmının çok dar olduğunu, esneme olmadığını ve çok küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosuna yönlendirme ifadesini, kalıbın çok dar olduğu, baldır kısmında esneme olmadığı ve kalın bacaklılar için uygun olmadığı uyarısıyla değiştir; ayrıca baldır çevresi ölçüsünü belirgin şekilde ekle.
+      sayfa: 'Other sizes: please refer to the size table。' | müşteri: Yorum 3, 9: Bot çok dar, baldıra kadar çıkmıyor, esneme yok, çok küçük geliyor ve sadece çok ince bacaklara uygun.

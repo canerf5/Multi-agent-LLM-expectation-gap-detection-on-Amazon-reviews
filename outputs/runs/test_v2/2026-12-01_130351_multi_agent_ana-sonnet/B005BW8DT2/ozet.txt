@@ -1,0 +1,10 @@
+ASIN:         B005BW8DT2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'Shaft measures approximately low-top from arch'
+ana_risk:     Sayfa yalnızca 'Shaft measures approximately low-top from arch' diyerek kalıp hakkında net bir yönlendirme vermezken müşteriler ayakkabının dar/küçük geldiğini ve bir numara büyük ya da geniş kalıp gerektiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Belirsiz 'Shaft measures approximately low-top from arch' ifadesini kaldırıp yerine kalıp uyarısı yaz: 'Kalıp dar ve küçük; normal numaranız küçük kalabilir, bir numara büyük almanız veya geniş kalıp tercih etmeniz önerilir.'
+      sayfa: 'Shaft measures approximately low-top from arch' | müşteri: Yorum 1, 2, 4: Ayakkabı dar/küçük geliyor; normal numara küçük kalıyor, bir numara büyük veya geniş kalıp gerekiyor

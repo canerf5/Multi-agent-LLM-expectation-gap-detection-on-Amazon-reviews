@@ -1,0 +1,16 @@
+ASIN:         B08C6C6T8S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 8 | sayfa iddiası: 'Our socks with toes separated for women and men are available in different colors in 3 sizes (Small W4-6/M2-4, Medium W7-9/M5-8, and Large W10+/M 9+) and are machine washable.'
+  - Kalite: yorum 9, 11, 12 | sayfa iddiası: 'Extreme Comfort: Our socks with toes separated for women and men are made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit.'
+  - Malzeme: yorum 10, 11, 12 | sayfa iddiası: 'Extreme Comfort: Our socks with toes separated for women and men are made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit.'
+ana_risk:     Sayfa, ürünün rahatlık ve konfor sağladığını iddia ediyor; ancak müşteriler, kalitesiz malzeme ve yanlış beden nedeniyle rahatsızlık yaşadıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden bilgilerini gözden geçirerek daha net bir beden tablosu ekleyin.
+      sayfa: 'Our socks with toes separated for women and men are available in different colors in 3 sizes (Small W4-6/M2-4, Medium W7-9/M5-8, and Large W10+/M 9+) and are machine washable.' | müşteri: Yorum 5, 8: Bedenleri küçük, uygun oturmuyor.
+  - [Kalite | değiştir] Ürün kalitesini artırmak için kullanılan malzemeleri gözden geçirin ve daha dayanıklı bir alternatif sunun.
+      sayfa: 'Extreme Comfort: Our socks with toes separated for women and men are made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit.' | müşteri: Yorum 9, 11, 12: Kalite düşük, dikişler bozuluyor, rahatsız ediyor.
+  - [Malzeme | değiştir] Kullanılan malzemelerin kalitesini artırın ve daha iyi bir konfor sağlamak için alternatif malzemeler araştırın.
+      sayfa: 'Extreme Comfort: Our socks with toes separated for women and men are made with 90% cotton, 7% polyester, and 3% elastane for a soft, comfortable fit.' | müşteri: Yorum 10, 11, 12: Malzeme kalitesi düşük, rahatsızlık veriyor.

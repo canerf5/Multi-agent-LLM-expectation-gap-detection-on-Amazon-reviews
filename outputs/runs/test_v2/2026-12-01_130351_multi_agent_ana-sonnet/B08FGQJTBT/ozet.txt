@@ -1,0 +1,10 @@
+ASIN:         B08FGQJTBT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Regular fit'
+ana_risk:     Sayfa "Regular fit" vaat ediyor, ancak müşteriler paçanın en az 3 inç fazla uzun geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Regular fit" ifadesinin yanına "paça boyu uzun gelir (en az 3 inç); paça kısaltması gerekebilir" uyarısı ekle.
+      sayfa: 'Regular fit' | müşteri: Yorum 1, 2: Paça boyu çok uzun geliyor (en az 3 inç).

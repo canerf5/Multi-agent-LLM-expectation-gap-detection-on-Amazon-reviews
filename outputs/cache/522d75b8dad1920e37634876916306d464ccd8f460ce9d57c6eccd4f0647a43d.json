@@ -1,0 +1,102 @@
+{
+  "tag": "agent2:B00DVZPROA",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5615,
+    "output_tokens": 701,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0109915,
+  "sure_sn": 5.423,
+  "created": "2026-12-01T10:36:17+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] I don't recommend these shoes — These boots are so uncomfortable, but I'm hoping they break in. I wear for 20 min and my ankle area is so sore I take them off. Rubbing must be the culprit, though I couldn't order them smaller and have them fit the length. Before the ones I have I ordered twice and went a size down, but they are still oddly big and heavy/clunky. I don't recommend these shoes, though they look nice. There has to be some better fitting shoes out there.\n\n2) [2★] not great compared to my old Asolos they feel sort of ... — Meh, not great compared to my old Asolos they feel sort of cheap and poorly ventilated- they don't breath well.\n\n3) [1★] Not made of leather — Stiff no give in the mane made material. Definitely not leather. Returned.\n\n4) [1★] I have bought Hi-Tec boots for years and always loved them. It's the only brand of boot that ... — I have bought Hi-Tec boots for years and always loved them. It's the only brand of boot that I have ever bought in the last 15+ years.... However, this last pair was TERRIBLE!!! I assume there was a recent bad batch in the materials they used. I have never had a pair of Hi-Tec boots do this... EVER! I purchased these on July 6th and they are already a complete disaster! They outside of the boots are peeling in chunks. See the photos.... Extremely disappointed.\n\n5) [2★] I just got these and the foot part feels good but the top of boot rubs just about the ... — I just got these and the foot part feels good but the top of boot rubs just about the ankle. I sure hope these break in or I won't be able to wear them. Not comfortable even with thick socks.\n\n6) [2★] Very disappointed, it states leather — Very disappointed, it states leather, synthetic mix, not sure which part is the leather as the boot is falling apart after only a couple of months wear. I wont buy Hi -Tec again OR this is not the original Hi- Tec boot and is a copy? Anyone know?\n\n7) [2★] Poor material...disappointed — It's the first time (and probably the last one) that I buy these Hi-Tec boots...Today I used them for the first time, in a very easy trail (about only 3 miles-Yellow Rock trail - Devils Den State Park, Arkansas), and they're already ruined on the top....poor material...let's see how long they're gonna last...as you can see on these photos, the boot's sole are still brand new, first use... I read the reviews, and almost everyone told to buy a smaller number because it fits larger than running shoes, for example. I use a 7 on Asics, so I bought a 6,5 and it fit as expected.\n\n8) [1★] WORST POSSIBLE QUALITY, NON RETURNABLE, NO WARRANTY — I bought these for general hiking purposes. They are not waterproof and cannot be waterproofed as the glue holding the soles to the leather sides is of such poor quality that they delaminated after a single use.SEE PHOTO. Hi Tec does not warrant foot ware from vendors. Even if you buy from them directly you must pay to ship back to factory. Not worth the trouble and expense. These boots are of the worst possible quality and essentially worthless and none returnable so I was thoroughly shafted by Hi Tec. My advise. Stay away from anything Hi Tec and look elsewhere. If you find a good hiking boot, please let me know.\n\n9) [1★] Will not buy this product again — I have had this boot for about two months it's a pretty comfortable boot but the sole separated from the front of the shoe it's my second pair that I've owned and both pairs did this so if your going to buy these keep some shoe goo in your pack.\n\n10) [1★] Talla demasiado grande — Es demasiado grande, talla y media casi 2 tallas mas grande de lo normal, yo he usado mucho esta marca y la misma talla y me kedaron perfecto, 6.5 no se si habra sido falla de fabrica , no me arriesgo a comprar otra talla x temor a que vuelva a pasar lo mismo\n\n11) [1★] I'll not recommended any one to purchase your products in Sri Lanka ... — The pair has been used for local one day hike. The layer on the shoe bellows tongue has been started to peeling off. Also the outer material of the shoe padded collar started to cracking. Once I observed the issue, I have contacted the \"customer service\" of HI-Tec several times. I have been writing to all the email contacts on HI-Tec about the complain on the pair of shoes. Unfortunately, no one has answered or gave solution yet for me. I'm extremely disappointing about the \"quality of the product\" and the \"customer service\" of HI-Tec. I'm sorry, now I have completely lost my trust on HI-Tec brand. I'll not recommended any one to purchase your products in Sri Lanka or any one I know in globally based on this unplesent situation which I have faced and unreliable customer support and the poor quality product.\n\n12) [2★] Peeling leather, uncomfortable boot — I was so disappointed in these boots. I had a pair of Hi-Tec leather hiking boots that lasted 6 years, so thought these new boots would be a great investment. My first pair was comfortable and supportive, not to mention durable. This pair, which I’ve now had for a year, are no more comfortable than the day I bought them, and the leather started peeling within the first several months.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Botun dış yüzeyi/derisi kısa sürede soyuluyor, çatlıyor veya dağılıyor",
+        "yorum_numaralari": [
+          4,
+          6,
+          7,
+          11,
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Taban kısa kullanımda ön kısımdan veya yapıştırıcıdan ayrılıyor",
+        "yorum_numaralari": [
+          8,
+          9
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Deri değil, sert yapay malzeme; deri/sentetik karışımı iddiası tutmuyor",
+        "yorum_numaralari": [
+          3
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Havalandırma yetersiz, nefes almıyor",
+        "yorum_numaralari": [
+          2
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Bilek çevresinde sürtüyor, rahatsız ediyor ve acıtıyor",
+        "yorum_numaralari": [
+          1,
+          5
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Beden büyük geliyor (1,5-2 numara)",
+        "yorum_numaralari": [
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Genel olarak ucuz hissettiriyor",
+        "yorum_numaralari": [
+          2
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Garanti, iade ve müşteri hizmetleri şikayeti",
+        "yorum_numaralari": [
+          8,
+          11
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "satıcı/iade"
+      }
+    ]
+  }
+}

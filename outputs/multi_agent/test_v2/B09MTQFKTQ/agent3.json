@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "S size is suitable for height 145cm-158cm (4'9\"-5'2\"), M size is suitable for height 160cm-168cm (5'3\"-5'6\"), L size is suitable for height 170cm-178cm (5'7\"-5'10\"), XL size is suitable for the height of 178cm-187cm (5'10-6'2\")."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, bedenlerin uygun olduğunu iddia ediyor; ancak müşteriler bedenin küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "S size is suitable for height 145cm-158cm (4'9\"-5'2\"), M size is suitable for height 160cm-168cm (5'3\"-5'6\"), L size is suitable for height 170cm-178cm (5'7\"-5'10\"), XL size is suitable for the height of 178cm-187cm (5'10-6'2\").",
+      "musteri_deneyimi": "Beden küçük geldi; Yorum 3.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin küçük geldiği bilgisi düzeltilmeli."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Renkler birbirine karışmış; Yorum 2.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün renklerinin birbirine karıştığı bilgisi eklenmeli."
+    }
+  ]
+}

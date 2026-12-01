@@ -1,0 +1,19 @@
+ASIN:         B085X1DXCP
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık, Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 11 | sayfa iddiası: 'We manufacture our tees to be the best super soft high quality shirts.'
+  - Dayanıklılık: yorum 2, 7, 14, 15 | sayfa iddiası: 'We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability.'
+  - Beden/Kalıp: yorum 4, 12 | sayfa iddiası: "the fitted tees are slim fit so order a larger shirt if you're between sizes"
+  - Malzeme: yorum 6, 13 | sayfa iddiası: 'Poly/Cotton Blend'
+ana_risk:     Sayfa, yüksek kaliteli tişörtler vaat ediyor ancak müşteriler dikişlerin çarpık olduğunu ve kumaşın kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Dikişlerin kalitesi hakkında daha net bilgi verin ve kontrol süreçlerini açıklayın.
+      sayfa: 'We manufacture our tees to be the best super soft high quality shirts.' | müşteri: Yorum 1, 11: Dikişler çarpık ve yan dikişler dönmüş.
+  - [Dayanıklılık | değiştir] Yıkama talimatlarını net bir şekilde belirtin ve grafiklerin dayanıklılığı hakkında bilgi ekleyin.
+      sayfa: 'We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability.' | müşteri: Yorum 2, 7, 14, 15: Yıkama sonrası grafikler bozuldu.
+  - [Beden/Kalıp | değiştir] Beden ölçüleri hakkında daha net bilgi verin ve beden tablosu ekleyin.
+      sayfa: "the fitted tees are slim fit so order a larger shirt if you're between sizes" | müşteri: Yorum 4, 12: Beden küçük geldi, beklenenden daha dar.
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha detaylı bilgi verin ve ince kumaş uyarısı ekleyin.
+      sayfa: 'Poly/Cotton Blend' | müşteri: Yorum 6, 13: Kumaş kalitesi düşük, ince ve şeffaf.

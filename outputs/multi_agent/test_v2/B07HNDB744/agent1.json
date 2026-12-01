@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "crafted from water-repellant cotton-blend fabric",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "65% Polyester, 35% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "The Fit is trim without being too slim and drapes elegantly, close to the body",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Unconditional Satisfaction Guarantee: If you are not completely satisfied with your Buttoned Down coat at any time, we are happy to give you a full refund",
+      "iddia_turu": "genel"
+    }
+  ]
+}

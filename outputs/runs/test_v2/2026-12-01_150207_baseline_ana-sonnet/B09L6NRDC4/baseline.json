@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Size: Please refer to the size chart as below before ordering (not amazon size)"
+    }
+  ],
+  "ana_risk": "Sayfa beden tablosuna bakılmasını söylüyor ancak kalıp uyarısı vermiyor; müşteriler elbisenin beden tablosundan ve normalden daha küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size: Please refer to the size chart as below before ordering (not amazon size)",
+      "musteri_deneyimi": "Yorum 1, 4, 7, 8: Elbise küçük geliyor; beden tablosundan daha küçük, büyük bedenlere uymuyor ve bir üst beden bulunamadı.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına 'Kalıp küçük geliyor; bir beden büyük almanız önerilir' uyarısı ekle ve büyük beden/göğüs uyumu konusunda not düş."
+    }
+  ]
+}

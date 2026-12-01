@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden uyumu hakkında bilgi yok ama müşteriler numara uyumsuzluğu yaşıyor; 9-10.5 ve 11-12 numaralar küçük geldi.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Numara uyumsuzluğu; 9-10.5 küçük geldi, 11-12 de küçük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Numara uyumunu etkileyen faktörler hakkında bilgi ekleyin."
+    }
+  ]
+}

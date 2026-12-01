@@ -1,0 +1,10 @@
+ASIN:         B07PXPC1X3
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: "You don't have to worry about sizing too much with this sort of elastic waistband. The tights are flexible and forgiving."
+ana_risk:     Sayfa elastik belin bedeni çok dert etmeyi gerektirmediğini ve ürünün esnek ve bağışlayıcı olduğunu söylüyor, ancak müşteriler bedenin küçük geldiğini, belin çok dar olduğunu ve esnemeyip hareketi kısıtladığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Bedeni dert etmenize gerek yok" ifadesini kaldırıp yerine "Kalıp dar ve bel esnemiyor; bir beden büyük almanız önerilir" uyarısını yaz ve beden tablosu ekle.
+      sayfa: "You don't have to worry about sizing too much with this sort of elastic waistband. The tights are flexible and forgiving." | müşteri: Yorum 3, 4: Beden küçük geliyor; bel çok dar, esnemiyor ve hareketi kısıtlıyor.

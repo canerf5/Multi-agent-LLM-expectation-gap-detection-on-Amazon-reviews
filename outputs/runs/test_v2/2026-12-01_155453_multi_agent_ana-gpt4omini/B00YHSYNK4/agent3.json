@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Medium"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada 'Medium' kalıp iddiası var, ancak kullanıcılar kalıbın küçük olduğunu ve tam oturmadığını belirtiyor; ayrıca dikiş kalitesi ile ilgili sorunlar yaşanıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Medium",
+      "musteri_deneyimi": "Yorum 3, 4: Kalıp küçük, tam oturmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp hakkında 'Medium' ifadesinin yanına 'Kalıp küçük, tam oturmuyor; bir beden büyük almanız önerilir' notunu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 5, 6: Dikişler kalitesiz, dikiş yerinden yırtıldı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına dikiş kalitesi hakkında bilgi ekleyin; 'Dikişlerin kalitesi ile ilgili sorunlar yaşanabilir' uyarısını ekleyin."
+    }
+  ]
+}

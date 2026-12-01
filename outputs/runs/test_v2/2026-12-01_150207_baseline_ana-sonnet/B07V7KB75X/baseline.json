@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        9,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "ultra-soft and comfortable lining, cushioned footbed"
+    }
+  ],
+  "ana_risk": "Sayfa \"ultra-soft and comfortable lining, cushioned footbed\" vaat ederken müşteriler tabanın sert olduğunu ve minder hissi vermediğini söylüyor; ayrıca sayfada kalıbın büyük geldiğine dair bilgi yok ve birçok müşteri ayakkabıyı büyük buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5, 6, 9, 11, 15: Ayakkabı numarasından büyük geliyor, gevşek duruyor ve bir beden kadar büyük kalabiliyor; bazı müşteriler bir numara küçük sipariş etmesine rağmen yine büyük bulmuş.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: \"Kalıp büyük geliyor; normal numaranızdan yarım beden veya bir beden küçük almanız önerilir.\" Ayrıca numara bazlı iç taban uzunluğu tablosu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "ultra-soft and comfortable lining, cushioned footbed",
+      "musteri_deneyimi": "Yorum 3, 8: Ayakkabı ilk andan itibaren rahatsız edici, tabanda hiç minder yok ve çok sert hissediliyor.",
+      "islem": "kaldır",
+      "duzeltme": "\"ultra-soft and comfortable lining, cushioned footbed\" ifadesini sayfadan kaldır. Yerine taban/astar malzemesinin gerçek yapısını (dolgu olup olmadığı, tabanın sertliği) yaz."
+    }
+  ]
+}

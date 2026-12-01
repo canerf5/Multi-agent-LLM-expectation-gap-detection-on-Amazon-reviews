@@ -1,0 +1,10 @@
+ASIN:         B08R8LYNB6
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 4, 5, 6 | sayfa iddiası: 'Washer and dryer accept, wash not shrink, not see-through'
+ana_risk:     Sayfa "Washer and dryer accept, wash not shrink, not see-through" diyerek yıkamada çekmediğini vaat ediyor, ancak müşteriler soğuk ve hassas yıkamadan sonra elbisenin çekip 1-2 beden küçüldüğünü ve giyilemez hale geldiğini bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "wash not shrink" ve makinede yıkama/kurutma serbest ifadesini kaldır; yerine bakım uyarısı yaz: "Yıkamada çekebilir, 1-2 beden küçülebilir; bu nedenle yıkama öncesi beden seçimine dikkat edin."
+      sayfa: 'Washer and dryer accept, wash not shrink, not see-through' | müşteri: Yorum 2, 4, 5, 6: Soğuk ve hassas yıkamadan sonra elbise çekiyor, kısalıyor ve 1-2 beden küçülüp giyilemez hale geliyor

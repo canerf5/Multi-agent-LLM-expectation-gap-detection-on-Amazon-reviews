@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada ayakkabının ilk kullanımdaki yan dikiş/yırtılma dayanımı konusunda bilgi yok; müşteriler ilk giyişte yanlardan yırtıldığını ve ürünün ucuz, kalitesiz olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3: Ayakkabı ilk kez giyildiğinde yanlardan yırtıldı; ürün ucuz ve kötü kalite hissi veriyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına üst kumaşın yan bölgelerinin ve dikişlerinin ilk kullanımda zorlanabileceğine dair uyarı ekle; ayakkabıyı giyerken yanlardan çekiştirmeden dikkatli giyilmesi gerektiğini ve hafif kullanım için uygun olduğunu belirt."
+    }
+  ]
+}

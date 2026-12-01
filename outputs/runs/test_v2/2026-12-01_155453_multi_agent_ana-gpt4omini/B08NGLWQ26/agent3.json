@@ -1,0 +1,66 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        6,
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "These slippers feature inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        5,
+        7,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbı ile ilgili doğru ölçü bilgisi veriyor ancak müşteriler yanlış beden gönderimi ve kalıbın küçük olduğunu belirtiyor; ayrıca kalite ile ilgili şikayetler de mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "These slippers feature inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.",
+      "musteri_deneyimi": "Yorum 2, 6, 10, 11, 13: Küçük geliyor, yanlış beden gönderimi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden seçiminde daha net bilgi verin; 'Küçük geliyor, bir beden büyük almanız önerilir.' ifadesini ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 9, 12: İç astar her seferinde çıkıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'İç astar dayanıklılığı ile ilgili bilgi ekleyin.' yazın."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5, 7, 14, 15: Kalite olarak bekleneni karşılamıyor, ucuz hissettiriyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'Kalite ile ilgili daha fazla bilgi ekleyin.' yazın."
+    }
+  ]
+}

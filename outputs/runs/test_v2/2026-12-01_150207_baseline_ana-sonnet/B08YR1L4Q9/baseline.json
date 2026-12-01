@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Made of soft stretch quick-drying high quality fabric. pro-skin, elastic , durable,make it easy to full on and very comfortable to wear"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "Short sleeve(Sleeveless), round neck, funny letter printing, street fashion."
+    }
+  ],
+  "ana_risk": "Sayfa kumaşı \"durable\" diye nitelerken müşteriler baskı harflerinin bir ila iki kullanım veya yıkamada döküldüğünü, ayrıca baskının ortalanmadan ve çarpık geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Made of soft stretch quick-drying high quality fabric. pro-skin, elastic , durable,make it easy to full on and very comfortable to wear",
+      "musteri_deneyimi": "Yorum 1, 6, 7, 8, 9: Harfler ilk giyim, ilk yıkama veya ikinci yıkamada döküldü; harflerin ütüyle yapıştırılmış olduğu düşünülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"durable\" ifadesini kaldır. Harf baskısının türünü (ütüyle yapıştırma vb.) belirt. Baskının yıkamada dökülebileceğine dair bakım uyarısı ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Short sleeve(Sleeveless), round neck, funny letter printing, street fashion.",
+      "musteri_deneyimi": "Yorum 2, 5: Yazı baskısı çarpık ve tişörtün ortasında değil geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Baskının konumunu ve türünü gösteren net, gerçek ürün fotoğrafları ekle. Baskı hizalamasında farklılık olabileceğini belirt."
+    }
+  ]
+}

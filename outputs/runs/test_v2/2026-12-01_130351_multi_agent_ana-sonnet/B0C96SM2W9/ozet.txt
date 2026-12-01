@@ -1,0 +1,10 @@
+ASIN:         B0C96SM2W9
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beyaz kısımların lekelenmesi ve temizlenmesi konusunda bilgi yok, oysa müşteriler beyaz kısımda temizlenmeyen siyah izler oluştuğunu yaşıyor.
+öneriler:
+  - [Malzeme | ekle] Ürün açıklamasına, beyaz kısımlarda siyah izlerin oluşabileceği ve dokusu nedeniyle temizlenmesinin zor olduğu uyarısını ekle; ayrıca bu yüzeyler için temizlik ve bakım bilgisini yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Beyaz kısımda siyah izler oluşuyor, temizlenmiyor; doku nedeniyle temizlemesi zor.

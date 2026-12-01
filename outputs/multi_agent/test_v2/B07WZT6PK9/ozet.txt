@@ -1,0 +1,13 @@
+ASIN:         B07WZT6PK9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 7 | sayfa iddiası: 'Medium'
+  - Malzeme: yorum 7, 9 | sayfa iddiası: 'Satin Bodysuit'
+ana_risk:     Sayfada 'Medium' iddiası var, ancak müşteriler ürünün büyük geldiğini ve kötü malzeme kalitesinden şikayet ediyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının büyük olduğunu belirtin; 'Bedeninizden bir beden küçük almanız önerilir.'
+      sayfa: 'Medium' | müşteri: Yorum 1, 7: Ürün büyük geldi.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Kötü malzeme kalitesine dikkat edin.'
+      sayfa: 'Satin Bodysuit' | müşteri: Yorum 7, 9: Kötü malzeme kalitesi.

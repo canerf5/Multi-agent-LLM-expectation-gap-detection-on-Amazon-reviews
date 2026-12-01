@@ -1,0 +1,16 @@
+ASIN:         B0BBF1JG9R
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 7, 14 | sayfa iddiası: 'Slim Fit'
+  - Renk: yorum 1, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 6 | sayfa iddiası: 'This chino short has comfortable lightweight cotton twill fabric with a flat front design'
+ana_risk:     Sayfa "Slim Fit" vaat ederken müşteriler şortun beden olarak büyük geldiğini, kalıbın bol olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Slim Fit" ifadesini kaldırıp yerine "Kalıp büyük ve bol; normal bedeninizden bir beden küçük almanız önerilir" notunu yaz.
+      sayfa: 'Slim Fit' | müşteri: Yorum 7, 14: Beden olması gerekenden büyük geliyor, kalıp bol.
+  - [Renk | ekle] Her renk seçeneği için gerçek renk adını yaz ve "Gerçek renk fotoğraflardan farklı olabilir, bazı renkler daha sarı veya daha parlak (neon) görünebilir" uyarısı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 10, 11: Renk fotoğraftan farklı geliyor; fazla sarı veya neon mavi görünüyor.
+  - [Malzeme | değiştir] "comfortable lightweight" ifadesini, kumaşın ince olduğunu belirten net bir açıklamayla değiştir ve kumaş kalınlığı bilgisini ekle.
+      sayfa: 'This chino short has comfortable lightweight cotton twill fabric with a flat front design' | müşteri: Yorum 4, 6: Kumaş ince ve ucuz hissettiriyor.

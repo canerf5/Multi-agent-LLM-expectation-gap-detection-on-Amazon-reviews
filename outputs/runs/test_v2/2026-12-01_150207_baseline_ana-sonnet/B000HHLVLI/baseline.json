@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Tough enough to reuse, economical enough to throw away"
+    }
+  ],
+  "ana_risk": "Sayfa \"Tough enough to reuse, economical enough to throw away\" diyerek yeniden kullanılabilir dayanıklılık ima ederken, müşteriler montun üç dört kullanımda yırtıldığını ve sağlam olmadığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Tough enough to reuse, economical enough to throw away",
+      "musteri_deneyimi": "Yorum 1, 2: Mont üç dört kullanımda dayanmadı, kol altından ve sırta doğru yırtıldı.",
+      "islem": "değiştir",
+      "duzeltme": "\"Tough enough to reuse\" ifadesini kaldırıp ürünün hafif hizmet, ekonomik ve kısa ömürlü kullanım için olduğunu belirt; kol altı ve sırt dikişlerinin yoğun kullanımda yırtılabileceği uyarısını ekle."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    }
+  ],
+  "ana_risk": "Kumaş kalitesi kötü, kaşındırıyor ve kötü bir koku var; sayfada %100 pamuk olduğu iddia ediliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Kumaş kalitesi kötü, kaşındırıyor ve kötü bir koku var.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha net bilgi ver; 'Kumaş kaşındırıyor ve kötü bir koku var' şeklinde uyarı ekle."
+    }
+  ]
+}

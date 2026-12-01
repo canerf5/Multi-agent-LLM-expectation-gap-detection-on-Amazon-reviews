@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının küçük ve dar geldiğini, normal numarayla ve geniş ayakla giyilemediğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 5, 6, 7: Ayakkabı küçük ve dar geliyor, normal numara olmuyor, geniş ayaklara uymuyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Kalıp küçük ve dardır; normal numaranızdan en az bir beden büyük alın. Geniş ayaklar için uygun değildir.' Ayrıca beden tablosu ekle."
+    }
+  ]
+}

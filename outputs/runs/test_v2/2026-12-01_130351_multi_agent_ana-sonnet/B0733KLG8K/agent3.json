@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "Casual, comfortable, breathable, straight fit cruise shirt"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "These very fresh solid color embroidered shirts are soft to touch"
+    }
+  ],
+  "ana_risk": "Sayfa düz kesim (straight fit) ve dokunuşu yumuşak bir gömlek vaat ediyor, ancak müşteriler beden etiketine göre ürünün çok küçük geldiğini, kumaşın ise çok ince, şeffaf ve kağıt gibi olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Casual, comfortable, breathable, straight fit cruise shirt",
+      "musteri_deneyimi": "Yorum 3, 5, 6, 7, 8, 10: Beden etiketine göre çok küçük geliyor (XXL/2X bile L veya M gibi, dar ve kısa).",
+      "islem": "değiştir",
+      "duzeltme": "'Straight fit' ifadesinin yanına kalıp uyarısı ekle: 'Kalıp etiket bedenine göre küçük, dar ve kısa düşüyor; bir beden büyük almanız önerilir.' Ayrıca ölçü tablosu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "These very fresh solid color embroidered shirts are soft to touch",
+      "musteri_deneyimi": "Yorum 2, 9, 11: Kumaş çok ince, şeffaf, kağıt gibi ve pürüzlü hissediyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft to touch' ifadesini kaldırıp yerine kumaşın ince ve hafif olduğunu, açık renkte hafif şeffaflık yapabildiğini belirten bir not yaz; kumaş kalınlığı/gramaj bilgisini sayfaya ekle."
+    }
+  ]
+}

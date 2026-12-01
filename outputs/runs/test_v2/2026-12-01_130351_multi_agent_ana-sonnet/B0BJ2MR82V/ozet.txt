@@ -1,0 +1,10 @@
+ASIN:         B0BJ2MR82V
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'relaxed fit'
+ana_risk:     Sayfa "relaxed fit" (rahat kalıp) vaat ederken müşteriler ürünün çok küçük geldiğini ve bir beden büyük sipariş vermek gerektiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "relaxed fit" ifadesini kaldırıp yerine "Kalıp küçük gelmektedir; bir beden büyük almanız önerilir" uyarısını yaz ve beden tablosunun yanına bu notu ekle.
+      sayfa: 'relaxed fit' | müşteri: Yorum 2, 3: Beden çok küçük geliyor, bir beden büyük sipariş verilmeli.

@@ -1,0 +1,12 @@
+ASIN:         B0019WS9CY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Eksik Bilgi
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 5, 6, 8, 9, 10, 12, 14, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün malzeme özelliklerini vurgularken, müşteriler kalıbın dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının dar olduğu bilgisi eklenecek; 'Kalıbı dar, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 5, 6, 8, 9, 10, 12, 14, 15: Çok dar ve sıkı geliyor.
+  - [Eksik Bilgi | ekle] Ürün açıklamasına iç astar bilgisi eklenecek; 'Ürünün iç astarı hakkında bilgi verilmelidir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 4: Açıklamada iç astar yoktu.

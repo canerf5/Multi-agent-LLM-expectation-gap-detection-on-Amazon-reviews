@@ -1,0 +1,16 @@
+ASIN:         B0BLVSW8KS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 12, 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 5 | sayfa iddiası: '✔ Thick fur lining and top fur keep your feet warm in cold weather ,featuring 200g thermolite insulation rated to -25F.'
+  - Kalite: yorum 3, 7, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok, oysa müşteriler botların bir beden ya da daha fazla büyük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıbın büyük olduğunu belirten bir uyarı ekle: 'Kalıp büyük; normal ayakkabı numaranızdan bir ila bir buçuk beden küçük sipariş etmeniz önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 12, 13, 14: Botlar büyük geliyor; normal numaradan bir ila bir buçuk beden küçük sipariş etmek gerekiyor.
+  - [Malzeme | değiştir] '-25F' sıcaklık derecesi iddiasını kaldır veya yumuşat; hangi koşullarda ne kadar sıcak tuttuğunu belirt ve kalın çorap kullanımı önerisini ekle.
+      sayfa: '✔ Thick fur lining and top fur keep your feet warm in cold weather ,featuring 200g thermolite insulation rated to -25F.' | müşteri: Yorum 2, 5: Botlar ayakları sıcak tutmadı, kalın çorap gerekti, ayaklar üşüdü.
+  - [Kalite | ekle] Gerçek ürün fotoğraflarını (burun içi astar, dikişler, taban) ekle ve iç astar yapısı ile işçilik detaylarını açıkla.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 7, 9: Ürün ucuz yapılmış, iç astar burun kısmında kıvrılıp bunuyor, kalitesiz üretim.

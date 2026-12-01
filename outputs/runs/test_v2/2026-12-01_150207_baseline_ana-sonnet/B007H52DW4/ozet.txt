@@ -1,0 +1,13 @@
+ASIN:         B007H52DW4
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 4, 6, 7, 8, 9, 10, 13, 15 | sayfa iddiası: 'Deep U plunge, Silicone adhesive, Optional straps, Reusable'
+  - Beden/Kalıp: yorum 2, 5, 11, 14 | sayfa iddiası: 'sizes a, b, c, d'
+ana_risk:     Sayfa silikon yapışkan ve a-d beden aralığı vaat ediyor, ancak müşteriler yapışkanın hareket veya terlemeyle tutmadığını, büyük göğüslerde ise destek sağlamadığını bildiriyor.
+öneriler:
+  - [Malzeme | değiştir] Yapışkanın hareket ve terlemede tutmayabileceğini belirten bir uyarı ekle (uzun süreli hareket veya terleme beklenen ortamlar için uygun değil). Gerekirse ek yapışkan bant kullanılabileceğini yaz. 'Reusable' ifadesinin yanına yapışkanın tutuş süresiyle ilgili bilgi ekle.
+      sayfa: 'Deep U plunge, Silicone adhesive, Optional straps, Reusable' | müşteri: Yorum 4, 6, 7, 8, 9, 10, 13, 15: Yapışkan hareket veya hafif terlemede tutmuyor, kanatlar kalkıyor, bir saat içinde düşüyor.
+  - [Beden/Kalıp | ekle] Beden bölümüne büyük göğüsler (D kupa ve üzeri) için sınırlı destek sağladığını belirten bir not ekle. Alıcıların beklentisini doğru kurmak için bunun daha çok küçük ve orta göğüslere uygun olduğunu yaz.
+      sayfa: 'sizes a, b, c, d' | müşteri: Yorum 2, 5, 11, 14: Büyük göğüslerde (D dahil) destek vermiyor, göğüsler yerinde kalıyor.

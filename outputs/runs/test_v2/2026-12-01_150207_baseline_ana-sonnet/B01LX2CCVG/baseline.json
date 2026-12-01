@@ -1,0 +1,80 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Lightweight, breathable fabric comfortable relaxed fit, this womens tops prefect for your jean, legging or skirt"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        3,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        5,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "The collar and striped design on each unit are random"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "Material: Cotton + Polyester, wear soft, breathe freely and durable, casual plaid shirts for women"
+    }
+  ],
+  "ana_risk": "Sayfa rahat ve gevşek (relaxed fit) bir kalıp vaat ederken müşteriler ürünün çok küçük, dar ve kısa geldiğini, görselden ve materyal beklentisinden farklı olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Lightweight, breathable fabric comfortable relaxed fit, this womens tops prefect for your jean, legging or skirt",
+      "musteri_deneyimi": "Yorum 1, 6, 8, 9: Beden çok küçük geliyor, büstte dar, en az iki beden büyük alınması gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'relaxed fit' ifadesini kaldırıp 'Kalıp küçük geliyor; en az bir beden, geniş göğüslüler için iki beden büyük alın' notu ekle ve beden tablosu koy."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 11: Fotoğraftaki üründen farklı renk (açık pembe, kahverengi yerine pembe) geldi.",
+      "islem": "ekle",
+      "duzeltme": "Mevcut renk seçeneklerini ad olarak listele ve her renk için gerçek ürün fotoğrafı ekle; renklerin partiye göre değişebileceğini belirt."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "The collar and striped design on each unit are random",
+      "musteri_deneyimi": "Yorum 4, 5, 10, 13: Fotoğraftaki gibi arkası uzun değil, boy daha kısa, tek düz etek; görünüm ve duruş fotoğraftan farklı.",
+      "islem": "değiştir",
+      "duzeltme": "Fotoğraflardaki arkası uzun gösterimi gerçek ürünü yansıtacak şekilde değiştir; ön ve arkanın aynı boyda olduğunu yaz ve gerçek ürün boy ölçüsünü ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: Cotton + Polyester, wear soft, breathe freely and durable, casual plaid shirts for women",
+      "musteri_deneyimi": "Yorum 2, 12, 14: Kumaş tişört gibi ince, statik yapıyor ve rahatsız edici; beklenen kumaş değil.",
+      "islem": "değiştir",
+      "duzeltme": "'wear soft' ifadesini kaldır; kumaşın ince, tişört benzeri olduğunu ve kumaş kalınlığı ile pamuk/polyester oranı bilgisini yaz."
+    }
+  ]
+}

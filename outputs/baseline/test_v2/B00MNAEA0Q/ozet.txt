@@ -1,0 +1,19 @@
+ASIN:         B00MNAEA0Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 11 | sayfa iddiası: 'S-M is 46" tall, L-XL is 48" tall and XXL is 50" tall.'
+  - Kalite: yorum 3, 5, 8, 10 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 7, 12, 15 | sayfa iddiası: 'Premium Cotton construction with single ply loops on the inside and also on the outside make it absorbent and gentle to your skin.'
+  - Dayanıklılık: yorum 3, 5, 6, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalıp iddiası var, ancak müşteriler ürünün kısa olduğunu ve kalıbın dar olduğunu belirtiyor; kalite ve dayanıklılık sorunları da mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden bilgilerini daha net ve doğru bir şekilde belirtin; örneğin, 'Kısa kalıp, bir beden büyük almanız önerilir.'
+      sayfa: 'S-M is 46" tall, L-XL is 48" tall and XXL is 50" tall.' | müşteri: Yorum 1, 11: Kısa ve dar kalıp, 6 fit boyundaki birine kısa geliyor.
+  - [Kalite | ekle] Ürün sayfasına kalite kontrol bilgisi ekleyin ve 'Ürün kalitesizse iade edilebilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5, 8, 10: Kalite sorunları, dikişlerin bozulması ve kumaşın kalitesizliği.
+  - [Malzeme | değiştir] Kumaşın yumuşaklığı ve su emme özellikleri hakkında daha net bilgi verin; 'Kumaşın yumuşaklığı zamanla artar' ifadesini gözden geçirin.
+      sayfa: 'Premium Cotton construction with single ply loops on the inside and also on the outside make it absorbent and gentle to your skin.' | müşteri: Yorum 2, 7, 12, 15: Kumaş sert ve rahatsız, su emme özelliği yok.
+  - [Dayanıklılık | ekle] Ürün sayfasına dayanıklılık bilgisi ekleyin; 'Ürünü nazik yıkama önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5, 6, 8: Ürün çabuk bozuluyor, dikişler açılıyor.

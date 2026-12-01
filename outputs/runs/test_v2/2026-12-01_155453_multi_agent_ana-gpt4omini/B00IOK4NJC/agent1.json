@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Leather",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Rubber sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "lightweight EVA midsole and rubber outsole for comfort and flexibility",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Cole Haan's innovative Grand.OS technology keeps you comfortable from desk to dinner",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "wingtip detailing and precise brogue details help add a punch to suits, sweaters, dress shirts and pants",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B07BLYLRBW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 7, 8 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 9, 10 | sayfa iddiası: 'High-stitch density, so it lasts longer, without pilling.'
+ana_risk:     Sayfa "High-stitch density, so it lasts longer, without pilling." diyor, ancak müşteriler dikişlerin söküldüğünü ve ilk yıkamadan önce kasık dikişlerinde delik oluştuğunu bildiriyor; ayrıca sayfada beden/kalıp bilgisi yok ve ürün etiketteki bedenden çok büyük geliyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya beden tablosu ekle ve kalıbın etiket bedeninden büyük geldiğini belirt; müşteriler bol/büyük geldiğini söylüyor, bu yüzden bir beden küçük almanın değerlendirilebileceği notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6, 7, 8: Pantolon çok bol ve büyük geliyor; "4T yazıyor ama aslında XS boys" gibi etiket bedeni gerçek bedene uymuyor.
+  - [Kalite | değiştir] "High-stitch density, so it lasts longer" ifadesini kaldır veya yumuşat; kasık ve diğer dikiş yerlerinin dayanıklılığı konusunda kesin söz veren cümleyi, "pilling'e karşı dirençli kumaş" gibi yalnızca kumaşı anlatan bir ifadeyle değiştir.
+      sayfa: 'High-stitch density, so it lasts longer, without pilling.' | müşteri: Yorum 3, 9, 10: Dikişler söküldü, kasık dikişlerinde ilk yıkamadan önce delik çıktı, dikiş kötü atılmış.

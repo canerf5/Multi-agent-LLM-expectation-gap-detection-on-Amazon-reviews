@@ -1,0 +1,12 @@
+ASIN:         B09L6NRDC4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 7, 8, 2, 5, 10, 13 | sayfa iddiası: 'Size: Please refer to the size chart as below before ordering (not amazon size)'
+ana_risk:     Sayfa müşterilere beden tablosuna bakarak sipariş vermelerini söylüyor, ancak müşteriler elbisenin tablodaki ölçülerden daha dar geldiğini ve çok kısa durduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosu ifadesinin yanına kalıp uyarısı ekle: 'Kalıp dardır, özellikle göğüs kısmı yetmeyebilir; bir beden büyük almanız önerilir.'
+      sayfa: 'Size: Please refer to the size chart as below before ordering (not amazon size)' | müşteri: Yorum 1, 4, 7, 8: Kalıp küçük geliyor, beden tablosundan ve normal ölçülerden daha dar; büyük bedenlere olmuyor, göğüs kısmı yetmiyor.
+  - [Beden/Kalıp | ekle] Ürün açıklamasına elbise boyu bilgisini ekle ve 'Elbise kısa boydur, uzun boylu kişiler için uygun olmayabilir' uyarısını yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5, 10, 13: Elbise çok kısa, uzun boylu kişilerde uygunsuz duruyor.

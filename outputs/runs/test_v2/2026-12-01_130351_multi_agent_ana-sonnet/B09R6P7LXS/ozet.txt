@@ -1,0 +1,16 @@
+ASIN:         B09R6P7LXS
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 4, 5 | sayfa iddiası: "Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric."
+  - Dayanıklılık: yorum 3, 6, 8 | sayfa iddiası: 'Preventing holes, it makes leggings last until she outgrows them.'
+  - Beden/Kalıp: yorum 7, 10 | sayfa iddiası: 'Our leggings come in a classic slim fit with extra stretchy spandex'
+ana_risk:     Sayfa dizdeki takviyenin 'no-show no-feel' olduğunu ve tayt çocuk büyüyene kadar delinmeden dayanacağını vaat ederken müşteriler dizdeki plastik/kauçuk gibi rahatsız edici astarı ve birkaç ay içinde açılan delikleri yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] 'No-show no-feel' ifadesini kaldır; diz takviyesinin kumaşın iç yüzüne yapıştırılmış ayrı bir katman olduğunu ve bazı kullanıcılarca plastik/kauçuk gibi hissedilebildiğini açıkça yaz.
+      sayfa: "Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric." | müşteri: Yorum 2, 4, 5: Dizlerin içindeki plastik/kauçuk gibi yapışkan takviye astarı rahatsız edici hissettiriyor.
+  - [Dayanıklılık | kaldır] 'Çocuk büyüyene kadar dayanır' ve delik oluşmasını önlediği iddiasını sayfadan kaldır; yerine diz bölgesinin kullanım ve yıkama ile aşınabileceğine dair gerçekçi bir bakım/kullanım notu koy.
+      sayfa: 'Preventing holes, it makes leggings last until she outgrows them.' | müşteri: Yorum 3, 6, 8: Birkaç ay içinde dizlerde delik açılıyor veya diz takviyesi sökülüyor.
+  - [Beden/Kalıp | değiştir] Kalıp açıklamasına 'kalıp dar geliyor; bir beden büyük almanız önerilir' uyarısını ekle ve 'extra stretchy' ifadesini bu uyarıyla birlikte düzelt.
+      sayfa: 'Our leggings come in a classic slim fit with extra stretchy spandex' | müşteri: Yorum 7, 10: Belirtilen bedene göre küçük/dar geliyor, 1-2 beden büyük almak gerekiyor.

@@ -1,0 +1,10 @@
+ASIN:         B01MAX67OD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5, 6, 8, 9, 10 | sayfa iddiası: "You won't get any fuss about putting this one on!"
+ana_risk:     Sayfa, 'Ürünler beklenenden küçük geldi' şikayetleri ile 'Hiçbir sorun yaşamayacaksınız' iddiası arasında çelişki var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının küçük olduğu bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: "You won't get any fuss about putting this one on!" | müşteri: Yorum 1-10: Ürünler beklenenden küçük geldi.

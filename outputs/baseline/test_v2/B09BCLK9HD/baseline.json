@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "Open boot design: With widened top and back opening, these designs prevent the shaft from slipping down"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Comfortable Suede and PU"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalıbının iyi oturduğunu ve kaymadığını vaat ediyor; ancak müşteriler, botların kaydığını ve kalıbının geniş olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Open boot design: With widened top and back opening, these designs prevent the shaft from slipping down",
+      "musteri_deneyimi": "Yorum 1, 2, 5, 10: Botlar kayıyor ve geniş kalıp",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve oturuş hakkında daha net bilgi ver; 'Kalıp geniş, dar bacaklılar için uygun değil' notu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Comfortable Suede and PU",
+      "musteri_deneyimi": "Yorum 3, 4, 6, 8, 9: Kalite düşük, ürün hasarlı veya kullanılmış geldi",
+      "islem": "değiştir",
+      "duzeltme": "Kalite hakkında daha net bilgi ver; 'Ürün kalitesi düşük, dikkatli kullanın' notu ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 9: Ürün görseldeki gibi değil, renk ve stil farklı",
+      "islem": "ekle",
+      "duzeltme": "Ürün görsellerinin gerçek ürünü yansıtması için güncelleme yap."
+    }
+  ]
+}

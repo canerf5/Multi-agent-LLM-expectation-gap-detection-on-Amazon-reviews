@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "The high-quality cotton allows for the perfect balance of style, comfort, and breathability.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "The Meghan nightgown for women has a sleeveless silhouette, square neckline, and is mid-calf length.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Victorian-Inspired Styles – The 1 For U Victorian-inspired women's nightgowns and robes mix traditional and modern styling with beautiful details and quality fabrics.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Discover the beauty, exquisite comfort, and elegant details of Victorian-style nightwear with The 1 for U.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        3,
+        5,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "Wide bell leg, sweetheart neckline, side-zipper closure"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        9
+      ],
+      "sayfa_iddiasi": "Stretch fit jumpsuit with one open leg"
+    }
+  ],
+  "ana_risk": "Sayfa geniş çan paça, kalp yaka ve yan fermuar vaat ederken müşteriler yaka kesimi, paça açıklığı, yırtmaç ve üst kısmın fotoğraftakinden farklı geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Wide bell leg, sweetheart neckline, side-zipper closure",
+      "musteri_deneyimi": "Yorum 1, 3, 5, 6, 8: Yaka kesimi, paça açıklığı, yırtmaç ve üst kısmın şekli fotoğraftaki gibi değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün fotoğraflarını gerçek ürünün yaka, paça ve yırtmaç şeklini yansıtacak şekilde güncelle; ya da bu ifadeyi gerçek ürün görünümüne uygun yeniden yaz ve fotoğrafın gerçek üründen farklı olabileceğini belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Stretch fit jumpsuit with one open leg",
+      "musteri_deneyimi": "Yorum 2, 9: Kumaş ince, astarsız ve içini gösteriyor, ucuz görünümlü.",
+      "islem": "değiştir",
+      "duzeltme": "Açıklamaya kumaşın ince olduğunu, astarsız olduğunu ve içini gösterebileceğini yaz; kumaş kalınlığı ve kompozisyon bilgisini ekle ve astar giyilmesi gerektiği notunu düş."
+    }
+  ]
+}

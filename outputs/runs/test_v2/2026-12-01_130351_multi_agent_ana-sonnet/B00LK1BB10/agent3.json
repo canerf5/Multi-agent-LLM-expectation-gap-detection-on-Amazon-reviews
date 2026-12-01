@@ -1,0 +1,34 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Extra Long - 40\"-42\""
+    }
+  ],
+  "ana_risk": "Sayfa etek boyunu 'Extra Long - 40\"-42\"' olarak vaat ederken, müşteriler (Yorum 1, 2) özellikle uzun boylu kullanıcılar için ürünün çok kısa geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Extra Long - 40\"-42\"",
+      "musteri_deneyimi": "Yorum 1, 2: Boy kısa geliyor, uzun boylu kullanıcılar için ürün çok kısa kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Extra Long' ifadesini kaldırıp 40\"-42\" ölçüsünün hangi noktadan (belden mi, en uzun noktadan mı) alındığını belirt; uzun boylu kullanıcılar için ürünün kısa gelebileceği uyarısını ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Apx Length 40\"-42\"",
+      "musteri_deneyimi": "Yorum 1, 2: Boy kısa geliyor, uzun boylu kullanıcılar için ürün çok kısa kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Boy ölçüsünün yanına bu uzunluğun hangi boy aralığındaki kullanıcılara göre uygun olduğunu yaz ve uzun boylu kullanıcılar için kısa kalabileceği notunu ekle."
+    }
+  ]
+}

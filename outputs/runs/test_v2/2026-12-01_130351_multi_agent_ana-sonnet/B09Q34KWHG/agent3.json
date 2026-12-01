@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "SIZE NOTICE: Size runs large, please check the size chart and condsider ordering one size down."
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca bedenin büyük geldiğini söyleyip bir beden küçük almayı öneriyor, ancak müşteriler pantolonun kalıbının erkek kalıbı gibi olduğunu, kasığın çok aşağıda kaldığını ve uyluğun çok geniş olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SIZE NOTICE: Size runs large, please check the size chart and condsider ordering one size down.",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5: Kalıp erkek kalıbı gibi, kasık çok aşağıda, uyluk bölgesi çok geniş ve beden uyumu beklenenden farklı.",
+      "islem": "değiştir",
+      "duzeltme": "Beden uyarısını, yalnızca bedenin büyük geldiğini söylemek yerine kalıp bilgisini de içerecek şekilde değiştir: kalıp erkek kalıbına yakın, kasık seviyesi düşük ve uyluk bölgesi geniş. Bu bilgiyi beden tablosunun yanına ekle."
+    }
+  ]
+}

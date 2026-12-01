@@ -1,0 +1,10 @@
+ASIN:         B085K33QYV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların beden ve kalıp özellikleri hakkında bilgi vermiyor; müşteriler ise ayakkabıların büyük, dar ve yanlış numara geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına beden ve kalıp hakkında daha net bilgi ekleyin; 'Beden kesimi standarttır, bir beden büyük veya küçük almanız önerilir' gibi bir not ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Ayakkabılar büyük kesilmiş, dar geliyor ve yanlış numara gönderilmiş.

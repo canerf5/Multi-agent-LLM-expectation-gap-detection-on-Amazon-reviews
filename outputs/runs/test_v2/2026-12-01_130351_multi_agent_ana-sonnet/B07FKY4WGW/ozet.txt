@@ -1,0 +1,10 @@
+ASIN:         B07FKY4WGW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün küçük geldiğini, beden ve bel boyunun kısa/dar kaldığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp uyarısı ekle: "Kalıp küçük/dar geliyor, bel boyu kısa; bir beden büyük almanız önerilir." Ayrıca beden tablosuna ürün ölçülerini (beden ve bel boyu) ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Ürün küçük geliyor; beden ve bel boyu kısa/dar kalıyor.

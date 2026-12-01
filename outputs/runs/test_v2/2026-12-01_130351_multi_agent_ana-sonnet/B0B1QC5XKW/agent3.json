@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "Material: made of soft and warm acrylic/polyester,comfortable sweaters for women."
+    }
+  ],
+  "ana_risk": "Sayfa belirtilen US beden aralıklarına uyduğunu ve kumaşın yumuşak ve rahat olduğunu vaat ederken, müşteriler ürünün çok küçük/dar geldiğini ve kumaşın kalın olup kaşındırdığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün çok küçük geliyor, kalıp beklenenden dar; normal beden veya bir beden büyüğü almak gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosu ifadesinin yanına 'Kalıp dardır; normal bedeninizin bir beden büyüğünü almanız önerilir' uyarısını ekle ve ürünün bol/oversize olmadığını belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: made of soft and warm acrylic/polyester,comfortable sweaters for women.",
+      "musteri_deneyimi": "Yorum 6, 7: Kumaş kaşındırıyor ve fazla kalın, rahatsız edici.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft' ve 'comfortable' ifadelerini kaldır; yerine kumaşın kalın dokulu olduğunu ve hassas ciltte kaşıntı yapabileceğini belirten bir not yaz, kumaş kalınlığı bilgisini ekle."
+    }
+  ]
+}

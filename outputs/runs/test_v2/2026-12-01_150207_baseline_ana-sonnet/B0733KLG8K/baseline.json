@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "Casual, comfortable, breathable, straight fit cruise shirt"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        9
+      ],
+      "sayfa_iddiasi": "These very fresh solid color embroidered shirts are soft to touch, durable for long time use and the material is extremely comfortable for wearing."
+    }
+  ],
+  "ana_risk": "Sayfa \"straight fit\" bir gömlek vaat ederken müşteriler etiketteki bedenin (2XL gibi) çok küçük geldiğini, kumaşın ise kaba, ince ve şeffaf olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Casual, comfortable, breathable, straight fit cruise shirt",
+      "musteri_deneyimi": "Yorum 3, 5, 6, 7, 8, 10, 11: Beden çok küçük geliyor; 2XL bir Large/Medium gibi, 3XL alınması gerektiği belirtiliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp küçük geldiği için sayfaya 'Beden küçük kalıplıdır; bir beden büyük sipariş etmeniz önerilir' uyarısı ve gerçek ölçülerin yer aldığı bir beden tablosu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "These very fresh solid color embroidered shirts are soft to touch, durable for long time use and the material is extremely comfortable for wearing.",
+      "musteri_deneyimi": "Yorum 1, 2, 9: Kumaş kaba, çok ince ve şeffaf; poplin pamuk yerine düşük kaliteli ketene benziyor.",
+      "islem": "değiştir",
+      "duzeltme": "'soft to touch' ifadesini kaldırıp kumaşın gerçek dokusunu, kalınlığını ve ince/yarı şeffaf olabileceğini belirten net bir kumaş açıklaması yaz; kumaş türünü (pamuk poplin mi keten mi) doğru belirt."
+    }
+  ]
+}

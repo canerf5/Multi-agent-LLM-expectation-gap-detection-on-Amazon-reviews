@@ -1,0 +1,13 @@
+ASIN:         B0B1QC5XKW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.'
+  - Malzeme: yorum 6, 7 | sayfa iddiası: 'Material: made of soft and warm acrylic/polyester,comfortable sweaters for women.'
+ana_risk:     Sayfa belirtilen US beden aralıklarına uyduğunu ve kumaşın yumuşak ve rahat olduğunu vaat ederken, müşteriler ürünün çok küçük/dar geldiğini ve kumaşın kalın olup kaşındırdığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosu ifadesinin yanına 'Kalıp dardır; normal bedeninizin bir beden büyüğünü almanız önerilir' uyarısını ekle ve ürünün bol/oversize olmadığını belirt.
+      sayfa: 'Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.' | müşteri: Yorum 1, 2: Ürün çok küçük geliyor, kalıp beklenenden dar; normal beden veya bir beden büyüğü almak gerekiyor.
+  - [Malzeme | değiştir] 'Soft' ve 'comfortable' ifadelerini kaldır; yerine kumaşın kalın dokulu olduğunu ve hassas ciltte kaşıntı yapabileceğini belirten bir not yaz, kumaş kalınlığı bilgisini ekle.
+      sayfa: 'Material: made of soft and warm acrylic/polyester,comfortable sweaters for women.' | müşteri: Yorum 6, 7: Kumaş kaşındırıyor ve fazla kalın, rahatsız edici.

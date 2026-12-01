@@ -1,0 +1,13 @@
+ASIN:         B08951XZPK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 11, 13 | sayfa iddiası: 'SLIM FIT: The ultra-light boxer briefs have a form fitting design, made from soft, moisture wicking fabric which is ideal for layering.'
+  - Malzeme: yorum 3, 7, 8, 12 | sayfa iddiası: 'made from soft, moisture wicking fabric which is ideal for layering'
+ana_risk:     Sayfa 'soft, moisture wicking fabric' ve 'form fitting design' diyor, ancak müşteriler kumaşı ve iç file kısmını sert/kaşındırıcı buluyor ve ürünün aynı bedende beklenenden çok dar geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Slim fit ifadesine kalıbın dar olduğu ve diğer Saxx modellerine göre daha küçük hissettirdiği notunu ekle; kararsız kalanlara bir beden büyük almalarını öner. Modele özel bir beden tablosu da ekle.
+      sayfa: 'SLIM FIT: The ultra-light boxer briefs have a form fitting design, made from soft, moisture wicking fabric which is ideal for layering.' | müşteri: Yorum 11, 13: Her zaman aldıkları Saxx bedeni bu modelde çok dar geliyor; biri 2 beden küçük hissettiğini söylüyor.
+  - [Malzeme | değiştir] 'Soft' ifadesini kaldır veya yumuşatılmış hâliyle yaz; kumaşın atletik, sentetik naylon/polyester yapıda olduğunu belirt. Cımbız/iç file (mesh) panellerin dokusunun daha sert olabileceğini ve pamuklu Saxx modellerinden farklı hissettirdiğini açıkça yaz.
+      sayfa: 'made from soft, moisture wicking fabric which is ideal for layering' | müşteri: Yorum 3, 7, 8, 12: Kumaş sert, kaşındırıcı, plastik hissi veren polyester gibi; iç file/kanat kısımları kaba ve kaşındırıyor.

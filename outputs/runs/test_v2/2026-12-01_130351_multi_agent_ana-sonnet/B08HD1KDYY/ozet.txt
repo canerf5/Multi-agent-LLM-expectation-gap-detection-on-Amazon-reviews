@@ -1,0 +1,10 @@
+ASIN:         B08HD1KDYY
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'In rain and snow, the palm temperature is still maintained'
+ana_risk:     Sayfa yağmur ve karda avuç içi sıcaklığının korunacağını vaat ederken, müşteriler eldivenlerin soğuk hava deposu gibi çok soğuk ortamlarda ve yürüyüşte yeterince sıcak tutmadığını yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] Mutlak sıcaklık vaadini kaldırıp 'hafif soğuk ve yağmurlu/karlı havada sıcaklığı korur; soğuk hava deposu gibi aşırı soğuk ortamlar ve uzun yürüyüşler için yeterli olmayabilir' şeklinde kullanım sınırı belirten bir ifade yaz.
+      sayfa: 'In rain and snow, the palm temperature is still maintained' | müşteri: Yorum 1, 4: Eldivenler soğuk hava deposu gibi çok soğuk ortamlarda ve yürüyüşte yeterince sıcak tutmuyor

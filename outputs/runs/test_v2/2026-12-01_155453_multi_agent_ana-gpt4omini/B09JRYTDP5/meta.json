@@ -1,0 +1,22 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Dayanıklılık: en az 2 farklı destekleyen yorum gerekli, 1 var [2]"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B09JRYTDP5",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 4,
+  "agent1_uyarilari": [
+    "beklenti 2: iddia sayfada birebir geçmiyor: 'Breathable material: The specially designed upper mesh with '",
+    "beklenti 4: iddia sayfada birebir geçmiyor: 'Adjustable Hook and loop closure for a secure fit and easy o'",
+    "beklenti 5: iddia sayfada birebir geçmiyor: 'Stylish Toddler Shoes: Finished with novelty pops of color, '"
+  ],
+  "agent2_uyarilari": [
+    "yorum 3 birden fazla ilgili grupta (grup 2 ve 3)"
+  ],
+  "sure_duvar_sn": 21.952,
+  "time": "2026-12-01T14:26:08+00:00"
+}

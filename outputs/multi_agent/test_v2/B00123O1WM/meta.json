@@ -1,0 +1,17 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Dayanıklılık: en az 2 farklı destekleyen yorum gerekli, 1 var [4]",
+    "Eksik Bilgi: en az 2 farklı destekleyen yorum gerekli, 1 var [5]"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B00123O1WM",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 6,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 20.783,
+  "time": "2026-12-01T13:47:35+00:00"
+}

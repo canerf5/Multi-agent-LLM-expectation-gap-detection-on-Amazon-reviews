@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        9
+      ],
+      "sayfa_iddiasi": "This Ruffled Top Is US Standard Size, It's A Loose Fit And Flowy Camisole, Please Choose Your Normal Size Refer The Size Chart In Picture Or Description."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "Machine Wash"
+    }
+  ],
+  "ana_risk": "Sayfa \"Machine Wash\" diyerek makinede yıkanabilirlik vaat ediyor, ancak müşteriler ürünün bir iki yıkama veya birkaç kullanım sonrası dikişlerinden söküldüğünü ve yırtıldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Machine Wash",
+      "musteri_deneyimi": "Yorum 2, 7, 10: Birkaç kullanım veya tek yıkama sonrası dikişler söküldü, ürün yırtıldı.",
+      "islem": "değiştir",
+      "duzeltme": "\"Machine Wash\" ifadesini, yorumlardaki dikiş sökülmesi şikayetlerini yansıtan bir bakım uyarısıyla değiştir: \"Dikişler hassas olabilir; hassas programda, filede yıkayın\"."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 12: Dikişler ilk giyişte veya takarken söküldü.",
+      "islem": "ekle",
+      "duzeltme": "Dikiş yapısı ve dikiş dayanıklılığı hakkında bilgi ekle ve ilk giyişte dikişlerin kontrol edilmesi gerektiğini belirten bir not koy."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This Ruffled Top Is US Standard Size, It's A Loose Fit And Flowy Camisole, Please Choose Your Normal Size Refer The Size Chart In Picture Or Description.",
+      "musteri_deneyimi": "Yorum 1, 6, 9: Ürün kısa ve geniş, şekilsiz; hamile giysisi veya tüp elbise gibi duruyor, vücuda oturmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp açıklamasına, ürünün kısa ve geniş kesimli, belden oturmayan bol bir kalıp olduğunu ve vücut hattını vurgulamadığını yaz; gerçek ürün ölçülerini içeren beden tablosu ve bedende görsel ekle."
+    }
+  ]
+}

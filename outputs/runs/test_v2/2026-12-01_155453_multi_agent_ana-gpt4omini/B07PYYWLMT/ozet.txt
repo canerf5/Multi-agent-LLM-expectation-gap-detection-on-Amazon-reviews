@@ -1,0 +1,16 @@
+ASIN:         B07PYYWLMT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 10, 11, 13 | sayfa iddiası: 'bilgi yok'
+  - Görsel: yorum 9, 14 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 10, 12, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada malzeme ile ilgili somut iddialar var, ancak müşteriler ürünün kalitesiz olduğunu belirtiyor; beden kalıbı ve görsel ile ilgili de şikayetler mevcut.
+öneriler:
+  - [Beden/Kalıp | ekle] Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 10, 11, 13: Bedenleri küçük veya yanlış geliyor.
+  - [Görsel | ekle] Ürün görselinin gerçek görünümünü yansıttığını belirtin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 9, 14: Şekli kötü, ayaklar için uygun değil.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha fazla bilgi ekleyin; işçilik hataları ile ilgili uyarı yapın.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 10, 12, 15: Rahat değil, işçilik hataları var.

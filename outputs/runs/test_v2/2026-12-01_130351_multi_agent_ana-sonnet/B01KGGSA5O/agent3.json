@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    }
+  ],
+  "ana_risk": "Sayfa \"100% Cotton\" vaat ediyor, ancak müşteriler kumaşı sert, kaba ve kaşındırıcı buluyor ve %100 pamuk gibi hissettirmediğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Yorum 2, 3: Kumaş sert, kaba ve kaşındırıyor; %100 pamuk gibi değil, hassas cilde uygun değil.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş içeriği etiketini doğrulayıp \"100% Cotton\" ifadesini gerçek içerikle düzelt; açıklamaya kumaşın sert/kaba hissedebileceği ve hassas ciltler için uygun olmayabileceği notunu ekle."
+    }
+  ]
+}

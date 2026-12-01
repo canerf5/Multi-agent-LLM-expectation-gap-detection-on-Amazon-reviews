@@ -1,0 +1,33 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı dar (N) genişlik olarak satılmasına rağmen çok geniş; ayak içinde kayıyor, topuktan çıkıyor veya sallanıyor",
+      "yorum_numaralari": [
+        1,
+        3,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "7 WW (çift geniş) numara olarak işaretli olmasına rağmen ayak burun kısmına bile girmiyor, çok dar",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Rahatsız; ayağın arka kısmında sürtünme ve su toplaması (kabarcık) yapıyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

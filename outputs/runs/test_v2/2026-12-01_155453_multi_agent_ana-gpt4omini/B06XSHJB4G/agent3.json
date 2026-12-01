@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Comfortable and high quality"
+    }
+  ],
+  "ana_risk": "Ürün kalitesi iddiası var, ancak müşteriler ürünün ilk günden itibaren hasar gördüğünü belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Comfortable and high quality",
+      "musteri_deneyimi": "Yorum 1, 4: Ürün ilk günden itibaren hasar gördü.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrol süreçlerini gözden geçirin ve ürün açıklamasını 'ilk günden itibaren hasar görme riski var' şeklinde güncelleyin."
+    }
+  ]
+}

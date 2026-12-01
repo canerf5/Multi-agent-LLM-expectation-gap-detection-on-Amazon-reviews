@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Müşteriler ürünle birlikte şortun/pantolonun geleceğini düşünüp sete dahil olmadığını fark ediyor; sayfada bu konuda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5: Fotoğraftaki set gibi şortun da pakete dahil olduğu sanıldı, ancak yalnızca üst geldi.",
+      "islem": "ekle",
+      "duzeltme": "Ürün görsellerine ve açıklamaya 'Yalnızca sweatshirt satılır; görseldeki şort/pantolon ppakete dahil değildir' uyarısı ekle."
+    }
+  ]
+}

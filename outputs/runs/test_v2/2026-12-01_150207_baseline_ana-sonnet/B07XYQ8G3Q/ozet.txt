@@ -1,0 +1,10 @@
+ASIN:         B07XYQ8G3Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 6, 9 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalıp ve genişlik (wide) uyumu hakkında bilgi yok; müşteriler wide sipariş etseler bile ayakkabının ön kısımda dar geldiğini ve sıktığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp uyarısı ekle: Wide numara seçilse bile ayakkabı ön kısımda dar geliyor ve küçük kalıplı; geniş ayaklar için bir beden büyük alınması önerilir. Genişlik seçenekleri için kalıp bilgisini de belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6, 9: Wide numara sipariş edilmesine rağmen ayakkabı dar geldi, ön kısımda sıktı; 6 numaralı yorum ayrıca küçük kalıplı olduğunu söylüyor.

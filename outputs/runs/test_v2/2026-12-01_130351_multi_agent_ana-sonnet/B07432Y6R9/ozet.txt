@@ -1,0 +1,19 @@
+ASIN:         B07432Y6R9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'This heavyweight coat comes with a slightly longer silhouette and a loose fit.'
+  - Kalite: yorum 7, 10, 12 | sayfa iddiası: 'Full-length zipper closure with snap placket provides an extra protection for you closure'
+  - Dayanıklılık: yorum 3, 5, 9, 14 | sayfa iddiası: "It's crafted from 100% durable cotton"
+  - Görsel: yorum 8, 13, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa gevşek (loose fit) bir kalıp vaat ederken müşteriler ürünün küçük geldiğini, bir beden büyük alınsa bile dar kaldığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Loose fit' ifadesini kaldır; yerine 'Kalıp dar geliyor; bir beden büyük alın, kollar kalın katmanlı giyime dar kalabilir' notunu yaz.
+      sayfa: 'This heavyweight coat comes with a slightly longer silhouette and a loose fit.' | müşteri: Yorum 1, 2, 4: Beden küçük geliyor, bir üst beden alınsa da dar; kollar katmanlı giyime yetmiyor.
+  - [Kalite | değiştir] Fermuarın ekstra koruma sağladığı vurgusunu kaldır; fermuarı ilk kullanımda zorlamadan kullanma uyarısı ve fermuar türü bilgisini ekle.
+      sayfa: 'Full-length zipper closure with snap placket provides an extra protection for you closure' | müşteri: Yorum 7, 10, 12: Fermuar ilk kullanımda veya hemen bozuldu/koptu.
+  - [Dayanıklılık | değiştir] 'Durable' ifadesini kaldır; fermuar, düğme ve çıtçıtların kullanım sonrası gevşeyebileceği veya kopabileceği uyarısını ve bakım/kullanım önerisini ekle.
+      sayfa: "It's crafted from 100% durable cotton" | müşteri: Yorum 3, 5: Fermuar birkaç hafta sonra bozuldu, alttan açılıyor. Yorum 9, 14: Düğme ve çıtçıtlar birkaç gün veya birkaç kullanımda koptu.
+  - [Görsel | ekle] Fotoğrafları gerçek ürünü yansıtacak şekilde güncelle; yakanın gerçek kabarıklığını ve göğüs şeridinin koyu rengini gösteren yakın çekim görseller ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 8, 13, 15: Ürün fotoğraftan farklı geldi; yanlış ürün, yaka kabarık değil, göğüs şeridi koyu renkli.

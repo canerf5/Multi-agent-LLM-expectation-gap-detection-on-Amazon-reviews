@@ -1,0 +1,17 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Görsel için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Görsel: en az 2 farklı destekleyen yorum gerekli, 1 var [1]",
+    "şu gap tipleri için öneri yok: ['Görsel']"
+  ],
+  "parent_asin": "B082HHK2D8",
+  "split": "test_v2",
+  "run_id": "2026-12-01_150207_baseline_ana-sonnet",
+  "n_reviews": 8,
+  "sure_duvar_sn": 10.178,
+  "time": "2026-12-01T12:12:15+00:00"
+}

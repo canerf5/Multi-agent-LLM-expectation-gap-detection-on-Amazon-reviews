@@ -1,0 +1,16 @@
+ASIN:         B0BBF1JG9R
+gap_var:      Evet
+gap_tipleri:  Kalite, Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2, 3, 4, 11 | sayfa iddiası: 'comfortable lightweight cotton twill fabric'
+  - Malzeme: yorum 4, 12 | sayfa iddiası: '98.4% Cotton,1.6% Spandex'
+  - Beden/Kalıp: yorum 5, 7, 8, 13 | sayfa iddiası: 'Elastic waistband with adjustable internal drawstring for a custom fit.'
+ana_risk:     Sayfa, kumaşın kalitesinin yüksek olduğunu iddia ediyor; ancak müşteriler kumaşın sert ve rahatsız olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kumaş kalitesinin düşük olduğunu belirtin.
+      sayfa: 'comfortable lightweight cotton twill fabric' | müşteri: Yorum 2, 3, 4, 11: Ürün kalitesi düşük, ince kumaş.
+  - [Malzeme | değiştir] Kumaşın sert olduğunu ve rahatsızlık verebileceğini belirtin.
+      sayfa: '98.4% Cotton,1.6% Spandex' | müşteri: Yorum 4, 12: Kumaş kalitesi kötü, sert ve rahatsız.
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin standart ölçülerden farklı olabileceğini belirtin.
+      sayfa: 'Elastic waistband with adjustable internal drawstring for a custom fit.' | müşteri: Yorum 5, 7, 8, 13: Beden ölçüsü beklenenden büyük veya küçük.

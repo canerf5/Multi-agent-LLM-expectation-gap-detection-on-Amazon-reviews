@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        7,
+        9,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day."
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabının kalıbının rahat olduğu iddiasında bulunuyor, ancak müşteriler bedenin küçük geldiğini ve ayakları sıkıştırdığını belirtiyor; ayrıca kumaşın sert olduğu da şikayet ediliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off.",
+      "musteri_deneyimi": "Yorum 5, 7, 9, 14, 15: Beden küçük geldi, ayakları sıkıştırıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalıbının dar olduğu ve bir beden büyük almanız gerektiği bilgisini ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day.",
+      "musteri_deneyimi": "Yorum 1, 11, 13: Kumaş sert ve rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın sert olduğu ve rahatsızlık verebileceği bilgisini ekleyin."
+    }
+  ]
+}

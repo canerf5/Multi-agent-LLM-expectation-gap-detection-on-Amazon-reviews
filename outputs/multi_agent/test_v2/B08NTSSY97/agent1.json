@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Skin-friendly fabric,breathable and soft",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Stretchy fabric feels soft and comfortable.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18).",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "U-neck solid color swimsuit, backless triangle bathing suit, Vintage swimwear for a flattering look, Push-up design, make chest looks more upright.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "One piece triangle swimsuit,show off your charming curves.Classic and retro design,make you looks more chic.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Perfect for tropical vacations,summer,beach,swimming,pool and so on.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

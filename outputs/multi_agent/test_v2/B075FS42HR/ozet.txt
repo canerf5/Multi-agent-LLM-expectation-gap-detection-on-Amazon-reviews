@@ -1,0 +1,13 @@
+ASIN:         B075FS42HR
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 7, 12 | sayfa iddiası: 'Fabric has some stretch; Please refer to the size measurement below'
+  - Malzeme: yorum 2, 4, 6, 9, 10, 11, 13 | sayfa iddiası: 'Materials: 65% Polyester, 30% Soft Fabric, 5% Spandex'
+ana_risk:     Sayfa, kalıbın esnek olduğunu ve ölçü bilgisine başvurulması gerektiğini belirtirken, müşteriler ürünün çok küçük geldiğini bildiriyor; kumaşın kalitesiz olduğunu da ifade ediyorlar.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının dar olduğu ve bir beden büyük alınması gerektiği bilgisini ekleyin.
+      sayfa: 'Fabric has some stretch; Please refer to the size measurement below' | müşteri: Yorum 1, 5, 7, 12: Çok küçük geldi
+  - [Malzeme | değiştir] Kumaşın ince olduğu ve kalitesiz olduğu bilgisini ekleyin.
+      sayfa: 'Materials: 65% Polyester, 30% Soft Fabric, 5% Spandex' | müşteri: Yorum 2, 4, 6, 9, 10, 11, 13: Kumaş ince ve kalitesiz

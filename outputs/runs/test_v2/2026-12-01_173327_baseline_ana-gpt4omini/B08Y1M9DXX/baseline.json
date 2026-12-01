@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "【Superb Quality】100% Polyester.Lightweight, soft and breathable tank top for women."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "【Superb Quality】100% Polyester.Lightweight, soft and breathable tank top for women."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Loose fit women's lace top,elegant and sexy."
+    }
+  ],
+  "ana_risk": "Kalite, malzeme ve beden kalıbı ile ilgili iddialar var; ancak müşteriler kalitenin düşük olduğunu, malzemenin rahatsız edici olduğunu ve bedenin şeklinin hoş olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "【Superb Quality】100% Polyester.Lightweight, soft and breathable tank top for women.",
+      "musteri_deneyimi": "Yorum 2: Kalite çok kötü, yıkandıktan sonra şekli bozuldu.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrolü yapılmalı; ürün açıklamasında kalitenin daha iyi olduğu belirtilmeli."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "【Superb Quality】100% Polyester.Lightweight, soft and breathable tank top for women.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Malzeme rahatsız edici, sert ve kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "Malzemenin kalitesi hakkında daha net bilgi verilmeli; 'sert ve rahatsız edici' ifadesi eklenmeli."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Loose fit women's lace top,elegant and sexy.",
+      "musteri_deneyimi": "Yorum 4, 5: Beden şekli hoş değil, pijama gibi duruyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi verilmeli; 'Loose fit' ifadesinin yanı sıra 'her bedene uygun olmayabilir' uyarısı eklenmeli."
+    }
+  ]
+}

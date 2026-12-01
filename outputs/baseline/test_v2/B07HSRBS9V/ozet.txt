@@ -1,0 +1,13 @@
+ASIN:         B07HSRBS9V
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'Fleece'
+ana_risk:     Sayfa, kalıp ve malzeme kalitesi hakkında bilgi vermiyor; müşteriler kalıbın çok küçük veya çok büyük olduğunu ve malzemenin ince ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında bilgi ekleyin; 'Kalıp dar, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Kalıp çok küçük veya büyük geliyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Malzeme ince, kalitesiz hissedilebilir.'
+      sayfa: 'Fleece' | müşteri: Yorum 1, 2: Malzeme ince ve kalitesiz.

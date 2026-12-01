@@ -1,0 +1,16 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B08YR7FRGB",
+  "split": "test_v2",
+  "run_id": "2026-12-01_130351_multi_agent_ana-sonnet",
+  "n_reviews": 10,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 7 birden fazla ilgili grupta (grup 1 ve 4)"
+  ],
+  "sure_duvar_sn": 13.414,
+  "time": "2026-12-01T11:01:18+00:00"
+}

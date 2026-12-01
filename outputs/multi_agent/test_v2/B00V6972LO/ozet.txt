@@ -1,0 +1,5 @@
+ASIN:         B00V6972LO
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

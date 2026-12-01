@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        13
+      ],
+      "sayfa_iddiasi": "Heel measures approximately 2\""
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada 'Heel measures approximately 2\"' iddiası var, ancak müşteriler ayakkabıların çok küçük ve dar olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Heel measures approximately 2\"",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 7, 8, 13: Ayakkabılar çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin daha net bir şekilde belirtildiği bir ifade ekleyin; 'Ayakkabılar normalden küçük, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 15: Ayakkabıların kalitesi çok kötü, hemen kırıldı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalite garantisi veya malzeme dayanıklılığı hakkında bilgi ekleyin."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9: Ürün açıklamasında doğru beden bilgisi yok.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına beden bilgisi ve ürünün yeni olup olmadığına dair net bilgi ekleyin."
+    }
+  ]
+}

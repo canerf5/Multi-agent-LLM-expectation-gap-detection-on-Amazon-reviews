@@ -1,0 +1,10 @@
+ASIN:         B07ZZZJD7J
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 6 | sayfa iddiası: "Men's sizing."
+ana_risk:     Sayfa "Men's sizing." diyerek standart erkek bedeni vaat ederken müşteriler ürünün belirtilen bedene göre çok küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Men's sizing." ifadesini kaldırıp yerine kalıbın belirtilen bedenden küçük geldiği uyarısını yaz ve bir veya daha fazla beden büyük alınması gerektiği notunu ekle; ayrıca ayak uzunluğuna göre beden tablosu ekle.
+      sayfa: "Men's sizing." | müşteri: Yorum 3, 4, 6: Ürün belirtilen bedene uymuyor, çok küçük geliyor; Yorum 6'da 3-4 beden büyük almak gerekeceği belirtiliyor.

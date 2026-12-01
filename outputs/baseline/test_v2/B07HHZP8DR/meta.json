@@ -1,0 +1,17 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: en az 2 farklı destekleyen yorum gerekli, 1 var [6]",
+    "seviye Yüksek ama hiçbir gap tipinde sayfa iddiası yok (hepsi 'bilgi yok'; en fazla Orta)"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Kalite: en az 2 farklı destekleyen yorum gerekli, 1 var [6]"
+  ],
+  "parent_asin": "B07HHZP8DR",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 6,
+  "sure_duvar_sn": 11.31,
+  "time": "2026-12-01T14:33:38+00:00"
+}

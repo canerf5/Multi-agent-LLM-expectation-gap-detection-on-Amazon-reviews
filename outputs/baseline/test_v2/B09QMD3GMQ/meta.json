@@ -1,0 +1,26 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 15 hem Beden/Kalıp hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 3 hem Görsel hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 5 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 15 hem Görsel hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 10 hem Kalite hem Malzeme için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 15 hem Beden/Kalıp hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 3 hem Görsel hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 5 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 15 hem Görsel hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 10 hem Kalite hem Malzeme için sayılmış"
+  ],
+  "parent_asin": "B09QMD3GMQ",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 22.583,
+  "time": "2026-12-01T14:50:46+00:00"
+}

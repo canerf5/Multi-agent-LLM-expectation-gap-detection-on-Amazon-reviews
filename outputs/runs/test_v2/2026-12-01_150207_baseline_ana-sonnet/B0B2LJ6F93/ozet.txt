@@ -1,0 +1,10 @@
+ASIN:         B0B2LJ6F93
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'This long maxi dress is versatile for all ages and body types'
+ana_risk:     Sayfa elbisenin tüm yaş ve vücut tiplerine uyduğunu vaat ederken müşteriler elbisenin beden etiketinden çok daha küçük geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Tüm vücut tiplerine uygun' ifadesini kaldırıp kalıbın küçük olduğunu belirt; 'kalıp küçük geliyor, 2 beden büyük almanız önerilir' notu ve ölçü tablosu ekle.
+      sayfa: 'This long maxi dress is versatile for all ages and body types' | müşteri: Yorum 1, 2, 3: Elbise 2 beden küçük geliyor; 2X sipariş edilen elbise 12 beden bir kıza zor oldu.

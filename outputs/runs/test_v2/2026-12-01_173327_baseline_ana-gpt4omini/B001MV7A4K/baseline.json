@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        9
+      ],
+      "sayfa_iddiasi": "The upper features a sporty cut, while the padded collar and insole offer superior comfort."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "We stand for something bigger than sneakers."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "sayfa_iddiasi": "100% Synthetic"
+    }
+  ],
+  "ana_risk": "Sayfa, 'üst kısım spor bir kesime sahip' iddiasında bulunuyor, ancak müşteriler ayakkabıların dar olduğunu ve kalitesinin düştüğünü belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "The upper features a sporty cut, while the padded collar and insole offer superior comfort.",
+      "musteri_deneyimi": "Yorum 1, 5, 9: Ayakkabılar dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp dar; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "We stand for something bigger than sneakers.",
+      "musteri_deneyimi": "Yorum 3, 10, 11, 12, 13: Kalite düşmüş, ayakkabılar çabuk bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrol süreçlerini gözden geçirin ve müşteri geri bildirimlerine göre iyileştirmeler yapın."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Synthetic",
+      "musteri_deneyimi": "Yorum 2, 6: Ayakkabılar plastik gibi, konforlu değil.",
+      "islem": "değiştir",
+      "duzeltme": "Kullanılan malzeme hakkında daha net bilgi verin; 'daha az plastik, daha fazla konfor' gibi ifadeler ekleyin."
+    }
+  ]
+}

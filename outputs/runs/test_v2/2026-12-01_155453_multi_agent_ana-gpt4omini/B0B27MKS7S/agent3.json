@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "sayfa_iddiasi": "100% Cotton"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "Prewashed fabric for added softness and minimal shrinkage"
+    }
+  ],
+  "ana_risk": "Sayfa, %100 pamuk iddiasında bulunuyor ancak kumaşın yıkandığında mavi renk akması ve her yere lif bırakması şikayetleri var; dayanıklılık iddiası da, ürünün kısa sürede yırtılması ve düğmelerin düşmesi ile çelişiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton",
+      "musteri_deneyimi": "Kumaş yumuşak ama her yere lif bırakıyor; yıkandığında mavi renk akıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın yıkama sonrası renk akma riski olduğu ve lif bırakabileceği bilgisi eklenmeli."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Prewashed fabric for added softness and minimal shrinkage",
+      "musteri_deneyimi": "5 hafta içinde düğmeler düştü; bir kez giyilip yıkandıktan sonra yırtıldı.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün düğmelerinin dayanıklılığı hakkında bilgi eklenmeli ve yıpranma riski belirtilmeli."
+    }
+  ]
+}

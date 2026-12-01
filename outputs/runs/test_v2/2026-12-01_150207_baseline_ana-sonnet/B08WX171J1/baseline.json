@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball."
+    }
+  ],
+  "ana_risk": "Sayfa kalıp/beden uyumu konusunda bilgi vermezken müşteriler ayakkabıların çok büyük geldiğini, ayrıca \"durable\" iddiasına rağmen birkaç hafta içinde sökülüp ayrıldığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 5, 8: Ayakkabı büyük geliyor; ayak parmak bölgesi geniş, yaklaşık 2 inç uzun, tam numara küçük alınması gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: \"Kalıp büyük çalışıyor; parmak bölgesi geniş, bir tam numara küçük almanız önerilir.\" Beden tablosunun gerçek ölçülerle uyumlu olduğundan emin olunmalı."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.",
+      "musteri_deneyimi": "Yorum 2, 6, 7: Ayakkabılar birkaç hafta kullanımda veya maç sırasında sökülüp tabanı ayrıldı.",
+      "islem": "değiştir",
+      "duzeltme": "\"durable\" ifadesini kaldır; \"lightweight and comfortable fit with a soft touch on the ball\" şeklinde düzelt ve kullanım ömrü/kullanım amacı (hafif/amatör kullanım gibi) hakkında gerçekçi bir not ekle."
+    }
+  ]
+}

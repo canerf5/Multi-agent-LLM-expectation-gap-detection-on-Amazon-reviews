@@ -1,0 +1,137 @@
+{
+  "tag": "agent2:B00MNAEA0Q",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 5568,
+    "output_tokens": 1118,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3815,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0150675,
+  "sure_sn": 10.293,
+  "created": "2026-12-01T11:17:57+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] And how short is the model? — We were amazed when this robe hit my spouse just below his knees: the model must be pretty darn short. Returned. If anyone can suggest a robe that would be ankle-length on someone who is 6-ft tall, please let me know.\n\n2) [1★] Sucks — Material doesnt absorb sweat or water\n\n3) [2★] Loose threads and falls apart — I owned this robe for 2 years +/-. I don't wear bathrobes often but got this for when it gets cold. I'm in Tucson Arizona. I washed my robe in a front loading washing maching which is gentler on fabric then a top loader. The Ist time it was washed I noted some lose threads, then on the second wash more loose threads, on the third wash it basicaly looked as it was falling apart with alot, alot ,I mean alot of lose threads. These bathrobes are no good. Other reveiws say the same.\n\n4) [2★] UPDATED - Dangerous for stairs .....Perfect for cold nights — There's a lot to like about this robe as I detailed in my initial review below. However, I have the long version and when going UP stairs the bottom of the robe gets caught under your feet. I've fallen several times (carrying hot coffee). The only way I can go up stairs with this robe is to gather it and 'hike it up'. I'm sorry I bought this robe. I got so tired of my fleece robe shocking my dog every time I touched him in the winter. Finally found an all cotton robe worth buying. The hood is an added bonus. I often would wear a hoodie at night as I like my room on the colder side for sleeping. Now I won't have too. I can just wear this robe. I've washed it and tried it on, and....ahhhhhhh.\n\n5) [1★] What happened to quality? — I purchased this robe on 9/25/18. My husband wears this robe occasionally. Today, 12/21/2018, I noticed a lot of loose threads. Closer examination revealed the robe is literally disintegrating. There are bare spots from breakage of the fabric. An expensive mistake. Please don't make this mistake yourself.\n\n6) [2★] Great Robe but it is unravelling , strings hanging and lines forming — Love this robe. A few weeks of wearing it has started unravelling threads which is leaving lines showing. If not for that I would have given it 5 stars. For the price, this is unacceptable .\n\n7) [2★] Material very stiff, not soft against skin at all — Very rough material even after washing\n\n8) [1★] Falls Apart — I really like this robe. Good for winter, warm and long enough for a tall person. Now for the bad stuff. I have ordered 2, the first one the pockets were just hanging as flaps and were not sewn to the body of the robe. Returned and reorder. The second one seemed like a winner until I laundered it (on delicate.) The sleeve seams came apart and the stitching the belt unraveled, I am not kidding. The final straw was the fabric would snag and pull out if it touched anything.\n\n9) [1★] One Star — This is a cratchy and cheaply made product. I guess it is okay given it was inexpensive.\n\n10) [1★] Robe discolored after 2 months of use — Originally I gave a good review for this item as it looked good when I received it. Ordered it as a Christmas gift. But now after 2 months of use, just being put on coming out of a hot tub it is discoloring on the inside and outside of it. I have included 2 pictures to show what it looks like now. Very disappointed with this item! I would not recommend this item at all. It looks awful now!\n\n11) [1★] Not happy with this robe — The robe size was a bit skimpy - I ordered two sizes up, and could probably have gone for three sizes up. But more importantly... the fabric just does not wear well. I know that terrycloth gets snags.... I have groomed my terrycloth robes many times over the years. But this one has *many* snags, including a number of inches-long pulls -- and I've only owned it for three months. Not at all happy with the quality of the terrycloth.\n\n12) [1★] Very dissatisfied. Rough material — Bought for my husband. He found it itchy to the point of not being able to wear it.\n\n13) [1★] Asinine Design - An Ergonomic Nightmare — First off, the terry material is significantly thinner and coarser than one would expect from a robe at this price point. Beyond that, though, the way this robe is designed is simply ludicrous. The hood is cut so small that if you put it up, the robe gets pulled about 2 inches off your shoulders so all the pressure of the robe is right on the top of your head and it looks more like a ghost costume than a robe. Also, the belt loops are placed so high that it ties essentially at the bottom of your rib cage and the belt itself should be a good 8-10 inches longer. I couldn't have been much more disappointed by this disaster of a robe.\n\n14) [1★] Disappointed — I tried to send this back. In the Christmas rush, it arrived unwrapped and dirty. What kind of gift is that. I called to get a replacement but could not. Frustrating and disappointed\n\n15) [2★] Very Course and Rough — They claim that over time the robe gets softer and this this is as course and rough as a high school locker room gym towel but really thick. I returned this robe because no-way am I wearing it.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Bornoz beklenenden kısa; boy dizin hemen altında kalıyor, uzun boylu kişiye kısa geliyor",
+        "yorum_numaralari": [
+          1
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Beden dar/küçük geliyor; iki beden büyük alınmasına rağmen dar kaldı",
+        "yorum_numaralari": [
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş teri veya suyu emmiyor",
+        "yorum_numaralari": [
+          2
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Birkaç yıkama veya kısa kullanımdan sonra iplikler çözülüyor, dikişler sökülüyor, kumaş dağılıyor",
+        "yorum_numaralari": [
+          3,
+          5,
+          6,
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Kumaş kısa sürede çok fazla çekiliyor/ilmek atıyor (snag)",
+        "yorum_numaralari": [
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kumaş sert, kaba, tırmalayıcı ve kaşındırıyor; yumuşak değil",
+        "yorum_numaralari": [
+          7,
+          9,
+          12,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Havlu kumaş beklenenden ince ve kaba",
+        "yorum_numaralari": [
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Cepler gövdeye dikilmemiş, sarkık geldi (ilk üründe üretim hatası)",
+        "yorum_numaralari": [
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "2 ay kullanımdan sonra bornozun içi ve dışında renk solması/lekelenme oluştu",
+        "yorum_numaralari": [
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Uzun model merdiven çıkarken ayak altına dolanıyor, düşme riski",
+        "yorum_numaralari": [
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Tasarım hataları: kapüşon çok küçük, kemer halkaları çok yüksek, kemer kısa",
+        "yorum_numaralari": [
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": null,
+        "ozet": "Ürün hediye dönemi paketsiz ve kirli geldi, değişim yapılamadı",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "kargo/paketleme"
+      }
+    ]
+  }
+}

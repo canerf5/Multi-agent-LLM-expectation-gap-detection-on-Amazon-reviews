@@ -1,0 +1,13 @@
+ASIN:         B07F1DLLQH
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5, 7 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 6 | sayfa iddiası: '100% Polyester'
+ana_risk:     Ürün sayfasında beden ve kalıp bilgisi yok, ancak müşteriler ürünün küçük geldiğini ve yanlış malzeme bilgisi verildiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına beden ölçüleri ve kalıp bilgisi ekleyin; 'Asya M = ABD L' gibi notlar ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 7: Bedenler küçük geliyor ve yanlış ölçü bilgisi var.
+  - [Malzeme | değiştir] Sayfada malzeme bilgisi olarak '100% Polyester' ifadesini vurgulayın ve yanlış anlaşılmaları önlemek için ek bilgi verin.
+      sayfa: '100% Polyester' | müşteri: Yorum 1, 6: Ürün polyester olarak tanıtılıyor ama pamuk veya keten bekleniyordu.

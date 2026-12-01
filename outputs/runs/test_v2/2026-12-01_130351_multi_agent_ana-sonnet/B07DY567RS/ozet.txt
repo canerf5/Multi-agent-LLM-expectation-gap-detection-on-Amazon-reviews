@@ -1,0 +1,16 @@
+ASIN:         B07DY567RS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 7, 8, 9, 13, 14 | sayfa iddiası: 'Fit:Fits ture to size'
+  - Malzeme: yorum 4, 6, 11, 12 | sayfa iddiası: 'Thickness:Standard'
+  - Kalite: yorum 3, 10 | sayfa iddiası: 'We focus on selling high-quality product with reasonable price'
+ana_risk:     Sayfa 'Fit:Fits ture to size' diyerek bedene tam oturduğunu vaat ediyor, ancak müşteriler elbisenin sipariş edilen bedenden 1-2 beden küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Fits true to size' ifadesini kaldırıp yerine 'Kalıp küçük; bir beden büyük almanız önerilir' uyarısı yaz.
+      sayfa: 'Fit:Fits ture to size' | müşteri: Yorum 2, 5, 7, 8, 9, 13, 14: Elbise çok küçük geliyor, kalıp normalden küçük; sipariş edilen bedenden 1-2 beden küçük.
+  - [Malzeme | değiştir] 'Thickness:Standard' yerine 'Kumaş ince ve yarı şeffaf olabilir; astar veya iç giyim önerilir' yaz ve kumaş kalınlığı ile astar bilgisini ekle.
+      sayfa: 'Thickness:Standard' | müşteri: Yorum 4, 6, 11, 12: Kumaş çok ince ve şeffaf, içini gösteriyor.
+  - [Kalite | kaldır] 'High-quality product' genel kalite vaadini sayfadan kaldır; yerine ürünün kumaş ve kalıp özelliklerini somut olarak yaz.
+      sayfa: 'We focus on selling high-quality product with reasonable price' | müşteri: Yorum 3, 10: Genel kalite düşük, ürün ucuz hissettiriyor.

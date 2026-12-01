@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        9,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, kaliteli malzeme iddiasında bulunuyor ancak müşteriler ayakkabıların kalitesiz olduğunu ve hızlı bir şekilde bozulduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design.",
+      "musteri_deneyimi": "Yorum 2, 3, 4, 5, 10, 11, 13: Kalite çok kötü, hızlıca bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili daha gerçekçi bir ifade ekleyin; 'Ürün, hafif kullanım için tasarlanmıştır ve yoğun kullanımlarda bozulma riski vardır.'"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 9, 12, 15: Kalıp dar, bir beden büyük alın.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp hakkında bilgi ekleyin; 'Kalıp dar; bir beden büyük almanız önerilir.'"
+    }
+  ]
+}

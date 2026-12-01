@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        9,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "Shawl collar 100% cotton flannel woven morning robe"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        7,
+        13
+      ],
+      "sayfa_iddiasi": "Please Note : These Flannel Pajamas are sized big to allow 5% shrinkage."
+    }
+  ],
+  "ana_risk": "Sayfa ürünü 'Shawl collar 100% cotton flannel woven morning robe' olarak ve büyük kesimli (5% çekme payı için büyük beden) diye tanıtırken müşteriler kumaşı ince, şeffaf ve flanel olmayan bir yapıda, bedeni de 1-2 beden küçük buluyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Shawl collar 100% cotton flannel woven morning robe",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5, 9, 10, 15: Kumaş çok ince ve şeffaf, kalın ve pelüş değil, flanel gibi hissettirmiyor, sadece yazlık.",
+      "islem": "değiştir",
+      "duzeltme": "'Flannel' ifadesini kaldırıp kumaşı gerçek yapısıyla tanımla: ince, hafif, yazlık kullanıma uygun dokuma pamuk; kalın ve pelüş olmadığını belirt, kumaş kalınlığı/gramaj bilgisini ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please Note : These Flannel Pajamas are sized big to allow 5% shrinkage.",
+      "musteri_deneyimi": "Yorum 7, 13: Beden beklenenden 1-2 beden küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Büyük kesim' notunu kaldır ve yerine 'Kalıp dar çıkıyor; bir beden büyük almanız önerilir' uyarısını ekle, beden tablosunu da güncelle."
+    }
+  ]
+}

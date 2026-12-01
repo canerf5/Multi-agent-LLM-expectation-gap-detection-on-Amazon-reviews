@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "Please refer to Picture for size chart."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa beden tablosuna yönlendirip beden seçenekleri sunarken müşteriler ürünün küçük ve dar geldiğini yaşıyor; ayrıca sayfada baskı konumu hakkında bilgi yok ve baskı ortalanmamış, yana kaymış geliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please refer to Picture for size chart.",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 7: Ürün küçük/dar geliyor, kalıp küçük (2X bile dar, large rahat değil).",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosu notunu güncelle: 'Kalıp küçük ve dar; bir beden büyük almanız önerilir.' Bu uyarıyı beden tablosunun yanına ve açıklamaya ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 8, 10: Baskı/grafik ön tarafta ortalanmamış, yana kaymış geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Açıklamaya baskı konumlandırmasında küçük kaymalar olabileceğine dair not ekle; ön yüz baskısının tişört üzerindeki konumunu gösteren net bir görsel ekle."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B06XB4ZCTC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'Consult our fit guide by clicking “Size Chart” above to determine which size will fit you best'
+ana_risk:     Sayfa, beden uyumu hakkında bilgi veriyor ancak müşteriler bedenin büyük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden uyumsuzluğu hakkında daha net bilgi verin; 'Bedeninizden bir beden küçük almanız önerilir.'
+      sayfa: 'Consult our fit guide by clicking “Size Chart” above to determine which size will fit you best' | müşteri: Yorum 3, 5: Beden uyumsuzluğu, büyük geldi.

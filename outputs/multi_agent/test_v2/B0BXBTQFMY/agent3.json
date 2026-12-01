@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "Leather sole"
+    }
+  ],
+  "ana_risk": "Sayfada 'Leather sole' iddiası var, ancak müşteriler kötü malzeme kalitesi ve çabuk bozulma sorunları yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Leather sole",
+      "musteri_deneyimi": "Yorum 4, 6: Kötü malzeme kalitesi, çabuk bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'Kötü malzeme kalitesi, çabuk bozuluyor' şeklinde bir uyarı ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B08YRY3TTC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4 | sayfa iddiası: 'FS21035200 scrub set has a flattering fit design and reinforced double-needle stitching to provide you perfect fit, comfort and durability.'
+  - Renk: yorum 6, 7 | sayfa iddiası: 'Natural'
+ana_risk:     Sayfa "perfect fit" ve "Natural" renk adını vaat ederken müşteriler kalıbın küçük geldiğini ve gelen rengin beklenenden farklı, daha açık tonda olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "perfect fit" ifadesini kaldırıp "Kalıp küçük gelir; bir beden büyük almanız önerilir" notunu ekle ve beden tablosu koy.}
+      sayfa: 'FS21035200 scrub set has a flattering fit design and reinforced double-needle stitching to provide you perfect fit, comfort and durability.' | müşteri: Yorum 1, 3, 4: Kalıp küçük geliyor; bir beden büyük alınsa bile üst dar kalıyor.
+  - [Renk | değiştir] Renk adını gerçek tonu yansıtacak şekilde düzelt (ör. daha açık gri tonunu belirt) ve görselleri gerçek ürün rengine uygun güncelle.
+      sayfa: 'Natural' | müşteri: Yorum 6, 7: Gelen renk beklenenden farklı; steel grey beklenirken daha açık gri geldi, renk sayfadakinden farklı görünüyor.

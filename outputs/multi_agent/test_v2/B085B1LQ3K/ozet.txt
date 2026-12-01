@@ -1,0 +1,10 @@
+ASIN:         B085B1LQ3K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden kalıbının dar olduğunu belirtmiyor ancak müşteriler çok küçük ve çok büyük geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının dar ve geniş olduğunu belirtin; beden tablosu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5: Çok küçük ve çok büyük geldi.

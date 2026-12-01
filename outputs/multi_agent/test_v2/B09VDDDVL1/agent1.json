@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "65% Cotton / 35% Linen",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "made of high-quality cotton linen material, which is lightweight and breathable, soft and skin-friendly",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Elastic waist with drawstring, Freely adjustable for a perfect fit",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "lightweight and loose, wide leg, solid color, relaxed fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "2 practical side pockets, and a small pocket inside the right pocket, which are convenient for storing keys, cash, cards, telephones, and other necessities",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "perfect for daily wear, vacation, travel, beach, work, office, outdoor activities, daily wear",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "the best gift for birthdays, Easter, Valentine's Day, Women's Day, Mother's Day, Thanksgiving, Christmas, New Years and other holidays",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Great to match with linen t-shirts, loose fit tops, shirts, as well as trendy leather shoes, roman shoes, sandals, casual shoes, and more to show off your style",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Machine or Hand Wash with Cold Water, No Bleach",
+      "iddia_turu": "genel"
+    }
+  ]
+}

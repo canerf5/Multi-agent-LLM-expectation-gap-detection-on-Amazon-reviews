@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        5,
+        14
+      ],
+      "sayfa_iddiasi": "95% Polyester, 5% Spandex"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18)."
+    }
+  ],
+  "ana_risk": "Sayfada %95 polyester içeren bir kumaş iddiası var, ancak müşteriler kumaşın polyester içermediğini ve çok kırıştığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "95% Polyester, 5% Spandex",
+      "musteri_deneyimi": "Yorum 1, 5, 14: Kumaş çok kırışıyor ve polyester içermiyor gibi görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha net bilgi verin; 'Kumaş %95 polyester, ancak bazı kullanıcılar kırışıklık sorunları yaşıyor.' ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).",
+      "musteri_deneyimi": "Yorum 6, 7, 9: Beden küçük geliyor ve kalıbı uyumsuz.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının küçük geldiğine dair uyarı ekleyin; 'Bedeninizden bir büyük almanız önerilir.' yazın."
+    }
+  ]
+}

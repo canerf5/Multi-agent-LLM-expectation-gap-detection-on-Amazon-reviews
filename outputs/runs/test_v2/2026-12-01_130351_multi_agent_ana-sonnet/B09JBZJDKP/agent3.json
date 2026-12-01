@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "Soft, comfortable and breathable"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "100% High Quality Polyester"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        5,
+        12
+      ],
+      "sayfa_iddiasi": "Features: Solid color, slim fit, one button closure, a single chest pocket, two flap pockets at sides, padded shoulders velvet blazer"
+    }
+  ],
+  "ana_risk": "Sayfa kumaşı yumuşak, rahat ve nefes alır olarak sunarken müşteriler kumaşı ince, ucuz görünümlü ve plastik parlaklıkta buluyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Soft, comfortable and breathable",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 13, 15: Kumaş ince, hafif, ucuz görünümlü, yapısız ve plastik parlaklıkta; ceket için fazla ince.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft, comfortable and breathable' ifadesini kaldırıp yerine kumaşın ince ve hafif olduğunu, parlak yüzeyli polyester olduğunu ve yapılı bir ceket hissi vermediğini yaz; kumaş kalınlığı bilgisini ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "100% High Quality Polyester",
+      "musteri_deneyimi": "Yorum 6, 7, 8: Genel olarak kötü işçilik, astar ceketten uzun olup alttan sarkıyor, düğmeler şıngırdıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'High Quality' ifadesini kaldırıp sadece '100% Polyester' yaz; astar boyu ve düğme yapısı hakkında gerçek bilgiyi ürün açıklamasına ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Features: Solid color, slim fit, one button closure, a single chest pocket, two flap pockets at sides, padded shoulders velvet blazer",
+      "musteri_deneyimi": "Yorum 5, 12: Ürün çevrimiçi açıklamadaki gibi değil; iç astar siyah değil yeşil-altın desenli geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Açıklamaya iç astarın gerçek rengini ve desenini (yeşil-altın desenli astar) yaz ve ürün fotoğraflarına iç astarı gösteren bir görsel ekle."
+    }
+  ]
+}

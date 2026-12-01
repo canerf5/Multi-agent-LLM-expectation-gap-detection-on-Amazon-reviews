@@ -1,0 +1,16 @@
+ASIN:         B08TMS64BX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 4, 6, 7 | sayfa iddiası: 'Bralette pack with a smooth and comfortable fit offering light support'
+  - Malzeme: yorum 1 | sayfa iddiası: '71% Viscose, 24% Nylon, 5% Elastane'
+  - Kalite: yorum 2 | sayfa iddiası: 'Everyday made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri ürünün rahat olmadığını ve doğru oturmadığını belirtiyor; ayrıca malzeme içeriğiyle ilgili yanlış bilgi veriliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında kalıp ve beden uyumu hakkında daha net bilgi ver.
+      sayfa: 'Bralette pack with a smooth and comfortable fit offering light support' | müşteri: Yorum 1, 3, 4, 6, 7: Ürün rahat değil ve doğru oturmuyor.
+  - [Malzeme | değiştir] Malzeme içeriğini net bir şekilde belirtin ve polyesterin varlığını vurgulayın.
+      sayfa: '71% Viscose, 24% Nylon, 5% Elastane' | müşteri: Yorum 1: Ürün polyester içeriyor, bu belirtilmemiş.
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha gerçekçi bir ifade ekleyin.
+      sayfa: 'Everyday made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort' | müşteri: Yorum 2: Ürün kalitesi düşük, parçaları çabuk kırılıyor.

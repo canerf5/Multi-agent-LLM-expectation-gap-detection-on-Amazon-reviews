@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada ayakkabının kalıbı veya numara uyumu hakkında bilgi yok; müşteriler ayakkabıyı 1–1,5 numara büyük bulduklarını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ayakkabı numarası 1–1,5 numara büyük geliyor, standart ölçüye uymuyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalıp uyarısı ekle: \"Kalıp büyük; normalde giydiğiniz numaradan yarım ila bir numara küçük almanız önerilir.\" Ayrıca beden tablosu ekle."
+    }
+  ]
+}

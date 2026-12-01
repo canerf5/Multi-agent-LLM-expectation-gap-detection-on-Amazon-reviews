@@ -1,0 +1,16 @@
+ASIN:         B08DFDP2XH
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 10, 11 | sayfa iddiası: 'COMFY FIT: A functional drawstring with elastic waist and cuff on the tie dye pajama jogger pants paired with a cute v-neck tee shirt treat you to the perfect fit.'
+  - Kalite: yorum 4, 6, 8, 14 | sayfa iddiası: 'HIGH-QUALITY DESIGN: This 2-piece adult pajama pant set is carefully made to give you a garment that lasts.'
+  - Malzeme: yorum 3, 4, 6, 13 | sayfa iddiası: '100% Cotton'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu vaat ediyor; ancak müşteriler, ürünün kalitesiz olduğunu ve yıkama sonrası ciddi sorunlar yaşadıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'COMFY FIT: A functional drawstring with elastic waist and cuff on the tie dye pajama jogger pants paired with a cute v-neck tee shirt treat you to the perfect fit.' | müşteri: Yorum 1, 2, 10, 11: Ürün kalıbı küçük, yıkama sonrası daralıyor.
+  - [Kalite | değiştir] Ürün kalitesinin düşük olabileceği konusunda uyarı ekleyin.
+      sayfa: 'HIGH-QUALITY DESIGN: This 2-piece adult pajama pant set is carefully made to give you a garment that lasts.' | müşteri: Yorum 4, 6, 8, 14: Ürün kalitesi çok düşük, dikişleri zayıf ve çabuk yıpranıyor.
+  - [Malzeme | değiştir] Kumaşın yıkama sonrası sorun çıkarabileceği konusunda bilgi verin.
+      sayfa: '100% Cotton' | müşteri: Yorum 3, 4, 6, 13: Kumaş kalitesi düşük, çabuk yıpranıyor ve yıkamada sorun çıkarıyor.

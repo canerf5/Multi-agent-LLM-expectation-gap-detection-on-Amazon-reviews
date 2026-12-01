@@ -1,0 +1,52 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "WATERPROOF&WINTERPROOF: The composite three-layers soft shell and the insert waterproof TPU membrane provides entirely guards to keep hands dry in long time snow sports at outdoors."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        6,
+        7,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa eldivenlerin uzun süreli kar sporlarında elleri kuru tuttuğunu vaat ederken, müşteriler eldivenlerin kısa sürede ıslandığını ve dikişlerinin kısa sürede söküldüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "WATERPROOF&WINTERPROOF: The composite three-layers soft shell and the insert waterproof TPU membrane provides entirely guards to keep hands dry in long time snow sports at outdoors.",
+      "musteri_deneyimi": "Yorum 4, 5, 8, 9, 12, 13, 15: Eldivenler su geçirmiyor, 1-2 saat karda ıslanıyor; Yorum 10: dikişlerden nem sızıyor.",
+      "islem": "değiştir",
+      "duzeltme": "'keep hands dry in long time snow sports' ifadesini kaldırıp suya dayanıklılığın hafif kar oyunuyla sınırlı olduğunu, uzun süreli kar sporlarında ve dikişlerden nem geçebileceğini belirt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 6, 7, 11, 14: Eldivenler kısa kullanımda ya da hiç kullanılmadan avuç içi, dikiş ve parmak arasından söküldü veya yırtıldı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya dikişlerin ve avuç içinin yoğun kullanımda kısa sürede sökülebildiği, hafif kullanım için uygun olduğu şeklinde dayanıklılık uyarısı ekle."
+    }
+  ]
+}

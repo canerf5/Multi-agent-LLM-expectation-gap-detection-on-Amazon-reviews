@@ -1,0 +1,16 @@
+ASIN:         B08WJYF8CT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 10, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 7 | sayfa iddiası: 'Slip-Resistance and Durable:Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.'
+  - Dayanıklılık: yorum 5, 8, 14 | sayfa iddiası: 'Breathable Mesh Vamp: Lightweight, Soft, Comfortable, Wash Resistance, Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.'
+ana_risk:     Sayfa taban için en iyi yastıklama ve azami dayanıklılık vaat ederken müşteriler tabanı sert, plastik gibi ve yastıksız buluyor, ayakkabı kısa sürede dağılıyor ve kalıp büyük geliyor; sayfada kalıp/beden konusunda bilgi yok.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden tablosunun yanına 'Kalıp büyük/uzun; bir veya birkaç numara küçük almanız önerilir' uyarısı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 10, 15: Ayakkabı büyük/uzun geliyor, bir veya birkaç numara büyük geldiği için küçük numara alınması gerekiyor.
+  - [Malzeme | değiştir] 'Optimum Cushioning' ve 'Maximum Durability' ifadelerini kaldırıp taban sertliği/esnekliği ve kemer bölgesi yapısını gerçeğe uygun şekilde yaz (ör. 'taban nispeten serttir').
+      sayfa: 'Slip-Resistance and Durable:Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.' | müşteri: Yorum 1, 7: Taban sert, plastik gibi ve esnemiyor, yastıklama yok; kemer bölgesi rahatsız ediyor.
+  - [Dayanıklılık | değiştir] 'Wash Resistance and Durable' ifadelerini sayfadan çıkar; kullanım ve bakım notu ekle (ör. günlük hafif kullanım için uygundur, yoğun kullanımda topuk içi ve taban ayrılabilir).
+      sayfa: 'Breathable Mesh Vamp: Lightweight, Soft, Comfortable, Wash Resistance, Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.' | müşteri: Yorum 5, 8, 14: Kısa kullanım sonrası ayakkabı dağılıyor, topuk içi ve parçalar ayrılıyor, taban deseni gevşiyor.

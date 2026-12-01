@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton + Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: Cotton + Polyester, wear soft, breathe freely and durable, casual plaid shirts for women",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Material: Cotton + Polyester, wear soft, breathe freely and durable, casual plaid shirts for women",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Note: We have improved our material and size, if you have have big chest, size up would be better",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "The collar and striped design on each unit are random",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Lightweight, breathable fabric comfortable relaxed fit, this womens tops prefect for your jean, legging or skirt",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Lightweight, breathable fabric comfortable relaxed fit, this womens tops prefect for your jean, legging or skirt",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "The classic ladies shirts featuring a casual style, 3/4 sleeve, v-neck.",
+      "iddia_turu": "somut"
+    }
+  ]
+}

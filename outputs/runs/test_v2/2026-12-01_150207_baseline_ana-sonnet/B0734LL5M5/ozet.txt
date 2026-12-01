@@ -1,0 +1,13 @@
+ASIN:         B0734LL5M5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'slim fit'
+  - Malzeme: yorum 4, 5 | sayfa iddiası: '73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts'
+ana_risk:     Sayfa "slim fit" kalıp vaat ediyor ve ölçülere bakılırsa bedenin uyacağını söylüyor, ancak müşteriler şortların beklenenden büyük ve bol geldiğini, kumaşın da ucuz ve kötü olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "slim fit" ifadesini kaldırıp "kalıp bol geliyor; bir beden küçük almanız önerilir" notu ekleyin ve ölçü tablosunun yanına bu uyarıyı koyun.
+      sayfa: 'slim fit' | müşteri: Yorum 2, 3: Şort bol ve büyük geliyor; küçük beden bile çok bol (çöp torbası gibi) ve bel üstünde yüksek oturuyor.
+  - [Malzeme | değiştir] "soft and comfortable" ifadesini kaldırın; kumaş kalınlığı ve dokusu (sert/ince denim hissi) hakkında gerçekçi bir açıklama ekleyin.
+      sayfa: '73%Cotton,14%Rayon,11%Polyester,2%Spandex,soft and comfortable shorts' | müşteri: Yorum 4, 5: Kumaş kötü ve ucuz hissettiriyor.

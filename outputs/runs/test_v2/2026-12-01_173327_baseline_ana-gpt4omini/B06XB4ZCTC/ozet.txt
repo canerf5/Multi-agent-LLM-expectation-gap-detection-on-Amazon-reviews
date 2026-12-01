@@ -1,0 +1,13 @@
+ASIN:         B06XB4ZCTC
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'This Trina Turk, one-piece bathing suit oozes sophistication, with a straight bandeau cut that hits just off the shoulder to create a flattering frame at the top.'
+  - Beden/Kalıp: yorum 2, 3, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Kalite iddiası var, ancak ürünün hasarlı veya defolu geldiği belirtiliyor; beden kalıbı da bazı müşteriler için sorun oluşturmuş.
+öneriler:
+  - [Kalite | kaldır] Ürün sayfasındaki kalite iddiasını kaldır.
+      sayfa: 'This Trina Turk, one-piece bathing suit oozes sophistication, with a straight bandeau cut that hits just off the shoulder to create a flattering frame at the top.' | müşteri: Yorum 1, 4: Ürün hasarlı geldi.
+  - [Beden/Kalıp | ekle] Beden kalıbı hakkında daha net bilgi ver; 'kalıp dar; bir beden büyük almanız önerilir' gibi bir not ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 5: Beden kalıbı sorunlu; bazıları büyük veya dar bulmuş.

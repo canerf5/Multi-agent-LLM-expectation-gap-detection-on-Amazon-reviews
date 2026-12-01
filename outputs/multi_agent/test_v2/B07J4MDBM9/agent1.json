@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "High quality and soft material provide a comfortable wearing, waist band ensure a perfect fit.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "waist band ensure a perfect fit.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Special side slit hem design, make you more charming and sexy, add confidence!",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Great for your daily, casual and office wear. Easy to match with any tops and shoes. A fashion item in any season.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

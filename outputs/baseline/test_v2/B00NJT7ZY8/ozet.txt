@@ -1,0 +1,16 @@
+ASIN:         B00NJT7ZY8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 5, 6, 10, 14 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 1, 2, 3, 7, 12 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 2, 3, 8, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün dayanıklılığı ve kalitesi hakkında somut bir iddia sunmuyor; ancak müşteriler, ürünün kısa sürede bozulduğunu ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına beden kalıbı hakkında bilgi ekleyin; 'Kalıp dar, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 5, 6, 10, 14: Bedenler küçük ve dar geliyor.
+  - [Dayanıklılık | ekle] Ürün sayfasına dayanıklılık ile ilgili bilgi ekleyin; 'Ürün dayanıklılığı düşük, dikkatli kullanılması önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 7, 12: Ürün dayanıklılığı düşük, kısa sürede bozuluyor.
+  - [Kalite | ekle] Ürün sayfasına kalite ile ilgili bilgi ekleyin; 'Ürün kalitesi standartların altında, dikkatli kullanılması önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3, 8, 13: Kalite beklentileri karşılanmıyor, ürünler rahatsız ve kalitesiz.

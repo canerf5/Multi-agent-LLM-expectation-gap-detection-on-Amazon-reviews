@@ -1,0 +1,16 @@
+ASIN:         B00DVZPROA
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 3, 6 | sayfa iddiası: '100% Leather'
+  - Dayanıklılık: yorum 4, 7, 8, 9, 11, 12 | sayfa iddiası: 'Waterproof full grain leather'
+  - Beden/Kalıp: yorum 1, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "100% Leather" ve "Waterproof full grain leather" vaat ederken müşteriler botun gerçek deri olmadığını, dış yüzeyin soyulduğunu, tabanın ayrıldığını yaşıyor; ayrıca sayfada beden/kalıp bilgisi yok ve botlar büyük geliyor.
+öneriler:
+  - [Malzeme | değiştir] "100% Leather" ifadesini botun hangi parçalarının deri, hangi parçalarının sentetik olduğunu belirten doğru malzeme bileşimiyle değiştir.
+      sayfa: '100% Leather' | müşteri: Yorum 3, 6: Bot gerçek deri gibi değil, sert sentetik malzeme hissi veriyor; sayfada deri yazmasına rağmen deri-sentetik karışımı gibi görünüyor.
+  - [Dayanıklılık | değiştir] "Waterproof full grain leather" ifadesini gerçek malzemeye göre düzelt; tabanın ve dış yüzeyin dayanımına ilişkin bir kullanım uyarısı ekle (yorumlara göre taban ayrılması ve yüzey soyulması görülebiliyor).
+      sayfa: 'Waterproof full grain leather' | müşteri: Yorum 4, 7, 8, 9, 11, 12: Dış yüzey ilk kullanımlarda veya birkaç ayda soyuluyor, çatlıyor; taban ön kısımdan ayrılıyor ve bot sızdırıyor.
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: "Kalıp büyük geliyor; yarım ila bir beden küçük almanız önerilir." Bir beden tablosu da ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 10: Bot numarasına göre çok büyük geliyor; bir yorumda yarım ile bir beden arası fazla büyük, bir yorumda bir beden küçük alınmasına rağmen hâlâ büyük.

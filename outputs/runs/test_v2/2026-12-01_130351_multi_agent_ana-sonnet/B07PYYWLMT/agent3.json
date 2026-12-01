@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        6,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "sayfa_iddiasi": "Soft EVA Molded Sandal"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        8,
+        14
+      ],
+      "sayfa_iddiasi": "EVA comfort footbed Sandal with +Comfort"
+    }
+  ],
+  "ana_risk": "Sayfa \"Soft EVA Molded Sandal\" diyerek yumuşak bir taban vaat ediyor, ancak müşteriler tabanın içinin (footbed) sert olduğunu ve kemer desteğinin rahatsız ettiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 6, 13: Ayakkabı dar, burun kısmı sivri ve dar kalıplı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına kalıp uyarısı ekle: \"Kalıp dar ve burun kısmı sivrice; geniş ayaklılar bir beden büyük almayı değerlendirmeli.\""
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Soft EVA Molded Sandal",
+      "musteri_deneyimi": "Yorum 3, 10: Taban içi rahatsız ediyor; kemer desteği sert ve yanlış yerde, topuk önü yerine yükselti var.",
+      "islem": "değiştir",
+      "duzeltme": "\"Soft\" ifadesini kaldırıp taban içinin sert yapılı, kemer desteği bulunan bir yapıya sahip olduğunu yaz; kemer desteğinin konumunu belirten bir taban görseli ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "EVA comfort footbed Sandal with +Comfort",
+      "musteri_deneyimi": "Yorum 8, 14: Ucuz yapılmış hissi, garip oturuş ve ayak altında sıkışma sesi.",
+      "islem": "değiştir",
+      "duzeltme": "Genel \"+Comfort\" rahatlık vaadini kaldır; yerine ürünün gerçek yapısını (EVA kalıplı taban, taban içi özellikleri) ve yürürken ses çıkarabileceği notunu yaz."
+    }
+  ]
+}

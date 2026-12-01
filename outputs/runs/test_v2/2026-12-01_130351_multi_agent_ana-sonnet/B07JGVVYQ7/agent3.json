@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "casual and standard fit ideal for hot or cold seasons."
+    }
+  ],
+  "ana_risk": "Sayfa 'casual and standard fit ideal for hot or cold seasons.' diyerek standart kalıp vaat ediyor, ancak müşteriler ürünün beklenenden bir veya birkaç beden büyük ve çok geniş geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "casual and standard fit ideal for hot or cold seasons.",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Ürün beklenenden büyük geliyor, kalıp bir veya birkaç beden büyük, çok geniş ve bedene uymuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Standard fit' ifadesini kaldırıp yerine 'Kalıp büyük geliyor; bir beden küçük almanız önerilir' uyarısını yaz ve bu uyarıyı beden tablosunun yanında da göster."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B0BVW8TQ6K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'It is recommended to choose ONE size up if runs too small.'
+  - Malzeme: yorum 1, 2 | sayfa iddiası: '60% Acrylic, 40% Polyamide'
+ana_risk:     Sayfa, 'bir beden büyük almanız önerilir' diyor; ancak müşteriler ürünün çok küçük ve kısa geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden seçimi için 'Bir beden büyük almanız önerilir' ifadesini daha belirgin hale getirin.
+      sayfa: 'It is recommended to choose ONE size up if runs too small.' | müşteri: Yorum 3, 4: Çok küçük ve kısa geldi.
+  - [Malzeme | değiştir] Kumaşın rahatsız edici olabileceği konusunda uyarı ekleyin.
+      sayfa: '60% Acrylic, 40% Polyamide' | müşteri: Yorum 1, 2: Kumaş rahatsız ve kaşındırıyor.

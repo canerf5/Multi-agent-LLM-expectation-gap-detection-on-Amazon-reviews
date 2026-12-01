@@ -1,0 +1,16 @@
+ASIN:         B08CTFPBN5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 10, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 5, 7, 9, 12 | sayfa iddiası: 'Midsole padded with high-density memory foam and two support foams for extra cushioning; conforms to the curves of your underfoot to evenly distribute stress.'
+  - Dayanıklılık: yorum 3, 8, 11 | sayfa iddiası: 'greatly improving the durability of the slipper'
+ana_risk:     Sayfa "high-density memory foam and two support foams" ile destekli bir taban vaat ediyor, ancak müşteriler tabanın hiç destek vermediğini söylüyor; ayrıca sayfada kalıbın büyük geldiğine dair bilgi yok ve terlikler kısa sürede genişliyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden bölümüne kalıbın büyük ve geniş geldiğini, dar ve normal ayaklar için bir beden küçük almanın önerildiğini belirten bir not ekle; ayrıca yarım numara olmadığını ve her numaranın hangi aralığı kapsadığını yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 10, 15: Terlikler büyük/geniş geliyor, ayaktan çıkıyor ve ayakta durmakta zorlanılıyor.
+  - [Malzeme | değiştir] "support foams" ve ayak desteği çağrışımı yapan ifadeleri kaldırıp tabanın yumuşak, minder tarzı olduğunu, belirgin kemer desteği sunmadığını ve destek isteyenlerin ek tabanlık kullanmasının önerildiğini yaz.
+      sayfa: 'Midsole padded with high-density memory foam and two support foams for extra cushioning; conforms to the curves of your underfoot to evenly distribute stress.' | müşteri: Yorum 5, 7, 9, 12: Taban çok yumuşak ama kemer/ayak desteği yok, çorap gibi hissettiriyor; bazıları ek tabanlık kullanmak zorunda kaldı.
+  - [Dayanıklılık | değiştir] Dayanıklılık ifadesini sadece dikiş yapısıyla sınırla; kullanım sonrası terliğin kısa sürede genişleyebileceğini belirten bir not ekle ve bu nedenle bir beden küçük alınmasını öner.
+      sayfa: 'greatly improving the durability of the slipper' | müşteri: Yorum 3, 8, 11: Terlikler birkaç saat ile birkaç gün içinde genişleyip gevşiyor, memory foam şeklini koruyamıyor ve destek kayboluyor.

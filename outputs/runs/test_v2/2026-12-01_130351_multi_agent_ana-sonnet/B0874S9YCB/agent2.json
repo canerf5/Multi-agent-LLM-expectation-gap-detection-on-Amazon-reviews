@@ -1,0 +1,122 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş tahriş edici, kaşındırıyor, sert ve pürüzlü; yıkamayla yumuşamıyor",
+      "yorum_numaralari": [
+        1,
+        4,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ağır, kalın ve sert; hafif/ince pamuk beklentisi karşılanmıyor, yumuşak değil",
+      "yorum_numaralari": [
+        9,
+        13,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş yıkamadan sonra çok buruşuyor, buruşuk yastık kılıfı gibi",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Gecelik çok büyük/bol geliyor, şekilsiz çuval gibi",
+      "yorum_numaralari": [
+        1,
+        11,
+        12,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kol ağzı/koltuk altı delikleri çok dar veya küçük, hareketi kısıtlıyor",
+      "yorum_numaralari": [
+        10,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kol ağzı çok geniş, büyük ve rahatsız",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bel kısmı belirtilen bedene göre küçük/dar geliyor",
+      "yorum_numaralari": [
+        3,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraf ve açıklamadakinden tamamen farklı geldi",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Mavi çizgili beklenirken beyaz çizgili geldi, renk farklı",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni üründe 3 fit uzunluğunda yırtıklar var",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İade süreci rahatsız edici (iade noktası uzak)",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Müşteri hizmetleri yanlış beden gönderdi (4X yerine XL)",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

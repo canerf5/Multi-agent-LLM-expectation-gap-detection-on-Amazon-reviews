@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: soft material; Lightweight, soft and breathable.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Pull On closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Dry Clean Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Garment Care: Suggest To Wash With Cold Water, Do Not Wash With Hot Water Or Dry Clean, Dry Flat, Bleach",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Suitable For Women, Girls ,Teen Girls And Any Occasion, Especially For Drinking Day, Birthday, Halloween, Christmas, New year, Father's day, Mother's day, Anniversary day, Valentine,Shopping, Outdoor, Street, Sports, Party, Club, Holiday Etc",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Funny, Trendy, Fashion, Novelty, Inspirational, Political, Everyday Wear",
+      "iddia_turu": "genel"
+    }
+  ]
+}

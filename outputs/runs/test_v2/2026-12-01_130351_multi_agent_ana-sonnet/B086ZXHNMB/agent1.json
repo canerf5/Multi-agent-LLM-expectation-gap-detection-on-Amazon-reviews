@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: soft material; Lightweight, soft and breathable.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Lightweight, soft and breathable.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Womens Kiss Leopard Lip T-Shirt Summer Sleeveless Round Neck Graphic Tees Tops",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Garment Care: Suggest To Wash With Cold Water, Do Not Wash With Hot Water Or Dry Clean, Dry Flat, Bleach",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Suitable For Women, Girls ,Teen Girls And Any Occasion",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Sleeveless Round Neck",
+      "iddia_turu": "somut"
+    }
+  ]
+}

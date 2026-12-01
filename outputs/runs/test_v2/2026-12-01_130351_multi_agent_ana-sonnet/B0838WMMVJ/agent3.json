@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "Machine Wash"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Long Length Which Can Cover Bottom Makes This Tunic Top Is Great To Pair With Leggings"
+    }
+  ],
+  "ana_risk": "Sayfa tuniğin uzun boyunun kalçayı örttüğünü ve taytla çok yakıştığını vaat ederken müşteriler kalıbın kısa, geniş, üçgen ve hamile giysisi gibi durduğunu, dikişlerin de yıkama veya birkaç kullanımdan sonra söküldüğünü yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Long Length Which Can Cover Bottom Makes This Tunic Top Is Great To Pair With Leggings",
+      "musteri_deneyimi": "Yorum 1, 6, 8, 9: Kalıp kısa, geniş ve üçgen gibi duruyor; kesim hamile giysisi gibi, vücuda oturmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Kalçayı örten uzun boy' ifadesini kaldırıp yerine kalıbın kısa ve geniş olduğunu, kesimin hamile giysisi gibi durabileceğini ve vücuda oturmayan bol bir duruşu olduğunu belirten kalıp uyarısı yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Machine Wash",
+      "musteri_deneyimi": "Yorum 2, 7, 10: Dikişler yıkama veya birkaç kullanımdan sonra söküldü/yırtıldı.",
+      "islem": "değiştir",
+      "duzeltme": "'Machine Wash' ifadesini, dikişlerin yıkama veya birkaç kullanım sonrası sökülebildiğini belirten bir bakım uyarısıyla (hassas yıkama notu) değiştir."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 12: Dikişler ilk giyişte veya giyer giymez söküldü/yırtıldı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına dikiş yapısı bilgisini ve ilk giyişte dikişlerin açılabildiğine dair 'ilk kullanımda dikişleri kontrol edin' notunu ekle."
+    }
+  ]
+}

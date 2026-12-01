@@ -1,0 +1,79 @@
+{
+  "tag": "agent2:B00E1YJ656",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 3560,
+    "output_tokens": 238,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.0006768,
+  "sure_sn": 4.712,
+  "created": "2026-12-01T14:03:26+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] Well built boots — I bought these boots with great enthusiasm. Reading all the reviews and the anticipation of the day they arrived to my door. Most of the reviews were along the lines of the boots running big in size. I wear a 13-D in some and a 13-E in others. I could not get my foot in these boots that were labeled 13-EE, which leads me to believe that there was an issue with this particular set of boots. How could so many reviews be wrong.\n\n2) [2★] Quality is not what it was — I ordered the same size as i purchased two years ago and they seem a little to snug. I think they will expand though. *** Update*** after about 6 months of use the back of the boot came apart and is really uncomfortable to wear and almost impossible to get tour foot out of it. These are not made they way they used to be.\n\n3) [2★] Narrow toes, wide top, and way to long equals not good. — These boot were way too long but not very wide in the toe area for being 11.5 2E width. The end result of this is my foot was sloppy in the boot and my toes still had no room. On top of this flaw the inside ankle seem rubbed and there is a rough seam in an amazingly stupid location right wear your medial malleolus(the boney bump on the inside of your ankle) touches the boot. Wearing these things is asking for blisters. I expect better for the price. These are not good work boots. on a style side note the top is so wide it would require me to tuck my pants into the boot too and I am not that kind of person. As all shoes are made to different specifications across companies I comfortably wear a 11.5E or 11.5 in Rockport, Merrell, Vasque, and New Balance. That means that the length was wrong and the width is super narrow in comparison to these companies.\n\n4) [2★] Do not buy these. — I hate these boots, they are uncomfortable and I can't even where them for more than a trip to the gas station.\n\n5) [1★] They were great boots.... — Justin has been my favorite cowboy boot for some time now. It is very important to make sure they are made in the USA as some models are not. As an update, I loved the first pair of these boots. So I bought another pair. The composite toe on the right boot had a major flaw such that a chunk of the composite material would cut into my big toe. I figured this was a manufacturing defect so I returned them for another pair. As it turns out, the replacement pair had the same flaw. I think they must have a bad batch with defective composite toes. I returned them. Maybe I will try another pair on down the road, but for now it appears the quality control has failed Justin.\n\n6) [2★] These are beautiful boots, just wish they would fit — These are beautiful boots, just wish they would fit. The heel on the boots are like stepping into a bucket, so loose you can walk right out of them.\n\n7) [1★] Very unsatisfied — He wears a 10 1/2 they were too small sent back bought an 11 they r too small especially the right one! Something is wrong w these boots very unsatisfied\n\n8) [2★] Didn't work for me — I normally wear a size 12 regular width shoe. I have no feet anomalies that I know of and have for almost all my shoe purchases been able to comfortably wear normal things. Unfortunately, these just didn't work for me. Every time I took a step, the boot would fall off my heel and then clunk back when I stepped down. It was almost like wearing flip flops. That is also a very accurate descriptor of what the boots were doing, flip flopping. The quality and craftsmanship was impeccable however. I could tell that if this boot fit me comfortably, it would last forever. Also the color and texture of the leather was top notch. Sadly, however, I just couldn't wear these for work, it just wasn't going to happen. I didn't want to double up on thick hiking socks to make this happen as I work in the desert.\n\n9) [1★] Don't do it. — I would not be waste my time to try and purchase again. The boots were 2 different colors. DONT WASTE YOUR TIME!\n\n10) [2★] too long — Too long ankle slipped around bought half size smaller.\n\n11) [2★] NOT a J-max boot — This was NOT a J-Max boot!! False description on line.\n\n12) [1★] One Star — UNCOMFORTABLE BOOT HAD TO STOP WEARING\n\n13) [2★] Very big and a dark brown, not tan — These are very big, consider getting a smaller size. Also be aware that they are a DARK BROWN, not the lighter tan as in the picture.\n\n14) [1★] These Boots are Considered SUEDE- You Can Not Maintain the Leather — The headline of this review is care of Justin. Although nowhere found in the description for these boots, Justin considers the boot to be suede [this from phone call to Justin]. Justin recommends you do not use any product on this boot. These boots cannot be oiled. So you cannot maintain the leather; nor water-proof your work-boot [I've never been on a work-site that is dry and free of mud or soil]. The boots cannot be cleaned, to use as casual boot with clean jeans in town. The boots cannot be restored after regular use discolors, scars and cracks any untreated leather. You can not use leather conditioner to revive or lubricate the leather. Any treatment of the leather will stain it, i was told.. As I learned myself, before calling Justin. Even using \"Non-Darkening Boot Oil\" [purchased on Amazon] will turn your boots nearly black. Had I known the leather of these boots was \"suede\" I never would have purchased them. So unless you only want to use this as a work-boot in dry climates with no spills, or unless you never wash your jeans when in town and want a pair of boots to match, these won't long work for you. These are disposable boots. Use and toss. On the other hand, if you can afford to buy a new pair of these every week, the boots look good out of the box and may well-suit your needs.\n\n15) [1★] Very painful boots. — These boots rub on my ankles and the sides of my calf with every step. To the point on the second day of wearing them my leg was bleeding. I have never had a bad justin boot until these. I really hope there other boots are not the same. I would be extremely disappointed because I have had a pair of Justin's for 8 years and never had one issue with them. I will not wear these again. I hope that if you chose to purchase them that you have better luck and this pair was just a bad pair. I can honestly say this is the worst pair of boots I have ever tried on.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Bedenleri küçük veya büyük geliyor.",
+        "yorum_numaralari": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          10,
+          13,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Ürün kalitesi bekleneni karşılamıyor.",
+        "yorum_numaralari": [
+          2,
+          5,
+          12,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kullanılan malzeme ile ilgili sorunlar var.",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Görsel",
+        "ozet": "Ürün rengi fotoğraftakinden farklı.",
+        "yorum_numaralari": [
+          9,
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Eksik Bilgi",
+        "ozet": "Ürün hakkında yeterli bilgi yok.",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

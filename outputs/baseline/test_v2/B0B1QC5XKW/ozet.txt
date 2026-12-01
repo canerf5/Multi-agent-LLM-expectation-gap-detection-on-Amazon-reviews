@@ -1,0 +1,16 @@
+ASIN:         B0B1QC5XKW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.'
+  - Kalite: yorum 3, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 6, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden kalıbı iddiası var, ancak müşteriler ürünün çok küçük olduğunu belirtiyor; kalite ve malzeme ile ilgili de şikayetler mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında 'normalden 1-2 beden küçük' uyarısı ekle.
+      sayfa: 'Cute heart knitted Sweaters fit US size S= 4-6,M=8-10,L=12-14,XL=16-18,XXL=20-22.' | müşteri: Yorum 1, 2: Çok küçük geliyor; kalıp dar.
+  - [Kalite | ekle] Ürünün kalitesi hakkında bilgi ekle; 'ilk giyimde yırtılma riski var' uyarısı ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5: Kalite düşük; ilk giyimde yırtıldı.
+  - [Malzeme | ekle] Kumaşın rahatsız edici olabileceği hakkında bilgi ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 7: Kumaş kaşındırıyor ve rahatsız.

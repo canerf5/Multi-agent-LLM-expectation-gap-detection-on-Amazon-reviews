@@ -1,0 +1,13 @@
+ASIN:         B086ZXHNMB
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 8, 9, 10, 11, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 3, 4, 6, 7, 12, 14 | sayfa iddiası: 'Material: soft material; Lightweight, soft and breathable.'
+ana_risk:     Kumaş kalitesi düşük iddiası var, ancak sayfada bu konuda bilgi yok; ayrıca şortlar küçük geliyor, bu da beden kalıbıyla ilgili bir sorun.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının küçük olduğu bilgisini ekleyin; 'Bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 8, 9, 10, 11, 13: Şortlar küçük geliyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi düşük, dikkatli kullanın.'
+      sayfa: 'Material: soft material; Lightweight, soft and breathable.' | müşteri: Yorum 1, 3, 4, 6, 7, 12, 14: Kumaş kalitesi düşük.

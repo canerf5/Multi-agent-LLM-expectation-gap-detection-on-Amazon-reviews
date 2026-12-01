@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Vintage Cotton is made with a slub cotton yarn that varies in thickness and is treated with an enzyme wash for a sheer look; The result is like your favorite t-shirt: broken-in, washed, and slightly textured",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Model is 5'10\" and wearing a size Small; we recommend sizing down on this style",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Our consistent sizing takes the guesswork out of shopping, and each piece is put to the test to maintain the highest standards in quality and comfort.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

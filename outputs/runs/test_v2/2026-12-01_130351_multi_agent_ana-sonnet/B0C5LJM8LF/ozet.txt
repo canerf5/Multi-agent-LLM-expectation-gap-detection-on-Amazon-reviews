@@ -1,0 +1,13 @@
+ASIN:         B0C5LJM8LF
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 4, 5, 7, 8, 11, 12, 13 | sayfa iddiası: '365 DAY GUARANTEE'
+  - Malzeme: yorum 6, 10 | sayfa iddiası: 'The thick padding soles make them very cushiony to walk in'
+ana_risk:     Sayfa "365 DAY GUARANTEE" vaat ederken müşteriler terliklerin bir hafta ile bir ay içinde dikişlerinden söküldüğünü ve yırtıldığını, tabanların ise "very cushiony" ifadesine rağmen taş gibi sert olduğunu yaşıyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Garanti ifadesinin yanına kapsamı açıkça yaz: dikiş sökülmesi, yırtılma ve taban ayrılması durumunda değişim veya iade yapıldığını belirt; ayrıca dikişlerin yoğun kullanımda ayrılabildiğini ve bu durumda garanti başvurusunun nasıl yapılacağını ekle.
+      sayfa: '365 DAY GUARANTEE' | müşteri: Yorum 1, 2, 4, 5, 7, 8, 11, 12, 13: Terlikler bir hafta ile bir ay içinde dikişlerinden sökülüyor, yırtılıyor veya delik açılıyor; gülen yüz kısmı ve taban dikişleri ayrılıyor.
+  - [Malzeme | değiştir] "Very cushiony" ifadesini kaldırıp taban için gerçekçi bir tanım yaz (ör. taban sert/sağlam yapıdadır, yumuşaklık sadece iç astardadır) ve taban malzemesinin sertliğini açıkça belirt.
+      sayfa: 'The thick padding soles make them very cushiony to walk in' | müşteri: Yorum 6, 10: Tabanlar taş gibi sert ve rahat değil; açıklamadaki yumuşak ve pelüş ifadesiyle uyuşmuyor.

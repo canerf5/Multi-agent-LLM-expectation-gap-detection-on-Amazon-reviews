@@ -1,0 +1,16 @@
+ASIN:         B09X33YMJ2
+gap_var:      Evet
+gap_tipleri:  Renk, Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Renk: yorum 1, 4 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 6, 7, 8, 9 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 8 | sayfa iddiası: 'Stretchy fabric for this 2 piece plus size pants outfits, super soft and comfortable to wear.'
+ana_risk:     Ürün sayfasında renk, beden ve malzeme ile ilgili somut iddialar var, ancak müşteriler bu iddiaların gerçeği yansıtmadığını belirtiyor.
+öneriler:
+  - [Renk | ekle] Renklerin gerçek görüntülerini ekleyin ve renk açıklamalarını netleştirin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Renk fotoğraftaki gibi değil, beklenenden farklı geldi.
+  - [Beden/Kalıp | ekle] Beden tablosunu daha belirgin hale getirin ve kalıp hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 7, 8, 9: Bedenler doğru değil, kalıp dar.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin.
+      sayfa: 'Stretchy fabric for this 2 piece plus size pants outfits, super soft and comfortable to wear.' | müşteri: Yorum 3, 8: Kumaş ince ve kalitesiz.

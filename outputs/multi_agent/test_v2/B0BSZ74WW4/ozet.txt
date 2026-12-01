@@ -1,0 +1,13 @@
+ASIN:         B0BSZ74WW4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 8, 9, 10, 14 | sayfa iddiası: 'we recommend ordering a size up to the next largest whole size'
+  - Malzeme: yorum 6, 11, 12, 15 | sayfa iddiası: 'Thermoplastic Elastomers sole'
+ana_risk:     Sayfada 'bir beden büyük almanız önerilir' iddiası var, ancak müşteriler ürünün çok küçük ve dar geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden seçimi için 'Bir beden büyük almanız önerilir' ifadesini 'Bir beden büyük almanız önerilir; ürün kalıbı dar olabilir' şeklinde değiştirin.
+      sayfa: 'we recommend ordering a size up to the next largest whole size' | müşteri: Yorum 2, 3, 4, 8, 9, 10, 14: Çok küçük ve dar geliyor.
+  - [Malzeme | değiştir] Malzeme açıklamasına 'İç kısımda sert plastik bulunabilir, bu nedenle bazı kullanıcılar için rahatsızlık verebilir' ifadesini ekleyin.
+      sayfa: 'Thermoplastic Elastomers sole' | müşteri: Yorum 6, 11, 12, 15: İç kısımda sert plastik var, ayağı rahatsız ediyor.

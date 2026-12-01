@@ -1,0 +1,13 @@
+ASIN:         B07CL3HG92
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 8 | sayfa iddiası: 'If your feet is wider than normal, please choose one size up'
+  - Kalite: yorum 2, 3, 7 | sayfa iddiası: 'HIGH QUALITY'
+ana_risk:     Sayfa yalnızca ayağı normalden geniş olanlara 'If your feet is wider than normal, please choose one size up' derken müşteriler terliğin genel olarak küçük ve dar geldiğini, ayrıca 'HIGH QUALITY' vaadine rağmen ucuz ve kalitesiz durduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Uyarıyı yalnızca geniş ayaklarla sınırlama; 'Kalıp dar ve numaraya göre küçük geliyor; geniş ayak şartı aramadan bir beden büyük almanız önerilir' diye değiştir ve beden seçim notunu başlık yanına koy.
+      sayfa: 'If your feet is wider than normal, please choose one size up' | müşteri: Yorum 5, 8: Ayakkabı küçük geliyor, kalıp numaraya göre dar; bir beden büyük alınması gerekiyor.
+  - [Kalite | kaldır] Doğrulanamayan 'HIGH QUALITY' ifadesini sayfadan kaldır; yerine ürünün gerçek özelliklerini (faux fur üst, EVA taban) açık ve abartısız yaz.
+      sayfa: 'HIGH QUALITY' | müşteri: Yorum 2, 3, 7: Ürün ucuz yapılmış, işçiliği zayıf ve kalitesiz görünüyor.

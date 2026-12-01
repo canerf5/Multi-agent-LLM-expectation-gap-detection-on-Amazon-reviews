@@ -1,0 +1,13 @@
+ASIN:         B07ZJTW1Q8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'Regular fit / Zipper closure / Detachable hood and waist belt / Zipper pockets'
+  - Dayanıklılık: yorum 3, 6, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "Regular fit / Zipper closure / Detachable hood and waist belt / Zipper pockets" diyerek normal kalıp vaat ediyor, ancak müşteriler ceketin kolları ve boyunun kısa ve küçük geldiğini söylüyor; ayrıca dayanıklılık konusunda sayfada bilgi yok ve müşteriler birkaç kullanım ya da ilk yıkamada dikişlerin söküldüğünü, fermuar ve aksesuarların bozulduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Regular fit" ifadesini kaldırıp yerine "Kollar ve boy kısa gelebilir; kol/boy konusunda hassassanız bir beden büyük almanız önerilir" notunu yaz; ölçü tablosunu da bu uyarının yanına taşı.
+      sayfa: 'Regular fit / Zipper closure / Detachable hood and waist belt / Zipper pockets' | müşteri: Yorum 2, 4: Kollar kısa, ceket küçük ve sayfada belirtilen kadar uzun değil.
+  - [Dayanıklılık | ekle] Sayfaya dikiş, fermuar ve cep fermuarlarının dayanıklılığına dair bir not ekle: dikişlerin ve fermuarların sık kullanımda gevşeyebileceği, cep fermuarlarının kollara takılabileceği, yıkamanın soğuk suda ve hassas yapılması gerektiği.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6, 7: Dikişler sökülüyor, fermuar halkaları ve aksesuarlar birkaç kullanımda bozuluyor, ilk yıkamada bir yan yırtıldı.

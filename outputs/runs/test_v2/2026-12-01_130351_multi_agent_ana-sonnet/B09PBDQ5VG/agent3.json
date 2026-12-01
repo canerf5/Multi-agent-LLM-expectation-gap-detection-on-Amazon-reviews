@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "Featuring one piece swimsuit with pattern design."
+    }
+  ],
+  "ana_risk": "Sayfa genel olarak kusursuz oturan ve desenli bir mayo vaat ederken müşteriler bedenlerin beklenenden küçük çıktığını ve fotoğraftaki board short yerine bisiklet tayt/spandex şort geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.",
+      "musteri_deneyimi": "Yorum 1, 2, 9, 11: Ürün beklenenden küçük geliyor; 3 yaş bedeni yenidoğan gibi, 12-18 ay yerine 3-6 ay bedeni gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Genel 'kusursuz oturuş' ifadesini kaldırıp yerine 'Kalıp küçük geliyor; bir beden büyük almanız önerilir' uyarısını ekle ve beden tablosu yerleştir."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Featuring one piece swimsuit with pattern design.",
+      "musteri_deneyimi": "Yorum 5, 10: Fotoğraftaki board short yerine bisiklet tayt/spandex şort geldi; ürün fotoğraftakinden farklı.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün fotoğraflarını gerçekte gönderilen alt parçayı (bisiklet tayt/spandex şort) gösterecek şekilde güncelle ve açıklamada alt parçanın modelini açıkça belirt."
+    }
+  ]
+}

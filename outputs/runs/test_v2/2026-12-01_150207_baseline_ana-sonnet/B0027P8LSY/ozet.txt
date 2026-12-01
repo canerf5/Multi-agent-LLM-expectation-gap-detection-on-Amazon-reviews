@@ -1,0 +1,13 @@
+ASIN:         B0027P8LSY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 7, 8, 9, 12, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 6, 10, 11, 13, 15 | sayfa iddiası: '100% Polyester'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok, oysa müşteriler etiketteki kilo/ay aralığına rağmen ürünün belirgin şekilde küçük ve dar geldiğini, ayrıca kumaşın suyu ve idrarı emip sızdırdığını bildiriyor (sayfadaki tek malzeme bilgisi '100% Polyester').
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya beden tablosu ve kalıp uyarısı ekle: 'Kalıp dar geliyor; bebeğinizin kilo/ay aralığına göre bir veya daha fazla beden büyük almanız önerilir.' Beden başına kilo/yaş aralığını net yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 7, 8, 9, 12, 14: Etiketteki kilo/ay aralığına göre alınan bedenler çok dar geliyor, karın ve uyluklarda sıkıyor, kıstırması zor oluyor; 4 ay büyük beden bile dar kalmış.
+  - [Malzeme | değiştir] Malzeme ifadesine ürünün emici astarlı olduğunu ve idrarı sızdırmayabileceğini, havuzda yalnızca dışkıyı tutmak için kullanıldığını açıkça yaz; sızdırmazlık/emicilik konusunda yanlış anlaşılacak ifadeleri sayfadan çıkar.
+      sayfa: '100% Polyester' | müşteri: Yorum 6, 10, 11, 13, 15: Kumaş suyu emip şişiyor, idrar kumaşın içinden sızıyor; bez kısa sürede ıslanıyor ve sızdırıyor.

@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "STONE LEATHER VEST - 6X"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca \"STONE LEATHER VEST - 6X\" ifadesiyle beden belirtirken, müşteriler yeleğin küçük geldiğini (4XL/5XL gibi) bildiriyor ve kalıp uyarısı sayfada yer almıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "STONE LEATHER VEST - 6X",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Yelek küçük geliyor; 6XL beden olmasına rağmen 4XL/5XL gibi duruyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: \"Kalıp küçük gelmektedir; bir beden büyük almanız önerilir.\" Ayrıca beden tablosuna yelek ölçülerini ekle."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B0BJ2MR82V
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'relaxed fit, soft and stretchable fabric with lightweight and quick dry featuers.'
+ana_risk:     Sayfa 'relaxed fit' diyerek genel bir kalıp vaadi veriyor, ancak müşteriler ürünün çok küçük geldiğini ve bir beden büyük sipariş edilmesi gerektiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'relaxed fit' ifadesini kaldırıp 'Kalıp dar geliyor; bir beden büyük sipariş etmeniz önerilir' uyarısını ekleyin ve beden tablosu ile bel ölçüsü karşılıklarını ekleyin.
+      sayfa: 'relaxed fit, soft and stretchable fabric with lightweight and quick dry featuers.' | müşteri: Yorum 2, 3: Ürün küçük geliyor; 38-40 bel ölçüsüne sahip müşteri medium gibi oturduğunu söylüyor ve bir beden büyük sipariş edilmesini öneriyor.

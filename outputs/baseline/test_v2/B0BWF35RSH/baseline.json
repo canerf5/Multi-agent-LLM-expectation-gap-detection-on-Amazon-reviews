@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        10,
+        14
+      ],
+      "sayfa_iddiasi": "Full cut provides roomier fit"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        5,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "Ultra-soft premium cotton feels great against your skin"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        9
+      ],
+      "sayfa_iddiasi": "Heavyweight ring-spun cotton"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Full cut provides roomier fit' iddiasında bulunuyor, ancak müşteriler ürünün yıkama sonrası küçüldüğünü ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Full cut provides roomier fit",
+      "musteri_deneyimi": "Yorum 2, 3, 6, 10, 14: Yıkama sonrası beden küçülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Yıkama sonrası beden küçülmesi hakkında uyarı ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Ultra-soft premium cotton feels great against your skin",
+      "musteri_deneyimi": "Yorum 1, 5, 12, 15: Kalite düşük, dikişler bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrolü hakkında bilgi ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Heavyweight ring-spun cotton",
+      "musteri_deneyimi": "Yorum 4, 9: Ürün ağır değil, kalitesiz malzeme kullanılmış.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi ver."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Renk",
+      "ozet": "Mavi renk fotoğraftakinden farklı; koyu/soluk bebek mavisi yerine düz parlak royal/elektrik mavi geldi",
+      "yorum_numaralari": [
+        3,
+        4,
+        7,
+        8,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Fotoğraftaki melanj (heather) doku yok; düz renk, resimdeki gibi değil",
+      "yorum_numaralari": [
+        1,
+        2,
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden küçük geliyor / dar, bir beden küçük",
+      "yorum_numaralari": [
+        1,
+        3,
+        9,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kesim kutu gibi, erkek/oğlan kalıbı; kadın kalıbı değil, kısa ve geniş",
+      "yorum_numaralari": [
+        2,
+        4,
+        8,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok büyük geldi",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş sert, kalın ve sert; yumuşak değil, ucuz basic tişört hissi",
+      "yorum_numaralari": [
+        12,
+        14,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Baskı/yazı hemen soyulmaya başladı",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Dikişler söküldü",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkamada çekti, boyu kısaldı ve göğüs daraldı",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

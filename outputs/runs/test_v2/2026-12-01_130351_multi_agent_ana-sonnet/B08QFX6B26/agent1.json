@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton Blend",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: Cotton Blend,Super Soft and Comfortable To Wear",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Super Soft Comfortable Cow Graphic Printde Tshirt",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Funny Cute Animal Cow Graphic T-Shirt",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fashion Short Sleeve O-Neck Country Girl Tee Tops Blouse",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "You Can Tuck The Shirt Into Your Pants, or Tie a Knot On The Side",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Suggest To Hand/Machine Wash Cold Water, Do Not Dry Clean, Do Not Drying, Not Bleach",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Suitable for All Season",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "It Will Make You More Attractive And More Fashionable",
+      "iddia_turu": "genel"
+    }
+  ]
+}

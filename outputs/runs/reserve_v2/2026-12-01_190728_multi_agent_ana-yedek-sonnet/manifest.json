@@ -1,0 +1,97 @@
+{
+  "run_id": "2026-12-01_190728_multi_agent_ana-yedek-sonnet",
+  "sistem": "multi_agent",
+  "split": "reserve_v2",
+  "not": "ana yedek sonnet",
+  "tamamlandi": true,
+  "hata": null,
+  "baslangic": "2026-12-01T16:07:28+00:00",
+  "bitis": "2026-12-01T16:08:12+00:00",
+  "urunler_istenen": [
+    "B0BLVSW8KS",
+    "B00MDU0XCA"
+  ],
+  "urunler_tamamlanan": [
+    "B0BLVSW8KS",
+    "B00MDU0XCA"
+  ],
+  "hatali_urunler": [],
+  "model": "claude-sonnet-5-5",
+  "profil": "sonnet",
+  "provider": "anthropic",
+  "temperature": null,
+  "effort": "medium",
+  "model_verified": true,
+  "git_commit": "267a675fb7da2e4e4aa9c7ad6bef79d9efed412e",
+  "kod_degisikligi_var": true,
+  "hash": {
+    "prompts": {
+      "expectation": "f9c0929a0b41ea445df9351dfa6d77188bc4944699c3ce3147669c2b69d01568",
+      "gap_fix": "6a1e8e85519d11b4631b7ecd3d97f411c5fd687de1aedc1bfa3c30aa835a7881",
+      "review_mining": "21ded79daa59d2b0ff339923647fb4d9a6eaa7267ad6178198ba2fb77711c5a0"
+    },
+    "prompt_toplam": "7e81fcc7f726d3f5c9b10e8b9f80ed46609216fbe291e8608a2f32aa465520da",
+    "kurallar": "0c9fa3b8e58baeb91eb6415c0827928ba7ca874b4d6f6303f37f59a5f3d9f340",
+    "semalar": "c802162a81c135ac8d2d7b4bb256dae440d5367199c5f2e54c7d06f63770de3a",
+    "config": "4c23d8905d4bfd4d91c04e2b7279d0fc44ad11b05ab147fac14ff87df0cdcfc0"
+  },
+  "config": {
+    "category": "Clothing_Shoes_and_Jewelry",
+    "max_reviews": null,
+    "min_reviews": 10,
+    "min_negative": 3,
+    "negative_max_rating": 2,
+    "min_words": 5,
+    "max_neg_per_product": 15,
+    "include_categories": [
+      "Clothing",
+      "Shoes",
+      "Boot Shop",
+      "Sport Specific Clothing"
+    ],
+    "exclude_categories": [
+      "Jewelry",
+      "Watches",
+      "Accessories",
+      "Handbags & Wallets",
+      "Luggage & Travel Gear",
+      "Shoe, Jewelry & Watch Accessories",
+      "Costumes & Accessories"
+    ],
+    "dedupe_reviews": true,
+    "n_reserve": 10,
+    "n_products": 200,
+    "n_gold": 40,
+    "n_dev": 5,
+    "seed": 42,
+    "model": "claude-sonnet-5-5",
+    "model_verified": true,
+    "temperature": 0,
+    "price_input_per_1m": 2.0,
+    "price_output_per_1m": 10.0,
+    "llm_timeout": 120,
+    "llm_retries": 3,
+    "bootstrap_n": 1000,
+    "bootstrap_seed": 42,
+    "llm_profile": "sonnet",
+    "llm_profiles": {
+      "gpt4omini": {},
+      "sonnet": {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "model_verified": true,
+        "effort": "medium",
+        "max_tokens": 16000,
+        "price_input_per_1m": 2.0,
+        "price_output_per_1m": 10.0,
+        "price_cache_write_per_1m": 2.5,
+        "price_cache_read_per_1m": 0.1
+      }
+    },
+    "provider": "anthropic",
+    "effort": "medium",
+    "max_tokens": 16000,
+    "price_cache_write_per_1m": 2.5,
+    "price_cache_read_per_1m": 0.1
+  }
+}

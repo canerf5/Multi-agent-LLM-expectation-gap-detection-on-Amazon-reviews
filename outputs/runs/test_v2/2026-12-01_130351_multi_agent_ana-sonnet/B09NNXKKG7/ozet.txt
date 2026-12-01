@@ -1,0 +1,18 @@
+ASIN:         B09NNXKKG7
+gap_var:      Evet
+gap_tipleri:  Kalite, Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 10 | sayfa iddiası: 'Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day.'
+  - Beden/Kalıp: yorum 11, 12, 6, 9, 14, 15 | sayfa iddiası: 'Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off.'
+ana_risk:     Sayfa nefes alan, nemi çeken ve gün boyu rahat tutan streç örgü üst ile kolay giyilen esnek bir yaka vaat ederken müşteriler ayaklarının terlediğini, ayak giriş açıklığının dar olduğunu ve kalıbın hem büyük hem küçük geldiğini yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] 'Nefes alan, nemi çeken, gün boyu rahat' vurgusunu kaldır; yalnızca kumaşın streç örgü olduğunu yaz ve bazı kullanıcıların ayakları terlettiğini bildirdiğini belirten bir not ekle.
+      sayfa: 'Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day.' | müşteri: Yorum 4, 10: Nefes almıyor, ayaklar terletiyor.
+  - [Kalite | ekle] Çıkarılabilir iç tabanlığın sabitlenmediğini ve yürürken kayabileceğini ürün açıklamasına açıkça yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: İç tabanlık yerinde durmuyor, yürürken kayıp oynuyor.
+  - [Beden/Kalıp | değiştir] 'Quick and easy on and off' ifadesini kaldır; ayak giriş açıklığının dar olduğunu ve giyerken zorlanılabileceğini yaz.
+      sayfa: 'Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off.' | müşteri: Yorum 11, 12: Ayak giriş açıklığı dar, giymesi zor.
+  - [Beden/Kalıp | değiştir] '360-degree comfort fit' ifadesini kaldır; müşterilerin bir kısmı çok büyük, bir kısmı küçük bulduğu için kalıbın tutarsız olduğunu belirten bir uyarı ve beden seçim tablosu ekle; yetişkin erkekler için kalıbın küçük gelebileceğini yaz.
+      sayfa: '360-degree comfort fit' | müşteri: Yorum 6, 9: Çok büyük geliyor. Yorum 14, 15: Küçük geliyor, parmakları sıkıyor, yetişkin erkeğe olmuyor.

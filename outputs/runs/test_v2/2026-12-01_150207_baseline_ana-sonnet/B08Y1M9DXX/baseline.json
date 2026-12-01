@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "100% Polyester.Lightweight, soft and breathable tank top for women."
+    }
+  ],
+  "ana_risk": "Sayfa \"100% Polyester.Lightweight, soft and breathable tank top for women.\" diyerek yumuşak ve nefes alabilir bir kumaş vaat ediyor, ancak müşteriler kumaşı sırt çantası astarı gibi, sert, kaygan ve rahatsız edici buluyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Polyester.Lightweight, soft and breathable tank top for women.",
+      "musteri_deneyimi": "Yorum 1, 3: Kumaş sırt çantası astarı gibi dokulu, esnemiyor; sert, kaygan ipek benzeri ve rahatsız edici, üzerinde kayıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"soft and breathable\" ifadesini kaldırın; kumaşın esnemeyen, dokuma polyester olduğunu ve dokusunun sert/kaygan ipek benzeri hissettirebileceğini belirten gerçekçi bir kumaş tanımı ekleyin."
+    }
+  ]
+}

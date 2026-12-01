@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp ve fotoğraftaki erkek şortları konusunda bilgi yok; müşteriler mayoların çok küçük geldiğini ve görseldeki board short yerine dar bisikletçi şort aldıklarını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 9, 11: Mayolar çok küçük geliyor. 3 yaş bedeni yeni doğan bedeni gibi, resimdeki 12-18 ay bedeni gerçekte 3-6 ay gibi geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıbın küçük geldiğini belirten bir uyarı ekle: 'Kalıp küçük; bir beden büyük alınız.' Yaş/beden eşleştirmesini gösteren bir beden tablosu da ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 10: Fotoğrafta board short görünüyor ama gelen ürün spandex bisikletçi şort; müşteriler bunu beklemiyordu.",
+      "islem": "ekle",
+      "duzeltme": "Fotoğraftaki erkek/çocuk şortlarının stilini ve kumaşını (spandex bisikletçi şort, board short değil) açıkça yaz. Hangi parçaların pakete dahil olduğunu ve görseldeki parçalarla birebir aynı olup olmadığını belirt."
+    }
+  ]
+}

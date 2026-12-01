@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "THICKER - 2.5x thicker than the average fleece mens robe.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "LONGER - Full length to cover you from head to toe. Ideal mens robe for men 5 ft 7 in or taller.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "BIG POCKETS - The pockets on this men's robe are big enough for your smart phone, remote control, reading glasses, etc.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "WARMER - Extra thick, means extra warm. Perfect mens bathrobes for cold Fall or Winter days and nights.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Great gift for the professional lounge man, boxer, aspiring Jedi Knight or Assassin's Creed fan.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

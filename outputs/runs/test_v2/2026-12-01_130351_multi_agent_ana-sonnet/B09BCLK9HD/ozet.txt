@@ -1,0 +1,13 @@
+ASIN:         B09BCLK9HD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'With widened top and back opening, these designs prevent the shaft from slipping down'
+  - Dayanıklılık: yorum 6, 8 | sayfa iddiası: 'TPR outsole brings good wear resistance and durability'
+ana_risk:     Sayfa genişletilmiş üst ve arka açıklıkla konç kısmının aşağı kaymadığını vaat ederken müşteriler botun diz üstünde durmadığını, yürürken aşağı kaydığını ve topuğun ilk giyişte koptuğunu veya kırıldığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Konç aşağı kaymaz' ifadesini kaldırıp yerine 'Yürürken konç kısmı diz üzerinde durmayıp aşağı kayabilir' uyarısını yaz; boyun beklenenden kısa kalabileceğini belirt.
+      sayfa: 'With widened top and back opening, these designs prevent the shaft from slipping down' | müşteri: Yorum 1, 2: Bot diz üstünde durmuyor, yürürken aşağı kayıyor; boy yeterince yüksek değil.
+  - [Dayanıklılık | değiştir] 'Good wear resistance and durability' ifadesini kaldır ya da yumuşat; topuğun ilk kullanımda kopma/kırılma şikayetleri olduğunu belirten bir kullanım uyarısı ekle ve topuk bağlantısının nasıl yapıldığı bilgisini yaz.
+      sayfa: 'TPR outsole brings good wear resistance and durability' | müşteri: Yorum 6, 8: Topuk ilk giyişte veya bir saat içinde koptu ya da kırıldı.

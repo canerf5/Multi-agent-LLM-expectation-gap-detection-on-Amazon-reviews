@@ -1,0 +1,16 @@
+ASIN:         B09BD2NJ1T
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 7 | sayfa iddiası: 'Medium and Wide Fit'
+  - Malzeme: yorum 3, 4 | sayfa iddiası: "MESH AND MAN-MADE UPPERS: Each pair of women's sneakers is made using soft yet durable materials and a flexible, removable, textile-covered EVA orthotic insole."
+  - Dayanıklılık: yorum 2, 8 | sayfa iddiası: 'soft yet durable materials'
+ana_risk:     Sayfa "Medium and Wide Fit" seçenekleri sunuyor, ancak müşteriler geniş numaraya rağmen ayakkabının çok dar geldiğini ve ayağın girmediğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Medium and Wide Fit" ifadesinin yanına kalıp uyarısı ekle: kalıp dar geliyor, geniş numarada bile sıkabiliyor; ayağı geniş olanların bir beden büyük alması önerilir.
+      sayfa: 'Medium and Wide Fit' | müşteri: Yorum 1, 5, 7: Ayakkabı çok dar/sıkı geliyor, geniş (wide) numara olmasına rağmen ayak girmiyor.
+  - [Malzeme | değiştir] "soft" ve "flexible" vurgusunu kaldır veya yumuşatılmış hâlde yaz; üst malzemenin ve tabanın sertlik/esneklik düzeyini, ayakkabının ilk kullanımda sert hissedilebileceği notunu ekle.
+      sayfa: "MESH AND MAN-MADE UPPERS: Each pair of women's sneakers is made using soft yet durable materials and a flexible, removable, textile-covered EVA orthotic insole." | müşteri: Yorum 3, 4: Ayakkabı sert/katı, yumuşak değil ve rahatsız edici.
+  - [Dayanıklılık | kaldır] "soft yet durable materials" ifadesini sayfadan kaldır; yerine plastik/ayrılabilen parçaların hangi malzemeden yapıldığını ve bu parçalar için kullanım ya da bakım uyarısını yaz.
+      sayfa: 'soft yet durable materials' | müşteri: Yorum 2, 8: Plastik/parçalar ilk gün veya bir hafta gibi çok kısa sürede dökülüyor ya da ayrılıyor.

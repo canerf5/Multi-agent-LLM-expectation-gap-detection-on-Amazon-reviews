@@ -1,0 +1,10 @@
+ASIN:         B093TFYHLM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Shaft measures approximately not_applicable from arch'
+ana_risk:     Sayfada 'Shaft measures approximately not_applicable from arch' iddiası var, ancak müşteriler ayakkabının büyük geldiğini ve rahat olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüleri hakkında daha net bilgi verin; '1/2 numara küçük alınması önerilir' notunu ekleyin.
+      sayfa: 'Shaft measures approximately not_applicable from arch' | müşteri: Yorum 2, 3: Büyük geldi, 1/2 numara küçük alınmalı; tıpkı ayakkabı, rahat değil.

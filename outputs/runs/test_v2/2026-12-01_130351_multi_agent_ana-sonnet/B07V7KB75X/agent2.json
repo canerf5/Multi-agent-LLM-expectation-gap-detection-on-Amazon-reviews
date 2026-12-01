@@ -1,0 +1,67 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı büyük/bol geliyor, kalıp büyük; yarım ya da 1-2 numara küçük alınmalı",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        9,
+        11,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Geniş ayaklar için uygun değil, dar kalıp",
+      "yorum_numaralari": [
+        10,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tabanda minder/dolgu yok, ayakkabı sert ve rahatsız (ayak ucu ağrısı, yastıklama yok)",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Topuk çok yüksek/dik olduğu için yürümek çok zor ve ağrılı",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Yanlış numara gönderildi (6.5 yerine 7), topuk arkada büyük duruyor",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Hasarlı geldi: metal parça yerinden çıkmış, çizik, fermuar çalışmıyor",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

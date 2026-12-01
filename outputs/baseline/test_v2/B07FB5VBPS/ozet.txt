@@ -1,0 +1,10 @@
+ASIN:         B07FB5VBPS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: "HAND MEASUREMENT- 14= WAIST=35.5'' INSEAM=16'' HIPS=40'' - 16= WAIST=36.5'' INSEAM=16'' HIPS=40'' 18= WAIST=38'' INSEAM=16'' HIPS=40'' 20= WAIST=39.5'' INSEAM=16'' HIPS=42'' 22= WAIST=41.5'' INSEAM=16'' HIPS=44'' 24= WAIST=43.5'' INSEAM=16'' HIPS=47''"
+ana_risk:     Sayfa, beden ölçüleri hakkında net bilgiler veriyor ancak müşteriler bu ölçülerin doğru olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin doğruluğunu vurgulamak için 'Beden ölçüleri, gerçek bedeninize göre değişiklik gösterebilir; lütfen bir beden büyük veya küçük almayı düşünün.' notunu ekleyin.
+      sayfa: "HAND MEASUREMENT- 14= WAIST=35.5'' INSEAM=16'' HIPS=40'' - 16= WAIST=36.5'' INSEAM=16'' HIPS=40'' 18= WAIST=38'' INSEAM=16'' HIPS=40'' 20= WAIST=39.5'' INSEAM=16'' HIPS=42'' 22= WAIST=41.5'' INSEAM=16'' HIPS=44'' 24= WAIST=43.5'' INSEAM=16'' HIPS=47''" | müşteri: Yorum 2, 3: Beden ölçüleri doğru değil; beklenenden küçük veya büyük geliyor.

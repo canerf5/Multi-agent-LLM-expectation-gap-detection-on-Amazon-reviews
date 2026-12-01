@@ -1,0 +1,13 @@
+ASIN:         B092VNWGF2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''."
+  - Malzeme: yorum 2, 10 | sayfa iddiası: '92% Polyester, 8% Spandex'
+ana_risk:     Beden iddiası var, ancak müşteriler bedenin küçük geldiğini belirtiyor; ayrıca su geçirmeyen malzeme iddiası var, fakat ürün suyu emiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerini gözden geçirerek daha doğru bilgi verin; 'Bir beden büyük almanız önerilir' notunu ekleyin.
+      sayfa: "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''." | müşteri: Yorum 3, 4: Beden küçük geldi.
+  - [Malzeme | değiştir] Su geçirmezlik iddiasını gözden geçirerek doğru bilgi verin; 'Su geçirmeyen özellikleri yoktur' notunu ekleyin.
+      sayfa: '92% Polyester, 8% Spandex' | müşteri: Yorum 2, 10: Su geçirmiyor olarak tanıtılan ürün suyu emiyor.

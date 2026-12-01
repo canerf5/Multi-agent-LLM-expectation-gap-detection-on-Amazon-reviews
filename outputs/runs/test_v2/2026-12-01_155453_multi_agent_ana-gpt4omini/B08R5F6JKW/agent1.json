@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "88% Polyester, 12% Lycra Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Patented Copper Znergy fabric technology provides increased odor control.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Designed to wick sweat and breathe well, so you stay dry and comfortable throughout the day.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "The panels are sleek and flexible, so your support never gets in the way or slows you down.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Innovative Power Mesh support panels provide targeted support and relief to the lower back.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Proprietary 4D stretch compression fabric delivers unrivaled stretch and recovery, for compression clothing so comfortable you'll want to wear it all day.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball."
+    }
+  ],
+  "ana_risk": "Sayfada malzeme hakkında bilgi var, ancak kullanıcılar malzemenin plastik gibi olduğunu ve tabanın çok ince olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 5, 8: Bedenler 2 inç uzun, beden tablosu doğru değil, ayakkabının burun kısmı çok büyük, beden çok büyük.",
+      "islem": "ekle",
+      "duzeltme": "Beden tablosunu gözden geçirin ve doğru ölçü bilgilerini ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.",
+      "musteri_deneyimi": "Yorum 10, 11: Kullanılan malzeme plastik gibi, taban çok ince.",
+      "islem": "değiştir",
+      "duzeltme": "Kullanılan malzeme hakkında daha net bilgi verin; malzemenin kalitesi ve dayanıklılığı hakkında açıklama ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Stretch fit jumpsuit with one open leg",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Stretch fit jumpsuit with one open leg",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Wide bell leg, sweetheart neckline, side-zipper closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Zipper closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Fancy outfit that looks like an elegant maxi dress",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Great design suitable for all kinds of occasions and parties",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Asymmetric Split Leg Strapless Stretchy Party Romper Jumpsuit",
+      "iddia_turu": "somut"
+    }
+  ]
+}

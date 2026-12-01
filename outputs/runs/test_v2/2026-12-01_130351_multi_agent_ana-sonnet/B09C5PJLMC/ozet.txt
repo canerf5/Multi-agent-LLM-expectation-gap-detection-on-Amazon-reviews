@@ -1,0 +1,13 @@
+ASIN:         B09C5PJLMC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 7 | sayfa iddiası: '4-14 Years'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.'
+ana_risk:     Sayfa "4-14 Years" beden aralığını vaat ederken müşteriler ürünün etiketteki bedene göre küçük geldiğini, kumaşın da ince ve likra gibi olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden bilgisini "4-14 Years" ifadesinin yanında kalıp uyarısıyla birlikte ver: "Kalıp küçük gelmektedir; çocuğunuzun normal bedeninden bir beden büyük almanız önerilir." Bu uyarıyı beden tablosunun yanına ve ürün başlığının altına ekle.
+      sayfa: '4-14 Years' | müşteri: Yorum 1, 5, 7: Beden küçük geliyor, kalıp etiketteki bedene uymuyor.
+  - [Malzeme | değiştir] "high-quality" ifadesini kaldır. Kumaşı gerçeğe uygun anlat: "İnce, likra benzeri esnek kumaş; esnetildiğinde baskı altından beyaz zemin görünebilir." Kumaş kalınlığı bilgisini de ekle.
+      sayfa: 'These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.' | müşteri: Yorum 2, 3: Kumaş ince ve kötü kalitede, likra/naylon gibi esnek; esnediğinde baskılı desenin altından beyaz görünüyor.

@@ -1,0 +1,26 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 3 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 5 hem Beden/Kalıp hem Malzeme için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 4 hem Beden/Kalıp hem Malzeme için sayılmış"
+  ],
+  "parent_asin": "B0734LL5M5",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 5,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 3 birden fazla ilgili grupta (grup 1 ve 2)",
+    "yorum 4 birden fazla ilgili grupta (grup 1 ve 2)",
+    "yorum 5 birden fazla ilgili grupta (grup 1 ve 2)",
+    "yorum 3 birden fazla ilgili grupta (grup 2 ve 3)",
+    "yorum 5 birden fazla ilgili grupta (grup 2 ve 3)"
+  ],
+  "sure_duvar_sn": 19.67,
+  "time": "2026-12-01T13:30:48+00:00"
+}

@@ -1,0 +1,10 @@
+ASIN:         B06XSHJB4G
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler sandaletin bir ay veya üç kullanımda bozulduğunu, taban içinin ayrılıp parçalandığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya taban ve iç tabanın dayanıklılığıyla ilgili bir kullanım notu ekle: bazı müşteriler bir ay veya üç kullanım sonrası taban içinin ayrıldığını ve parçalandığını bildiriyor; sık veya yoğun yürüyüş kullanımı için bu durumun beklenebileceğini belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4: Sandalet kısa sürede (bir ay, üç kullanım) bozuluyor; taban içi ayrılıyor, parçalanıyor.

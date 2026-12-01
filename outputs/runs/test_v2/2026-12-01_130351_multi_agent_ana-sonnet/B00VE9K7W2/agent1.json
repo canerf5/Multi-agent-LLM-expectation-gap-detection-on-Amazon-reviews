@@ -1,0 +1,49 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton 100%, High quality fabric makes you feel comfortable and breathable when wearing.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "High quality fabric makes you feel comfortable and breathable when wearing.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "You must have seen this one on our social 100% cotton, comes in 2 colors, featuring cowl-neck which can be converted into hoodie or simple neck warmer.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "comes in 2 colors",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Please note that we are from an Asian country, so the sizes run smaller than normal US sizes",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Occasion: Suitable for Daily Wear,Party, Festival, Prom, Event, Show, Bar, Night club,Christmas, Gift,Banquet, etc. You can wear it in Spring, Autumn, even Summer And wear inside in Winter.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Designed and produced exclusively by ByTheR brand, Latest South Korea Fashion Trend.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

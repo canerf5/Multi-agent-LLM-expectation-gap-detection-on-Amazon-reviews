@@ -1,0 +1,13 @@
+ASIN:         B0B7NBNKBQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 8, 9, 12 | sayfa iddiası: 'The walking shoes soles are designed according to the foot lines and perfectly fit the feet, giving you cozy wearing experience.'
+  - Dayanıklılık: yorum 4, 6, 7, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa ayakkabının tabanının "perfectly fit the feet" olduğunu söylerken müşteriler ayakkabıyı fazla büyük ve geniş bulmuş; ayrıca sayfada dayanıklılık konusunda bilgi yok ve taban birkaç hafta ile birkaç ay içinde ayrılıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "perfectly fit the feet" ifadesini kaldır; yerine "Kalıp geniş ve büyük; bir beden küçük almanız önerilir" notunu ve ayakkabının iç uzunluk ve genişlik ölçülerini gösteren bir beden tablosu ekle.
+      sayfa: 'The walking shoes soles are designed according to the foot lines and perfectly fit the feet, giving you cozy wearing experience.' | müşteri: Yorum 8, 9, 12: Ayakkabı fazla büyük, geniş ve hacimli geliyor; ayağın etrafında çok boşluk kalıyor.
+  - [Dayanıklılık | ekle] Sayfaya taban ve üst kısım birleşiminin dayanıklılığı ile kullanım ömrü hakkında bilgi ekle (taban yapıştırma/dikiş yöntemi) ve ayakkabının günlük hafif kullanıma uygun olduğunu, yoğun spor ve uzun yürüyüşte tabanın ayrılabileceğini belirten bir not koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6, 7, 11: Taban birkaç hafta ile birkaç ay içinde ayrılıyor veya aşınıyor, arka kısım yapışmaktan çıkıyor; 10 kullanımdan sonra bile ayrılma olmuş.

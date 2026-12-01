@@ -1,0 +1,51 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Pantolon bel, kalça ve uyluk bölgesinde dar geliyor; rahat kalıp beklentisi karşılanmıyor, bir beden büyük alınmalı",
+      "yorum_numaralari": [
+        2,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş, Carhartt'ın geleneksel ürünlerinden ve mağazadaki aynı modelden farklı; malzeme kötü",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Dikişler gevşek ve çift sıra; kasık dikişi koptu, eski üretimden daha kötü işçilik",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "7 günlük motosiklet gezisinde güneşten fena halde soldu",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İkinci pantolon yıkanmış, kullanılmış gibi geldi ve yumuşatıcı kokuyordu",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    }
+  ]
+}

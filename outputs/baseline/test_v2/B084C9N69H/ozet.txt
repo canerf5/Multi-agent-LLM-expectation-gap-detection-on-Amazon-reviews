@@ -1,0 +1,13 @@
+ASIN:         B084C9N69H
+gap_var:      Evet
+gap_tipleri:  Malzeme, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 4 | sayfa iddiası: 'Set includes 2-long sleeve cotton tops paired with light weight fleece pajama pants'
+  - Eksik Bilgi: yorum 1, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün fleece olduğunu iddia ediyor; ancak müşteriler, ürünün aslında ince pamuk olduğunu belirtiyor ve bu durum ciddi bir uyumsuzluk yaratıyor.
+öneriler:
+  - [Malzeme | değiştir] Ürün açıklamasında 'fleece' yerine 'ince pamuk' ifadesi kullanılmalı.
+      sayfa: 'Set includes 2-long sleeve cotton tops paired with light weight fleece pajama pants' | müşteri: Yorum 2, 4: Ürün fleece değil, ince pamuk gibi.
+  - [Eksik Bilgi | ekle] Ürün sayfasına, 'Ürün yaz ayları için uygun değildir; ağır bir malzemeden yapılmıştır' uyarısı eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3: Yazın giyilmek için ağır, toksik yanıcı maddeler içeriyor.

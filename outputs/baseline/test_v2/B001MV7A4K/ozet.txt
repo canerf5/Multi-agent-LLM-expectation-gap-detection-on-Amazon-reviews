@@ -1,0 +1,16 @@
+ASIN:         B001MV7A4K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 9 | sayfa iddiası: 'The upper features a sporty cut, while the padded collar and insole offer superior comfort.'
+  - Kalite: yorum 3, 10, 11, 12, 13 | sayfa iddiası: 'We stand for something bigger than sneakers.'
+  - Malzeme: yorum 2, 6 | sayfa iddiası: '100% Synthetic'
+ana_risk:     Sayfa, 'üst kısım spor bir kesime sahip' iddiasında bulunuyor, ancak müşteriler ayakkabıların dar olduğunu ve kalitesinin düştüğünü belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'The upper features a sporty cut, while the padded collar and insole offer superior comfort.' | müşteri: Yorum 1, 5, 9: Ayakkabılar dar geliyor.
+  - [Kalite | değiştir] Kalite kontrol süreçlerini gözden geçirin ve müşteri geri bildirimlerine göre iyileştirmeler yapın.
+      sayfa: 'We stand for something bigger than sneakers.' | müşteri: Yorum 3, 10, 11, 12, 13: Kalite düşmüş, ayakkabılar çabuk bozuluyor.
+  - [Malzeme | değiştir] Kullanılan malzeme hakkında daha net bilgi verin; 'daha az plastik, daha fazla konfor' gibi ifadeler ekleyin.
+      sayfa: '100% Synthetic' | müşteri: Yorum 2, 6: Ayakkabılar plastik gibi, konforlu değil.

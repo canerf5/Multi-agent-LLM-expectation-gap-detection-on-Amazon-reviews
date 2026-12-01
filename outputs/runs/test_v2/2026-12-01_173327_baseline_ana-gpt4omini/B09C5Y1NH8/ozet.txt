@@ -1,0 +1,13 @@
+ASIN:         B09C5Y1NH8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5, 9, 14, 15 | sayfa iddiası: 'Size from 14W-50W. Please refer to the below size chart in descriptions before place an order.'
+  - Kalite: yorum 4, 7, 10, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalıp iddiası var, ancak müşteriler ürünün büyük ve rahatsız olduğunu belirtiyor; kalite ile ilgili de ciddi şikayetler var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında, 'normal bedeninizden 1-2 beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'Size from 14W-50W. Please refer to the below size chart in descriptions before place an order.' | müşteri: Yorum 1, 2, 5, 9, 14, 15: Ürün büyük ve rahatsız; normal bedenden 1-2 beden küçük alınması öneriliyor.
+  - [Kalite | ekle] Ürün sayfasına, 'kalite ile ilgili sorunlar yaşanabileceği' uyarısını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 7, 10, 12: Ürün kalitesi düşük, ince ve ucuz malzeme kullanılmış; kalite ile ilgili bilgi eklenmeli.

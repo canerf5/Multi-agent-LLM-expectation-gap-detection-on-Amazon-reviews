@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "feels like new wash after wash"
+    }
+  ],
+  "ana_risk": "Sayfa \"feels like new wash after wash\" diyerek yıkama sonrası yeni gibi kalacağını vaat ediyor, ancak müşteriler kısa kullanım ve yıkamadan sonra dikişlerde delik ve yırtık oluştuğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "feels like new wash after wash",
+      "musteri_deneyimi": "Yorum 4, 7: Kısa kullanım ve yıkama sonrası dikişte delik/yırtık oluşuyor",
+      "islem": "kaldır",
+      "duzeltme": "\"feels like new wash after wash\" ifadesini sayfadan kaldır; yerine dikişlerin kısa kullanım ve yıkamadan sonra delinebildiğini/yırtılabildiğini dikkate alan, yıkama sonrası dayanıklılık konusunda abartısız bir ifade kullan."
+    }
+  ]
+}

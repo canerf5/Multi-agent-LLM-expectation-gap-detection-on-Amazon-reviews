@@ -1,0 +1,13 @@
+ASIN:         B076JH9QH5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'Sizes US 5 - 11'
+  - Malzeme: yorum 2, 3, 4 | sayfa iddiası: 'Sumptuous Thick Lambswool Inner with Wool Cuff for Warmth and Comfort'
+ana_risk:     Ürün sayfasında gerçek lambswool iddiası var, ancak müşteriler ürünün iç kısmının yapay malzeme olduğunu belirtiyor; ayrıca beden uyumsuzluğu da yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin büyük geldiğine dair uyarı ekle; 'Bedenler normalden büyük, bir beden küçük almanız önerilir.'
+      sayfa: 'Sizes US 5 - 11' | müşteri: Yorum 1: Çok büyük, her ayak farklı boyutta.
+  - [Malzeme | değiştir] Ürün açıklamasında kullanılan 'lambswool' ifadesini 'yapay yün' olarak değiştir.
+      sayfa: 'Sumptuous Thick Lambswool Inner with Wool Cuff for Warmth and Comfort' | müşteri: Yorum 2, 3, 4: İç kısım yapay malzeme, gerçek yün yok.

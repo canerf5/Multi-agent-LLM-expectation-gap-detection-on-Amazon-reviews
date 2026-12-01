@@ -1,0 +1,47 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        7,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "ATTENTION: The sizes of these Shirts aren't like the standard EU-Sizes. Please take a look at the size-charts in our gallery on the left side to find your perfect size. Otherwise it might happen that the Shirt runs too small for you."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4,
+        8
+      ],
+      "sayfa_iddiasi": "Please note, that the material of our Shirts is much denser and has a higher quality compared to competitors in this price range."
+    }
+  ],
+  "ana_risk": "Sayfa, bedenlerin standart EU boyutlarına uymadığını belirtiyor ancak müşteriler, ürünlerin çok küçük geldiğini ve kalitesiz olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "ATTENTION: The sizes of these Shirts aren't like the standard EU-Sizes. Please take a look at the size-charts in our gallery on the left side to find your perfect size. Otherwise it might happen that the Shirt runs too small for you.",
+      "musteri_deneyimi": "Yorum 2, 3, 7, 10, 11: Ürünler standart bedenlerden çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu daha belirgin hale getirerek, 'Bu gömlekler standart bedenlerden 2-3 beden küçük gelmektedir; lütfen beden tablosunu dikkatlice inceleyin.' ifadesini ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Please note, that the material of our Shirts is much denser and has a higher quality compared to competitors in this price range.",
+      "musteri_deneyimi": "Yorum 1, 4, 8: Ürün kalitesi düşük, dikişler ve düğmeler kötü.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesi hakkında daha net bilgi verin; 'Ürün kalitesi standartların altındadır, dikkatli kullanım önerilir.' ifadesini ekleyin."
+    }
+  ]
+}

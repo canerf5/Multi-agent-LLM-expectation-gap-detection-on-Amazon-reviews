@@ -1,0 +1,16 @@
+ASIN:         B07HQGX677
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 8, 11, 12, 13 | sayfa iddiası: 'tight fit is seamless invisible under clothing'
+  - Malzeme: yorum 5, 6 | sayfa iddiası: 'made with silky, sofy, high elastic material'
+  - Kalite: yorum 5, 6 | sayfa iddiası: '3 adjustable hooks, you can easy to wear and adjust it for a snug fit at all times'
+ana_risk:     Sayfa, 'tight fit is seamless invisible under clothing' iddiasında bulunuyor, ancak müşteriler kalıbın çok küçük olduğunu ve beden uyumsuzluğu yaşadıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi verin; 'kalıp dar, bir beden büyük almanız önerilir' ifadesini ekleyin.
+      sayfa: 'tight fit is seamless invisible under clothing' | müşteri: Yorum 1, 2, 4, 8, 11, 12, 13: Kalıp çok küçük, beden uyumsuzluğu var.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'malzeme destek sağlamıyor' ifadesini ekleyin.
+      sayfa: 'made with silky, sofy, high elastic material' | müşteri: Yorum 5, 6: Düşük kaliteli malzeme, destek vermiyor.
+  - [Kalite | değiştir] Kalite hakkında daha net bilgi verin; 'ürün kalitesi düşük, destek sağlamıyor' ifadesini ekleyin.
+      sayfa: '3 adjustable hooks, you can easy to wear and adjust it for a snug fit at all times' | müşteri: Yorum 5, 6: Ürün kalitesi düşük, destek sağlamıyor.

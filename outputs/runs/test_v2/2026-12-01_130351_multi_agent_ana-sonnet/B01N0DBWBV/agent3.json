@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Designed to fit comfortably in your ear or worn around your neck"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Premium wireless Bluetooth earphones."
+    }
+  ],
+  "ana_risk": "Sayfa kulaklığın kulakta rahat oturacak şekilde tasarlandığını ve premium kablosuz kulaklık olduğunu vaat ederken müşteriler kulaklık uçlarının kulağa oturmayıp düştüğünü, Bluetooth bağlantısının ise kısa menzilde bile kesilip yeniden eşleşmediğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Designed to fit comfortably in your ear or worn around your neck",
+      "musteri_deneyimi": "Yorum 2, 3: Kulaklık uçları kulağa oturmuyor, güvenli bir kalıp sağlamıyor ve kolayca düşüyor",
+      "islem": "değiştir",
+      "duzeltme": "\"Fit comfortably\" ifadesini kaldırıp yerine kulaklık uçlarının her kulak yapısına tam oturmayabileceğini ve hareket sırasında düşebileceğini belirten bir uyarı yaz; kulak yapısına göre oturuş konusunda not ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Premium wireless Bluetooth earphones.",
+      "musteri_deneyimi": "Yorum 1, 4: Bluetooth bağlantısı zayıf; menzil kısa, müzik sürekli kesiliyor, bağlantı kopunca yeniden eşleşmiyor",
+      "islem": "değiştir",
+      "duzeltme": "\"Premium\" ifadesini kaldır; bağlantı menzilinin sınırlı olduğunu ve kopmalarda cihazın yeniden eşleştirilmesi gerekebileceğini belirten bir kullanım notu ve eşleştirme adımlarını sayfaya ekle."
+    }
+  ]
+}

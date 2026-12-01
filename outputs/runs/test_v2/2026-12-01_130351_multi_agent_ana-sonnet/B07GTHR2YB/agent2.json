@@ -1,0 +1,74 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Taban/dış taban kısa süre kullanımdan sonra ayrılıyor veya yapışkan dağılıyor",
+      "yorum_numaralari": [
+        1,
+        8,
+        9,
+        10,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Ayakkabının içi birkaç kullanımdan sonra yırtılıyor",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Krampon birkaç turdan sonra düşüyor ve değiştirilemiyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabı dar geliyor (burun ve orta ayak), geniş kalıp (W) gerekebilir",
+      "yorum_numaralari": [
+        4,
+        6,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban çok ince, krampon ayakta hissediliyor; esneklik ve dolgu yetersiz, rahatsız",
+      "yorum_numaralari": [
+        7,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Su geçirmez değil, sabah çiyinde ıslanıyor",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "İlk turun yarısında rahatsız olmaya başlıyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

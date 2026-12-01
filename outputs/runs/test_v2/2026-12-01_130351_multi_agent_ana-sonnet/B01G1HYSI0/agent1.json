@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Polyester Material",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "This Cute Set is an Adult Size. One Size Fits Most.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "The Fluffy Black Tail and Soft Flexible Headband Ears are a Cute Nod to Bunnies Everywhere",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "This five piece bunny set include two black wristbands trimmed in pink, a fluffy black tail, a black collar with a pink bow, and a headband with pink trimmed black bunny ears.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Oo-La-La This Black and Pink Bunny Set is Strictly Evening Wear",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Slip on the Wristbands and Black Collar with the Pink Bow Tie Ribbon for an Evening of Fun Under the Stars",
+      "iddia_turu": "somut"
+    }
+  ]
+}

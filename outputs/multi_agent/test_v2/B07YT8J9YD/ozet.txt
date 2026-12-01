@@ -1,0 +1,10 @@
+ASIN:         B07YT8J9YD
+gap_var:      Evet
+gap_tipleri:  Eksik Bilgi
+seviye:       Orta
+gerekçeler:
+  - Eksik Bilgi: yorum 2, 3, 6, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün yalnızca genç boyutları sunduğunu belirtirken, müşteriler yetişkin boyutlarının eksik olduğunu belirtiyor.
+öneriler:
+  - [Eksik Bilgi | ekle] Yetişkin boyutları hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 6, 7: Açıklama yanıltıcı, yetişkin boyutları değil.

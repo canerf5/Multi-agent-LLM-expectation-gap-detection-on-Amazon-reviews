@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "Appropriate Height:31.5in/80cm(2-3 Years), 35.4in/90cm(3-4 Years), 39.4in/100cm(5-6 Years), US 43in/110cm (6-7 Years), US 47in/120cm(7-8 Years), US 51in/130cm(8-9 Years), US 55in/140cm(9-10 Years)."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "High Quality Material Polyester+Spandex, Kids floral maxi dress for girls, stretchy and comfortable fabric,Super Soft,Skin friendly, lightweight dress for girls."
+    }
+  ],
+  "ana_risk": "Beden/Kalıp iddiası var, ancak müşteriler ürünün çok büyük geldiğini belirtiyor; Malzeme iddiası var, fakat kumaş kalitesinin düşük olduğu şikayet ediliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Appropriate Height:31.5in/80cm(2-3 Years), 35.4in/90cm(3-4 Years), 39.4in/100cm(5-6 Years), US 43in/110cm (6-7 Years), US 47in/120cm(7-8 Years), US 51in/130cm(8-9 Years), US 55in/140cm(9-10 Years).",
+      "musteri_deneyimi": "Yorum 1: Çok büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında bedenin daha küçük alınması gerektiğine dair not ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "High Quality Material Polyester+Spandex, Kids floral maxi dress for girls, stretchy and comfortable fabric,Super Soft,Skin friendly, lightweight dress for girls.",
+      "musteri_deneyimi": "Yorum 3, 5: Kumaş kalitesi düşük.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin ve kalitenin artırıldığına dair bir ifade ekleyin."
+    }
+  ]
+}

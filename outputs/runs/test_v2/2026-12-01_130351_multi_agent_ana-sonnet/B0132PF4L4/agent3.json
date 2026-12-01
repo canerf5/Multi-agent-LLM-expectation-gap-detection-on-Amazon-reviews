@@ -1,0 +1,78 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Renk",
+    "Malzeme",
+    "Dayanıklılık",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        1,
+        4,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "PU Leather embroidered Upper"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        7,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada renk konusunda bilgi yok ve müşteriler fotoğraftaki tan/kahverengi yerine kırmızımsı/turuncu bir ürün aldıklarını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 8, 9: Renk fotoğraftaki tan/kahverengi değil, kırmızımsı/turuncu geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Renk adını açıkça yaz, ürünün gerçek rengini yansıtan doğal ışıkta çekilmiş fotoğraflar ekle ve rengin kırmızımsı/turuncu tonda görünebildiğini belirten bir not koy."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "PU Leather embroidered Upper",
+      "musteri_deneyimi": "Yorum 5, 10: Gerçek deri değil, plastik/karton gibi suni deri hissi veriyor ve ayakları terletiyor.",
+      "islem": "değiştir",
+      "duzeltme": "İfadeyi 'Sentetik PU deri (gerçek deri değildir)' şeklinde değiştir ve malzemenin sert/plastik hissettirebileceğini, ayağı terletebileceğini açıkça belirt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 7, 13, 14: Topuk ve taban iki kullanım, bir hafta veya bir düğün gibi kısa kullanımda söküldü/ayrıldı.",
+      "islem": "ekle",
+      "duzeltme": "Topuk ve taban birleşiminin kısa kullanımda ayrılabildiğine dair bir uyarı ekle ve topuk/taban yapısına ilişkin bilgiyi (taban bağlantı yöntemi) yaz."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 15: Ürün ucuz yapılmış görünüyor, genel kalite kötü ve burun kısımları bozuk.",
+      "islem": "ekle",
+      "duzeltme": "Burun, dikiş ve işçilik detaylarını gösteren yakın çekim gerçek ürün fotoğrafları ekle ve ürünün fiyat segmentine uygun, uygun fiyatlı bir ürün olduğunu belirten gerçekçi bir açıklama yaz."
+    }
+  ]
+}

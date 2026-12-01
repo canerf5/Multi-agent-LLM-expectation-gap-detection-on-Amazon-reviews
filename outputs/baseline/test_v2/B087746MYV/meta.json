@@ -1,0 +1,24 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 1 hem Beden/Kalıp hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 11 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 2 hem Görsel hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 12 hem Görsel hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 14 hem Görsel hem Malzeme için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 1 hem Beden/Kalıp hem Görsel için sayılmış",
+    "tek konu kuralı: yorum 11 hem Beden/Kalıp hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 2 hem Görsel hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 12 hem Görsel hem Malzeme için sayılmış",
+    "tek konu kuralı: yorum 14 hem Görsel hem Malzeme için sayılmış"
+  ],
+  "parent_asin": "B087746MYV",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 27.258,
+  "time": "2026-12-01T14:46:30+00:00"
+}

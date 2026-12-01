@@ -1,0 +1,13 @@
+ASIN:         B09YHG7PR6
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 3 | sayfa iddiası: 'decorated with sparkle rhinestone chain decoration'
+  - Beden/Kalıp: yorum 2, 5 | sayfa iddiası: 'it does not feel restrictive or tight at all'
+ana_risk:     Sayfa "it does not feel restrictive or tight at all" diyerek rahat bir kalıp vaat ediyor, ancak müşteriler doğru numarayı alsalar bile ayakkabıyı dar bulup bir numara büyük alınması gerektiğini söylüyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Taş süslemenin kolay dökülebileceğine dair uyarı ekle (taşlar ilk kullanımlarda dökülebilir, dikkatli giyilmeli) ve süsleme ifadesini bu gerçeğe uygun şekilde yumuşat.
+      sayfa: 'decorated with sparkle rhinestone chain decoration' | müşteri: Yorum 1, 3: Taşlar/rhinestone'lar ilk giyimde veya bir kez giyildikten sonra dökülüyor, eksik kalıyor
+  - [Beden/Kalıp | değiştir] "Hiç sıkmaz" ifadesini kaldır; yerine "kalıp dardır, bir numara büyük almanız önerilir" notunu yaz.
+      sayfa: 'it does not feel restrictive or tight at all' | müşteri: Yorum 2, 5: Numara dar/küçük geliyor, doğru numara sipariş edilse de sıkıyor; bir numara büyük alınmalı

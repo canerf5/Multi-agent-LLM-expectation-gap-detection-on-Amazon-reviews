@@ -1,0 +1,16 @@
+ASIN:         B094YKNG3Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 5, 6, 11, 15 | sayfa iddiası: 'Available in whole and half sizes in two widths'
+  - Malzeme: yorum 2, 10, 14 | sayfa iddiası: 'A leather or printed suede upper gives the Spark Minna a fashionable durability.'
+  - Kalite: yorum 2, 10, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün beden ve kalıp seçenekleri sunduğunu belirtirken, müşteriler dar kalıp ve yetersiz genişlikten şikayet ediyor; ayrıca malzeme kalitesi ve dayanıklılığı ile ilgili ciddi sorunlar yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Available in whole and half sizes in two widths' | müşteri: Yorum 1, 4, 5, 6, 11, 15: Dar kalıp ve yetersiz genişlik sorunları var.
+  - [Malzeme | değiştir] Kullanılan malzeme kalitesinin artırılması gerektiği bilgisi eklenmeli.
+      sayfa: 'A leather or printed suede upper gives the Spark Minna a fashionable durability.' | müşteri: Yorum 2, 10, 14: Malzeme kalitesi düşük, çabuk bozuluyor ve kötü kokuyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha fazla bilgi verilmeli; dayanıklılık ve malzeme kalitesi hakkında açıklama eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 10, 14: Kalite sorunları var, çabuk bozuluyor.

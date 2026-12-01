@@ -1,0 +1,118 @@
+{
+  "tag": "agent1:B09R6P7LXS",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4803,
+    "output_tokens": 1079,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3551,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0136491,
+  "sure_sn": 5.473,
+  "created": "2026-12-01T10:42:09+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: Mightly Girls' Leggings with Reinforced Knees | Organic Cotton Yoga Pants, Dance & Running Tights for Toddler&Kids Clothes\n\nFİYAT: $31.95\n\nÖZELLİKLER:\n• 95% Cotton, 5% Spandex\n• Pull On closure\n• Machine Wash\n• 95% ORGANIC COTTON / 5% SPANDEX - Mightly children’s clothes are certified to the Global Organic Textile Standard (GOTS). They are imported from India and made with certified organic cotton and non-toxic dyes and inks. Our dye process results in long-lasting color that won't irritate sensitive skin. Mightly’s GOTS ID# is OT-034929.\n• FAIR TRADE CERTIFIED FACTORY - Fair Trade Certified factories must adhere to rigorous social, environmental and economic standards to protect the health and safety of workers. This means safe working conditions, no child or forced labor, elimination of harmful chemicals, guaranteed maternity leave, and much more. Mightly’s Fair Trade ID# is 1716500.\n• REINFORCED KNEES – Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric. Preventing holes, it makes leggings last until she outgrows them. Leggings can be worn as pants or layered under dresses or school uniforms.\n• TAGLESS AND PRE-SHRUNK - Itch-free labels in our girls' leggings mean no complaints! Flat seams on stitching ensure that the leggings look as good as they feel. Mightly girls' leggings are made from non-irritating un-coated organic cotton better for sensitive skin. Our natural-fiber fabrics have been pre-washed to eliminate most shrinkage and are durable enough to handle repeated machine washing. Just wash on cold and tumble dry low.\n• MADE FOR CHILDHOOD – Mightly children's clothing sets are made to last! Using premium organic cotton yarn, high quality construction and just enough stretch means that kids can play inComfort. Mightly girls' leggings come in affordable 2-packs that make it easy to shop when you need school clothes for kids or play clothes for toddlers.\n• TIMELESS GIFT - Breathable, warm, soft, these leggings are made from super soft fabrics and skin-friendly cotton. Great for staying warm indoors and outdoors in autumn and winter, suitable for all seasons. An ideal gift for children; keeping your child warm, whether playing, running, dancing, biking, hiking, or cycling.\n\nAÇIKLAMA: Introduce your child to the world of fun and adventure with our amazing Mightly leggings! This fantastic set of kids' clothes includes two pairs of leggings made with durable, long-lasting materials that are perfect for any adventure. Our leggings are machine washable and made with 95% organic cotton and 5% spandex, making them bothComfortable and eco-friendly. Our leggings come in a classic slim fit with extra stretchy spandex, providing your child with maximumComfort and flexibility during any activity. The natural fiber design keeps these leggings lightweight, making them perfect for all seasons, whether it's winter, fall, or spring. At Mightly, we are committed to using only the highest quality, organic materials to ensure that our clothes are not onlyComfortable but also durable and long-lasting. Our leggings are made from pre-shrunk fabrics that are machine washable, ensuring that they maintain their shape and quality over time.\n\nDETAYLAR:\n- Date First Available: May 5, 2019\n- Manufacturer: Mightly",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Malzeme",
+        "iddia": "95% Cotton, 5% Spandex",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Mightly children’s clothes are certified to the Global Organic Textile Standard (GOTS).",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "made with certified organic cotton and non-toxic dyes and inks",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Renk",
+        "iddia": "Our dye process results in long-lasting color that won't irritate sensitive skin.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "Preventing holes, it makes leggings last until she outgrows them.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "Mightly girls' leggings have a no-show no-feel reinforced knee that is fused directly to the inside of the fabric.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Itch-free labels in our girls' leggings mean no complaints!",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "Flat seams on stitching ensure that the leggings look as good as they feel.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Mightly girls' leggings are made from non-irritating un-coated organic cotton better for sensitive skin.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Our natural-fiber fabrics have been pre-washed to eliminate most shrinkage",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "durable enough to handle repeated machine washing",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "Mightly children's clothing sets are made to last!",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Using premium organic cotton yarn, high quality construction and just enough stretch",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "high quality construction",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Breathable, warm, soft, these leggings are made from super soft fabrics and skin-friendly cotton.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "Our leggings come in a classic slim fit with extra stretchy spandex",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "The natural fiber design keeps these leggings lightweight, making them perfect for all seasons",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "Our leggings are made from pre-shrunk fabrics that are machine washable, ensuring that they maintain their shape and quality over time.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Dayanıklılık",
+        "iddia": "made with durable, long-lasting materials",
+        "iddia_turu": "genel"
+      }
+    ]
+  }
+}

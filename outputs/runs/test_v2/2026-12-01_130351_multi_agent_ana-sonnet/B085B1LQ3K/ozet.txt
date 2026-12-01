@@ -1,0 +1,10 @@
+ASIN:         B085B1LQ3K
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 4 | sayfa iddiası: 'Stretchy fabric for comfortable wear, and allows your move more ease'
+ana_risk:     Sayfa kumaşın esnek olduğunu ve hareket rahatlığı sağladığını vaat ediyor, ancak müşteriler kumaşın kalitesiz ve esnek olmadığını yaşıyor.
+öneriler:
+  - [Malzeme | kaldır] 'Stretchy fabric... allows your move more ease' ifadesini sayfadan kaldır; yerine kumaşın esnek olmadığını belirten bir not ekle ve kumaş bileşimini (pamuk/denim) esneme oranı bilgisiyle birlikte net yaz.
+      sayfa: 'Stretchy fabric for comfortable wear, and allows your move more ease' | müşteri: Yorum 2, 4: Kumaş kalitesiz geliyor ve esnek değil.

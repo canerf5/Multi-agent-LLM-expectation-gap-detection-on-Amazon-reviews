@@ -1,0 +1,10 @@
+ASIN:         B07CV6JRFP
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 2, 3 | sayfa iddiası: 'Material: Cork sole, synthetic leather, premium man made material durable'
+ana_risk:     Sayfa "premium man made material durable" diyerek malzemeyi üstün gösteriyor, ancak müşteriler malzemeyi ucuz, kalitesiz ve gerçekçi olmayan suni deri (pleather) görünümlü buluyor.
+öneriler:
+  - [Malzeme | değiştir] "premium" ifadesini kaldır; üst malzemenin suni deri (pleather) olduğunu açıkça yaz ve gerçek deri görünümünde olmadığını, ucuz/parlak bir suni deri görünümü olabileceğini belirt.
+      sayfa: 'premium man made material durable' | müşteri: Yorum 1, 2, 3: Malzeme ucuz görünüyor, kalitesiz bulunuyor ve beklenen gerçekçi suni deri görünümü yok; ayakkabı pleather gibi hissettiriyor.

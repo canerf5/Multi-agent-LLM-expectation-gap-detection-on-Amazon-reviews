@@ -1,0 +1,10 @@
+ASIN:         B01KGGSA5O
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 3 | sayfa iddiası: '100% Cotton'
+ana_risk:     Sayfa "100% Cotton" vaat ederken müşteriler kumaşı sert, kaba, çok kaşındırıcı ve pamuk gibi hissettirmeyen bir malzeme olarak tarif ediyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın gerçek içeriğini ve dokusunu doğrulayıp yaz; kumaşın ilk kullanımda sert olabileceğini, hassas ciltler için uygun olmayabileceğini belirt ve havada kurutma bakım notunu görünür şekilde ekle.
+      sayfa: '100% Cotton' | müşteri: Yorum 2, 3: Kumaş sert, kaba ve çok kaşındırıcı; bir müşteri pamuk olmadığını düşünüyor, hassas ciltte kullanılamıyor.

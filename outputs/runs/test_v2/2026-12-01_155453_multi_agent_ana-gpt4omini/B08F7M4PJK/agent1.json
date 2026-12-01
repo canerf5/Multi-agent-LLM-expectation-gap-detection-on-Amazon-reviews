@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "High quality rib fabric, comfy and elastic.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "made of lace stitching on the cuffs, which are very breathable",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "may differ in color from the actual product due to visual effects",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Highlighting the perfect figure, the girly sense is bursting.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

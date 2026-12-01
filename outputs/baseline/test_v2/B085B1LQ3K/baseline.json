@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "Slim Fit: This distressed skinny jeans shows your cool and fashion style, and it suit for many occasons like working, traveling, formal, school, hip hop, dating, hiking casual, party, street, vacation, shopping, outdoor activities,etc."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "MATERIAL:Denim, Cotton. High quality fabric, Soft to touch and comfortable for everyday wear"
+    }
+  ],
+  "ana_risk": "Sayfa, 'yüksek kaliteli kumaş' iddiasında bulunuyor; ancak müşteriler malzeme kalitesinden ve kokusundan şikayet ediyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slim Fit: This distressed skinny jeans shows your cool and fashion style, and it suit for many occasons like working, traveling, formal, school, hip hop, dating, hiking casual, party, street, vacation, shopping, outdoor activities,etc.",
+      "musteri_deneyimi": "Yorum 3, 5: Pantolonlar çok küçük veya büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden ölçüleri hakkında daha net bilgi ver; 'kalıp dar, bir beden büyük almanız önerilir' notu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "MATERIAL:Denim, Cotton. High quality fabric, Soft to touch and comfortable for everyday wear",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Malzeme kalitesi kötü, kokuyor ve fotoğraftaki gibi değil.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi ver; 'malzeme kalitesi düşük, bazı kullanıcılar kötü koku bildirdi' notu ekle."
+    }
+  ]
+}

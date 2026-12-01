@@ -1,0 +1,16 @@
+ASIN:         B08WX171J1
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 6, 7 | sayfa iddiası: 'Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.'
+  - Beden/Kalıp: yorum 3, 4, 5, 8 | sayfa iddiası: 'Traditional lace up closure offers a personal fit, allowing you to lace and tighten each part of the boot as needed.'
+  - Malzeme: yorum 9, 10 | sayfa iddiası: 'TPU firm ground outsole offers plenty of traction and a comfortable fit under the foot.'
+ana_risk:     Sayfa TPU tabanın ayağın altında rahat olduğunu vaat ederken müşteriler tabanın çok ince ve sert olduğunu, çivilerin ayakta hissedildiğini bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] 'durable' ifadesini kaldır; cümleyi hafiflik ve yumuşak dokunuşla sınırla ve ürünün birkaç hafta/maç kullanımda taban ayrılması ve çivi aşınması yaşanabildiğini belirten bir kullanım notu ekle.
+      sayfa: 'Synthetic Leather upper offers lightweight,durable and comfortabl fit with a soft touch on the ball.' | müşteri: Yorum 2, 6, 7: Ayakkabı birkaç hafta/maç kullanımda parçalanıyor, taban ayrılıyor, çiviler aşınıyor.
+  - [Beden/Kalıp | değiştir] Beden tablosunu düzelt; sayfaya 'kalıp büyük, burun kısmı geniş ve uzun; bir beden küçük almanız önerilir' uyarısı ekle ve bağcıkla ayarlanabilirlik vaadini bu uyarıyla birlikte ver.
+      sayfa: 'Traditional lace up closure offers a personal fit, allowing you to lace and tighten each part of the boot as needed.' | müşteri: Yorum 3, 4, 5, 8: Ayakkabı büyük geliyor, burun kısmı geniş/uzun, beden tablosu doğru değil.
+  - [Malzeme | değiştir] 'comfortable fit under the foot' ifadesini kaldır; taban kalınlığı bilgisini ekle ve tabanın ince ve sert olduğunu, çivilerin ayakta hissedilebileceğini belirten bir not yaz.
+      sayfa: 'TPU firm ground outsole offers plenty of traction and a comfortable fit under the foot.' | müşteri: Yorum 9, 10: Taban çok ince, çiviler ayaktan hissediliyor, taban sert ve rahatsız.

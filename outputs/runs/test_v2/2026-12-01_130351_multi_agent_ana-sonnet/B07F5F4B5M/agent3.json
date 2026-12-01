@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "May feel snug at first due to the memory foam; allow the insole to compress a bit and they should fit better."
+    }
+  ],
+  "ana_risk": "Sayfa başta sıkı gelse de memory foam bastıkça uyum sağlayacağını vaat ediyor, ancak müşteriler terliklerin çok dar ve küçük geldiğini, büyük numara alınsa bile ayağa sığmadığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "May feel snug at first due to the memory foam; allow the insole to compress a bit and they should fit better.",
+      "musteri_deneyimi": "Yorum 1, 2: Terlikler çok dar ve küçük geliyor; büyük numara alınsa bile ayağa sığmıyor, genişlik aşırı dar.",
+      "islem": "değiştir",
+      "duzeltme": "'Başta sıkı gelebilir, taban zamanla uyum sağlar' ifadesini kaldırıp yerine 'Kalıp dar ve küçük geliyor; geniş ayaklılar için uygun olmayabilir, büyük numara alsanız bile genişlik dar kalabilir' uyarısını yaz."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "100% Mesh/Thermoplastic Polyurethane"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabının malzeme kalitesi hakkında somut bilgiler veriyor ancak müşteriler destek sağlamadığını belirtiyor; beden kalıbı hakkında ise bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Mesh/Thermoplastic Polyurethane",
+      "musteri_deneyimi": "Yorum 1, 4: Destek sağlamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Destek sağlamadığına dair uyarı ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Ayakkabılar dar geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbı hakkında bilgi ekleyin; 'Dar kalıp, bir beden büyük almanız önerilir'."
+    }
+  ]
+}

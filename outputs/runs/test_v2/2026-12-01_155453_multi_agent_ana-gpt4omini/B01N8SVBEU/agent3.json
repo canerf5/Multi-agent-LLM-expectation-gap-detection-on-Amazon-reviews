@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Skinny-slim fit, mid-rise, tapered leg"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, skinny-slim fit iddiasında bulunuyor ancak müşteriler pantolonların büyük geldiğini ve bacaklarına oturmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Skinny-slim fit, mid-rise, tapered leg",
+      "musteri_deneyimi": "Yorum 2, 3: Pantolonlar büyük geliyor ve bacaklarıma oturmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerini gözden geçirerek daha doğru bir beden tablosu ekleyin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4, 5: Ürün fotoğraftaki gibi değil.",
+      "islem": "ekle",
+      "duzeltme": "Ürün görsellerinin gerçek ürünü yansıtması için güncellenmesi gerektiğini belirtin."
+    }
+  ]
+}

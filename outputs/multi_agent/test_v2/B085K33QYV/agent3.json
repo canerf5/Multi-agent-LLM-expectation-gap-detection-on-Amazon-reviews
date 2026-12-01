@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ayakkabıların beden ve kalıp özellikleri hakkında bilgi vermiyor; müşteriler ise ayakkabıların büyük, dar ve yanlış numara geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ayakkabılar büyük kesilmiş, dar geliyor ve yanlış numara gönderilmiş.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına beden ve kalıp hakkında daha net bilgi ekleyin; 'Beden kesimi standarttır, bir beden büyük veya küçük almanız önerilir' gibi bir not ekleyin."
+    }
+  ]
+}

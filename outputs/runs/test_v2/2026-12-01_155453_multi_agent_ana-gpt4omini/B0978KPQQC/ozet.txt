@@ -1,0 +1,10 @@
+ASIN:         B0978KPQQC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Womens Satin Dresses Size is different from the normal size, Please refer our size information.'
+ana_risk:     Sayfa, beden kalıbının normalden farklı olduğunu belirtmesine rağmen, bazı müşteriler ürünün çok küçük geldiğini ifade ediyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin normalden farklı olduğu bilgisi daha net bir şekilde vurgulanmalı; 'Bir beden büyük almanız önerilir' notu eklenmeli.
+      sayfa: 'Womens Satin Dresses Size is different from the normal size, Please refer our size information.' | müşteri: Yorum 2, 3: Çok küçük geldi

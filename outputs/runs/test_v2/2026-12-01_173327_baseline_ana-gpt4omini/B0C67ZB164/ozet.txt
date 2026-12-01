@@ -1,0 +1,13 @@
+ASIN:         B0C67ZB164
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 7, 8, 9, 10, 14 | sayfa iddiası: "the secret may be out, but thanks to our hidden, shaping panel, you're all in."
+  - Kalite: yorum 1, 5, 12, 15 | sayfa iddiası: 'Lee has been making quality, dependable denim.'
+ana_risk:     Sayfa, ürünün kalitesini ve doğru bedeni vaat ediyor; ancak müşteriler, ürünlerin kalitesiz olduğunu ve bedenlerin yanlış olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında bedenlerin doğru ölçülerinin belirtildiğinden emin olun.
+      sayfa: "the secret may be out, but thanks to our hidden, shaping panel, you're all in." | müşteri: Yorum 2, 7, 8, 9, 10, 14: Bedenler yanlış, kalıp uyumsuz.
+  - [Kalite | değiştir] Kalite kontrol süreçlerinin iyileştirildiğine dair bilgi ekleyin.
+      sayfa: 'Lee has been making quality, dependable denim.' | müşteri: Yorum 1, 5, 12, 15: Ürün kalitesi düşük, kötü koku var.

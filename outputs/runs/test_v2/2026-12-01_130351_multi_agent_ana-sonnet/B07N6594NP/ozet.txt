@@ -1,0 +1,10 @@
+ASIN:         B07N6594NP
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık/form koruma konusunda bilgi yok; müşteriler terliğin kısa süre kullanımdan sonra esnediğini, genişlediğini ve ayakta durmadığını yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Ürün açıklamasına uyarı notu ekle: 'Örgü kumaş kısa süre kullanımdan sonra esneyip genişleyebilir, form koruması sınırlı olabilir.' Ayrıca örgü kumaşın esneme/form koruma özelliği hakkında bilgi ver.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4: Terlik kısa süre kullanımdan sonra esniyor, genişliyor ve ayakta durmuyor.

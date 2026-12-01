@@ -1,0 +1,13 @@
+ASIN:         B0BNH6H664
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18)'
+  - Malzeme: yorum 4, 5 | sayfa iddiası: 'Full Polyester'
+ana_risk:     Sayfada 'US SIZE' bilgisi var, ancak müşteriler ürünün çok küçük geldiğini belirtiyor; kumaş kalitesi de iddia edilen 'Full Polyester' ile çelişiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin yanı sıra, 'Bir beden büyük almanız önerilir' notunu ekleyin.
+      sayfa: 'US SIZE, Small=(US 4-6), Medium=(US 8-10), Large=(US 12-14), X-Large=(US 16-18)' | müşteri: Yorum 1, 2, 3: Çok küçük geldi
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi ile ilgili şikayetler bulunmaktadır' ifadesini ekleyin.
+      sayfa: 'Full Polyester' | müşteri: Yorum 4, 5: Kumaş kalitesi kötü

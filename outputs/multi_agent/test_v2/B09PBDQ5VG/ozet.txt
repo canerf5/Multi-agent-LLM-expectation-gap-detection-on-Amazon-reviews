@@ -1,0 +1,10 @@
+ASIN:         B09PBDQ5VG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5 | sayfa iddiası: 'Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.'
+ana_risk:     Sayfa, uzun torso mayo ile kusurları gizleyip mükemmel bir siluet oluşturduğunu iddia ediyor; ancak müşteriler mayo bedeninin çok küçük veya çok büyük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden seçiminde dikkat edilmesi gerektiğini belirten bir not ekleyin.
+      sayfa: 'Long torso bathing suits create a slimming silhouette, hiding all flaws still contours your curves perfectly.' | müşteri: Yorum 1, 2, 4, 5: Çok küçük veya çok büyük geliyor.

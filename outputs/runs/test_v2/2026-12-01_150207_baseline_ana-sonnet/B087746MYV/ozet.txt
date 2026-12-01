@@ -1,0 +1,19 @@
+ASIN:         B087746MYV
+gap_var:      Evet
+gap_tipleri:  Görsel, Renk, Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Görsel: yorum 1, 2, 11, 14 | sayfa iddiası: 'bilgi yok'
+  - Renk: yorum 3, 4, 7, 8 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 9, 10 | sayfa iddiası: 'S: Length 67cm/26.38"; Bust 94cm/37.01"; Waist 92cm/36.22" M: Length 68cm/26.77"; Bust 98cm/38.58"; Waist 96cm/37.80" L: Length 69cm/27.17"; Bust 102cm/40.16"; Waist 100cm/39.37" XL: Length 70cm/27.56"; Bust 106cm/41.73"; Waist 104cm/40.94"'
+  - Malzeme: yorum 12, 13 | sayfa iddiası: "Material :Cotton Blend,It's comfortable to wear."
+ana_risk:     Sayfadaki beden tablosu bir ölçü vaadi verirken müşteriler tişörtün normal bedenine göre küçük geldiğini söylüyor; ayrıca sayfada renk ve görünüm hakkında bilgi yok ve müşteriler düz royal mavi ile melanj olmayan, sert bir tişört aldıklarını belirtiyor.
+öneriler:
+  - [Görsel | ekle] Ürün görsellerini gerçek ürünü yansıtacak şekilde değiştir ve açıklamaya kumaşın düz renk olduğunu, melanj/heather doku olmadığını ve kesimin kutu/bol olduğunu yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 11, 14: Fotoğrafta melanj dokulu, yumuşak ve kadın kesimli görünen tişört düz, dokusuz ve kutu gibi geliyor.
+  - [Renk | ekle] Her renk seçeneğinin adını ekle (ör. royal mavi) ve mavi seçeneğin gerçek renkli fotoğrafını koy; mavinin parlak royal mavi olduğunu belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 7, 8: Mavi renk fotoğraftaki koyu bebek mavisi/gri mavi yerine parlak royal/elektrik mavisi geliyor.
+  - [Beden/Kalıp | değiştir] Beden tablosuna 'kalıp küçük gelebilir; bir beden büyük almanız önerilir' uyarısını ekle.
+      sayfa: 'S: Length 67cm/26.38"; Bust 94cm/37.01"; Waist 92cm/36.22" M: Length 68cm/26.77"; Bust 98cm/38.58"; Waist 96cm/37.80" L: Length 69cm/27.17"; Bust 102cm/40.16"; Waist 100cm/39.37" XL: Length 70cm/27.56"; Bust 106cm/41.73"; Waist 104cm/40.94"' | müşteri: Yorum 9, 10: Ürün bedene göre küçük geliyor, normal beden çok dar oluyor.
+  - [Malzeme | değiştir] 'It's comfortable to wear' ifadesini kaldır; kumaşın kalın ve sert hissettiğini belirt, pamuk karışım oranı ve kumaş kalınlığı bilgisini ekle.
+      sayfa: "Material :Cotton Blend,It's comfortable to wear." | müşteri: Yorum 12, 13: Kumaş çok sert ve beklenen yumuşak kumaş gibi değil.

@@ -1,0 +1,66 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "Runs smaller: Half sizes order up"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7,
+        8,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        10,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Runs smaller: Half sizes order up' iddiasında bulunuyor, ancak birçok müşteri yanlış beden gönderildiğini ve kalıbın büyük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Runs smaller: Half sizes order up",
+      "musteri_deneyimi": "Yorum 2, 4, 11, 14: Bedenler uyumsuz, büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin büyük geldiğine dair uyarı ekleyin; 'Bedenler normalden büyük, bir beden küçük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 7, 8, 12, 15: Ürün kalitesi düşük, ucuz görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün malzemesi hakkında bilgi ekleyin; 'Ürün kalitesi hakkında daha fazla bilgi verin.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 10, 12, 13: Kalite sorunları var, dayanıklılığı düşük.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında bilgi ekleyin; 'Ürün kalitesi ve dayanıklılığı hakkında daha fazla bilgi verin.'"
+    }
+  ]
+}

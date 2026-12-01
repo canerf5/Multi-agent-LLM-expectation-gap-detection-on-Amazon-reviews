@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: Cotton + Polyester, wear soft, breathe freely and durable, casual plaid shirts for women",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Note: We have improved our material and size, if you have have big chest, size up would be better",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "The collar and striped design on each unit are random",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Lightweight, breathable fabric comfortable relaxed fit, this womens tops prefect for your jean, legging or skirt",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "The classic ladies shirts featuring a casual style, 3/4 sleeve, v-neck.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "The basic blouses is super suitable for spring, fall, around the year or date, daily life, work, office, vacation, shopping",
+      "iddia_turu": "genel"
+    }
+  ]
+}

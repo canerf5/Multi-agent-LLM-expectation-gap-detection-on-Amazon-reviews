@@ -1,0 +1,16 @@
+ASIN:         B002OHE4D6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 8, 9, 10 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 2, 7, 14 | sayfa iddiası: 'Burnished full grain leather uppers'
+  - Dayanıklılık: yorum 6, 11, 12, 13, 15 | sayfa iddiası: 'Lightweight, durable rubber outsole'
+ana_risk:     Sayfa dayanıklı kauçuk taban vaat ederken müşteriler kısa sürede deri çatlaması, dikiş sökülmesi ve tabanın kopması veya ufalanmasını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden tablosunun yanına kalıp uyarısı ekle: 'Kalıp büyük; normal numaranızdan bir beden veya yarım beden küçük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5, 8, 9, 10: Ayakkabı numaraya göre bir beden veya yarım beden büyük geliyor, topuk çıkarıyor.
+  - [Malzeme | değiştir] Deri ve iç taban açıklamasını gerçeğe uygun yaz: derinin sert olabileceğini, ilk kullanımda ayağa alışma süresi gerektiğini ve iç tabanın sert olabileceğini belirt; deri kalınlığı bilgisini ekle.
+      sayfa: 'Burnished full grain leather uppers' | müşteri: Yorum 1, 2, 7, 14: Deri sert ve ince, iç taban rahatsız edici, ağrı ve baskı noktası yapıyor.
+  - [Dayanıklılık | kaldır] 'durable' ifadesini sayfadan kaldır ve taban malzemesini kısa bir kullanım ve bakım notuyla yaz.
+      sayfa: 'Lightweight, durable rubber outsole' | müşteri: Yorum 6, 11, 12, 13, 15: Kısa sürede deri çatlıyor, dikişler sökülüyor, taban kopuyor veya ufalanıyor, iç taban jeli akıyor.

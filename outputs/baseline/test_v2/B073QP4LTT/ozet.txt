@@ -1,0 +1,13 @@
+ASIN:         B073QP4LTT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 5, 10, 15 | sayfa iddiası: "CAPRI COMFORT: The joy of capris come from care-free strolls along the beach, ankle deep, or even from summertime strolls barefoot in the park. With a great mid-rise fit, and hint of give, you'll love these comfortable everyday favorites."
+  - Kalite: yorum 6, 9, 11, 12 | sayfa iddiası: 'BUILT TO LAST: Columbia’s attention to detail is what sets our apparel apart from others. We use only the highest quality materials, expert craftsmanship, and durable stitching.'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri bu ürünün dar ve rahatsız olduğunu belirtiyor; kalite iddiası da çelişiyor çünkü bazı kullanıcılar dikişlerin ilk kullanımda açıldığını ve malzemenin kalitesiz olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında kalıp hakkında 'dar kalıp; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: "CAPRI COMFORT: The joy of capris come from care-free strolls along the beach, ankle deep, or even from summertime strolls barefoot in the park. With a great mid-rise fit, and hint of give, you'll love these comfortable everyday favorites." | müşteri: Yorum 1, 3, 5, 10, 15: Ürün kalıbı dar ve rahatsız; birçok müşteri bedenin küçük geldiğini belirtiyor.
+  - [Kalite | değiştir] Kalite ile ilgili iddiayı gözden geçirin ve 'ilk kullanımda dikişlerin açılma riski var' uyarısını ekleyin.
+      sayfa: 'BUILT TO LAST: Columbia’s attention to detail is what sets our apparel apart from others. We use only the highest quality materials, expert craftsmanship, and durable stitching.' | müşteri: Yorum 6, 9, 11, 12: Ürün kalitesiz; dikişler ilk kullanımda açılıyor ve malzeme ince.

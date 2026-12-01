@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "featuring leather and herringbone knit detail",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Lightweight durable construction Enhances wearability",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "make a statement with this wingtip lace up boot featuring herringbone knit detail",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Flexible rubber outsole for every day wear",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fit tip - If in between two sizes go for larger size",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "fully cushioned memory foam footbed is perfect for all day wear",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Stacy Adams and men who know style have been a perfect fit for over 100 years",
+      "iddia_turu": "genel"
+    }
+  ]
+}

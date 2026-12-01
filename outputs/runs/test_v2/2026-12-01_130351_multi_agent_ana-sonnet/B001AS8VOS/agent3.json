@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "A use-extending Goodyear welt construction"
+    }
+  ],
+  "ana_risk": "Sayfa 'A use-extending Goodyear welt construction' ile uzun kullanım vaat ederken müşteriler bağcık kancalarının/metal gözlüklerin kısa sürede koptuğunu veya deriden çıktığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "A use-extending Goodyear welt construction",
+      "musteri_deneyimi": "Yorum 1, 4: Bağcık kancaları/metal gözlükler kısa sürede koptu veya deriden çıktı.",
+      "islem": "değiştir",
+      "duzeltme": "Goodyear welt ifadesinin yalnızca tabanın bağlantı yapısını kapsadığını belirt; 'uzun ömürlü' izlenimi veren ifadeyi kaldır ve bağcık kancaları/metal gözlüklerin aşınabileceğine dair kullanım ve bakım uyarısı ekle."
+    }
+  ]
+}

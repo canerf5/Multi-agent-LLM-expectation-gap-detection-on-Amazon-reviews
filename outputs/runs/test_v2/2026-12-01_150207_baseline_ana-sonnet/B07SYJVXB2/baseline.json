@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler normal bedenlerini ve bir üst bedeni aldıklarında bile ayakkabıların küçük geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Normal beden ve bir üst beden alındığında bile ürün küçük geldi; beden tablosu ve kalıp bilgisi yok.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: kalıp dar/küçük geliyor, normal bedeninizden bir beden büyük almanız önerilir; ayrıca beden tablosu ekle."
+    }
+  ]
+}

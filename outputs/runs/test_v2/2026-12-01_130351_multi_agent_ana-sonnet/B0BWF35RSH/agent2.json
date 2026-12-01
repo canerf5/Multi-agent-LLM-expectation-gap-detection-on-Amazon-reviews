@@ -1,0 +1,94 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkamadan sonra dikişler kırışıyor/büzülüyor, dikiş yerleri söküldü veya koltuk altında delik oluştu (birkaç yıkamada bozulma)",
+      "yorum_numaralari": [
+        1,
+        5,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Yıkamadan sonra çekiyor, birkaç beden küçülüyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Renk",
+      "ozet": "Limon yeşili/mavi sipariş edildi, açık mavi geldi (yanlış renk)",
+      "yorum_numaralari": [
+        7,
+        11,
+        13,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ürün 'beefy/heavyweight' denmesine rağmen ince ve hafif kumaşlı; kalın değil",
+      "yorum_numaralari": [
+        4,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Gelen ürün sayfada gösterilen orijinal Hanes Beefy-T değil; etiketi farklı, sahte/farklı model (etiketsiz damga yerine büyük etiket)",
+      "yorum_numaralari": [
+        3,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden çok küçük geldi",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş sert/katı",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "İade ücretsiz değil, iade kargo masrafı alıcıya ait ve ürün bedelinden fazla",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ürün ucuz yapılmış hissi veriyor",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

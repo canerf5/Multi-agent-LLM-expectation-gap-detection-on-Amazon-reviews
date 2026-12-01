@@ -1,0 +1,10 @@
+ASIN:         B07TQ6FSJW
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler bağcık deliklerinin kısa sürede (yaklaşık 5 kullanımda) yırtıldığını veya koptuğunu yaşıyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya bağcık delikleri ve bağcık bölgesinin dayanıklılığıyla ilgili uyarı ekle: bağcık delik bölgesi yoğun kullanımda kısa sürede yırtılabilir, bağcıkları aşırı sıkmamaya dikkat edilmesi gerektiği notu düşülsün; bu bölgenin yapıldığı malzeme bilgisi de eklensin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Bağcık delikleri/bağcık tutan kısımlar kısa sürede yırtıldı veya koptu (yaklaşık 5 kullanımda, ilk gün).

@@ -1,0 +1,13 @@
+ASIN:         B00E1YJ656
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 6, 8, 10 | sayfa iddiası: 'bilgi yok'
+  - Renk: yorum 9, 13 | sayfa iddiası: 'Work boot in distressed leather featuring deep leg opening, rounded toe, and dual pull-on loops'
+ana_risk:     Sayfada beden/kalıp uyarısı yokken müşteriler topuğun gevşek ve botun fazla uzun/geniş olduğunu, ayrıca ayakkabıların farklı renklerde ve fotoğraftaki açık taba yerine koyu kahve geldiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp notu ekle: bot uzun ve topuk kısmı geniş geliyor, yarım beden küçük almanız önerilir; beden/genişlik tablosunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6, 8, 10: Bot fazla uzun, topuk kısmı çok gevşek (ayak çıkıyor), üst kısım geniş; yarım beden küçük alınmış.
+  - [Renk | değiştir] Renk adını (koyu kahve) açıkça yaz, gerçek ürün rengini yansıtan fotoğraf kullan ve distressed deri nedeniyle iki botta ton farkı olabileceğini belirt.
+      sayfa: 'Work boot in distressed leather featuring deep leg opening, rounded toe, and dual pull-on loops' | müşteri: Yorum 9, 13: Çift ayakkabı farklı renklerde geldi; ürün fotoğraftaki açık tabadan farklı, koyu kahve.

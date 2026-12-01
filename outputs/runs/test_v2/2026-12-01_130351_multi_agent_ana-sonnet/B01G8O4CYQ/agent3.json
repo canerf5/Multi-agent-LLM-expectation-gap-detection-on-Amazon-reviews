@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "Short kimono satin robe with a length extending just over the hips, perfect for sleepwear and loungewear"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "The short floral peacock kimono robe is made out of soft fabric, lightweight, smooth and comfortable"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa robun boyunun kalçanın hemen üstüne uzandığını vaat ederken müşteriler robun çok kısa olduğunu, kalçayı örtmediğini ve bir beden küçük geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Short kimono satin robe with a length extending just over the hips, perfect for sleepwear and loungewear",
+      "musteri_deneyimi": "Yorum 1, 4, 6, 8: Robe çok kısa, kalçayı/arkayı örtmüyor ve bir beden küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Kalçanın hemen üstüne uzanan boy' ifadesini kaldırıp 'Robe kısa kesimdir, kalçayı tam örtmeyebilir; kalıp küçük, bir beden büyük almanız önerilir' yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "The short floral peacock kimono robe is made out of soft fabric, lightweight, smooth and comfortable",
+      "musteri_deneyimi": "Yorum 3, 9, 10: Kumaş ince, parlak ve ucuz görünümlü; ciltte rahatsızlık veriyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Soft, smooth and comfortable' ifadesini kaldırıp kumaşın ince ve parlak saten yapıda olduğunu yaz; kumaş kalınlığı ve içerik bilgisini ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 7: Birkaç hafta içinde dikişler sökülüyor, ön dikişten yırtılıyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kullanım notu ekle: ince saten kumaşta dikişler birkaç haftalık kullanımda sökülebilir, ön dikiş kuşakla zorlanmamalı ve dikkatli giyilmelidir."
+    }
+  ]
+}

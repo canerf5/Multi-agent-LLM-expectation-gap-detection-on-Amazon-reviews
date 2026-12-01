@@ -1,0 +1,16 @@
+ASIN:         B093PM61GR
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 7, 9 | sayfa iddiası: 'Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).'
+  - Malzeme: yorum 1, 12, 14 | sayfa iddiası: 'This mini dress is made of high-quality comfortable polyester fiber and polyurethane fiber fabric.'
+  - Kalite: yorum 2, 3, 10, 11, 13, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında belirtilen beden ve malzeme bilgileri, müşterilerin deneyimleriyle çelişiyor; birçok müşteri bedenin küçük olduğunu ve kumaşın kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının dar olduğu ve küçük geldiği bilgisi eklenmeli.
+      sayfa: 'Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).' | müşteri: Yorum 6, 7, 9: Beden küçük, kalıp dar.
+  - [Malzeme | değiştir] Kumaşın kalitesiz olduğu ve nefes almadığı bilgisi eklenmeli.
+      sayfa: 'This mini dress is made of high-quality comfortable polyester fiber and polyurethane fiber fabric.' | müşteri: Yorum 1, 12, 14: Kumaş kalitesiz, sert ve nefes almıyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi eklenmeli; 'kalite sorunları yaşanabilir' uyarısı yapılmalı.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 10, 11, 13, 15: Ürün kalitesi düşük, dikişler kötü, görünüm ucuz.

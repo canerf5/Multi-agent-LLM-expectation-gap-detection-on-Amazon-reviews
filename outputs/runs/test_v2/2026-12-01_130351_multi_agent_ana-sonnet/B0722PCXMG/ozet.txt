@@ -1,0 +1,16 @@
+ASIN:         B0722PCXMG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 7, 9, 11 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.'
+  - Dayanıklılık: yorum 6, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "high quality Chevy Corvette graphics embellished" vaat ederken müşteriler logoların ince serigrafi baskı veya ucuz transfer gibi durduğunu, ürünün küçük geldiğini ve kol dikişi ile fermuarın kısa sürede söküldüğünü yaşıyor; sayfada beden ve dayanıklılık konusunda bilgi yok.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden bölümüne kalıp uyarısı ekle: "Kalıp dardır; en az bir beden büyük almanız önerilir."
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 7, 9, 11: Ürün beklenenden çok küçük geliyor, en az bir beden büyük alınmalı (XL'nin M gibi olması).
+  - [Malzeme | değiştir] "high quality graphics embellished" ifadesini kaldırıp logo tekniğini açıkça yaz (ör. baskı/transfer olduğunu, nakış olmadığını belirt).
+      sayfa: 'Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.' | müşteri: Yorum 2, 3: Logolar ince serigrafi baskı veya ucuz aplike/ütü transferi gibi; nakış değil, kalın değil.
+  - [Dayanıklılık | ekle] Sayfaya fermuar ve kol dikişi yapısı ile kullanım/bakım sınırları hakkında bilgi ekle; müşterilerin birkaç kullanımda kol dikişi söküldüğü ve fermuarın alttan ayrıldığı deneyimini göz önünde tutan bir bakım uyarısı yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 8: Birkaç kullanımdan sonra kol dikişleri söküldü, fermuar alttan ayrıldı.

@@ -1,0 +1,13 @@
+ASIN:         B007H52DW4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 11 | sayfa iddiası: 'sizes a, b, c, d'
+  - Dayanıklılık: yorum 4, 10, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'a, b, c, d' bedenleri olduğunu belirtirken, müşteriler bu bedenlerin uyum sağlamadığını ve yapışkanlığın düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden uyumu hakkında daha net bilgi ver; 'Bedenler standart ölçülerde, ancak bazı kullanıcılar için uyum sorunları yaşanabilir.'
+      sayfa: 'sizes a, b, c, d' | müşteri: Yorum 1, 3, 11: Beden uyumu sorunlu; küçük veya büyük geliyor.
+  - [Dayanıklılık | ekle] Yapışkanlık dayanıklılığı hakkında bilgi ekle; 'Ürün, hareketli aktivitelerde yeterli yapışkanlık sunmayabilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 10, 15: Yapışkanlık dayanıklılığı düşük; hareketle kayıyor.

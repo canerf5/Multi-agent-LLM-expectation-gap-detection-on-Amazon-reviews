@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "53% Cotton, 39% Nylon, 8% Spandex.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Regular inseam length is 32\" / Short inseam length is 29\".",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "These pants feature a barely slim-fit bootcut leg, Real/Functional slant front pockets, faux back pockets, front and back belt loops.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Our pants with classic high quality super stretch twill blend fabric that resists stains fading & wrinkles, soft handle, anti-crease and very easy to take care.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

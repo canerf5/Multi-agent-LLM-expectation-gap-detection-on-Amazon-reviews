@@ -1,0 +1,49 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        7,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "Sophistication with down-to-earth appeal mean that these shoes are made to be lived in."
+    }
+  ],
+  "ana_risk": "Sayfada burun kısmı ve genel kalıbın darlığı konusunda bilgi yokken müşteriler botun ayağı sıktığını söylüyor; ayrıca sayfa \"Sophistication with down-to-earth appeal mean that these shoes are made to be lived in.\" derken müşteriler tabanın ayrıldığını ve topuk kaplamasının çabuk aşındığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 6, 8, 10, 12, 15: Burun kısmı ve genel olarak dar geliyor, ayağı sıkıyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden bölümüne kalıp uyarısı ekle: \"Kalıp, özellikle burun kısmında dardır; ayağı sıkabilir. Geniş ayaklar için bir beden büyük alınması önerilir.\""
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Sophistication with down-to-earth appeal mean that these shoes are made to be lived in.",
+      "musteri_deneyimi": "Yorum 4, 7, 11, 14: Taban ayrılıyor/yarılıyor, topuk kaplaması çabuk çiziliyor ve aşınıyor, ürün kısa sürede yıpranıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"made to be lived in\" ifadesini kaldır; yerine taban ve topuk kaplamasının kullanımla çabuk çizilebileceği ve aşınabileceği, günlük yoğun kullanıma uygun olmayabileceği notunu yaz."
+    }
+  ]
+}

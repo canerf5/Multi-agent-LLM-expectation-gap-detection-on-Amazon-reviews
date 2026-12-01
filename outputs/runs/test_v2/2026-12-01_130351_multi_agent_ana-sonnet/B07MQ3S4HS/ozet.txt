@@ -1,0 +1,10 @@
+ASIN:         B07MQ3S4HS
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 3 | sayfa iddiası: 'Material: Polyester. Soft hand-feel, moderate thickness, neither too thick nor too thin.'
+ana_risk:     Sayfa orta kalınlıkta, çok kalın veya ince olmayan polyester kumaş vaat ederken müşteriler ceplerin ceket kumaşı gibi kalın ve hantal olduğunu söylüyor.
+öneriler:
+  - [Malzeme | değiştir] "Moderate thickness, neither too thick nor too thin" ifadesini kaldırıp yerine cep bölgesinin ceket kumaşı gibi kalın ve hantal olabileceği uyarısını yaz; cep kumaşının kalınlığını ayrıca belirt.
+      sayfa: 'Material: Polyester. Soft hand-feel, moderate thickness, neither too thick nor too thin.' | müşteri: Yorum 1, 3: Cepler ceket kumaşı gibi kalın ve hantal; rahatsız edici ve kötü görünüyor.

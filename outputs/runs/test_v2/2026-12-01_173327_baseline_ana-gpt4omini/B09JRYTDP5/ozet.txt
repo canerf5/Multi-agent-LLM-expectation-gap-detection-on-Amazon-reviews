@@ -1,0 +1,13 @@
+ASIN:         B09JRYTDP5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'Adjustable Hook and loop closure for a secure fit and easy on/off,to keep your little one safe, no matter at home or outdoor.'
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'We would rather it be lighter than a feather.'
+ana_risk:     Sayfa, ayakkabıların güvenli oturuş ve kalitesi hakkında iddialarda bulunuyor; ancak müşteriler strapların kısa olduğunu ve kalitenin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Strap uzunluğu ve kalıp hakkında daha net bilgi ver; 'Küçük kalıp, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'Adjustable Hook and loop closure for a secure fit and easy on/off,to keep your little one safe, no matter at home or outdoor.' | müşteri: Yorum 3, 4: Strap çok kısa, kalıp küçük geliyor.
+  - [Kalite | değiştir] Kalite hakkında daha net bilgi ver; 'Ürün kalitesi ile ilgili dikkatli olunması önerilir' notu ekle.
+      sayfa: 'We would rather it be lighter than a feather.' | müşteri: Yorum 1, 2: Kalite düşük, malzeme ucuz görünüyor.

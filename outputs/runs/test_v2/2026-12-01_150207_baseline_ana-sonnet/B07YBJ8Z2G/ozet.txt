@@ -1,0 +1,13 @@
+ASIN:         B07YBJ8Z2G
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 6 | sayfa iddiası: 'Loose fitted for a comfortable and unrestricted fit'
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "Loose fitted for a comfortable and unrestricted fit" diyerek bol kalıp vaat ederken müşteriler ürünün belirtilen bedenden belirgin şekilde küçük ve dar geldiğini söylüyor; ayrıca kalite konusunda sayfada bilgi yok ve müşteriler zayıf dikiş/işçilikten şikayetçi.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Loose fitted" ifadesini kaldırıp yerine "Kalıp küçük gelebilir; bir beden büyük almanız önerilir" uyarısı yazın ve beden tablosunu bu uyarıyla birlikte öne çıkarın.
+      sayfa: 'Loose fitted for a comfortable and unrestricted fit' | müşteri: Yorum 4, 6: Ürün küçük geliyor; etiketteki bedene göre dar, bir veya daha fazla beden büyük alınmalı.
+  - [Kalite | ekle] Etek ucu bitirme yöntemini (overlok, kıvrım yok) ve dikiş detaylarını açıklamaya ekleyin; etek kenarının kıvrılabileceği notunu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Dikişler kötü, etek kenarı sadece overlokla bitirilmiş ve ütülemeye rağmen kıvrılıyor; genel kalite düşük bulunuyor.

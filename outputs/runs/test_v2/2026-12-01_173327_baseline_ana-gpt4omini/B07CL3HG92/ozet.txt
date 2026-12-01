@@ -1,0 +1,13 @@
+ASIN:         B07CL3HG92
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 8 | sayfa iddiası: 'If your feet is wider than normal, please choose one size up'
+  - Kalite: yorum 1, 2, 6, 7 | sayfa iddiası: 'HIGH QUALITY: The soles of these slippers are very wear-resistant and have a certain antiskid effect. There won’t be fur shedding in this slippers'
+ana_risk:     Beden ve kalite ile ilgili iddialar var, ancak müşteriler ürünün kalitesiz olduğunu ve bedenin küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir'.
+      sayfa: 'If your feet is wider than normal, please choose one size up' | müşteri: Yorum 5, 8: Beden küçük geliyor
+  - [Kalite | değiştir] Kalite iddiasını gözden geçirin ve ürünün kalitesiz olduğunu belirten yorumları dikkate alarak daha gerçekçi bir ifade kullanın.
+      sayfa: 'HIGH QUALITY: The soles of these slippers are very wear-resistant and have a certain antiskid effect. There won’t be fur shedding in this slippers' | müşteri: Yorum 1, 2, 6, 7: Kalite düşük, ürün hasarlı veya kötü yapım

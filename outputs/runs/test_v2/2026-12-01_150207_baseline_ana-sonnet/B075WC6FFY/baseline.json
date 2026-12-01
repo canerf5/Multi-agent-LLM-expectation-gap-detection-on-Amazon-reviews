@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        6,
+        15,
+        1
+      ],
+      "sayfa_iddiasi": "Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        8,
+        9,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "Easy wearing:front bandage and button, very convenient, suitable for most people wearing"
+    }
+  ],
+  "ana_risk": "Sayfa 'Length: (150cm) (from top of the hood)' ve 'Easy wearing:front bandage and button, very convenient' diye vaat ederken müşteriler pelerinin beklenenden çok kısa geldiğini ve düğme ilikinin dikilerek kapatılmış geldiği için düğmenin ilikleneMediğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size: one size. Bust:(120cm); Length: (150cm) (from top of the hood). Suitable for size S, M, L",
+      "musteri_deneyimi": "Yorum 1, 2, 6: Pelerin beklenenden kısa, 1.65 m boyunda biri için diz boyu ve 3-4 inç kısa; Yorum 15: model çok küçük yapılı, büyük bedende kötü duruyor; Yorum 2, 4: boyun ve çevre dar.",
+      "islem": "değiştir",
+      "duzeltme": "Uzunluk ifadesini gerçek ölçüye göre düzelt; yorumlara göre 5'5\" boyundaki birinde diz boyu kaldığını, boyun ve omuz çevresinin dar olabileceğini ve büyük bedenlerde uymayabileceğini belirten kalıp notu ekle; modelin boy ve kilosunu yaz.Ürün fotoğrafında uzunluk ve kalıp gerçek ölçüyü yansıtsın.Çevre ölçüsünü de açıkça belirt."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Easy wearing:front bandage and button, very convenient, suitable for most people wearing",
+      "musteri_deneyimi": "Yorum 4, 8, 9, 11, 14: Düğme ilikleri dikilerek kapalı geliyor, düğme ilikleneMiyor; Yorum 9, 10: düğmeler zor tutunuyor veya koptu.",
+      "islem": "değiştir",
+      "duzeltme": "'very convenient' ifadesini kaldır veya değiştir; düğme ilikinin bazı ürünlerde kapalı gelebileceğini ve kullanmadan önce açılması gerektiğini belirten bir not ekle."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B09RRWYLYW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'Relaxed/Generous fit means this is as comfortable as it gets'
+  - Malzeme: yorum 2 | sayfa iddiası: '100% Mulberry Silk (19mm thickness)'
+ana_risk:     Relaxed/Generous fit iddiası var, ancak müşteriler beden ölçüsünün küçük geldiğini belirtiyor; ayrıca 100% Mulberry Silk iddiası var ama kumaş kalitesi beklenenden düşük bulunmuş.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüsü hakkında daha net bilgi verin; 'Beden ölçüsü küçük geldi' uyarısını ekleyin.
+      sayfa: 'Relaxed/Generous fit means this is as comfortable as it gets' | müşteri: Yorum 1: Beden ölçüsü küçük geldi.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi beklenenden düşük' uyarısını ekleyin.
+      sayfa: '100% Mulberry Silk (19mm thickness)' | müşteri: Yorum 2: Kumaş kalitesi beklenenden düşük.

@@ -1,0 +1,13 @@
+ASIN:         B07ZJTW1Q8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4 | sayfa iddiası: 'M - Chest : 40 / Shoulder : 17 / Sleeve : 24.5 / Length : 32.5'
+  - Dayanıklılık: yorum 6, 7 | sayfa iddiası: 'MACHINE WASH COLD WITH LIKE COLORS. DO NOT BLEACH. TUMBLE DRY LOW. DO NOT IRON.'
+ana_risk:     Sayfa M beden için Sleeve : 24.5 gibi ölçüler veriyor, ancak müşteriler kolların kısa ve ürünün beklenenden küçük geldiğini, kısa sürede dikişlerin söküldüğünü ve parçaların koptuğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ölçü tablosunun yanına 'Kollar kısa gelebilir, ürün küçük bir kalıba sahiptir; kol boyu önemliyse bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'M - Chest : 40 / Shoulder : 17 / Sleeve : 24.5 / Length : 32.5' | müşteri: Yorum 2, 3, 4: Kollar kısa geliyor, ürün beklenenden kısa ve küçük.
+  - [Dayanıklılık | değiştir] Bakım talimatının yanına 'Yıkamada dikişlerin sökülmesi ve fermuar halkalarının çıkması yönünde kullanıcı geri bildirimi vardır; hassas yıkayın' uyarısını ekle.
+      sayfa: 'MACHINE WASH COLD WITH LIKE COLORS. DO NOT BLEACH. TUMBLE DRY LOW. DO NOT IRON.' | müşteri: Yorum 6, 7: Yıkamada bir taraf koptu, dikişler kısa sürede söküldü, fermuar halkaları çıktı, aksesuarlar birkaç kullanımda kötüleşti.

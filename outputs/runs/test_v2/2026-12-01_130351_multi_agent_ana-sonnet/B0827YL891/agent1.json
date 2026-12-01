@@ -1,0 +1,59 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Denim",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Casual women mid rise jean shorts, raw frayed hem ripped denim shorts, comfortable and stretchy.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Casual women mid rise jean shorts, raw frayed hem ripped denim shorts, comfortable and stretchy.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Slim fit stretchy skinny short jeans, distressed details and frayed ripped raw hem, classic fashion.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Slim fit stretchy skinny short jeans",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "distressed details and frayed ripped raw hem",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Button closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Traditional 5 pockets and zip fly closure construction.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Washing instructions: hand wash, machine wash cold.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Distressed shorts for women, perfect for casual daily wear, party, going out, night out, street, travel, dating.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

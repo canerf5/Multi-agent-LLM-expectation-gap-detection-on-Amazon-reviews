@@ -1,0 +1,104 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Hand Wash or Machine Wash, Not Shrink or Fade after Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Not Shrink or Fade after Wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Renk",
+      "iddia": "Dress Color: Black Solid, Burgundy Solid, Blue Solid (3 colors available)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Note:This is the tile size clothes, the fabrics have elastic, you can stretch 5 cm or 1.96 inch space.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size S:Bust(84 cm/33.1 inch), Waist(68 cm/26.8 inch), Hip(86 cm/33.86 inch), Length(101 cm/39.8 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size M:Bust(90 cm/35.43 inch), Waist(74 cm/29.1 inch), Hip(92 cm/36.2 inch), Length(102 cm/40.16 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size L:Bust(96 cm/37.8 inch), Waist(80 cm/31.5 inch), Hip(100 cm/39.4 inch), Length(103 cm/40.6 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size XL:Bust(103 cm/40.6 inch), Waist(86 cm/33.86 inch), Hip(108 cm/42.5 inch), Length(104 cm/41 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Size XXL:Bust(110 cm/43.3 inch), Waist(94 cm/37 inch), Hip(114 cm/44.9 inch), Length(105 cm/41.34 inch)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Dress length: Knee-Length",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "the fabrics have elastic",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Faux Black Wrap Dress vintage polka dot black midi dresses",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Item Type: 3/4 Sleeve Solid Vintage Fuax Wrap Dress",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Neckline: V Neck",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Sleeve Length: 3/4 Sleeve",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Zipper closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Dress Closure: Invisible Zipper Closure at Side",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Classic Faux Wrap Dress is Great Choice for Cocktail Party, Business Wear to Work, Wedding, Night Out, Date, Casual Outdoor",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Season: Spring, Summer, Autumn, Winter",
+      "iddia_turu": "somut"
+    }
+  ]
+}

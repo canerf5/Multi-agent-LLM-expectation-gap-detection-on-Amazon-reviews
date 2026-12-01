@@ -1,0 +1,10 @@
+ASIN:         B096XZ7YBC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'Perfect for casual sports or work wear, good choice to match with your favorite skinny jeans or leggings, make you look very cute.'
+ana_risk:     Sayfa, beden kalıbının uygun olduğunu iddia ediyor; ancak müşteriler ürünün çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük olduğu bilgisini ekleyin; 'Bir beden büyük almanız önerilir.'
+      sayfa: 'Perfect for casual sports or work wear, good choice to match with your favorite skinny jeans or leggings, make you look very cute.' | müşteri: Yorum 1, 2, 3: Çok küçük geldi.

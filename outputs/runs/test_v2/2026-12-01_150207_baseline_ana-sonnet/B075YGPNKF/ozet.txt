@@ -1,0 +1,10 @@
+ASIN:         B075YGPNKF
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'REGNA X NO BOTHER FABRIC: As Casual Active Brand, We are using Stretchy & Soft comfy fabric which is perfect for both Workout and Casaul wear.'
+ana_risk:     Sayfa kumaşın "Stretchy & Soft comfy fabric which is perfect for both Workout and Casaul wear" olduğunu söylüyor, ancak müşteriler kumaşı ince ve gevşek bulup yeterli destek sağlamadığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] "perfect for both Workout and Casaul wear" ifadesini kaldırın; kumaşın ince ve hafif olduğunu, düşük destek sunduğunu belirtin ve kumaş kalınlığı ile destek seviyesi bilgisini ekleyin.
+      sayfa: 'REGNA X NO BOTHER FABRIC: As Casual Active Brand, We are using Stretchy & Soft comfy fabric which is perfect for both Workout and Casaul wear.' | müşteri: Yorum 2, 3: Malzeme ince ve zayıf, destek ve yapı yok; antrenman için yetersiz.

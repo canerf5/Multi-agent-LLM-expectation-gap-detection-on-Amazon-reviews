@@ -1,0 +1,10 @@
+ASIN:         B07SYJVXB2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden uyumu hakkında bilgi yok ama müşteriler numara uyumsuzluğu yaşıyor; 9-10.5 ve 11-12 numaralar küçük geldi.
+öneriler:
+  - [Beden/Kalıp | ekle] Numara uyumunu etkileyen faktörler hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Numara uyumsuzluğu; 9-10.5 küçük geldi, 11-12 de küçük geldi.

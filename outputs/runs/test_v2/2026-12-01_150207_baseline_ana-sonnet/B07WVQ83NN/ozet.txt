@@ -1,0 +1,10 @@
+ASIN:         B07WVQ83NN
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 5, 6 | sayfa iddiası: 'Note:Please read the size chart in the pictures in order to choose your own size!'
+ana_risk:     Sayfa, beden seçimi için görsellerdeki beden tablosuna yönlendiriyor, ancak müşteriler ürünün tabloya göre 1-2 beden küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Nottaki beden tablosu yönlendirmesine 'Kalıp küçük geliyor; bir veya iki beden büyük almanız önerilir' uyarısını ekle ve beden tablosundaki ölçüleri gerçek ürün ölçüleriyle düzelt.
+      sayfa: 'Note:Please read the size chart in the pictures in order to choose your own size!' | müşteri: Yorum 2, 3, 4, 5, 6: Ürün beden tablosuna göre 1-2 beden küçük geliyor; Large Medium gibi, 2X Large gibi oturuyor, XXL bile küçük kalıyor.

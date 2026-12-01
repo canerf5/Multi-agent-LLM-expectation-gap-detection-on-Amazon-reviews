@@ -1,0 +1,34 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "blended cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "breathable, soft and delivers a soothing feeling when customers wear it.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Different size options, S, M, L, XL, XXL are available for customers.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "cute pumpkin graphic and letter print",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "3/4 Sleeve suitable bottom hem and cuff line design for everyday style.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Machine washable, customers would better use normal temperature water to wash this T-shirt to better maintain T-shirt color and touch feel.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

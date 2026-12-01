@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "This summer tops is a little loose,V neck and has 3/4 bell sleeve shirts!"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "Featuring a soft and light weight material on the blouse."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün bedeninin kadınlar için uygun olduğunu iddia ediyor, ancak müşteriler bu konuda şikayet ediyor; ayrıca malzemenin kalitesiz göründüğü belirtiliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This summer tops is a little loose,V neck and has 3/4 bell sleeve shirts!",
+      "musteri_deneyimi": "Yorum 2, 3: Ürün kadın gömleği gibi oturmuyor, kısa kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında kalıp ve beden uyumu hakkında daha net bilgi ver; 'kalıp geniş, bir beden büyük almanız önerilir' gibi."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Featuring a soft and light weight material on the blouse.",
+      "musteri_deneyimi": "Yorum 1: Malzeme ucuz görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi ver; 'malzeme hafif ama kaliteli değil' gibi bir not ekle."
+    }
+  ]
+}

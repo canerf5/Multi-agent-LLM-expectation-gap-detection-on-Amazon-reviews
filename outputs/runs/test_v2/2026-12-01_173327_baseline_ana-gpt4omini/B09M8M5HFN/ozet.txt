@@ -1,0 +1,10 @@
+ASIN:         B09M8M5HFN
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Perfect for casual occations, sport wear, daily wear, lounge wear, active, exercise, fitness, workout, gym, running, jogging etc.'
+ana_risk:     Ürün sayfasında bedenlerin uygun olduğu iddiası var, ancak müşteriler bedenlerin küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük olduğu bilgisi eklenmeli; 'Bedenler küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'Perfect for casual occations, sport wear, daily wear, lounge wear, active, exercise, fitness, workout, gym, running, jogging etc.' | müşteri: Yorum 2, 3: Bedenler küçük, 2XL beden büyük gibi geliyor.

@@ -1,0 +1,13 @@
+ASIN:         B0777Q85FQ
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 3, 4, 5, 6, 8 | sayfa iddiası: 'This fabulous open front cardigan sweater steals the spotlight. Made from breathable quality viscose knit.'
+  - Beden/Kalıp: yorum 9, 10 | sayfa iddiası: 'One Size Fits Most – The tie front sweater stretch to fit . Available in a generous selection of 7 colors, you’re sure to find a color to fit every coordinate that you own.'
+ana_risk:     Kalite iddiası var, ancak birçok müşteri ürünün kalitesiz olduğunu ve kullanılamaz hale geldiğini belirtiyor; beden iddiası da çelişiyor, çünkü bazı kullanıcılar ürünün dar olduğunu söylüyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrolü yapılmalı ve ürün açıklamasında kalitenin artırıldığına dair bilgi verilmeli.
+      sayfa: 'This fabulous open front cardigan sweater steals the spotlight. Made from breathable quality viscose knit.' | müşteri: Yorum 3, 4, 5, 6, 8: Ürün kalitesiz, dikişleri çıkıyor ve kullanılamaz hale geliyor.
+  - [Beden/Kalıp | değiştir] Beden bilgisi güncellenmeli; 'ortalama beden için uygun' ifadesi eklenmeli.
+      sayfa: 'One Size Fits Most – The tie front sweater stretch to fit . Available in a generous selection of 7 colors, you’re sure to find a color to fit every coordinate that you own.' | müşteri: Yorum 9, 10: Ürün bir beden küçük, 'bir beden herkes için uygun' değil.

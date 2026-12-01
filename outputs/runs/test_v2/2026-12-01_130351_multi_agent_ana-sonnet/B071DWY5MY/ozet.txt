@@ -1,0 +1,10 @@
+ASIN:         B071DWY5MY
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler ilk yıkamada kumaşın beyazlaşıp yırtıldığını ve birkaç haftada iç uyluk kısmında büyük delikler oluştuğunu bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Yıkama ve kullanım dayanıklılığı hakkında uyarı ekle: ilk yıkamada kumaşta beyazlaşma ve yırtılma, iç uyluk bölgesinde kısa sürede aşınma ve delik oluşabildiği belirtilsin; yıkama talimatına nasıl yıkanacağı (yıkama yöntemi ve ayarı) eklensin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: İlk yıkamada kumaş beyazlaşıp yırtılıyor/parçalanıyor; birkaç haftalık kullanımda iç uyluk kısmında büyük delikler oluşuyor

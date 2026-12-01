@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "Anti-Slip Outsole - Non-slip durable antiwear rubber outsole, with an ergonomically molded, shock absorption performance cushioning separated protective toe"
+    }
+  ],
+  "ana_risk": "Sayfada dayanıklılık ile ilgili bir iddia var, ancak müşteriler ürünün ilk kullanımda yırtıldığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Anti-Slip Outsole - Non-slip durable antiwear rubber outsole, with an ergonomically molded, shock absorption performance cushioning separated protective toe",
+      "musteri_deneyimi": "Yorum 1, 3: İlk kullanımda yırtıldı",
+      "islem": "değiştir",
+      "duzeltme": "Dayanıklılık ile ilgili daha fazla bilgi ekleyin; 'Ürün ilk kullanımda yırtılma riski taşımaktadır' uyarısını ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B08GKB5R94
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 9, 12, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 7, 8, 11 | sayfa iddiası: 'Make of soft and stretchy comfortable fabric material.'
+ana_risk:     Sayfa, bedenlerin küçük olduğu konusunda bilgi vermiyor; ancak müşteriler, ürünün çok küçük ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasında bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bedenler küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5, 9, 12, 15: Çok küçük ve yanlış beden geliyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaş ince ve hafif, dikkatli yıkanmalıdır.'
+      sayfa: 'Make of soft and stretchy comfortable fabric material.' | müşteri: Yorum 4, 7, 8, 11: Kumaş kalitesi düşük, rahatsız ediyor.

@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Polyester,Cotton,Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Materials: 65% Polyester, 30% Soft Fabric, 5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Fabric has some stretch; Please refer to the size measurement below",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Fabric has some stretch; Please refer to the size measurement below",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Drop Shoulder,round neck,and scalloped blouse sweatshirt",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Drop Shoulder,round neck,and scalloped blouse sweatshirt",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Scalloped sweatshirt, great for Daily Wear/ Spring/ Fall",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Casual and cute, easily match with your pants,skirt,jeans,ect.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B078VR3PM8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 5 | sayfa iddiası: 'generous fit for chubby feet'
+ana_risk:     Sayfada 'geniş kalıp' iddiası var, ancak müşteriler ayakkabıların dar geldiğini ve yanlış beden gönderildiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'dar kalıp' uyarısı ekleyin.
+      sayfa: 'generous fit for chubby feet' | müşteri: Yorum 3, 4, 5: Ayakkabı dar geldi, yanlış beden gönderildi.

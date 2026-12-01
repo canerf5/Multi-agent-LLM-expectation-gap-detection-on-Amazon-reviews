@@ -1,0 +1,10 @@
+ASIN:         B076XQ45CP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalıp ve genişlik konusunda bilgi yok; müşteriler ayakkabının burun kısmında dar geldiğini ve ayağı sıkıp acıttığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp uyarısı ekle: 'Kalıp burun bölgesinde dardır; geniş veya normal-geniş ayaklar için bir beden büyük alınması önerilir.' Ayrıca ayakkabının genişlik bilgisini ve bir beden tablosunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5, 7: Ayakkabı burun bölgesinde çok dar; ayağı sıkıyor, kesiyor ve su toplamasına yol açıyor. Normal genişlikte ayağı olanlar bile şikayetçi.

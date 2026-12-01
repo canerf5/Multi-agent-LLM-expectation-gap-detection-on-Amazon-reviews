@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        8,
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities"
+    }
+  ],
+  "ana_risk": "Sayfa, kalıbın rahat bir oturuş sunacağı iddiasında bulunuyor; ancak müşteriler kalıbın çok küçük ve rahatsız olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities",
+      "musteri_deneyimi": "Yorum 4, 8: Kalıp çok küçük, gerçek bedenden daha dar.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp hakkında daha net bilgi verin; 'Kalıp dar, bir beden büyük almanız önerilir.'"
+    }
+  ]
+}

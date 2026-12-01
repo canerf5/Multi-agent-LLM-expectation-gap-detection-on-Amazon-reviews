@@ -1,0 +1,13 @@
+ASIN:         B0756FNP2S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 7, 10, 11 | sayfa iddiası: "ATTENTION: The sizes of these Shirts aren't like the standard EU-Sizes. Please take a look at the size-charts in our gallery on the left side to find your perfect size. Otherwise it might happen that the Shirt runs too small for you."
+  - Kalite: yorum 1, 4, 8 | sayfa iddiası: 'Please note, that the material of our Shirts is much denser and has a higher quality compared to competitors in this price range.'
+ana_risk:     Sayfa, bedenlerin standart EU boyutlarına uymadığını belirtiyor ancak müşteriler, ürünlerin çok küçük geldiğini ve kalitesiz olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu daha belirgin hale getirerek, 'Bu gömlekler standart bedenlerden 2-3 beden küçük gelmektedir; lütfen beden tablosunu dikkatlice inceleyin.' ifadesini ekleyin.
+      sayfa: "ATTENTION: The sizes of these Shirts aren't like the standard EU-Sizes. Please take a look at the size-charts in our gallery on the left side to find your perfect size. Otherwise it might happen that the Shirt runs too small for you." | müşteri: Yorum 2, 3, 7, 10, 11: Ürünler standart bedenlerden çok küçük geliyor.
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha net bilgi verin; 'Ürün kalitesi standartların altındadır, dikkatli kullanım önerilir.' ifadesini ekleyin.
+      sayfa: 'Please note, that the material of our Shirts is much denser and has a higher quality compared to competitors in this price range.' | müşteri: Yorum 1, 4, 8: Ürün kalitesi düşük, dikişler ve düğmeler kötü.

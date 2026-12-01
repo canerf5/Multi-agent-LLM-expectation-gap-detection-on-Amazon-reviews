@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Top Step Socks are made to last, they are constructed using a high quality, 144 Needle thread count to provide just the right amount of compression for a perfect fit every time."
+    }
+  ],
+  "ana_risk": "Sayfa, çorapların yüksek kaliteli olduğu iddiasında bulunuyor; ancak müşteriler dikişlerde delikler ve iplik sarkmaları olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Top Step Socks are made to last, they are constructed using a high quality, 144 Needle thread count to provide just the right amount of compression for a perfect fit every time.",
+      "musteri_deneyimi": "Yorum 1: Paketinden çıktığında dikişlerde delikler var; Yorum 4: İç kısımda çok fazla iplik sarkması var.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında kalite kontrol süreçleri hakkında bilgi verin ve dikiş kalitesinin nasıl sağlandığını açıklayın."
+    }
+  ]
+}

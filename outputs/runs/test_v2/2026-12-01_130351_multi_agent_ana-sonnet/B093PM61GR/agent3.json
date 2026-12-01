@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18)."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        11,
+        13,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Skin-friendly, and breathable."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        12
+      ],
+      "sayfa_iddiasi": "Hand Wash Only"
+    }
+  ],
+  "ana_risk": "Sayfa \"Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).\" diyerek beden tablosu vaat ederken müşteriler elbisenin göğüs ve omuzda dar, genel olarak küçük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).",
+      "musteri_deneyimi": "Yorum 6, 7, 9: Elbise küçük geliyor; göğüs ve omuz dar, genel olarak beden küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına \"Kalıp dar/küçük geliyor, göğüs ve omuz bölgesi dar; bir beden büyük almanız önerilir\" uyarısı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Skin-friendly, and breathable.",
+      "musteri_deneyimi": "Yorum 11, 13, 14, 15: Kumaş sert/katı, kalın ve nefes almıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Breathable\" ifadesini kaldır; yerine kumaşın nispeten sert ve kalın olduğunu, nefes alırlığının sınırlı olduğunu belirten bir not yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Hand Wash Only",
+      "musteri_deneyimi": "Yorum 3, 12: Yıkama/kurutma sonrası elbise çok çekiyor, çocuk bedenine dönüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bakım bölümüne \"Yıkama ve kurutma sonrası ciddi şekilde çekebilir\" uyarısı ekle ve çekmeyi önlemek için yıkama/kurutma talimatını açıkça yaz."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B07F9Z9WN3
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 6, 7, 8 | sayfa iddiası: "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry."
+  - Kalite: yorum 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 4, 12 | sayfa iddiası: 'Loose fit for unrestricted range of motion, this yoga sweatpant ideal for lounging, yoga, running, jogging, hiking, sleep, gym fitness, daily wear etc.'
+ana_risk:     Sayfa pamuklu, nefes alan kumaş vaat ederken müşteriler etiketin yüksek oranda polyester gösterdiğini ve ürünün sayfada anlatıldığı gibi pamuklu olmadığını bildiriyor.
+öneriler:
+  - [Malzeme | değiştir] Başlıktaki 'Cotton' ve 'SOFT COTTON FRBRIC' ifadelerini kaldırıp kumaşı gerçek bileşimle (siyah/lacivert/gri: %56 polyester, %34 pamuk, %10 elastan) tanımlayın; polyester içeriğini öne çıkarın ve 'breathable cotton material' ifadesini düzeltin.
+      sayfa: "SOFT COTTON FRBRIC - The women's sweatpants feature breathable cotton material wicks away sweat to keep you dry." | müşteri: Yorum 2, 6, 7, 8: Sayfada pamuk ağırlıklı (%88 pamuk) anlatıldığı için alındı, etikette %54-58 polyester çıktı; kumaş nefes almıyor, plastik gibi.
+  - [Kalite | ekle] Ürün sayfasına teslim alınca dikişlerin ve arka bölgenin delik/defo açısından kontrol edilmesi gerektiğine dair bir not ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 13, 14: Yeni üründe dikişte/arka kısımda delik var, kötü onarılmış dikiş çıkıyor.
+  - [Beden/Kalıp | değiştir] 'Loose fit' ifadesini, belde dar ve bacak/basen bölgesinde bol bir kalıp olduğunu belirten açıklamayla değiştirin ve beden tablosuna bel, basen ve bacak ölçülerini ekleyin.
+      sayfa: 'Loose fit for unrestricted range of motion, this yoga sweatpant ideal for lounging, yoga, running, jogging, hiking, sleep, gym fitness, daily wear etc.' | müşteri: Yorum 4, 12: Belde dar, bacak ve basen kısmında çok bol (paraşüt gibi) bir kalıp.

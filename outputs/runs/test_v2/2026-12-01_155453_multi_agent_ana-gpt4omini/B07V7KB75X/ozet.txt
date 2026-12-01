@@ -1,0 +1,13 @@
+ASIN:         B07V7KB75X
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5, 6, 9, 11, 15 | sayfa iddiası: 'Shaft measures approximately Ankle from arch'
+  - Malzeme: yorum 3, 8, 10, 12, 14 | sayfa iddiası: '100% Synthetic'
+ana_risk:     Beden/Kalıp iddiası var, ancak müşteriler ayakkabıların çok büyük geldiğini belirtiyor; Malzeme iddiası var ama ayakkabılar sert ve rahatsız olarak şikayet ediliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerini gözden geçirerek daha doğru bilgi verin.
+      sayfa: 'Shaft measures approximately Ankle from arch' | müşteri: Yorum 1, 2, 4, 5, 6, 9, 11, 15: Çok büyük geliyor
+  - [Malzeme | değiştir] Kullanılan malzemenin yumuşaklığı hakkında bilgi ekleyin.
+      sayfa: '100% Synthetic' | müşteri: Yorum 3, 8, 10, 12, 14: Çok rahatsız, ayakkabılar sert

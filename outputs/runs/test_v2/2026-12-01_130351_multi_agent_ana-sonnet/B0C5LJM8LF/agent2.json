@@ -1,0 +1,42 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Terlikler bir hafta ile bir ay içinde dikişlerinden sökülüyor, yırtılıyor veya delik açılıyor; yüz/gülen yüz kısmı ve taban dikişleri ayrılıyor",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tabanlar taş gibi sert, rahat değil; açıklamadaki yumuşak ve pelüş ifadesiyle uyuşmuyor",
+      "yorum_numaralari": [
+        6,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün vakumlu/ambalajda ezilmiş ve yassı geldi, şeklini kaybetmiş (paketleme sorunu)",
+      "yorum_numaralari": [
+        3,
+        6,
+        9
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kargo/paketleme"
+    }
+  ]
+}

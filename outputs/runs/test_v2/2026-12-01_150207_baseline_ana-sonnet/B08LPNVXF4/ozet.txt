@@ -1,0 +1,13 @@
+ASIN:         B08LPNVXF4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 7, 9, 15 | sayfa iddiası: 'Please read the SIZE CHART we provide before you place an order.'
+  - Kalite: yorum 10, 11, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa yalnızca bir beden tablosuna yönlendirip kalıp hakkında net bir uyarı vermezken müşteriler kazağı slim fit olmayan, çok bol ve beden etiketinden büyük buluyor; ayrıca sayfada genel kalite konusunda bilgi yok ve müşteriler ürünü kalitesiz ve ucuz buluyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Başlıktaki 'Slim Fit' ifadesini kaldır veya değiştir; sayfaya 'Kalıp bol geliyor, normal bedeninizi alın veya bir beden küçük düşünün' notu ekle.
+      sayfa: 'Polo Slim Fit Mens Clothe Business Casual Long Sleeve Turtleneck Sweater' | müşteri: Yorum 1, 5, 7, 9, 15: Slim fit değil, bol ve büyük geliyor; bir beden büyük sipariş edenlere kazak çok büyük gelmiş, bir yorumda 2 beden küçük alınması düşünülmüş.
+  - [Kalite | ekle] Gerçek ürün fotoğrafları ekle; örgü dokusu ve kumaşın yakından görünümü ile ürünün gerçek kalite seviyesini gösteren bilgi ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 10, 11, 13: Ürün kalitesiz, ucuz görünümlü, düzensiz/yumru şekilli geldi ve daha ilk gün boncuklanma (pilling) var.

@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Cotton lining"
+    }
+  ],
+  "ana_risk": "Sayfa pamuk astar (Cotton lining) vaat ediyor, ancak müşteriler elbisenin tamamen şeffaf olduğunu ve astarsız geldiğini, astar olmadan giyilemediğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Cotton lining",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Elbise tamamen şeffaf, astarsız; astar olmadan giyilemiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Cotton lining' ifadesini kaldırıp yerine gerçek durumu yaz: elbise astarsızdır ve şeffaftır, altına ayrı bir astar/jüpon giyilmesi gerekir. Ürün görsellerine şeffaflık durumunu gösteren bir fotoğraf ekle."
+    }
+  ]
+}

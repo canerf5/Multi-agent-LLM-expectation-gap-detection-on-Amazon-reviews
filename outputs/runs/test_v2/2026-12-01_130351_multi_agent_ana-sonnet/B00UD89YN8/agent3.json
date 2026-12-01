@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        7,
+        10,
+        13,
+        2,
+        4,
+        14,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        8,
+        12
+      ],
+      "sayfa_iddiasi": "Faux-leather upper with classic western stitch."
+    }
+  ],
+  "ana_risk": "Sayfada tabanın dayanıklılığı konusunda bilgi yok; müşteriler taban ve boyanın haftalar-aylar içinde koptuğunu, ayrıldığını ve soyulduğunu yaşıyor, ayrıca malzemeyi 'Faux-leather upper with classic western stitch.' ifadesine rağmen deri beklediği için deri olmadığından şikayet ediyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 7, 10, 13: taban/topuk haftalar-aylar içinde koptu, ayrıldı veya döküldü; Yorum 2, 4, 5, 6, 14: tabanın boyası/kaplaması kısa kullanımda aşındı ve soyuldu, taban iki renkli kaldı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına kullanım uyarısı ekle: taban ve topuk boyası/kaplaması yoğun kullanımda kısa sürede aşınıp soyulabilir, taban kısa sürede ayrılabilir; aktif çocuk kullanımı için uygun olmayabilir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Faux-leather upper with classic western stitch.",
+      "musteri_deneyimi": "Yorum 8, 12: ürün deri değil, müşteriler deri malzeme bekliyordu.",
+      "islem": "değiştir",
+      "duzeltme": "İfadeyi 'Gerçek deri değildir; tamamen sentetik (suni deri) üst malzeme' şeklinde değiştir ve başlıkta ile ilk açıklama satırında bunu açıkça belirt."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B0C3MH989N
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık konusunda bilgi yok; müşteriler çoraplarda kısa sürede şekil kaybı, aşağı kayma ve 2-3 kullanımda delik/yırtılma yaşadığını belirtiyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya çorapların ince/hafif yapıda olduğunu ve yoğun kullanımda hızlı aşınabileceğini, bazı kullanıcıların birkaç kullanımda delik ve şekil kaybı yaşadığını belirten bir dayanıklılık notu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: Çoraplar şeklini kaybediyor ve 2-3 kullanımdan sonra delinip yırtılıyor.

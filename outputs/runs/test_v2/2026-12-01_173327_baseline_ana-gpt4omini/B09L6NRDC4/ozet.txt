@@ -1,0 +1,16 @@
+ASIN:         B09L6NRDC4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 10, 7, 8 | sayfa iddiası: 'Size: Please refer to the size chart as below before ordering (not amazon size)'
+  - Görsel: yorum 2, 5, 13 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 6, 11, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında beden ve kalıp ile ilgili bilgi var, ancak müşteriler bu bilgilerin doğru olmadığını ve ürünün beklenenden küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bedenler standart Amerikan bedenlerinden küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'Size: Please refer to the size chart as below before ordering (not amazon size)' | müşteri: Yorum 1, 4, 10, 7, 8: Bedenler küçük geliyor.
+  - [Görsel | ekle] Ürün açıklamasına 'Bu elbise, daha uzun boylu kişiler için uygun olmayabilir; lütfen boyunuza göre dikkatli seçin.' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5, 13: Ürün çok kısa ve beklenenden farklı görünüyor.
+  - [Kalite | ekle] Ürün sayfasına 'Ürün kalitesi ile ilgili sorunlar yaşanabilir; dikkatli inceleyin.' uyarısı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 11, 15: Kalite sorunları var, dikişler kötü yapılmış ve ürün ilk giyimde bozuluyor.

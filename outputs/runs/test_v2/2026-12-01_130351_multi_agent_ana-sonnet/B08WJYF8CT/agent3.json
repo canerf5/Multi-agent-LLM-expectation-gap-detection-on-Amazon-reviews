@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "Slip-Resistance and Durable:Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        5,
+        8,
+        14
+      ],
+      "sayfa_iddiasi": "Breathable Mesh Vamp: Lightweight, Soft, Comfortable, Wash Resistance, Breathable and Durable Air Mesh Upper Allow the Foot to Breathe."
+    }
+  ],
+  "ana_risk": "Sayfa taban için en iyi yastıklama ve azami dayanıklılık vaat ederken müşteriler tabanı sert, plastik gibi ve yastıksız buluyor, ayakkabı kısa sürede dağılıyor ve kalıp büyük geliyor; sayfada kalıp/beden konusunda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 10, 15: Ayakkabı büyük/uzun geliyor, bir veya birkaç numara büyük geldiği için küçük numara alınması gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden tablosunun yanına 'Kalıp büyük/uzun; bir veya birkaç numara küçük almanız önerilir' uyarısı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Slip-Resistance and Durable:Premium Hollow Sole Offers Maximum Durability and Provides the Optimum Cushioning Performance That Creates.",
+      "musteri_deneyimi": "Yorum 1, 7: Taban sert, plastik gibi ve esnemiyor, yastıklama yok; kemer bölgesi rahatsız ediyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Optimum Cushioning' ve 'Maximum Durability' ifadelerini kaldırıp taban sertliği/esnekliği ve kemer bölgesi yapısını gerçeğe uygun şekilde yaz (ör. 'taban nispeten serttir')."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Breathable Mesh Vamp: Lightweight, Soft, Comfortable, Wash Resistance, Breathable and Durable Air Mesh Upper Allow the Foot to Breathe.",
+      "musteri_deneyimi": "Yorum 5, 8, 14: Kısa kullanım sonrası ayakkabı dağılıyor, topuk içi ve parçalar ayrılıyor, taban deseni gevşiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Wash Resistance and Durable' ifadelerini sayfadan çıkar; kullanım ve bakım notu ekle (ör. günlük hafif kullanım için uygundur, yoğun kullanımda topuk içi ve taban ayrılabilir)."
+    }
+  ]
+}

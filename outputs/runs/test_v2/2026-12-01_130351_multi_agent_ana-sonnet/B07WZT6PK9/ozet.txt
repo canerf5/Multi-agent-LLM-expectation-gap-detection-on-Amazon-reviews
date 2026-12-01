@@ -1,0 +1,10 @@
+ASIN:         B07WZT6PK9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3, 10 | sayfa iddiası: 'Medium'
+ana_risk:     Sayfada yalnızca "Medium" beden bilgisi var ve kalıp uyarısı yok; müşteriler ürünün bol geldiğini, kol altı ve göğüste fazla kumaş olduğunu, boyunun kısa kaldığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Medium" ifadesinin yanına kalıp uyarısı ekle: "Kalıp bol; kol altı ve göğüste fazla kumaş olabilir, boyu kısadır. Bir beden küçük almanız önerilir."
+      sayfa: 'Medium' | müşteri: Yorum 1, 3, 10: Ürün büyük ve bol geliyor; kol altı ve göğüs bölgesinde fazla kumaş var, boyu kısa.

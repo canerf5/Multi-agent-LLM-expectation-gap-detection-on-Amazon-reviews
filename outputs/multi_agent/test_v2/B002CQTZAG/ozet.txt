@@ -1,0 +1,10 @@
+ASIN:         B002CQTZAG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14 | sayfa iddiası: 'Begin 1/2 size up from street shoe size, For high instep, choose wide width, Child size 2 is equivalent to Women size 4'
+ana_risk:     Sayfada belirtilen beden ölçüleri ile müşterilerin yaşadığı beden uyumsuzluğu var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin daha net ve doğru bir şekilde belirtildiği bir açıklama ekleyin; 'Bir beden büyük almanız önerilir' notunu ekleyin.
+      sayfa: 'Begin 1/2 size up from street shoe size, For high instep, choose wide width, Child size 2 is equivalent to Women size 4' | müşteri: Yorum 1-9: Tam olarak belirtilen bedene uymuyor, çok küçük geliyor.

@@ -1,0 +1,10 @@
+ASIN:         B07PXPC1X3
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: "You don't have to worry about sizing too much with this sort of elastic waistband. The tights are flexible and forgiving."
+ana_risk:     Sayfa "The tights are flexible and forgiving" diyerek beden konusunda endişe gerektirmediğini vaat ederken, müşteriler belin dar olduğunu ve esnemediğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "You don't have to worry about sizing too much" ve "flexible and forgiving" ifadelerini kaldır; bel kısmının dar olabildiğini ve esnemesinin sınırlı olduğunu, çocuğunuz zayıf yapılı değilse bir beden büyük almanın önerildiğini belirt; paket ve ürün üzerindeki beden etiketlerinin (S/M ve Medium) tutarlı olmasını sağlayacak bir beden tablosu ekle.
+      sayfa: "You don't have to worry about sizing too much with this sort of elastic waistband. The tights are flexible and forgiving." | müşteri: Yorum 3, 4: Tayt dar geliyor, bel kısmı esnemiyor; çocuk beden aralığında olmasına rağmen bel çok dar geldi.

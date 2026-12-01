@@ -1,0 +1,13 @@
+ASIN:         B08LDL9GZL
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 7, 11 | sayfa iddiası: 'Casual fit'
+  - Malzeme: yorum 2, 5, 13 | sayfa iddiası: 'Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear.'
+ana_risk:     Sayfa kumaşı "Warm and Stretchy" olarak vaat ederken müşteriler kumaşı kağıt gibi ince ve sıcak tutmayan olarak, ürünü de çok bol ve uzun olarak yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Casual fit" ifadesini kaldırıp "Kalıp bol ve pantolon boyu uzun; boyu kısa olanlar için uzun gelebilir, beden seçerken beden tablosuna bakın ve büyük beden almayın" notunu yaz; beden tablosuna üst genişliği, pantolon boyu ve bel yüksekliği ölçülerini ekle."
+      sayfa: 'Casual fit' | müşteri: Yorum 1, 7, 11: Ürün çok büyük ve uzun geliyor; Large üst 3XL gibi, pantolon boyu çok uzun, bel bandı göbek üstüne çıkıyor.
+  - [Malzeme | değiştir] "Warm" iddiasını kaldır; kumaşın ince ve hafif olduğunu belirt, kumaş kalınlığı/gramaj ve pamuk-polyester karışım oranını ekle, bel bandı esnekliği bilgisini yaz.
+      sayfa: 'Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear.' | müşteri: Yorum 2, 5, 13: Kumaş kağıt gibi ince, ucuz hissettiriyor ve sıcak tutmuyor; bel bandı çok sıkı.

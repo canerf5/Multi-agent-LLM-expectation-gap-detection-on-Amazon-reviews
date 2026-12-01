@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "SIZE NOTICE: Asian sizes are 1-2 sizes smaller than EU or US. Please refer to the detailed size chart on the left"
+    }
+  ],
+  "ana_risk": "Sayfa, beden ölçüleri hakkında bilgi veriyor ancak müşteriler ürünün beklenenden çok daha küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SIZE NOTICE: Asian sizes are 1-2 sizes smaller than EU or US. Please refer to the detailed size chart on the left",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ürün bedeni beklenenden çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin yanı sıra, 'Bu ürün 1-2 beden küçük geliyor; bir beden büyük almanız önerilir.' notunu ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "4-14 Years"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well."
+    }
+  ],
+  "ana_risk": "Sayfa \"4-14 Years\" beden aralığını vaat ederken müşteriler ürünün etiketteki bedene göre küçük geldiğini, kumaşın da ince ve likra gibi olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "4-14 Years",
+      "musteri_deneyimi": "Yorum 1, 5, 7: Beden küçük geliyor, kalıp etiketteki bedene uymuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden bilgisini \"4-14 Years\" ifadesinin yanında kalıp uyarısıyla birlikte ver: \"Kalıp küçük gelmektedir; çocuğunuzun normal bedeninden bir beden büyük almanız önerilir.\" Bu uyarıyı beden tablosunun yanına ve ürün başlığının altına ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.",
+      "musteri_deneyimi": "Yorum 2, 3: Kumaş ince ve kötü kalitede, likra/naylon gibi esnek; esnediğinde baskılı desenin altından beyaz görünüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"high-quality\" ifadesini kaldır. Kumaşı gerçeğe uygun anlat: \"İnce, likra benzeri esnek kumaş; esnetildiğinde baskı altından beyaz zemin görünebilir.\" Kumaş kalınlığı bilgisini de ekle."
+    }
+  ]
+}

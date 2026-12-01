@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp/oturuş konusunda bilgi yok; müşteriler alt telin ortasının dışarı çıkıp kıyafetin üzerinden göründüğünü ve kalıbın küçük/garip geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 4: Alt telin ortası yukarı çıkıyor/dışarı fırlıyor ve straplez üst veya gömleğin altından görünüyor; kalıp küçük ya da tuhaf geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: telin ön ortada yukarı çıkabildiği ve ince/straplez kıyafetlerin altında görünebildiği, kalıbın küçük gelebildiği belirtilsin; beden seçimi için not ve beden tablosu eklensin."
+    }
+  ]
+}

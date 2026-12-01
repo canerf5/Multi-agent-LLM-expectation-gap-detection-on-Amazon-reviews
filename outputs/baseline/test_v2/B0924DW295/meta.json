@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Görsel: en az 2 farklı destekleyen yorum gerekli, 1 var [3]",
+    "Görsel: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Capped sleeves and a V-neckline give it a fashion-forward lo'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Capped sleeves and a V-neckline give it a fashion-forward lo'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Görsel: en az 2 farklı destekleyen yorum gerekli, 1 var [3]",
+    "Görsel: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Capped sleeves and a V-neckline give it a fashion-forward lo'",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Capped sleeves and a V-neckline give it a fashion-forward lo'"
+  ],
+  "parent_asin": "B0924DW295",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 4,
+  "sure_duvar_sn": 20.494,
+  "time": "2026-12-01T15:27:35+00:00"
+}

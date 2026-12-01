@@ -1,0 +1,75 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Tabanlar/ayakkabı birkaç ay içinde çatlıyor veya ikiye bölünüyor; kısa sürede bozuluyor",
+      "yorum_numaralari": [
+        9,
+        11,
+        13,
+        14,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tabanda destek yok, sert ve rahatsız; yetersiz ayak desteği",
+      "yorum_numaralari": [
+        6,
+        10,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz görünüyor/ucuz hissettiriyor, genel kalite kötü (dil kolayca sökülebiliyor, malzeme ucuz sneaker gibi hareket ediyor)",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yürürken gıcırdama/ses çıkarma",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Kötü koku, Çin malı olduğu için satın alınmamalı",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ayakkabılar ayağa uymadı, kişisel beğenmeme",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Ürün işe yaramadı, çöpe atıldı (detay yok); olumlu yorum içerik olarak şikayet içermiyor",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+ASIN:         B014EC0OJG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Designed to be worn with bare feet, but if you would prefer to wear it with socks, consider ordering a half size up'
+ana_risk:     Sayfada yalnızca çorapla giyim için yarım beden büyük alma önerisi var, ayak burnunun dar olduğu belirtilmiyor; müşteriler ayak burnunun dar ve topuğun bol olduğunu, kalıbın rahatsız ettiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp notunu genişlet: 'Ayak burnu dar, topuk bölgesi bol kalıplıdır; geniş ayak yapısına ve yüksek ristli ayaklara uygun olmayabilir, yarım beden büyük almak ayak burnu darlığını çözmeyebilir' bilgisini ekle.
+      sayfa: 'Designed to be worn with bare feet, but if you would prefer to wear it with socks, consider ordering a half size up' | müşteri: Yorum 2, 3: Ayak burnu dar, topuk kısmı bol; yarım beden büyük almak da sorunu çözmedi (Yorum 2). Yorum 1'de ağız kısmı dar olduğu için yüksek rist ayağı sığmadı.

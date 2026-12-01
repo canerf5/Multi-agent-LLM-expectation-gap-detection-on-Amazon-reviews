@@ -1,0 +1,16 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B07D7TP13F",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 3,
+  "agent1_uyarilari": [
+    "beklenti 5: iddia sayfada birebir geçmiyor: 'classical leopard print, slimming waist line design fitting '"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 10.185,
+  "time": "2026-12-01T13:04:42+00:00"
+}

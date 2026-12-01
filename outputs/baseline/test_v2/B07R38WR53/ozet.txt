@@ -1,0 +1,10 @@
+ASIN:         B07R38WR53
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 3, 5 | sayfa iddiası: 'All Shoes Are Full Strictly Quality Control And Well-Packed Before Shipment.'
+ana_risk:     Kalite iddiası var, ancak müşteriler ayakkabıların destek ve dayanıklılık açısından yetersiz olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Kalite kontrol sürecinin detaylarını ekleyin ve ürünün dayanıklılığı hakkında daha fazla bilgi verin.
+      sayfa: 'All Shoes Are Full Strictly Quality Control And Well-Packed Before Shipment.' | müşteri: Yorum 1, 3, 5: Ayakkabılar kalitesiz, destek yok ve çabuk yıpranıyor.

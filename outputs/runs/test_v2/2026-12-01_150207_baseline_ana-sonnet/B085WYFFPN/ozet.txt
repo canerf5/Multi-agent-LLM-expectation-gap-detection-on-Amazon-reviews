@@ -1,0 +1,10 @@
+ASIN:         B085WYFFPN
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 4 | sayfa iddiası: 'Durable: Full grain leather upper'
+ana_risk:     Sayfa "Durable: Full grain leather upper" diyerek dayanıklılık vaat ediyor, ancak müşteriler fermuarın bozulduğunu ve botların uzun süre dayanmadığını söylüyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "Durable" ifadesini yalnızca tam tahıllı deri üst kısımla sınırla ve botun tamamı için genel bir dayanıklılık izlenimi verme. Tam boy arka fermuarın dayanıklılığı hakkında kanıtlanabilir bir bilgi (malzeme, test) ekle; yoksa fermuar için dayanıklılık ima eden ifadeleri kaldır.
+      sayfa: 'Durable: Full grain leather upper' | müşteri: Yorum 1, 4: Fermuar bozuldu, fiyatına göre daha uzun dayanmalıydı; botlar uzun ömürlü değil.

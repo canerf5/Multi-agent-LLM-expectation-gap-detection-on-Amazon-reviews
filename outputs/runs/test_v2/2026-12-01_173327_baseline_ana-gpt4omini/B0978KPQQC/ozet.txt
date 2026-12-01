@@ -1,0 +1,13 @@
+ASIN:         B0978KPQQC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Womens Satin Dresses Size is different from the normal size, Please refer our size information.'
+  - Malzeme: yorum 1 | sayfa iddiası: '100% Polyester with Glitter Yarns, Soft woven satin fabric, similar to the silk feel.'
+ana_risk:     Sayfa, bedenin normalden farklı olduğunu belirtiyor ancak müşteriler ürünün çok küçük geldiğini söylüyor; ayrıca sayfa, kumaşın şeffaf olduğunu belirtmiyor, oysa yorumda bu sorun dile getiriliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin normalden küçük olduğunu belirtin; 'Kalıp dar, bir beden büyük almanız önerilir.' ekleyin.
+      sayfa: 'Womens Satin Dresses Size is different from the normal size, Please refer our size information.' | müşteri: Yorum 2, 3: Ürün çok küçük geldi.
+  - [Malzeme | değiştir] Kumaşın şeffaf olduğunu belirtin; 'Kumaş ince ve şeffaf, dikkatli giyinilmesi önerilir.' ekleyin.
+      sayfa: '100% Polyester with Glitter Yarns, Soft woven satin fabric, similar to the silk feel.' | müşteri: Yorum 1: Kumaş çok ince ve şeffaf.

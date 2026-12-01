@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Size Chart & Garment Care: Pls check the size table on 2nd picture; Always hang on when you do not wear it."
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbı için doğru ölçü bilgisi veriyor ancak müşteriler beklenenden küçük ve büyük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size Chart & Garment Care: Pls check the size table on 2nd picture; Always hang on when you do not wear it.",
+      "musteri_deneyimi": "Yorum 2: Beklenenden büyük geldi; Yorum 3: Beklenenden küçük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi verin; 'Bir beden küçük almanız önerilir' notunu ekleyin."
+    }
+  ]
+}

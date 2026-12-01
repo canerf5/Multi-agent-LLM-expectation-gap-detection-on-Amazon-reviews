@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Acrylic,Cotton,Spandex,Nylon",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton/acrylic/nylon/1% spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Machine wash; made in USA",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Sizes: L (9-11), XL (12-16), 2XL (17-21)",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "These full length crew socks are cushioned for all-day support and thanks to a convenient 3-pack, stocking up is easier than ever.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Semi-cushioned foot with full cushioning over the toes, Non-binding welt top with lots of stretch",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "13 1/2\" top height",
+      "iddia_turu": "somut"
+    }
+  ]
+}

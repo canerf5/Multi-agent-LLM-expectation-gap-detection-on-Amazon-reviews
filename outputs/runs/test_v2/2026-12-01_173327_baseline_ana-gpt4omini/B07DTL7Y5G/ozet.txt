@@ -1,0 +1,13 @@
+ASIN:         B07DTL7Y5G
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'Relaxed fit: Cut generously in the chest and waist. Size up for a looser fit.'
+  - Kalite: yorum 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, rahat kesim iddiasında bulunuyor ancak müşteriler dar kalıp ve yıkama sonrası küçülme sorunları yaşıyor; ayrıca ürünün kalitesinin düşük olduğunu belirtiyorlar.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar olduğu için, bir beden büyük almanız önerilir.
+      sayfa: 'Relaxed fit: Cut generously in the chest and waist. Size up for a looser fit.' | müşteri: Yorum 2, 4: Kalıp dar; bir beden büyük alın.
+  - [Kalite | ekle] Ürünün yıkama sonrası renk akma durumu hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4: Renk akıyor ve ürünün kalitesi düşük.

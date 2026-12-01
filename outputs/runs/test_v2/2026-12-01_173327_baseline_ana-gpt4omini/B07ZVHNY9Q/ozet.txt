@@ -1,0 +1,13 @@
+ASIN:         B07ZVHNY9Q
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 4 | sayfa iddiası: 'There is no feeling quite as luxurious as that of playing in Fila, and that is the reason for our existence.'
+  - Kalite: yorum 1, 2, 3 | sayfa iddiası: 'We continue to enrich the athletic experience by improving comfort and performance with Italian design, quality craftsmanship and refined materials.'
+ana_risk:     Ürün sayfasında yüksek kalite ve dayanıklılık vaat ediliyor, ancak müşteriler ürünün kısa sürede bozulduğunu ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürün dayanıklılığı hakkında daha net bilgi ver.
+      sayfa: 'There is no feeling quite as luxurious as that of playing in Fila, and that is the reason for our existence.' | müşteri: Yorum 1, 2, 4: Ürün 2-3 ay içinde bozuluyor.
+  - [Kalite | değiştir] Kalite iddiasını gözden geçir ve gerçekçi bir açıklama ekle.
+      sayfa: 'We continue to enrich the athletic experience by improving comfort and performance with Italian design, quality craftsmanship and refined materials.' | müşteri: Yorum 1, 2, 3: Ürün kalitesiz, kısa sürede bozuluyor.

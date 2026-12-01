@@ -1,0 +1,13 @@
+ASIN:         B00D1R3HGS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'waterproof Moab delivers.'
+  - Malzeme: yorum 3 | sayfa iddiası: 'waterproof hiking shoe with suede and mesh upper featuring elastic laces, OrthoLite footbed, and supportive toe bumper'
+ana_risk:     Sayfa, su geçirmezlik iddiasında bulunuyor ancak müşteriler ayakkabıların su geçirmediğini belirtiyor; ayrıca kalıp dar olduğu için rahatsızlık yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'waterproof Moab delivers.' | müşteri: Yorum 2: ayakkabılar dar, yürüyüşte rahatsızlık veriyor.
+  - [Malzeme | değiştir] Su geçirmezlik özelliği konusunda daha net bilgi verin; ayakkabılar su geçirebilir.
+      sayfa: 'waterproof hiking shoe with suede and mesh upper featuring elastic laces, OrthoLite footbed, and supportive toe bumper' | müşteri: Yorum 3: ayakkabılar su geçirmiyor, bu konuda hayal kırıklığına uğradım.

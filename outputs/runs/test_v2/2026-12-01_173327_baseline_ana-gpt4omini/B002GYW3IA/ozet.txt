@@ -1,0 +1,10 @@
+ASIN:         B002GYW3IA
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Bump pads in the cups provide the perfect amount of lift.'
+ana_risk:     Beden ile ilgili iddialar var, ancak müşteriler bu ürünün kalıbının yanlış olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüleri hakkında daha net bilgi ver; 'bu ürün normalden bir beden küçük kalıp yapmaktadır' notu ekle.
+      sayfa: 'Bump pads in the cups provide the perfect amount of lift.' | müşteri: Yorum 1, 2: Beden ölçüsü doğru değil, C cup çok küçük geliyor.

@@ -1,0 +1,10 @@
+ASIN:         B07QRMY4H9
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'The Stacy Adams granger wingtip boot featuring leather and herringbone knit detail.'
+ana_risk:     Sayfa botu 'featuring leather and herringbone knit detail' diye tanıtırken, müşteriler malzemenin ince, zayıf ve ucuz hissettirdiğini (lastik yağmur botu gibi) söylüyor.
+öneriler:
+  - [Malzeme | değiştir] Deri ve örgü kısımların hangi bölgelerde kullanıldığını netleştir (ör. üst yüzeyin tamamı mı yoksa sadece detay mı) ve malzemenin ince/hafif yapıda olduğunu belirten bir not ekle.
+      sayfa: 'The Stacy Adams granger wingtip boot featuring leather and herringbone knit detail.' | müşteri: Yorum 1, 2: Malzeme ince ve zayıf, ucuz hissettiriyor; yağmur botu gibi hissettirdi.

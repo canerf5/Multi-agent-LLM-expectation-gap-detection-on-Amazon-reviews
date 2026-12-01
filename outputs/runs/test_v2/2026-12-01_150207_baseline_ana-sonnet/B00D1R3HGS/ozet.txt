@@ -1,0 +1,5 @@
+ASIN:         B00D1R3HGS
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

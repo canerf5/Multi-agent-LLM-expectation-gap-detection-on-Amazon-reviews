@@ -1,0 +1,16 @@
+ASIN:         B093PM61GR
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 6, 7, 9 | sayfa iddiası: 'Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).'
+  - Malzeme: yorum 8, 11, 13, 14, 15 | sayfa iddiası: 'Skin-friendly, and breathable.'
+  - Dayanıklılık: yorum 3, 12 | sayfa iddiası: 'Hand Wash Only'
+ana_risk:     Sayfa "Skin-friendly, and breathable." kumaş ve "Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18)" beden tablosu vaat ederken müşteriler kumaşı sert, kalın, kaşındırıcı ve nefes almayan, elbiseyi ise göğüs/omuzda beden tablosundan küçük buluyor ve yıkamada çekiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına "Kalıp küçük gelebilir, göğüs ve omuz kısmı dardır; bir beden büyük almanız önerilir" notu ekle.
+      sayfa: 'Size Guide: S=US(4-6), M=US(8-10), L=US(12-14), XL=US(16-18).' | müşteri: Yorum 6, 7, 9: Elbise göğüste ve omuzda dar, beden tablosuna göre küçük geliyor; L bedeni giyilemedi.
+  - [Malzeme | değiştir] "Skin-friendly, and breathable" ifadesini kaldır veya yumuşat; kumaşın kalın ve sert hissettirebileceğini, nakışlı ön kısmın sert/kaşındırıcı olabileceğini belirt ve kumaş kalınlığı bilgisini ekle.
+      sayfa: 'Skin-friendly, and breathable.' | müşteri: Yorum 8, 11, 13, 14, 15: Kumaş sert, kalın, kaşındırıyor ve nefes almıyor; nakış kısmı rahatsız edici.
+  - [Dayanıklılık | değiştir] Bakım bilgisine "Makinede yıkamayın, kurutucuda kurutmayın; yıkamada çekebilir" uyarısını ekle ve bakım talimatını tek tutarlı biçimde yaz.
+      sayfa: 'Hand Wash Only' | müşteri: Yorum 3, 12: Yıkama sonrası elbise çok çekti, kurutucuya atılınca çocuk bedenine döndü.

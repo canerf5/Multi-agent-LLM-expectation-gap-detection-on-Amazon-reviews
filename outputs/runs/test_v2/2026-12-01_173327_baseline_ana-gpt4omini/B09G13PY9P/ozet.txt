@@ -1,0 +1,13 @@
+ASIN:         B09G13PY9P
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1 | sayfa iddiası: 'Our outer rain jackets are made from professional water repellent coated and durable material, It’s waterproof level reach 10000mm/H2O.'
+ana_risk:     Ürün sayfasında beden bilgisi yok, ancak müşteriler ürünün küçük geldiğini ve su geçirmezlik iddiasının yeterli olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının dar olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Ürün çok küçük geldi.
+  - [Malzeme | değiştir] Su geçirmezlik seviyesinin uzun süreli yağmurda yeterli olmayabileceği bilgisi eklenmeli.
+      sayfa: 'Our outer rain jackets are made from professional water repellent coated and durable material, It’s waterproof level reach 10000mm/H2O.' | müşteri: Yorum 1: Ürün uzun süreli yağmurda su geçirdi.

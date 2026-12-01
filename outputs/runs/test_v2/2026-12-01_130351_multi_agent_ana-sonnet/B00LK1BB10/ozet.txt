@@ -1,0 +1,12 @@
+ASIN:         B00LK1BB10
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Extra Long - 40"-42"'
+ana_risk:     Sayfa etek boyunu 'Extra Long - 40"-42"' olarak vaat ederken, müşteriler (Yorum 1, 2) özellikle uzun boylu kullanıcılar için ürünün çok kısa geldiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Extra Long' ifadesini kaldırıp 40"-42" ölçüsünün hangi noktadan (belden mi, en uzun noktadan mı) alındığını belirt; uzun boylu kullanıcılar için ürünün kısa gelebileceği uyarısını ekle.
+      sayfa: 'Extra Long - 40"-42"' | müşteri: Yorum 1, 2: Boy kısa geliyor, uzun boylu kullanıcılar için ürün çok kısa kalıyor.
+  - [Beden/Kalıp | değiştir] Boy ölçüsünün yanına bu uzunluğun hangi boy aralığındaki kullanıcılara göre uygun olduğunu yaz ve uzun boylu kullanıcılar için kısa kalabileceği notunu ekle.
+      sayfa: 'Apx Length 40"-42"' | müşteri: Yorum 1, 2: Boy kısa geliyor, uzun boylu kullanıcılar için ürün çok kısa kalıyor.

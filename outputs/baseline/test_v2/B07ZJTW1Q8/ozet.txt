@@ -1,0 +1,13 @@
+ASIN:         B07ZJTW1Q8
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 3, 6, 7 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: 'Regular fit / Zipper closure / Detachable hood and waist belt / Zipper pockets'
+ana_risk:     Kalite iddiası yok, ancak müşteriler ürünün kalitesiz olduğunu ve dikişlerin bozulduğunu belirtiyor; beden kalıbı da beklenenden küçük veya büyük geliyor.
+öneriler:
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekleyin; dikişlerin kalitesiz olduğu ve ürünün çabuk bozulduğu belirtilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3, 6, 7: Ürün kalitesi düşük, dikişler bozuluyor.
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük veya büyük olabileceği konusunda uyarı ekleyin; 'Beden seçiminde dikkatli olun, bazı kullanıcılar kalıbın beklenenden küçük veya büyük olduğunu belirtiyor.'
+      sayfa: 'Regular fit / Zipper closure / Detachable hood and waist belt / Zipper pockets' | müşteri: Yorum 4, 5: Beden kalıbı beklenenden küçük veya büyük.

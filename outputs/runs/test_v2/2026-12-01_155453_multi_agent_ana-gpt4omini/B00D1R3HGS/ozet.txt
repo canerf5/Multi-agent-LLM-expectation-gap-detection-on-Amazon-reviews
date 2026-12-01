@@ -1,0 +1,13 @@
+ASIN:         B00D1R3HGS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3 | sayfa iddiası: 'Waterproof hiking shoe with suede and mesh upper featuring elastic laces, OrthoLite footbed, and supportive toe bumper'
+ana_risk:     Sayfa, ayakkabıların su geçirmediğini iddia ediyor; ancak müşteriler su geçirdiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ayakkabıların kalıbının dar olduğu bilgisini ekleyin; 'Dar kalıp, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Ayakkabılar dar geliyor ve rahatsız ediyor.
+  - [Malzeme | değiştir] Su geçirmezlik iddiasını gözden geçirerek, 'Su geçirmez özellikte değildir' notunu ekleyin.
+      sayfa: 'Waterproof hiking shoe with suede and mesh upper featuring elastic laces, OrthoLite footbed, and supportive toe bumper' | müşteri: Yorum 3: Ayakkabılar su geçirmiyor.

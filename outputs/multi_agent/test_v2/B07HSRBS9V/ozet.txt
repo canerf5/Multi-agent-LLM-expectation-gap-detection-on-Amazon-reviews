@@ -1,0 +1,10 @@
+ASIN:         B07HSRBS9V
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2 | sayfa iddiası: 'Fleece'
+ana_risk:     Sayfa fleece malzeme iddiasında bulunuyor, ancak müşteriler fleece'in ince ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Fleece malzeme kalitesi hakkında daha net bilgi ver.
+      sayfa: 'Fleece' | müşteri: Yorum 1, 2: Fleece ince ve kalitesiz.

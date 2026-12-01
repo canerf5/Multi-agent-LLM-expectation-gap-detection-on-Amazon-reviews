@@ -1,0 +1,13 @@
+ASIN:         B085FR4Z1M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 8, 9, 10, 14 | sayfa iddiası: 'we offer sizes ranging from small (size 5) to 3X-large (size 11) to accommodate a wide variety of body types.'
+  - Malzeme: yorum 6, 12 | sayfa iddiası: '94% Nylon, 6% Spandex'
+ana_risk:     Beden iddiası var ama müşteriler bedenlerin küçük ve dar olduğunu belirtiyor; malzeme iddiası var ama kumaş kalitesinin düşük olduğu ve rahatsız olduğu şikayet ediliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin dar olduğu konusunda uyarı ekleyin; 'Bedeninizi seçerken bir beden büyük almanız önerilir.'
+      sayfa: 'we offer sizes ranging from small (size 5) to 3X-large (size 11) to accommodate a wide variety of body types.' | müşteri: Bedenler küçük, beklenenden dar ve sıkı.
+  - [Malzeme | değiştir] Kumaşın nefes alabilirliği hakkında bilgi ekleyin; 'Kumaşımız hafif ve nefes alabilir özellikte.'
+      sayfa: '94% Nylon, 6% Spandex' | müşteri: Kumaş kalitesi düşük, nefes almıyor ve rahatsız.

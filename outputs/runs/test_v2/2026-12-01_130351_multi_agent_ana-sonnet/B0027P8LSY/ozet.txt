@@ -1,0 +1,13 @@
+ASIN:         B0027P8LSY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 7, 8, 9, 12 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 10, 11, 13, 15 | sayfa iddiası: '100% Polyester'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün etiketteki kilo/ay aralığına göre çok küçük ve dar geldiğini, ayrıca bezin sızdırdığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına kalıp uyarısı ekle: 'Kalıp etiketteki kilo/ay aralığına göre dar ve küçük geliyor; belden ve bacaklardan sıkabilir, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 7, 8, 9, 12: Beden etiketteki kilo/ay aralığına göre çok küçük ve dar geliyor; belden ve bacaklardan sıkıyor, kopçalar kapanmıyor.
+  - [Malzeme | değiştir] '100% Polyester' ifadesinin yanına bezin sızdırmazlık durumunu açıkla ve idrarın kumaştan sızabildiği, uzun süreli kullanımda ıslanma olabileceği uyarısını ekle.
+      sayfa: '100% Polyester' | müşteri: Yorum 10, 11, 13, 15: Bez su geçirmiyor, idrar kumaştan sızıyor ve kısa sürede ıslanıyor.

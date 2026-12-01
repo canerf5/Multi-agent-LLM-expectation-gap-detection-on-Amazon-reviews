@@ -1,0 +1,16 @@
+ASIN:         B09NNXKKG7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 5, 6, 7, 9, 14, 15 | sayfa iddiası: 'Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off.'
+  - Kalite: yorum 1, 3, 8, 11, 13 | sayfa iddiası: 'Soft removable mesh insole with honeycomb design offer you a 360-degree comfort fit.'
+  - Malzeme: yorum 1, 4, 10, 11 | sayfa iddiası: 'Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day.'
+ana_risk:     Ürün sayfasında konfor ve kalıp ile ilgili vaatler var, ancak müşteriler bu ürünün rahat olmadığını ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden uyumu hakkında daha net bilgi ver; 'Bedenler normalden küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'Slip-on closure with stretchable collar allows you quick and easy on and off and prevent falling off.' | müşteri: Yorum 5, 6, 7, 9, 14, 15: Bedenler küçük ve kalıp uyumsuz.
+  - [Kalite | değiştir] Ürün kalitesi hakkında daha net bilgi ver; 'İç taban konforu sağlamak için tasarlanmıştır, ancak bazı kullanıcılar için rahatsızlık verebilir.'
+      sayfa: 'Soft removable mesh insole with honeycomb design offer you a 360-degree comfort fit.' | müşteri: Yorum 1, 3, 8, 11: Ürün kalitesi düşük, iç taban rahatsız.
+  - [Malzeme | değiştir] Malzeme hakkında daha net bilgi ver; 'Kumaşın nefes alabilirliği bazı kullanıcılar için yetersiz kalabilir.'
+      sayfa: 'Upper: 100% stretchable and moisture-wicking elastic knitted mesh upper like a sock with breathable venting hole on the toe-cap to keep your feet comfortable all the day.' | müşteri: Yorum 1, 4, 10, 11: Malzeme kalitesi düşük, ayakları terletiyor.

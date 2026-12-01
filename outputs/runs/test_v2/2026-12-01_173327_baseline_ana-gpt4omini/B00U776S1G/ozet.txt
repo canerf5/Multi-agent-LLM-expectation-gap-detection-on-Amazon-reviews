@@ -1,0 +1,16 @@
+ASIN:         B00U776S1G
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 14, 15 | sayfa iddiası: 'Size S Waist: Could cover approx.59cm-90cm /23.5"-36" Size:M Waist: Could cover approx.70cm-104cm /28"-41" Size:L Waist:Could cover approx.79cm-117cm /31"-46" Size:XL Waist:could cover approx.89cm-127cm/35"-50"'
+  - Kalite: yorum 1, 4, 11, 12, 13 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2, 4, 7, 8 | sayfa iddiası: 'inner material:lining:a synthetic fiber'
+ana_risk:     Ürün sayfasında belirtilen beden aralığına rağmen, birçok müşteri bedenin dar olduğunu ve ürün kalitesinin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden aralığını gözden geçirerek daha net bilgi ver.
+      sayfa: 'Size S Waist: Could cover approx.59cm-90cm /23.5"-36" Size:M Waist: Could cover approx.70cm-104cm /28"-41" Size:L Waist:Could cover approx.79cm-117cm /31"-46" Size:XL Waist:could cover approx.89cm-127cm/35"-50"' | müşteri: Yorum 3, 5, 14, 15: Bedenler dar geliyor.
+  - [Kalite | ekle] Ürünün kalitesi hakkında bilgi ekleyin; 'Ürün kalitesi düşük olabilir, dikkatli kullanın.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 11, 12, 13: Ürün kalitesi düşük, hasarlı geldi.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Kumaş sentetik ve hafif rahatsız edici olabilir.'
+      sayfa: 'inner material:lining:a synthetic fiber' | müşteri: Yorum 2, 4, 7, 8: Malzeme kalitesi düşük ve rahatsız.

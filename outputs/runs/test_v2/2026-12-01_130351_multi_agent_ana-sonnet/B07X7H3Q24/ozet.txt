@@ -1,0 +1,13 @@
+ASIN:         B07X7H3Q24
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Tag-free, relaxed fit'
+  - Malzeme: yorum 3, 5 | sayfa iddiası: 'Reinforced collar and lightweight feel give way to long-lasting shape and breathability.'
+ana_risk:     Sayfa "Tag-free, relaxed fit" diyerek rahat kalıp vaat ederken müşteriler yakanın aşırı büyük olduğunu ve omuzlarda fazla kumaş oluştuğunu, kumaşın da ince ve zayıf hissettirdiğini söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Relaxed fit" ifadesini, yakanın geniş ve omuzların bol olduğunu belirten bir kalıp notuyla değiştir; bu bol kalıbı gösteren bir beden/kalıp görseli ekle.
+      sayfa: 'Tag-free, relaxed fit' | müşteri: Yorum 1, 2: Yaka aşırı büyük, omuzlarda fazla kumaş var, dikiş yerinde kabarıklık oluşuyor ve kalıp kötü.
+  - [Malzeme | değiştir] "Long-lasting shape" ifadesini kaldırıp kumaşın ince ve hafif olduğunu açıkça yaz; kumaş kalınlığı/gramaj bilgisini sayfaya ekle.
+      sayfa: 'Reinforced collar and lightweight feel give way to long-lasting shape and breathability.' | müşteri: Yorum 3, 5: Kumaş ince, zayıf ve dayanıksız hissettiriyor; malzeme kalitesi kötü bulunuyor.

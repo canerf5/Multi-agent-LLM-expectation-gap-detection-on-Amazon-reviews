@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "no matter what path you take, Dunham fits"
+    }
+  ],
+  "ana_risk": "Sayfa \"no matter what path you take, Dunham fits\" diyerek genel bir uyum vaadinde bulunurken müşteriler ayakkabının 2-3 numara büyük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "no matter what path you take, Dunham fits",
+      "musteri_deneyimi": "Yorum 2, 6, 8: Ayakkabı 2-3 numara büyük/uzun geliyor, kalıp diğer Dunham modellerine göre iri.",
+      "islem": "değiştir",
+      "duzeltme": "Genel uyum vaadini kaldırıp yerine kalıp uyarısı yaz: \"Kalıp büyük; normal numaranızdan 2-3 numara küçük almanız önerilir. Diğer Dunham modellerine göre daha iri kalıplıdır.\""
+    }
+  ]
+}

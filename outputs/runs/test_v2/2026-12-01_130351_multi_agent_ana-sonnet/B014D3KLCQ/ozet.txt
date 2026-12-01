@@ -1,0 +1,13 @@
+ASIN:         B014D3KLCQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'stretch knit provides a stay-put fit'
+  - Malzeme: yorum 1, 2 | sayfa iddiası: "Hanes' X-Temp technology adapts to your temperature for all day comfort."
+ana_risk:     Sayfa X-Temp teknolojisinin sıcaklığa uyum sağlayıp gün boyu konfor verdiğini vaat ederken müşteriler kumaşın çok ince olduğunu ve sıcak tutmadığını, çorapların da dar/küçük gelip bacağı sıktığını yaşıyor.
+öneriler:
+  - [Malzeme | değiştir] X-Temp'in sıcaklığa uyum sağladığı iddiasını yumuşat; kumaşın ince yapıda olduğunu ve soğuk havada sıcak tutmayabileceğini belirt, kumaş kalınlığı bilgisini ekle.
+      sayfa: "Hanes' X-Temp technology adapts to your temperature for all day comfort." | müşteri: Yorum 1, 2: Kumaş çok ince, sıcak tutmuyor
+  - [Beden/Kalıp | değiştir] Rahat oturduğunu belirten ifadeyi kalıp uyarısıyla değiştir: 'Kalıp dar; bacakta sıkma yapabilir, geniş bacaklar için daha büyük beden tercih edin' ve beden tablosu ekle.
+      sayfa: 'stretch knit provides a stay-put fit' | müşteri: Yorum 3, 4: Çoraplar çok dar/küçük geliyor, bacağı sıkıyor, giyilemiyor

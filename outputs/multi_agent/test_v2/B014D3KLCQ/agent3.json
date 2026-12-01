@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot."
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbı hakkında somut bir iddia sunuyor ancak ürünün çok küçük geldiği ve bacakta sıkı olduğu şikayetleri var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "made with a touch of soft and stretchy Spandex so it gently conforms to the shape of the foot.",
+      "musteri_deneyimi": "Yorum 3, 4: Çok küçük geliyor; bacakta çok sıkı, rahatsız ediyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenin küçük geldiği ve bacakta sıkı olduğu konusunda uyarı ekleyin."
+    }
+  ]
+}

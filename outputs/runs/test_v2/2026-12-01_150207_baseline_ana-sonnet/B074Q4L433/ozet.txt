@@ -1,0 +1,10 @@
+ASIN:         B074Q4L433
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'Love the soft feel probably wear it day and night nothing beats tshirts you can sleep in.'
+ana_risk:     Sayfa "Love the soft feel probably wear it day and night nothing beats tshirts you can sleep in." diyerek yumuşak bir his vaat ederken, müşteriler tişörtün çok tahriş edici/kaşındırıcı olduğunu ve dokusunu beğenmediklerini belirtiyor.
+öneriler:
+  - [Malzeme | kaldır] "Love the soft feel probably wear it day and night nothing beats tshirts you can sleep in." ifadesini sayfadan kaldır; yerine kumaşın kaşındırıcı/sert hissettirebileceğini belirten gerçekçi bir kumaş hissi notu ekle ve kumaş ağırlığı/dokusu bilgisini yaz.
+      sayfa: 'Love the soft feel probably wear it day and night nothing beats tshirts you can sleep in.' | müşteri: Yorum 1, 4: Tişört çok kaşındırıyor (scratchy) ve kumaşın hissi beğenilmedi.

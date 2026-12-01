@@ -1,0 +1,13 @@
+ASIN:         B09JYKSKL5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 8, 10, 11, 12, 15 | sayfa iddiası: 'Size: (Our Size Chart) S=US 4-6, M=US 8-10, L=US 12-14, XL=US 16-18, XXL=US 20'
+  - Malzeme: yorum 9, 13, 14 | sayfa iddiası: 'polyester/spandex'
+ana_risk:     Ürün sayfasında belirtilen beden ölçüleri ile müşterilerin yaşadığı beden uyumsuzluğu var; ayrıca kumaş kalitesi iddialarıyla çelişiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin daha net ve doğru bir şekilde belirtildiği bir açıklama ekleyin.
+      sayfa: 'Size: (Our Size Chart) S=US 4-6, M=US 8-10, L=US 12-14, XL=US 16-18, XXL=US 20' | müşteri: Yorum 2, 4, 8, 10, 11, 12, 15: Ürün bedeni uygun değil, çok büyük veya küçük geliyor.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha detaylı bilgi verin; örneğin, kumaşın kalınlığı ve esnekliği hakkında bilgi ekleyin.
+      sayfa: 'polyester/spandex' | müşteri: Yorum 9, 13, 14: Kumaş kalitesi düşük, ince veya ağır.

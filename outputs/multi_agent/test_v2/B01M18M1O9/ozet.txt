@@ -1,0 +1,13 @@
+ASIN:         B01M18M1O9
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2, 5, 10, 11, 15 | sayfa iddiası: '100% Cotton'
+  - Beden/Kalıp: yorum 3, 4, 6, 7, 13 | sayfa iddiası: 'These Flannel Pajamas are sized big to allow 5% shrinkage.'
+ana_risk:     Sayfa, %100 pamuk iddiasında bulunuyor ancak müşteriler kumaşın kalitesinin düşük olduğunu ve ince olduğunu belirtiyor; ayrıca beden kalıbının beklenenden küçük olduğunu ifade ediyorlar.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi verin; 'Kumaş kalitesi yüksek, %100 pamuk' ifadesini ekleyin.
+      sayfa: '100% Cotton' | müşteri: Yorum 1, 2, 5: Kumaş kalitesi düşük, ince ve rahatsız.
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında daha net bilgi verin; 'Beden kalıbı normalden küçük, bir beden büyük almanız önerilir' ifadesini ekleyin.
+      sayfa: 'These Flannel Pajamas are sized big to allow 5% shrinkage.' | müşteri: Yorum 3, 7, 13: Beden kalıbı beklenenden küçük; Yorum 4, 6: Beden çok büyük geldi.

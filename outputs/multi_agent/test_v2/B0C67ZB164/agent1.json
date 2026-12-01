@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "62% Cotton, 35% Rayon, 3% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Rise: 10 inches, leg opening: 15 inches, n: short: 29 inches, medium: 31 inches, long: 33 inches",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "thanks to our hidden, shaping panel, you're all in.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "features a patented tummy panel for a slimmer, trimmer look & feel.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "For over 100 years, Lee has been making quality, dependable denim.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "we'd rather sell one quality garment than 100 inferior ones.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

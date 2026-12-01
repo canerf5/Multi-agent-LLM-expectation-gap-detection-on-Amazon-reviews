@@ -1,0 +1,79 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Görsel",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        1,
+        5,
+        12,
+        14
+      ],
+      "sayfa_iddiasi": "The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        13,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "the vest is made of high quality sherpa material, not easy to shed"
+    }
+  ],
+  "ana_risk": "Sayfa gri leopar renginin gerçek olduğunu vaat ederken müşteriler farklı renk/baskı ve pembe tonu aldığını, ayrıca ürünün çok küçük geldiğini ve sayfada beden/kalıp bilgisi olmadığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3, 8, 10: Ölçü tablosuna uyulsa bile ürün 1-2 beden küçük geliyor; XL ve large bile dar kaldı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıbın dar/küçük geldiğini belirten uyarı ve 'normal bedeninizden bir veya iki beden büyük alın' notu ekle; ölçü tablosunu gerçek ölçülerle güncelle."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.",
+      "musteri_deneyimi": "Yorum 1, 5, 12, 14: Gelen ürünün rengi/baskısı fotoğraftakinden farklı; biri haki yerine pembe tonu aldı.",
+      "islem": "değiştir",
+      "duzeltme": "Renk iddiasını gerçek ürün rengini yansıtacak şekilde düzelt ve renk görsellerini gerçek ürün fotoğraflarıyla değiştir; renk tonunun ışığa göre değişebileceğini belirt."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 13, 6: Ürün fotoğrafa benzemiyor; fermuarı kapalı fotoğraf yok, kalıp garip ve kısa, cepler çok küçük.",
+      "islem": "ekle",
+      "duzeltme": "Fermuarı kapalı halde ve vücut üzerinde gerçek ürün fotoğrafları ekle; ceplerin ve boyun gerçek boyutunu gösteren görsel koy."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "the vest is made of high quality sherpa material, not easy to shed",
+      "musteri_deneyimi": "Yorum 9, 11: Fermuar ilk gün koptu, ürün ucuz görünüyor ve ucuz yapılmış.",
+      "islem": "kaldır",
+      "duzeltme": "'high quality' ifadesini sayfadan kaldır; yerine doğrulanabilir malzeme ve fermuar bilgisini yaz."
+    }
+  ]
+}

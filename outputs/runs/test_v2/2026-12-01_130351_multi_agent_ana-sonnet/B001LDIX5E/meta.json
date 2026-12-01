@@ -1,0 +1,22 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B001LDIX5E",
+  "split": "test_v2",
+  "run_id": "2026-12-01_130351_multi_agent_ana-sonnet",
+  "n_reviews": 15,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 8 birden fazla ilgili grupta (grup 4 ve 9)",
+    "yorum 10 birden fazla ilgili grupta (grup 5 ve 10)",
+    "yorum 15 birden fazla ilgili grupta (grup 4 ve 10)",
+    "yorum 7 birden fazla ilgili grupta (grup 3 ve 10)",
+    "yorum 15 birden fazla ilgili grupta (grup 10 ve 11)",
+    "yorum 11 birden fazla ilgili grupta (grup 8 ve 12)",
+    "yorum 14 birden fazla ilgili grupta (grup 10 ve 12)"
+  ],
+  "sure_duvar_sn": 32.462,
+  "time": "2026-12-01T10:51:03+00:00"
+}

@@ -1,0 +1,94 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bot baldır/bacak kısmında çok dar; baldıra veya pantolonun üzerine geçmiyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayak kısmı dar/küçük geliyor, ayak sıkışıyor (bir beden büyük alın)",
+      "yorum_numaralari": [
+        3,
+        9,
+        12,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Botu giymek/çıkarmak çok zor; ayak girişi (ayak bileği) dar, tutacak yok",
+      "yorum_numaralari": [
+        1,
+        4,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Bot su geçiriyor, su geçirmez değil; ayaklar ıslanıyor",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "İçinde astar yok, iç kısım plastik gibi",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Botu çıkarırken iç taban yerinden çıktı",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bot boyu kısa ve ayak üstüne bastırıyor; geniş ayakta rahatsız (büyük beden alınca burun bölgesi geniş)",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Bot ön görünümde garip şekilli, çorap gibi bacağa yapışıyor, tasarım kusurlu",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Bana uymadı, Amazon'a iade ettim (ayrıntı yok)",
+      "yorum_numaralari": [
+        11
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

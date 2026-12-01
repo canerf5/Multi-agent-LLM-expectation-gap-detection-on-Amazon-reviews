@@ -1,0 +1,13 @@
+ASIN:         B07TS924VV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 5, 9 | sayfa iddiası: 'STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather.'
+  - Kalite: yorum 2, 6, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, kalıbın standart uyumda olduğunu iddia ediyor, ancak müşteriler kalıbın çok büyük olduğunu belirtiyor; kalite iddiası yok ama şikayetler düşük kaliteyi vurguluyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi verin; 'Kalıp standart fit, ancak bazı kullanıcılar büyük buldu.' gibi bir not ekleyin.
+      sayfa: 'STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather.' | müşteri: Yorum 3, 5, 9: Kalıp çok büyük, uyumsuz bir oturuş var.
+  - [Kalite | ekle] Ürün açıklamasına 'Kalite sorunları yaşanabilir; tüylenme yapabilir.' uyarısını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6, 8: Ürün çok pahalı ama kalitesi düşük, tüylenme sorunu var.

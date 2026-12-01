@@ -1,0 +1,10 @@
+ASIN:         B000HHLVLI
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2 | sayfa iddiası: 'Tough enough to reuse, economical enough to throw away'
+ana_risk:     Sayfa "Tough enough to reuse, economical enough to throw away" diyerek yeniden kullanılabilir dayanıklılık ima ederken, müşteriler montun üç dört kullanımda yırtıldığını ve sağlam olmadığını bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] "Tough enough to reuse" ifadesini kaldırıp ürünün hafif hizmet, ekonomik ve kısa ömürlü kullanım için olduğunu belirt; kol altı ve sırt dikişlerinin yoğun kullanımda yırtılabileceği uyarısını ekle.
+      sayfa: 'Tough enough to reuse, economical enough to throw away' | müşteri: Yorum 1, 2: Mont üç dört kullanımda dayanmadı, kol altından ve sırta doğru yırtıldı.

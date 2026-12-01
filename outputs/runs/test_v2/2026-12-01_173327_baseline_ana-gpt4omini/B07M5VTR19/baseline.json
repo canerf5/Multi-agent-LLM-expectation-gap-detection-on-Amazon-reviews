@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "QUALITY & COMFORT: Our relaxed shorts are made with quality, comfort & value in mind."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4
+      ],
+      "sayfa_iddiasi": "If you like loose fit/relaxed fit,please buy one size up."
+    }
+  ],
+  "ana_risk": "Kalite iddiası var, ancak ürünün dikişleri ve butonlarıyla ilgili sorunlar yaşanıyor; ayrıca beden kalıbı da küçük geliyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "QUALITY & COMFORT: Our relaxed shorts are made with quality, comfort & value in mind.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ürün dikişleri zayıf, butonlar hemen kopuyor ve renk soluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrolü artırılmalı ve ürün açıklamasında dikişlerin dayanıklılığı hakkında bilgi verilmeli."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "If you like loose fit/relaxed fit,please buy one size up.",
+      "musteri_deneyimi": "Yorum 4: Beden kalıbı küçük, 38 beden giyenler için 2 inç küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi verilmeli; 'kalıp dar, bir beden büyük almanız önerilir' notu eklenmeli."
+    }
+  ]
+}

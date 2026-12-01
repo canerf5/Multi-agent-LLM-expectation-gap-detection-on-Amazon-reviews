@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Classic Fit"
+    }
+  ],
+  "ana_risk": "Sayfa genel olarak \"Classic Fit\" vaat ederken müşteriler takım elbisenin beden etiketine göre küçük geldiğini ve kalıbın dar (slim fit gibi) olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Classic Fit",
+      "musteri_deneyimi": "Yorum 3, 4: Takım elbise beden etiketine göre küçük geliyor, kalıp dar (36R sipariş edilen 32R gibi, slim fit ölçüsü).",
+      "islem": "değiştir",
+      "duzeltme": "\"Classic Fit\" ifadesini kaldırıp yerine \"Kalıp dardır, beden etiketine göre küçük gelebilir; bir beden büyük almanız önerilir\" notunu yaz ve beden tablosunun yanına ekle."
+    }
+  ]
+}

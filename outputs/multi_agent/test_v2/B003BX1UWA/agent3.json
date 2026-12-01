@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "sayfa_iddiasi": "Heel measures approximately 2\""
+    }
+  ],
+  "ana_risk": "Sayfada 'Heel measures approximately 2\"' iddiası var, ancak kullanıcılar ayakkabıların kısa sürede bozulduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Heel measures approximately 2\"",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 6: Ayakkabılar kısa sürede bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ayakkabıların dayanıklılığı hakkında daha fazla bilgi verin; kullanıcıların yaşadığı sorunları belirtin."
+    }
+  ]
+}

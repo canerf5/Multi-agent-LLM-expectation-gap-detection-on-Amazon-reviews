@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Görsel"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "Please Refer To The Size Chart in the description."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Soft, Lightweight and Thin Material."
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        2,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Kumaş ince ve kalitesiz' şikayetleri ile 'Soft, Lightweight and Thin Material.' iddiasını çelişiyor; ayrıca 'Ürün çok büyük geldi' şikayetleri de 'Please Refer To The Size Chart in the description.' iddiasıyla uyumsuz.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please Refer To The Size Chart in the description.",
+      "musteri_deneyimi": "Yorum 1, 3: Ürün çok büyük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin daha net ve doğru bir şekilde belirtildiği bir açıklama ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Soft, Lightweight and Thin Material.",
+      "musteri_deneyimi": "Yorum 4: Kumaş ince ve kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalitesi hakkında daha detaylı bilgi verin; örneğin, kullanılan malzeme türünü belirtin."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 8: Ürün görünümü beklentiyi karşılamıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün gerçek görünümünü yansıtan daha fazla fotoğraf ekleyin."
+    }
+  ]
+}

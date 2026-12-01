@@ -1,0 +1,36 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sayfa_iddiasi": "Fit most standard and wide foot sizes"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Çoğu standart ve geniş ayak numarasına uyum sağlar' iddiasında bulunuyor, ancak birçok müşteri ürünlerin çok küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Fit most standard and wide foot sizes",
+      "musteri_deneyimi": "Ürünler çok küçük geliyor, bir beden büyük alınmalı.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Bir beden büyük almanız önerilir' ifadesi eklenmeli."
+    }
+  ]
+}

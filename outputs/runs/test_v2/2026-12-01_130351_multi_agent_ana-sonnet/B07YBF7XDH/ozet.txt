@@ -1,0 +1,10 @@
+ASIN:         B07YBF7XDH
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 3 | sayfa iddiası: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.'
+ana_risk:     Sayfa 'long-lasting everyday clothing' diyerek genel bir dayanıklılık vaadinde bulunuyor, ancak müşteriler ilk yıkamadan sonra ürünün buruştuğunu, şeklinin bozulduğunu ve yıkamaya dayanmadığını söylüyor.
+öneriler:
+  - [Dayanıklılık | değiştir] Ürüne özgü olmayan 'long-lasting' vaadini sayfadan kaldırın veya yumuşatın; yerine 'ilk yıkamadan sonra buruşma ve şekil bozulması olabilir' uyarısını ve yıkama bakım talimatını (ör. hassas yıkama) ekleyin.
+      sayfa: 'Amazon Essentials is focused on creating affordable, high-quality, and long-lasting everyday clothing you can rely on.' | müşteri: Yorum 1, 3: İlk yıkamadan sonra ürün buruşuyor, şekli bozuluyor ve yıkamaya dayanmıyor.

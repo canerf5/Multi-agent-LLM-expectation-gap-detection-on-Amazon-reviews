@@ -1,0 +1,15 @@
+ASIN:         B0BJD6H546
+gap_var:      Evet
+gap_tipleri:  Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 3, 4, 5, 6, 10 | sayfa iddiası: 'Wool lining'
+  - Görsel: yorum 1, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "Wool lining" vaat ederken müşteriler kumaşın ince ve astarsız olduğunu, kışın sıcak tutmadığını söylüyor; ayrıca fotoğraftaki kemer geçmeleri ve ceplerin üründe olmadığı konusunda sayfada bilgi yok.
+öneriler:
+  - [Malzeme | kaldır] "Wool lining" ifadesini sayfadan kaldır; kumaşın ince ve hafif olduğunu, astarsız olduğunu ve kışlık kalın mont yerine ara sezon için uygun olduğunu açıkça yaz.
+      sayfa: 'Wool lining' | müşteri: Yorum 3, 4, 5, 6, 10: Kumaş ince ve hafif, astarı yok, sıcak tutmuyor, kışlık mont için yetersiz; keçe/bornoz gibi.
+  - [Malzeme | değiştir] Başlıktaki "Faux Wool" ifadesini gerçek kumaş yapısını yansıtacak şekilde değiştir ve ürünün kalınlığı/sıcak tutma seviyesi bilgisini ekle.
+      sayfa: 'Faux Wool Trench Coats' | müşteri: Yorum 3, 4, 5, 6, 10: Kumaş ince, ucuz hissettiriyor ve sıcak tutmuyor.
+  - [Görsel | ekle] Fotoğrafları gerçek ürünü yansıtacak şekilde güncelle; kemer geçmeleri ve ceplerin bulunup bulunmadığını açıklamaya açıkça yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 7: Fotoğraftaki kemer geçmeleri ve cepler üründe yok; ürün fotoğraftakinden farklı.

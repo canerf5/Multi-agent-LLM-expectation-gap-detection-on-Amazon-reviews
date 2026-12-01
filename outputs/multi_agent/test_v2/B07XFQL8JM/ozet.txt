@@ -1,0 +1,13 @@
+ASIN:         B07XFQL8JM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Different size options, S, M, L, XL, XXL are available for customers.'
+  - Malzeme: yorum 3 | sayfa iddiası: 'blended cotton'
+ana_risk:     Sayfa, farklı beden seçenekleri sunduğunu iddia ediyor ancak müşteriler bedenin küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bedeninizden bir büyük almanız önerilir.'
+      sayfa: 'Different size options, S, M, L, XL, XXL are available for customers.' | müşteri: Yorum 1, 2: Çok küçük geldi.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Kaliteyi artırmak için özel bir işlem uygulanmıştır.'
+      sayfa: 'blended cotton' | müşteri: Yorum 3: Kalite kötü, ucuz malzeme.

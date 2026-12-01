@@ -1,0 +1,16 @@
+ASIN:         B00MOU6OC2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 7, 9 | sayfa iddiası: 'Calf Circumference Wide: 15 3/4-in'
+  - Kalite: yorum 3, 8, 11, 12 | sayfa iddiası: 'HIGH-QUALITY BOOTS: Every women’s shoe in our collection of boots at Brinley Co. is created with the finest materials available.'
+  - Malzeme: yorum 3, 11 | sayfa iddiası: 'you can be sure that our classy boots won’t fall apart like many shoes on the market.'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri kalf kısmının çok büyük olduğunu belirtiyor; kalite ve malzeme ile ilgili de olumsuz yorumlar mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalf ölçülerinin daha net belirtildiği bir uyarı ekleyin; 'Kalf ölçüleri standart ölçülerden farklılık gösterebilir, lütfen dikkat edin.'
+      sayfa: 'Calf Circumference Wide: 15 3/4-in' | müşteri: Yorum 1, 2, 7, 9: Kalf kısmı çok büyük geliyor.
+  - [Kalite | değiştir] Kalite iddiasını gözden geçirin ve daha gerçekçi bir ifade ile değiştirin; 'Ürünlerimiz yüksek kaliteli malzemelerden üretilmiştir, ancak bazı kullanıcılar kalite konusunda farklı deneyimler yaşamıştır.'
+      sayfa: 'HIGH-QUALITY BOOTS: Every women’s shoe in our collection of boots at Brinley Co. is created with the finest materials available.' | müşteri: Yorum 3, 8, 11, 12: Kalite ve malzeme ile ilgili şikayetler var.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'Ürünlerimiz faux deri malzemeden üretilmiştir, ancak bazı kullanıcılar bu malzemenin kalitesiz olduğunu belirtmiştir.'
+      sayfa: 'you can be sure that our classy boots won’t fall apart like many shoes on the market.' | müşteri: Yorum 3, 11: Malzeme kalitesi düşük olarak değerlendiriliyor.

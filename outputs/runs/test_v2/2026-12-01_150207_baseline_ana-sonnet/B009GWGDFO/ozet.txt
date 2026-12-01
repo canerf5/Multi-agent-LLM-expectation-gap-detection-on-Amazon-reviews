@@ -1,0 +1,10 @@
+ASIN:         B009GWGDFO
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'STONE LEATHER VEST - 6X'
+ana_risk:     Sayfa yalnızca "STONE LEATHER VEST - 6X" ifadesiyle beden belirtirken, müşteriler yeleğin küçük geldiğini (4XL/5XL gibi) bildiriyor ve kalıp uyarısı sayfada yer almıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: "Kalıp küçük gelmektedir; bir beden büyük almanız önerilir." Ayrıca beden tablosuna yelek ölçülerini ekle.
+      sayfa: 'STONE LEATHER VEST - 6X' | müşteri: Yorum 1, 2, 3: Yelek küçük geliyor; 6XL beden olmasına rağmen 4XL/5XL gibi duruyor.

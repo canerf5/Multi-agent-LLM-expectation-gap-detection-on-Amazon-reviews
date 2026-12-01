@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp ve beden uyumu hakkında bilgi yok; müşteriler ayakkabıların küçük geldiğini ve ayağı sıktığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4: Ayakkabı küçük geliyor; normalde 11 numara giyen müşteri çok dar bulup ayağında su toplamış.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp uyarısı ekle: 'Kalıp dar/küçük geliyor; bir beden büyük almanız önerilir.'"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B097NC8BZ2
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 7 | sayfa iddiası: 'Prewashed fabric for added softness'
+  - Kalite: yorum 2, 8 | sayfa iddiası: 'Smooth flatlock seams, zipper with protective tab'
+ana_risk:     Sayfa 'Prewashed fabric for added softness' diyerek ekstra yumuşaklık vaat ediyor, ancak müşteriler kumaşı sert/kaba buluyor ve ilk yıkamada tüylenme yaşıyor; ayrıca 'Smooth flatlock seams, zipper with protective tab' vaadine rağmen fermuar çevresinde dikiş delikleri ve ilk günden bozuk fermuar bildiriliyor.
+öneriler:
+  - [Malzeme | değiştir] Önceden yıkanmış kumaşın 'ekstra yumuşak' olduğu ifadesini kaldırıp daha ölçülü yaz; kumaşın dokusunun bazı kullanıcılarca sert bulunabildiğini ve ilk yıkamada tüylenme olabileceğini belirt, bakım talimatına yıkama önerisi ekle.
+      sayfa: 'Prewashed fabric for added softness' | müşteri: Yorum 1, 7: Kumaş yeterince yumuşak değil, sert/kaba geliyor; ilk yıkamada tüylenme (pilling) görülüyor.
+  - [Kalite | değiştir] Dikişlerin ve fermuarın kusursuz olduğu izlenimi veren ifadeyi yumuşat; ilk kullanımdan önce fermuarı ve fermuar çevresi dikişleri kontrol etmeyi öneren bir not ekle.
+      sayfa: 'Smooth flatlock seams, zipper with protective tab' | müşteri: Yorum 2, 8: Fermuar boyunca dikiş delikleri oluşmuş, dikiş işçiliği kötü; bir ürünün fermuarı ilk kullanımdan önce, yıkandıktan sonra bozuk çıkmış.

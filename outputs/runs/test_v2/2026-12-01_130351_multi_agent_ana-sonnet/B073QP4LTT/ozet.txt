@@ -1,0 +1,10 @@
+ASIN:         B073QP4LTT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 7, 14 | sayfa iddiası: 'These are mid-rise capris designed for an active fit, made for women that love the outdoors on the move.'
+ana_risk:     Sayfa 'These are mid-rise capris designed for an active fit, made for women that love the outdoors on the move.' diyerek aktif/vücuda uygun bir kalıp vaat ediyor, ancak müşteriler bacak ve uyluk kısmını aşırı bol, dizde alevli kesimli buluyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Active fit' ifadesini kaldırıp yerine bacak kalıbını doğru anlatan bir not yaz: 'Bacak ve uyluk bölümü bol kesimdir, diz hizasında alevli (geniş) bir görünüm verir.' Sayfaya bu bol bacak kalıbını gösteren ürün görseli/model fotoğrafı ekle.
+      sayfa: 'These are mid-rise capris designed for an active fit, made for women that love the outdoors on the move.' | müşteri: Yorum 1, 2, 4, 7, 14: Bacak ve uyluk bölgesi aşırı bol, diz hizasında alevli kesim; kalıp bacaklarda çok geniş.

@@ -1,0 +1,19 @@
+ASIN:         B0132PF4L4
+gap_var:      Evet
+gap_tipleri:  Renk, Malzeme, Dayanıklılık, Kalite
+seviye:       Orta
+gerekçeler:
+  - Renk: yorum 1, 4, 8, 9 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 5, 10 | sayfa iddiası: 'PU Leather embroidered Upper'
+  - Dayanıklılık: yorum 7, 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada renk konusunda bilgi yok ve müşteriler fotoğraftaki tan/kahverengi yerine kırmızımsı/turuncu bir ürün aldıklarını söylüyor.
+öneriler:
+  - [Renk | ekle] Renk adını açıkça yaz, ürünün gerçek rengini yansıtan doğal ışıkta çekilmiş fotoğraflar ekle ve rengin kırmızımsı/turuncu tonda görünebildiğini belirten bir not koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 8, 9: Renk fotoğraftaki tan/kahverengi değil, kırmızımsı/turuncu geliyor.
+  - [Malzeme | değiştir] İfadeyi 'Sentetik PU deri (gerçek deri değildir)' şeklinde değiştir ve malzemenin sert/plastik hissettirebileceğini, ayağı terletebileceğini açıkça belirt.
+      sayfa: 'PU Leather embroidered Upper' | müşteri: Yorum 5, 10: Gerçek deri değil, plastik/karton gibi suni deri hissi veriyor ve ayakları terletiyor.
+  - [Dayanıklılık | ekle] Topuk ve taban birleşiminin kısa kullanımda ayrılabildiğine dair bir uyarı ekle ve topuk/taban yapısına ilişkin bilgiyi (taban bağlantı yöntemi) yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 7, 13, 14: Topuk ve taban iki kullanım, bir hafta veya bir düğün gibi kısa kullanımda söküldü/ayrıldı.
+  - [Kalite | ekle] Burun, dikiş ve işçilik detaylarını gösteren yakın çekim gerçek ürün fotoğrafları ekle ve ürünün fiyat segmentine uygun, uygun fiyatlı bir ürün olduğunu belirten gerçekçi bir açıklama yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 15: Ürün ucuz yapılmış görünüyor, genel kalite kötü ve burun kısımları bozuk.

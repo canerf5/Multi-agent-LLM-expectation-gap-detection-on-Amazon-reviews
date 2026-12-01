@@ -1,0 +1,10 @@
+ASIN:         B074CMKHS6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Please use the sizing chart provided in our images to ensure you get the right size whether buying for yourself, your kids or grandma and grandpa.'
+ana_risk:     Beden kalıbı ile ilgili iddialar var, ancak müşteriler ürünün kalıbının çok küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının küçük olduğu bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Please use the sizing chart provided in our images to ensure you get the right size whether buying for yourself, your kids or grandma and grandpa.' | müşteri: Yorum 2, 3: Bedenler çok küçük geliyor.

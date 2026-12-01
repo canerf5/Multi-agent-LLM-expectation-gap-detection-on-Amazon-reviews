@@ -1,0 +1,24 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Görsel: en az 2 farklı destekleyen yorum gerekli, 1 var [2]",
+    "Eksik Bilgi: en az 2 farklı destekleyen yorum gerekli, 1 var [6]",
+    "tek konu kuralı: yorum 11 hem Beden/Kalıp hem Dayanıklılık için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Dayanıklılık: en az 2 farklı destekleyen yorum gerekli, 1 var [8]"
+  ],
+  "parent_asin": "B08CTFPBN5",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [
+    "beklenti 6: iddia sayfada birebir geçmiyor: 'Sole is joined to the upper via sewn side seams (not glued o'"
+  ],
+  "agent2_uyarilari": [
+    "yorum 11 birden fazla ilgili grupta (grup 1 ve 3)"
+  ],
+  "sure_duvar_sn": 27.346,
+  "time": "2026-12-01T13:56:52+00:00"
+}

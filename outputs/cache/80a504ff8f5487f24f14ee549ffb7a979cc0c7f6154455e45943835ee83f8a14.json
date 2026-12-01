@@ -1,0 +1,87 @@
+{
+  "tag": "agent2:B001LDIX5E",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 3852,
+    "output_tokens": 302,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.000759,
+  "sure_sn": 4.428,
+  "created": "2026-12-01T13:32:50+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] Not a very stylish pair of shoes! — I bought these shoes from Amazon for my 37 year old son. He was not impressed with the lack of style in this pair of shoes. He said that these shoes looked like something an elderly person would wear. He refused to even try them on.\n\n2) [1★] New Balance Shoes — I purchased these shoes based on what I read on the Amazon reviews with the intent of wearing them for long walks. I must say that I am not impressed at all with the comfort level of this shoe.My feet hurt while walking the strip in Las Vegas this week.I ended up wearing my Justin Steel toed work boot instead and they are fabulous. It is sad that I paid this much money for a product that I feel is highly overrated plus the fact they are made overseas now.\n\n3) [1★] Beware! — Beware of sizing changes despite no change in shoe number or sizing.... took 6 weeks to get a refund and return shipping paid for. Former 4E size is about 1/2\" smaller--despite claims from New Balance to the contrary. I'm looking for a new brand to purchase. AND a large THANK YOU to Amazon for the consumer protection you provide that enabled me to get a refund and free shipping for the return!.... don't think that would have happened otherwise.\n\n4) [1★] Pain — After reading the myriad of good reviews of this product I just knew these shoes were for me. I ordered a pair and gave them a month to get broken in. All I got out of the deal was hurting feet. Worst shoes I ever had. Returned the shoes to Amazon.com and am hoping for a full refund but as of now have had no response.\n\n5) [1★] Wrong size sent, 15 instead of 11.........sending back — The shoe was a wonderful shoe but they sent me a size 15 in a size 11 shoe box and I am going to send them back.\n\n6) [2★] Not enough arch support — I am an over-pronater and have had problems in the past with fasciitis and tendonitis. I got these to use as a work shoe in a hospital. The shoe is well made and very stiff, but when I put them on I felt like the pronation was even worse than in my bare feet. My feet we're hurting within minutes. I ended up buying Birkenstock Boston Clogs instead and have been very happy. Will be donating these to Goodwill.\n\n7) [2★] quality in new balance shoes is not the same that it was years ago. — quality in new balance shoes is not the same that it was years ago. I notice a big difference in these shoes than in the same model new balance shoes that I bought years ago. the new new balance shoes are uncomfortable and the fit is smaller. I won't buy these shoes again.\n\n8) [1★] Size is different from previous New Balance, black finish comes off immediately. Poor quality over all — I have worn the same New Balance Walking Shoe for years. I have narrow feet that get very wide at the widest part. I lost my arches due to an accident about 12 years ago so they flatten out more than before. I always get size 9.5 4E, which I then fill with Spendco insoles designed for plantar fasciitis. This year I decided to splurge and get the the more expensive version, the MW927. The step up from my previous New Balance walking shoes. The interior of these shoes is MUCH larger than my previous shoes, even though they are officially the same size. My feet slide around in them, back to front, left to right. The toe area has way more empty space above the toes. I still have the previous pair so I can go back and forth to compare them. I do not remember the exact model of my previous pair, as I have worn them so long it has worn off. But it is clear both say 9 1/2 4E yet the MW927 are way too big, the others are perfect. Worse yet, 7 days after I receive them I get caught in one rainstorm. The black finish on the seams is coming off all over the place. That did not wear off any of the previous pairs until about 18 months to 2 years, wearing them all day in all kinds of weather. That is normally the sign that it is time to get new shoes. With these new New Balance the seams started losing the black finish after the first rain. A month later and they are almost entire devoid of the black finish. I have worn New Balance exclusively for years. This is likely my final pair. I will be going to one of those fancy stores that evaluates what a customer needs. I do not think I will even bother to include New Balance in the options. Oh yes, and after that one rain storm, they smell TERRIBLE. They smell like moldy rubber. All previous New Balance were worn in rain and snow, ankle deep puddles, without ever smelling like something rotten.\n\n9) [1★] Not so good a fit — I have been a NB wearer of shoes for at least 15 years. I have three other pair of NB that I am currently using. This shoe is the same size and width of my other NB shoes. It just does not fit correctly and therefore, I do not wear it. So happy to JUST learn that I can return to Amazon.\n\n10) [2★] Poor fit — I have been trying to wear these shoes for about a month and have finally given up. Every time I do they rub the top of my toes on my left foot raw. I tried using a shoe tree to stretch them to no success. I have experienced a poor fit with other shoes I bought last year. I have bought the NB Walking shoe for a number of years, but the quality is no longer there. Last night I read where NB now has some of there shoes made in China. Bottom line is, I will be looking elsewhere for my shoes.\n\n11) [1★] NEW BALANCE IS NOT \"MADE IN AMERICA\" AS THEY CLAIM — The 608 shoe was cheaply made in some foreign country and fell apart after a couple of months. The company only warrant's them for 30 days and I can see why. Chose something else these are junk.\n\n12) [1★] Bad investment — I bought these shoes October 17, 2012. I only wore the shoes for my morning walks at the park no more then one hour a day. Now, less then 2 years of very low usage they are coming apart. The soles are coming un-glued and the front of the shoes where the rubber sole comes up on the toe it is also coming un-glued. In the trash today! I could never recommend this shoe. You might want to consider a different walking shoe. The New Balance MW927 won't last long.\n\n13) [1★] One Star — Uncomfortable as hell I can feel the bar in the shoe\n\n14) [1★] Beware Manufacture Change - Now Made in China — These shoes ARE NOT the same brand and model as before. They are Made in China and not just of inferior quality but the fit and wear are NOT that of previous \"New Balance\" make. If you place the earlier versions (a superior version Made in Vietnam) next to these on a flat surface you will see there is no \"roll,\" so even the naked eye can see that the \"Rollbar\" structure has changed due to inferior and underpaid labor in Chinese manufacturing. Orthotics that fit into the earlier version no longer work in these, supposedly the same make and model. New Balance has gone to the cheapest and worst they can get, but, Oh!, the prices are still the same. Someone is making a bloated killing and my feet hurt for it!\n\n15) [1★] Not value for money — I always believe goods sold at Amazon are very competitive all the time. But this walking shoe is definitely NOT value for money. I bought this New Balance shoes because of the brand name 'New Balance'. Very disappointing that this walking shoe is in very very poor quality, Can't believe New Balance has such POOR quality shoes. Not worth above $90. The size for this shoe is much bigger than the other same sized shoes. When open the package, the shoes are very smelly, probably due to the poor quality. The shoes are useless here and never wear it. Unfortunately it is NOT worth for us to return as the overseas postage is more than the price of the shoes. We've paid a high price to learn a lesson!",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabının bedeni önceki New Balance ayakkabılardan farklı.",
+        "yorum_numaralari": [
+          3,
+          8,
+          10,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Ayakkabının kalitesi önceki modellere göre kötüleşmiş.",
+        "yorum_numaralari": [
+          7,
+          11,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Ayakkabının işçiliği kötü, çabuk bozuluyor.",
+        "yorum_numaralari": [
+          12,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Görsel",
+        "ozet": "Ayakkabının rengi ve görünümü beklenenden kötü.",
+        "yorum_numaralari": [
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Eksik Bilgi",
+        "ozet": "Ürünün nerede üretildiği hakkında bilgi yok.",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Ayakkabının kalitesi düşük, rahat değil.",
+        "yorum_numaralari": [
+          1,
+          2,
+          4,
+          6,
+          9,
+          10,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

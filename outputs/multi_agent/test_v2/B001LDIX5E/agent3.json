@@ -1,0 +1,74 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Görsel",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        8,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        11
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        14
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada 100% deri gibi malzeme iddiaları var, ancak kullanıcılar kalitenin kötüleştiğini belirtiyor; ayrıca ürünün nerede üretildiği hakkında bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Ayakkabının bedeni önceki New Balance ayakkabılardan farklı; Yorum 3, 8, 10.",
+      "islem": "ekle",
+      "duzeltme": "Ürün bedeni hakkında daha net bilgi verin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Ayakkabının kalitesi önceki modellere göre kötüleşmiş; Yorum 7, 11.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite kontrol süreçlerini gözden geçirin ve malzeme kalitesini artırın."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Ayakkabının rengi ve görünümü beklenenden kötü; Yorum 8.",
+      "islem": "ekle",
+      "duzeltme": "Ürün görsellerini güncelleyerek gerçek rengi ve görünümünü yansıtın."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Ürünün nerede üretildiği hakkında bilgi yok; Yorum 14.",
+      "islem": "ekle",
+      "duzeltme": "Üretim yeri bilgisini sayfaya ekleyin."
+    }
+  ]
+}

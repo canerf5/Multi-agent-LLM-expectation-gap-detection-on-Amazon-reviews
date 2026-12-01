@@ -1,0 +1,25 @@
+sistem,metrik,deger,ci_alt,ci_ust,gecerli_tekrar
+multi_agent,tip_micro_precision,0.711507,,,0
+multi_agent,tip_micro_recall,0.668189,,,0
+multi_agent,tip_micro_f1,0.689168,0.663126,0.712463,1000
+multi_agent,tip_macro_f1,0.549341,0.48425,0.602618,1000
+multi_agent,gapvar_evet_f1,0.943503,,,0
+multi_agent,gapvar_hayir_f1,0.565217,,,0
+multi_agent,gapvar_macro_f1,0.75436,0.684028,0.814135,1000
+multi_agent,gapvar_accuracy,0.9,0.8675,0.9275,1000
+multi_agent,seviye_isabet,0.6225,0.5725,0.67,1000
+multi_agent,seviye_macro_f1,0.584167,0.520983,0.638749,1000
+baseline,tip_micro_precision,0.590751,,,0
+baseline,tip_micro_recall,0.777778,,,0
+baseline,tip_micro_f1,0.671485,0.644376,0.698346,1000
+baseline,tip_macro_f1,0.547805,0.493893,0.59874,1000
+baseline,gapvar_evet_f1,0.92905,,,0
+baseline,gapvar_hayir_f1,0.0,,,0
+baseline,gapvar_macro_f1,0.464525,0.453533,0.474376,1000
+baseline,gapvar_accuracy,0.8675,0.829937,0.9025,1000
+baseline,seviye_isabet,0.5975,0.55,0.6475,1000
+baseline,seviye_macro_f1,0.39155,0.359519,0.426892,1000
+cogunluk_referansi (Evet),gapvar_accuracy,0.8675,,,
+cogunluk_referansi (Evet),gapvar_macro_f1,0.464525,,,
+cogunluk_referansi (Yüksek),seviye_isabet,0.535,,,
+cogunluk_referansi (Yüksek),seviye_macro_f1,0.232356,,,

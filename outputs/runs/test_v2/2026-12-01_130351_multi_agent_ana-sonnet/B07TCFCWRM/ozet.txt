@@ -1,0 +1,13 @@
+ASIN:         B07TCFCWRM
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 2, 7, 9, 10, 11, 12 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: '9-10 M US'
+ana_risk:     Sayfada tabanın dayanıklılığı hakkında bilgi yokken müşteriler tabanın günler veya haftalar içinde çatlayıp ayrıldığını, kalıbın da dar olduğunu bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya taban dayanıklılığıyla ilgili bir uyarı ekle: bazı kullanıcılar tabanın kısa sürede çatladığını veya ayrıldığını bildirdi. Taban malzemesinin türünü ve kullanım ömrü beklentisini de yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 7, 9, 10, 11, 12: Taban günler, haftalar veya aylar içinde çatlıyor, yarılıyor ya da ayrılıyor.
+  - [Beden/Kalıp | değiştir] Beden bilgisinin yanına kalıp uyarısı ekle: kalıp dardır, ayak üstü kısmı sıkıdır; geniş ayaklı kullanıcılar bir beden büyük almalı. Bir beden büyük alsa da sıkıldığını söyleyen kullanıcılar olduğunu belirt.
+      sayfa: '9-10 M US' | müşteri: Yorum 4, 5: Kalıp dar; ayak üstü kısmı çok sıkı, ayak zor giriyor veya bir beden büyük alınsa da sıkıyor.

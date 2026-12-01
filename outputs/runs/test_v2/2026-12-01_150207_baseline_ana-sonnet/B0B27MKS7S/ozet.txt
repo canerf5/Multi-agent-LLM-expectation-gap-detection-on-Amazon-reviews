@@ -1,0 +1,10 @@
+ASIN:         B0B27MKS7S
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 4, 5, 7 | sayfa iddiası: 'Hand-me-down lasting quality'
+ana_risk:     Sayfa "Hand-me-down lasting quality" vaat ederken müşteriler birkaç kullanım/yıkama sonrasında dikişte delik, yırtık ve çıtçıtların kopması yaşadıklarını bildiriyor.
+öneriler:
+  - [Dayanıklılık | kaldır] "Hand-me-down lasting quality" ifadesini sayfadan kaldır; yerine dikiş ve çıtçıt dayanımıyla ilgili doğrulanabilir bir bilgi ve bakım uyarısı ekle.
+      sayfa: 'Hand-me-down lasting quality' | müşteri: Yorum 4, 5, 7: Üçüncü kullanımda dikişte delik oluştu, 5 hafta sonra çıtçıtlar koptu, bir kullanım ve yıkamada yırtık oluştu.

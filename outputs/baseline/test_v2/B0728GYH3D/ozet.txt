@@ -1,0 +1,13 @@
+ASIN:         B0728GYH3D
+gap_var:      Evet
+gap_tipleri:  Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2, 5, 6 | sayfa iddiası: "This unisex adult t shirt looks stylish on both men and women so it's great for easy, everyday wear."
+  - Malzeme: yorum 2, 7 | sayfa iddiası: 'Our shirts are printed on the highest quality & most durable fabrics, and are 100% cotton and machine washable.'
+ana_risk:     Kalite ve malzeme ile ilgili iddialar var, ancak müşteriler ürünün kalitesiz olduğunu ve beklenenden çok daha düşük bir malzeme ile yapıldığını belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Ürün kalitesinin daha net bir şekilde belirtildiği bir ifade ekleyin.
+      sayfa: "This unisex adult t shirt looks stylish on both men and women so it's great for easy, everyday wear." | müşteri: Yorum 2, 5, 6: Kalite düşük, logo merkezde değil, hasarlı geldi.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; örneğin, 'kalite kontrolü yapılmıştır' gibi.
+      sayfa: 'Our shirts are printed on the highest quality & most durable fabrics, and are 100% cotton and machine washable.' | müşteri: Yorum 2, 7: Kumaş kalitesiz, pamuk gibi hissettirmiyor.

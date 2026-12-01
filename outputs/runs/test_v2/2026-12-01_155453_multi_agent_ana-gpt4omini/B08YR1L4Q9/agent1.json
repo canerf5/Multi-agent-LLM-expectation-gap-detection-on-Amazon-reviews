@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Material: Cotton Blend,Soft and Comfortable to Wear.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Made of soft stretch quick-drying high quality fabric.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "SIZE NOTE: The US size 2XL should be tag size 3XL.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material:Cotton blended. Soft and Comfortable",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "funny letter printing, street fashion.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Elastic, durable, make it easy to full on and very comfortable to wear.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Loose Casual Style Perfect for Beach, Party, Vaction, Casual Wear, Work, Outdoor",
+      "iddia_turu": "genel"
+    }
+  ]
+}

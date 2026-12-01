@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "80% Polyester, 20% Combed Cotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Performance Blend Poplin provides durabile comfort and excellent color retention.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Our coats are finished with a Durable Press wrinkle-resistant coating that requires minimal pressing or ironing.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "They're constructed with UV non-yellowing buttons for long-lasting whiteness through industrial laundry processing.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "The easy care nature of this Lab Coat means you can spend your time working instead of ironing.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "No-iron, easy care also means you maintain your professional appearance whether in the lab or making rounds.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Side vent openings allow easy access to your tool belt and a vent in the back helps keep you cool.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "41 1⁄2\" back length on size medium",
+      "iddia_turu": "somut"
+    }
+  ]
+}

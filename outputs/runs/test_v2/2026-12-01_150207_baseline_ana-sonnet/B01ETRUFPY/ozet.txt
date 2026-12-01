@@ -1,0 +1,10 @@
+ASIN:         B01ETRUFPY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: '✅ ATTENTION: PLEASE REFER TO THE SIZE CHART IN THE PICTURES FOR A PERFECT FIT! THESE TOPS RUN DIFFERENTLY THAN OTHER BRANDS! Please measure your chest size.'
+ana_risk:     Sayfa beden tablosuna göre "PERFECT FIT" vaat ediyor, ancak müşteriler tabloya göre seçtikleri bedenin dar/küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "PERFECT FIT" ifadesini kaldırıp belirsiz "runs differently" uyarısını net bir kalıp notuyla değiştir: "Kalıp dar; tablodaki bedeniniz sınırdaysa bir beden büyük almanız önerilir." Beden tablosunu görsele ek olarak metin olarak da ekle.
+      sayfa: '✅ ATTENTION: PLEASE REFER TO THE SIZE CHART IN THE PICTURES FOR A PERFECT FIT! THESE TOPS RUN DIFFERENTLY THAN OTHER BRANDS! Please measure your chest size.' | müşteri: Yorum 1, 3: Beden tablosuna ve önerilere göre seçilen beden (Medium, Large) küçük/dar geldi; Medium zor kapandı, Large küçük kaldı.

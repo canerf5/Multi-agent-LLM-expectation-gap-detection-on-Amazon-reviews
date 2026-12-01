@@ -1,0 +1,33 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Elbise bir beden büyük alınmasına rağmen küçük geliyor ve rahatsız; beden dar geliyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp bazı bölgelerde uymuyor: alt kısımda dar, göğüs bölgesinde sıkı; ceplerin kalçada kabarması ve elbisenin düzgün durmaması",
+      "yorum_numaralari": [
+        3,
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Elbise düzgün dikilmemiş, kötü işçilik; görünüşü ve hissi kötü",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

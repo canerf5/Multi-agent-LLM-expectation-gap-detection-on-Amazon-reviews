@@ -1,0 +1,60 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabılar numaranın 1-2 beden ve daha fazla küçük geliyor, beden tablosu ve 'tam kalıp' iddiası doğru değil",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Sipariş edilen numara yerine tamamen farklı numara (12M) gönderilmiş / bebek (toddler) numarası gelmiş",
+      "yorum_numaralari": [
+        6,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Çift olarak iki ayakkabı da sağ ayak geldi (üretim/paketleme hatası)",
+      "yorum_numaralari": [
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabının arka kısmı alçak, elastik yüzünden topuk ayaktan aşağı kayıyor",
+      "yorum_numaralari": [
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Ayakkabı daha önce giyilmiş gibi görünüyor, topukta leke var",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    }
+  ]
+}

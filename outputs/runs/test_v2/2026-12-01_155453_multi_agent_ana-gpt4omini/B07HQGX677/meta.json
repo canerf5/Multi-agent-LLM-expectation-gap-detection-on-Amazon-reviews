@@ -1,0 +1,32 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Dayanıklılık: en az 2 farklı destekleyen yorum gerekli, 1 var [10]",
+    "tek konu kuralı: yorum 10 hem Malzeme hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 5 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 6 hem Malzeme hem Kalite için sayılmış"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 5 hem Malzeme hem Kalite için sayılmış",
+    "tek konu kuralı: yorum 6 hem Malzeme hem Kalite için sayılmış"
+  ],
+  "parent_asin": "B07HQGX677",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 13,
+  "agent1_uyarilari": [
+    "beklenti 1: iddia sayfada birebir geçmiyor: 'made with silky, sofy, high elastic material'",
+    "beklenti 2: iddia sayfada birebir geçmiyor: 'tight fit is seamless invisible under clothing'",
+    "beklenti 3: iddia sayfada birebir geçmiyor: 'the garment shirt won’t roll up and create bulge or squeeze '",
+    "beklenti 7: iddia sayfada birebir geçmiyor: 'reduce arm and back flab, hide your back rolls, give your a '"
+  ],
+  "agent2_uyarilari": [
+    "yorum 10 birden fazla ilgili grupta (grup 2 ve 3)",
+    "yorum 5 birden fazla ilgili grupta (grup 2 ve 4)",
+    "yorum 6 birden fazla ilgili grupta (grup 2 ve 4)",
+    "yorum 2 birden fazla ilgili grupta (grup 1 ve 5)"
+  ],
+  "sure_duvar_sn": 23.086,
+  "time": "2026-12-01T13:50:04+00:00"
+}

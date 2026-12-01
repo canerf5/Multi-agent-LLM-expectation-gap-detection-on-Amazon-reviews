@@ -1,0 +1,13 @@
+ASIN:         B07YBJ8Z2G
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 4, 6 | sayfa iddiası: 'Sizes: SM: 6-8, (Chest: 14-3/4", F.L HPS: 21-1/2", Your Measurements - Chest: 25-27", Height: 45-54")'
+ana_risk:     Sayfa belirli beden ve ölçü aralıkları vaat ederken müşteriler ürünün etiketteki bedenden küçük geldiğini ve 2 beden büyük alınması gerektiğini söylüyor; ayrıca sayfada kalite konusunda bilgi yok ancak müşteriler kötü dikiş ve ucuz işçilikten şikayetçi.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun yanına 'Kalıp küçük geliyor; etiketteki bedenden 2 beden büyük almanız önerilir' uyarısı ekle.
+      sayfa: 'Sizes: SM: 6-8, (Chest: 14-3/4", F.L HPS: 21-1/2", Your Measurements - Chest: 25-27", Height: 45-54")' | müşteri: Yorum 4, 6: Beden etiketteki bedenden küçük geliyor, 2 beden büyük alınması gerekiyor.
+  - [Kalite | ekle] Sayfaya dikiş ve etek bitirme detayını (overlok dikiş, kıvrımlı etek yapısı) gösteren yakın çekim görsel ve açıklama ekle; müşterilerin dikiş ve etek kalitesi beklentisini gerçekçi kıl.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Genel olarak kalitesiz/ucuz hissediliyor; dikişler kötü, etek kıvrımı bozuk ve sadece overlokla bitirilmiş.

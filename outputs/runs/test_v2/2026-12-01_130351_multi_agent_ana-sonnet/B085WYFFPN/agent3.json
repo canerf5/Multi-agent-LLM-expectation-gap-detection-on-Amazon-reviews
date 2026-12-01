@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Durable: Full grain leather upper"
+    }
+  ],
+  "ana_risk": "Sayfa \"Durable: Full grain leather upper\" diyerek dayanıklılık vaat ediyor, ancak müşteriler fermuarın çabuk bozulduğunu ve botun uzun dayanmadığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Durable: Full grain leather upper",
+      "musteri_deneyimi": "Yorum 1, 4: Fermuar bozuldu, çabuk bozuluyor ve bot uzun süre dayanmıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Durable\" ifadesini sadece full grain deri üst kısımla sınırla ve fermuarın çabuk bozulabildiğini belirten bir kullanım notu ekle; genel dayanıklılık vaadini kaldır."
+    }
+  ]
+}

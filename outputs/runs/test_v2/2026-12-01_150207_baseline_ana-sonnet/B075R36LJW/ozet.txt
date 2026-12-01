@@ -1,0 +1,10 @@
+ASIN:         B075R36LJW
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün XL etiketine rağmen belirgin şekilde küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıbın dar/küçük geldiği uyarısını ekle ("kalıp küçük; bir beden büyük almanız önerilir") ve beden ölçü tablosu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4: XL beden çok küçük geliyor, beden tablosu uyumsuz, ürün Junior bedeni gibi hissettiriyor.

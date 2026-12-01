@@ -1,0 +1,16 @@
+ASIN:         B07RCKP3RQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6 | sayfa iddiası: 'Shaft measures approximately mid-calf from arch'
+  - Malzeme: yorum 5, 10 | sayfa iddiası: 'premium waterproof leather or suede uppers'
+  - Kalite: yorum 1, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ayakkabıların kalıbının doğru ölçüde olduğunu iddia ediyor, ancak kullanıcılar ayakkabıların çok dar geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'Shaft measures approximately mid-calf from arch' | müşteri: Yorum 2, 6: Ayakkabılar çok dar geliyor.
+  - [Malzeme | değiştir] Kullanıcıların belirttiği gibi, ayakkabıların malzeme kalitesi hakkında daha net bilgi verin.
+      sayfa: 'premium waterproof leather or suede uppers' | müşteri: Yorum 5, 10: Ayakkabılar plastik gibi görünüyor.
+  - [Kalite | ekle] Ürün sayfasına kalite ile ilgili daha fazla bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3: Ayakkabılar çok rahatsız ve kalitesiz.

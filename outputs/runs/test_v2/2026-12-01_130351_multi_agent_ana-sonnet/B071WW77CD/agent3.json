@@ -1,0 +1,75 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp",
+    "Dayanıklılık",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        14
+      ],
+      "sayfa_iddiasi": "100% Synthetic"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "supports your foot and stands up to abuse"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa '100% Synthetic' malzeme ve 'stands up to abuse' dayanıklılık söylerken müşteriler taban boyasının ayağa bulaştığını, bantların kısa sürede koptuğunu ve kalıbın dar geldiğini yaşıyor; kalıp ve genel kalite konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Synthetic",
+      "musteri_deneyimi": "Yorum 7, 14: Taban/ayak yatağındaki siyah boya ayağa ve parmaklara bulaşıyor, ayakları karartıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme bölümüne taban/ayak yatağındaki siyah boyanın ayağa ve parmaklara bulaşabileceği uyarısını ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 11: Ürün dar/küçük geliyor, kalıp ayağı sıkıyor.",
+      "islem": "ekle",
+      "duzeltme": "Beden bölümüne 'kalıp dar geliyor, ayağı sıkabilir; bir beden büyük almanız önerilir' notunu ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "supports your foot and stands up to abuse",
+      "musteri_deneyimi": "Yorum 13, 15: Birkaç hafta/bir sezon içinde bant koptu veya ürün bozuldu.",
+      "islem": "değiştir",
+      "duzeltme": "'stands up to abuse' ifadesini kaldır; bant/askı dayanıklılığı için gerçekçi kullanım bilgisi yaz ve yoğun kullanımda bantların erken aşınabileceğini belirt."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 9: Ürün ucuz yapılmış, genel kalite düşük, eski Teva'lara göre kötü.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya taban ve bant yapısı ile üretim detaylarını ekle; eski Teva modellerinden farkları açıkça belirt."
+    }
+  ]
+}

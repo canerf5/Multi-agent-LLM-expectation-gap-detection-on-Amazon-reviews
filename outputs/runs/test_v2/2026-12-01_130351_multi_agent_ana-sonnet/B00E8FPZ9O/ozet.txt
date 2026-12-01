@@ -1,0 +1,13 @@
+ASIN:         B00E8FPZ9O
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 4, 6 | sayfa iddiası: 'Continuous contact from a flexible underfoot wrap activates your arch'
+  - Beden/Kalıp: yorum 3, 5 | sayfa iddiası: 'molds effortlessly around your foot for a super-natural fit'
+ana_risk:     Sayfa esnek taban sargısının kemeri aktive ettiğini vaat ederken müşteriler kemer/ayak desteğinin yetersiz olduğunu ve burun kısmının dar geldiğini belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kemerin aktive olduğu iddiasını yumuşat; hafif ve esnek yapıda olduğunu, kemer desteğinin sınırlı olduğunu belirt ve yüksek kemer desteği arayanlar için ek tabanlık/ortez kullanımını öner.
+      sayfa: 'Continuous contact from a flexible underfoot wrap activates your arch' | müşteri: Yorum 1, 4, 6: Yeterli kemer/ayak desteği sağlamıyor, destek yetersiz.
+  - [Beden/Kalıp | değiştir] 'Super-natural fit' ifadesini kaldırıp yerine 'burun kısmı dar kalıplıdır; geniş ayaklılar için yarım/bir beden büyük alınması önerilir' notunu yaz ve beden rehberine kalıp uyarısı ekle.
+      sayfa: 'molds effortlessly around your foot for a super-natural fit' | müşteri: Yorum 3, 5: Burun kısmı/kalıp dar geliyor.

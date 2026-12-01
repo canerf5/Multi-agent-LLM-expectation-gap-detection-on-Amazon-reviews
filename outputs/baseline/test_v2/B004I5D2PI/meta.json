@@ -1,0 +1,19 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Kalite: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'the leather looks and feels really cheap.'",
+    "Dayanıklılık: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'the sole split.'",
+    "tek konu kuralı: yorum 11 hem Kalite hem Dayanıklılık için sayılmış",
+    "tek konu kuralı: yorum 14 hem Kalite hem Dayanıklılık için sayılmış",
+    "öneri 2: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'the leather looks and feels really cheap.'",
+    "öneri 3: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'the sole split.'"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B004I5D2PI",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 15,
+  "sure_duvar_sn": 13.17,
+  "time": "2026-12-01T15:38:02+00:00"
+}

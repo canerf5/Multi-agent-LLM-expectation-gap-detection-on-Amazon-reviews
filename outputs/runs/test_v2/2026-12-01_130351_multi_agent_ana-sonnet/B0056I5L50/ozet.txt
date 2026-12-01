@@ -1,0 +1,10 @@
+ASIN:         B0056I5L50
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Sizes: L (9-11), XL (12-16), 2XL (17-21)'
+ana_risk:     Sayfa 'Sizes: L (9-11), XL (12-16), 2XL (17-21)' diye numara aralıkları vaat ediyor, ancak müşteriler çorabın beklenenden küçük geldiğini, sıktığını ve ayak bileğinde kısa kaldığını söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden aralıklarının yanına kalıp uyarısı ekle: 'Kalıp dar ve küçük geliyor, sıkabilir; ayak bileğinde kısa kalabilir. Aradaki numaralarda bir beden büyük almanız önerilir.'
+      sayfa: 'Sizes: L (9-11), XL (12-16), 2XL (17-21)' | müşteri: Yorum 1, 2: Çorap beklenenden küçük geliyor, sıkıyor ve ayak bileğinde daha kısa kalıyor.

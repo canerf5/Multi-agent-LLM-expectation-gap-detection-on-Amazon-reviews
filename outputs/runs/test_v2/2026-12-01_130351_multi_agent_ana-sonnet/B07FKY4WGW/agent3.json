@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün küçük geldiğini, beden ve bel boyunun kısa/dar kaldığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün küçük geliyor; beden ve bel boyu kısa/dar kalıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalıp uyarısı ekle: \"Kalıp küçük/dar geliyor, bel boyu kısa; bir beden büyük almanız önerilir.\" Ayrıca beden tablosuna ürün ölçülerini (beden ve bel boyu) ekle."
+    }
+  ]
+}

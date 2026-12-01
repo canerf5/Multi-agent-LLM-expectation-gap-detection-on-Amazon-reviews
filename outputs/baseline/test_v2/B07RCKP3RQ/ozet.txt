@@ -1,0 +1,16 @@
+ASIN:         B07RCKP3RQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 6, 8 | sayfa iddiası: 'Nothing beats a well-crafted, cushioned boot.'
+  - Görsel: yorum 4, 7 | sayfa iddiası: 'Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail.'
+  - Malzeme: yorum 4, 5, 10 | sayfa iddiası: 'Waterproof construction.'
+ana_risk:     Sayfa, konforlu ve iyi yapılmış bir bot vaat ediyor; ancak müşteriler, botların rahatsız olduğunu ve kalitesiz malzemeden yapıldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Nothing beats a well-crafted, cushioned boot.' | müşteri: Yorum 2, 4, 6, 8: Botlar rahatsız ve dar geliyor.
+  - [Görsel | değiştir] Ürün görselinin açıklamasını güncelleyerek, 'görseldeki ürünle birebir aynı olmayabilir' uyarısı ekleyin.
+      sayfa: 'Iconic zg hiker boot in premium waterproof leather or suede uppers with suede or wool collar detail.' | müşteri: Yorum 4, 7: Ürün görseldeki gibi değil, farklı bir malzeme geldi.
+  - [Malzeme | değiştir] Malzeme açıklamasını güncelleyerek, 'kullanılan malzeme hakkında daha net bilgi verin'.
+      sayfa: 'Waterproof construction.' | müşteri: Yorum 4, 5, 10: Botlar plastik gibi görünüyor ve beklenenden kalitesiz.

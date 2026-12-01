@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Our swimwear cover up is made of cotton, very soft and comfortable!",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Deep-colored clothes have a slight fade when washed, which is a characteristic of cotton fabrics and is normal",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Short front and long back design by handmade crochet craft, the beach cover ups featuring hollow out sexy style and slits at sides, elegant and cute",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Beach bikini swimsuit for women is featuring V-neck and drawstring design on the two sides. It features chic crochet pattern.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Hand-Wash Only.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

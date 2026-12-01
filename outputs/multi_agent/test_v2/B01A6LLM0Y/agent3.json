@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "100% Suede"
+    }
+  ],
+  "ana_risk": "Sayfada '100% Suede' iddiası var, ancak müşteriler farklı malzemeler ve konfor eksikliği yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Suede",
+      "musteri_deneyimi": "Yorum 1: Farklı topuk malzemeleri var; biri yumuşak, diğeri sert plastik. Yorum 2: Normal Crocs tabanı gibi değil, sadece iç kısmında bir yastıklama var. Yorum 3: Daha sert, esnek değil ve kaygan; ayak parmaklarım acıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında malzeme hakkında daha net bilgi verin; 'Topuk malzemeleri yumuşak ve sert plastik karışımıdır, iç kısımda yastıklama bulunmaktadır.' şeklinde güncelleyin."
+    }
+  ]
+}

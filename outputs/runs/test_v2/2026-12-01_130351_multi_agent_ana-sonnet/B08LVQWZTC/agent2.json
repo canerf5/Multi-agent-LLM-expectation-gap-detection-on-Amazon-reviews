@@ -1,0 +1,32 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": null,
+      "ozet": "Elbise alındığında kötü kokuyor; depolamadan veya başkasının iadesinden olabilir, kullanılmış ürün şüphesi",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kullanılmış ürün"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp/kesim garip duruyor, oturuş kötü (geniş kalçalı biri için uygun gibi)",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş kalın",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

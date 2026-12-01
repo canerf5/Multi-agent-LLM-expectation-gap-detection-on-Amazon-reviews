@@ -1,0 +1,13 @@
+ASIN:         B012Z102PY
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 3, 4 | sayfa iddiası: '100% Polyester'
+  - Beden/Kalıp: yorum 2, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, %100 polyester malzeme iddiasında bulunuyor ancak müşteriler kumaşın kötü koktuğunu ve lastik bandının kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın kalitesi hakkında daha net bilgi verin; lastik bandının kalitesiz olduğu belirtiliyor.
+      sayfa: '100% Polyester' | müşteri: Yorum 3, 4: Lastik bandı rahatsız edici ve kalitesiz.
+  - [Beden/Kalıp | ekle] Beden kalıbı hakkında bilgi ekleyin; kalıbın dar olduğu belirtiliyor.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5: Beden küçük geldi ve kalıp kötü.

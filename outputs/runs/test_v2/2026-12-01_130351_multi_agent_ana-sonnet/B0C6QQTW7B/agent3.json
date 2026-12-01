@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        9,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada bel bandının yerinde durması ve kumaşın kalınlığı/destek düzeyi hakkında bilgi yok; müşteriler bel bandının aşağı kaydığını ve kumaşın çok ince olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Bel bandı yerinde durmuyor, spor yaparken ve yürürken aşağı kayıyor, sürekli yukarı çekmek gerekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya bel bandının kayabileceği uyarısı ekle: 'Bel bandı hareket sırasında aşağı kayabilir; yoğun spor için uygun beden seçimine dikkat edin' ve bel bandı oturuşunu gösteren bir görsel ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 9, 10: Kumaş çok ince, destek/sıkıştırma vermiyor, spor/yoga için uygun değil.",
+      "islem": "ekle",
+      "duzeltme": "Kumaş kalınlığı ve sıkıştırma/destek düzeyi bilgisini ekle (ör. 'ince kumaş, düşük sıkıştırma') ve hangi aktiviteler için uygun olduğunu belirt."
+    }
+  ]
+}

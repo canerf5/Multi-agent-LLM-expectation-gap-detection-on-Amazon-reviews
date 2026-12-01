@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "With our eye for detail and a focus on luxurious materials, we deliver clothes with a bespoke feel but without the wait—and at affordable prices."
+    }
+  ],
+  "ana_risk": "Sayfa \"With our eye for detail and a focus on luxurious materials, we deliver clothes with a bespoke feel but without the wait—and at affordable prices.\" diyerek genel bir kalite imajı sunarken, müşteriler ürünü düşük kaliteli ve parasına değmez buluyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "With our eye for detail and a focus on luxurious materials, we deliver clothes with a bespoke feel but without the wait—and at affordable prices.",
+      "musteri_deneyimi": "Yorum 1, 2: Ürün düşük kaliteli bulunuyor, parasına değmez ve \"total junk\" olarak tanımlanıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Marka düzeyindeki genel \"luxurious materials\" ve \"bespoke feel\" pazarlama ifadesini bu ürün için doğrulanabilir bilgilerle değiştir: kumaş kalınlığı/ağırlığı, astarsız yapı ve ürünün fiyat segmentine uygun beklenen kalite seviyesini yaz."
+    }
+  ]
+}

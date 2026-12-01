@@ -1,0 +1,10 @@
+ASIN:         B00S5528F2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: '✔ Use sizing chart below to order accurately. Sizes are athletic fit so order a larger size to ensure a looser fit.'
+ana_risk:     Sayfa bedenlerin atletik kalıp olduğunu ve daha bol uyum için büyük beden alınmasını söylerken, müşteriler beden küçük geliyor, XL bile dar diyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp uyarısını netleştir: 'Kalıp dardır, XL bile dar gelebilir; normal bedeninizden daha büyük beden almanız önerilir.' Beden tablosunun yanına bu notu ekle.
+      sayfa: '✔ Use sizing chart below to order accurately. Sizes are athletic fit so order a larger size to ensure a looser fit.' | müşteri: Yorum 3, 4: Beden küçük geliyor, XL bile dar.

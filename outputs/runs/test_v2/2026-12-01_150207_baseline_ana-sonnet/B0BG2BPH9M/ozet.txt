@@ -1,0 +1,16 @@
+ASIN:         B0BG2BPH9M
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 9, 11 | sayfa iddiası: 'This fleece hoodie sweatshirt is ideal for simple wear or layering thanks to its pleasing form and roomy fit'
+  - Kalite: yorum 4, 6, 8 | sayfa iddiası: '【High Quality Workmanship】Our hooded sweatshirt is made of superbly textured faux fur fabric'
+  - Malzeme: yorum 7, 15 | sayfa iddiası: 'Our hooded sweatshirt is made of superbly textured faux fur fabric, which is soft and warm, providing you with a soft skin feel and a warm wearing sensation.'
+ana_risk:     Sayfa "roomy fit" ile bol bir kalıp vaat ederken müşteriler etiketteki bedenin beklenenden küçük geldiğini, ürünün ince olduğunu ve yeni üründe delik ile bozuk fermuar gibi üretim hataları bulunduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "roomy fit" ifadesini kaldırıp yerine kalıbın etiket bedeninden küçük geldiğini belirten bir not yaz (ör. "Kalıp dar; bir beden büyük almanız önerilir"). Gerçek ölçülerin yer aldığı bir beden tablosu ekle.
+      sayfa: 'This fleece hoodie sweatshirt is ideal for simple wear or layering thanks to its pleasing form and roomy fit' | müşteri: Yorum 9, 11: Etiketteki beden küçük kaldı (XL etiketli ürün 12 yaşındaki bir çocuğa uyabilir) ve ürün beklenen gibi oturmadı.
+  - [Kalite | kaldır] "High Quality Workmanship" başlığını kaldır. Fermuarın işlevsel olup olmadığı ya da sadece süs olup olmadığı bilgisini ve fermuarın gerçek görünümünü gösteren görseli ekle.
+      sayfa: '【High Quality Workmanship】Our hooded sweatshirt is made of superbly textured faux fur fabric' | müşteri: Yorum 4, 6, 8: Cepte delik, fermuarın bittiği yerde delik ve çalışmayan fermuar ile yeni ürün geldi.
+  - [Malzeme | değiştir] "soft and warm" ve "warm wearing sensation" ifadelerini yumuşat. Kumaş kalınlığı/ağırlığı bilgisini ve ürünün ince, hafif bir kumaştan yapıldığını belirten bir not ekle (ör. "ince kumaş; evde veya hafif katman olarak kullanıma uygundur").
+      sayfa: 'Our hooded sweatshirt is made of superbly textured faux fur fabric, which is soft and warm, providing you with a soft skin feel and a warm wearing sensation.' | müşteri: Yorum 7, 15: Ürün çok ince ve hafif; kalın görünen fotoğrafa rağmen sıcak tutmuyor.

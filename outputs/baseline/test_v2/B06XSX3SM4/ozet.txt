@@ -1,0 +1,16 @@
+ASIN:         B06XSX3SM4
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 1, 3 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün bedeninin uygun olmadığını ve kalitesinin düşük olduğunu belirtmiyor; müşteriler ise uzunluk ve kalite sorunları yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün uzunluğu hakkında bilgi ekleyin; 'Beden uzunluğu normalden daha uzun olabilir, bir beden küçük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Beden uzunluğu 36" gibi geliyor, 5 inç kesmek zorunda kaldım.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekleyin; 'Dikişlerin kontrol edilmesi önerilir, hasarlı ürünler için iade süreci hakkında bilgi verin.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3: Kalite düşük, dikişler sorunlu.
+  - [Malzeme | ekle] Malzeme bakım bilgisi ekleyin; 'Kurutucuya koymayın, elde yıkama önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Malzeme kurutucuya uygun değil, ilk yıkamada zarar gördü.

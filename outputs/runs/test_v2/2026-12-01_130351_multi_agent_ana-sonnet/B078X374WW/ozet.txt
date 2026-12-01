@@ -1,0 +1,10 @@
+ASIN:         B078X374WW
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'Our socks are made from the highest quality fabrics'
+ana_risk:     Sayfa çorapların en yüksek kalite kumaşlardan yapıldığını söylüyor, ancak müşteriler yeni üründe dikişlerde delikler ve içeride gevşek iplikler gibi ilk günden işçilik hataları yaşıyor.
+öneriler:
+  - [Kalite | değiştir] 'En yüksek kalite kumaşlar' ifadesini kaldırıp yerine kumaş içeriğini (98% polyester / 2% spandex) belirten nötr bir ifade yaz; dikiş ve iplik kusurları görülürse müşterinin ürünü kontrol edip satıcıya bildirmesi için sayfaya kısa bir uyarı notu ekle.
+      sayfa: 'Our socks are made from the highest quality fabrics' | müşteri: Yorum 1, 4: Yeni üründe dikişlerde delikler ve içeride gevşek iplikler gibi ilk günden işçilik hataları var

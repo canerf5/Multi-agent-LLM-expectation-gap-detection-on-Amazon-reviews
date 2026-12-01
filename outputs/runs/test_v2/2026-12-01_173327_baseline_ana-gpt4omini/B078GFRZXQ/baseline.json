@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "PLEASE MIND THE SIZE CHART BEFORE BUYING TO ENSURE THE BOOTS FIT YOU."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "TideWe Muck Boot 100% SATISFACTION GUARANTEED - Please contact us at the first time if you have any question,and we will be very glad to help solve issues you come across."
+    }
+  ],
+  "ana_risk": "Beden ve kalite ile ilgili iddialar var, ancak müşteriler bu ürünün kalitesiz olduğunu ve beden ölçülerinin yanlış olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "PLEASE MIND THE SIZE CHART BEFORE BUYING TO ENSURE THE BOOTS FIT YOU.",
+      "musteri_deneyimi": "Yorum 2: Beden tablosu yanlış, 9 numara çok büyük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun doğruluğunu vurgulamak için 'Beden tablosu güncellenmiştir, lütfen doğru bedeni seçin' ifadesi ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "TideWe Muck Boot 100% SATISFACTION GUARANTEED - Please contact us at the first time if you have any question,and we will be very glad to help solve issues you come across.",
+      "musteri_deneyimi": "Yorum 1, 4: Kalite düşük, dikişler ve topuklar hemen bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün kalitesinin artırılması gerektiğini belirtin ve 'Ürünlerimiz yüksek kalite standartlarına uygun olarak üretilmektedir' ifadesini gözden geçirin."
+    }
+  ]
+}

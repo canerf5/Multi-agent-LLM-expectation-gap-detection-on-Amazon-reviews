@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, beden ve kalite ile ilgili bilgi vermiyor; müşteriler kalıbın küçük olduğunu ve kalite kontrol sorunları yaşadıklarını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4, 5: Kalıp küçük; XL bedene rağmen S veya M gibi geliyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalıbının küçük olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Kalite kontrol sorunları var; dikişlerde hatalar mevcut.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesinin kontrol edildiğine dair bilgi eklenmeli; dikiş hataları hakkında uyarı yapılmalı."
+    }
+  ]
+}

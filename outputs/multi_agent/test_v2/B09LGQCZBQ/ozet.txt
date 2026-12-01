@@ -1,0 +1,13 @@
+ASIN:         B09LGQCZBQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3 | sayfa iddiası: 'Rubber sole'
+ana_risk:     Sayfada 'Rubber sole' iddiası var, ancak kullanıcılar ayakkabının numarasının büyük geldiğini ve malzemenin sert olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün numara tablosu ekleyin; 'Bedeninizden bir numara küçük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 4: Numara büyük geldi.
+  - [Malzeme | değiştir] Sayfada 'Sole esnek değil, serttir.' ifadesini ekleyin.
+      sayfa: 'Rubber sole' | müşteri: Yorum 3: Sole sert ve esnek değil.

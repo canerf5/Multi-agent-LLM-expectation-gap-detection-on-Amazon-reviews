@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        4,
+        10,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Size: Please refer to the size chart as below before ordering (not amazon size)"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        2,
+        5,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        6,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında beden ve kalıp ile ilgili bilgi var, ancak müşteriler bu bilgilerin doğru olmadığını ve ürünün beklenenden küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size: Please refer to the size chart as below before ordering (not amazon size)",
+      "musteri_deneyimi": "Yorum 1, 4, 10, 7, 8: Bedenler küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bedenler standart Amerikan bedenlerinden küçük, bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 5, 13: Ürün çok kısa ve beklenenden farklı görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına 'Bu elbise, daha uzun boylu kişiler için uygun olmayabilir; lütfen boyunuza göre dikkatli seçin.' notu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 11, 15: Kalite sorunları var, dikişler kötü yapılmış ve ürün ilk giyimde bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'Ürün kalitesi ile ilgili sorunlar yaşanabilir; dikkatli inceleyin.' uyarısı ekleyin."
+    }
+  ]
+}

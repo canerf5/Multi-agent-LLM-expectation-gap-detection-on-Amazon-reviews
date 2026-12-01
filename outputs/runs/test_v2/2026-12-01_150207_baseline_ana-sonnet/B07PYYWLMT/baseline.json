@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        6,
+        13
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp ve genişlik konusunda bilgi yok; müşteriler ayakkabıyı çok dar, burnu sivri ve bedene göre tutarsız buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 6, 13: Ayakkabı çok dar, burun kısmı sivri ve beden tablosuna uygun değil.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına kalıp uyarısı ekle: kalıp dar ve burun kısmı sivri; ayağı geniş olanlar ve beden konusunda kararsız kalanlar bunu dikkate almalı. Yarım numara seçeneği olmadığını da belirt."
+    }
+  ]
+}

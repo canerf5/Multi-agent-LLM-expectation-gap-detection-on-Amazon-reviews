@@ -1,0 +1,10 @@
+ASIN:         B0773M17N2
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: "Are these see through at all? Answer: No, it's thin material but not see through."
+ana_risk:     Sayfa kumaşın ince olduğunu ama şeffaf olmadığını vaat ediyor, oysa müşteriler kumaşın aşırı ince olduğunu ve vücut hatlarının ile iç çamaşırı/şort dikişlerinin göründüğünü söylüyor.
+öneriler:
+  - [Malzeme | değiştir] "Şeffaf değil" cevabını kaldır; yerine kumaşın çok ince olduğunu, vücut hatlarının ve iç çamaşırı/şort dikişlerinin görünebildiğini belirten açık bir uyarı yaz.
+      sayfa: "Are these see through at all? Answer: No, it's thin material but not see through." | müşteri: Yorum 1, 4: Kumaş aşırı ince; vücut hatları ve iç çamaşırı/şort dikişleri görünüyor.

@@ -1,0 +1,5 @@
+ASIN:         B07R38WR53
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -

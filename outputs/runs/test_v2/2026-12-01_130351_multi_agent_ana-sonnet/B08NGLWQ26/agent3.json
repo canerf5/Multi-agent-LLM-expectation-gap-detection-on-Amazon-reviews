@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        6,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "These slippers feature inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        7,
+        14
+      ],
+      "sayfa_iddiasi": "Each slipper is fitted with a multi-density cushioned insole topped with memory foam for a cloud-like feeling on your feet."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa memory foam'lu çok yoğunluklu yastıklı tabanlık ve numaraya göre net beden aralıkları vaat ederken müşteriler tabanı ince, bandı sert ve yumuşaklıktan yoksun buluyor, kalıbı da küçük ve dar yaşıyor; ayrıca iç astarın çıkarılırken yerinden kayması konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "These slippers feature inclusive ladies’ sizing from 5-12. Small fits 5-6, Medium fits 7-8, Large fits 9-10, and X-Large fits 11-12.",
+      "musteri_deneyimi": "Yorum 2, 4, 6, 10, 13: Kalıp küçük geliyor, dar ve sıkı.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına kalıp uyarısı ekle: 'Kalıp dar ve küçük gelir; bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Each slipper is fitted with a multi-density cushioned insole topped with memory foam for a cloud-like feeling on your feet.",
+      "musteri_deneyimi": "Yorum 7, 14: Sert ve kalın elastik bant, ince taban, destek ve yumuşaklık yok, rahatsız.",
+      "islem": "değiştir",
+      "duzeltme": "'Cloud-like feeling' gibi aşırı yumuşaklık ifadesini kaldırıp taban kalınlığı ve elastik bandın sertliği hakkında gerçekçi bilgi yaz; tabanın ince, bandın daha sıkı olduğunu belirt."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 9, 12: Çıkarılırken iç astar/tabanlık dışarı çıkıyor, terlik ayaktan çıkarılınca yerinden kayıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına, terliği çıkarırken iç astar/tabanlığın yerinden kayabileceğine dair kullanım uyarısı ekle ve iç astarın sabit olup olmadığını belirt."
+    }
+  ]
+}

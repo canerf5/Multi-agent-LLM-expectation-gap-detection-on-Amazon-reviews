@@ -1,0 +1,13 @@
+ASIN:         B08G53JVTT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 10, 13, 14, 15 | sayfa iddiası: 'RUNS SMALL, SIZE UP!!'
+  - Kalite: yorum 1, 4, 6, 11, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'küçük geliyor' iddiasında bulunuyor ama birçok müşteri ayakkabıların beklenenden çok daha küçük olduğunu ve kalitesiz yapıldığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Küçük geldiği için 2 beden büyük almanız gerektiğini belirtin.
+      sayfa: 'RUNS SMALL, SIZE UP!!' | müşteri: Yorum 2, 3, 10, 13, 14, 15: Küçük geliyor, 2 beden büyük alınması öneriliyor.
+  - [Kalite | ekle] Ürünün kalitesi hakkında bilgi ekleyin; 'Dikişlerin kalitesiz olduğu ve bazı ürünlerin hatalı gelebileceği konusunda dikkatli olun'.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 6, 11, 12: Kalite sorunları var, dikişler rahatsız ediyor ve yapımında hatalar var.

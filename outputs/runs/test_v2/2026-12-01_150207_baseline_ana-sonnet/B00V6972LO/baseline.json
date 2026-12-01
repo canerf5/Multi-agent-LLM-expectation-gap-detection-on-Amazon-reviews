@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "They design them to fit."
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca genel olarak \"They design them to fit.\" diyerek uyum vaat ederken, müşteriler ayakkabının çok dar olduğunu ve tam bir beden büyük sipariş edilse bile sıktığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "They design them to fit.",
+      "musteri_deneyimi": "Yorum 1, 2: Ayakkabı çok dar; Yorum 2'de normalde 10 giyen müşteri 11 sipariş etmesine rağmen ayakkabı çok sıkı geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Genel \"They design them to fit.\" ifadesini kaldırıp yerine kalıp uyarısı yaz: \"Kalıp dardır; ayağı geniş olanlar veya rahat giyenler için normal numaranızdan büyük beden önerilir.\" Ayrıca bir beden/genişlik tablosu ekle."
+    }
+  ]
+}

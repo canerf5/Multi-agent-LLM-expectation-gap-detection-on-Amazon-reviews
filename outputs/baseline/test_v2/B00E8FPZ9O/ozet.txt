@@ -1,0 +1,13 @@
+ASIN:         B00E8FPZ9O
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 4, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, yeterli destek sağladığını iddia ediyor; ancak müşteriler destek eksikliği yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 5: Kalıbı dar, 1/2 beden büyük alındığında bile büyük geliyor.
+  - [Malzeme | ekle] Yeterli destek sağlanmadığına dair uyarı ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 6: Yeterli destek sağlamıyor.

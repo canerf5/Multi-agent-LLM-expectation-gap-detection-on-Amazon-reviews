@@ -1,0 +1,10 @@
+ASIN:         B00W0TK838
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ince ve şeffaf malzeme iddiasında bulunuyor, ancak müşteriler kıyafetin kısa ve geniş olduğunu belirtiyor; sayfada bu konuda bilgi yok.
+öneriler:
+  - [Beden/Kalıp | ekle] Kıyafetlerin kalıbı hakkında daha net bilgi verin; 'Kısa ve geniş kalıp' uyarısını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Kıyafet kısa ve geniş, vücut tipine uygun değil.

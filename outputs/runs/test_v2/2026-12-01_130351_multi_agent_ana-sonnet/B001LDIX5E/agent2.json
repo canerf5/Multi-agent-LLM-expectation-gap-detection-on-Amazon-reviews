@@ -1,0 +1,124 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": null,
+      "ozet": "Ayakkabı yaşlı insan modeli gibi, tarz olarak beğenilmedi",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Rahatsız, ayakları ağrıtıyor; konfor düşük, destek yetersiz (kemer desteği, içindeki bar hissi)",
+      "yorum_numaralari": [
+        2,
+        4,
+        6,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Aynı numara olmasına rağmen önceki modellere göre daha küçük geliyor",
+      "yorum_numaralari": [
+        3,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Aynı numara olmasına rağmen önceki ayakkabılardan çok daha büyük geliyor, ayak içinde kayıyor",
+      "yorum_numaralari": [
+        8,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Aynı numaraya rağmen kalıp oturmuyor, kötü uyum, ayak üstünü sürtüp yaralıyor",
+      "yorum_numaralari": [
+        9,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Yanlış numara (15 yerine 11) gönderilmiş",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "İade süreci uzun sürdü / iade yanıtı alınamadı / iade kargo maliyeti",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Kısa kullanımda ayakkabı dağıldı, tabanlar yapışmaktan çıktı",
+      "yorum_numaralari": [
+        11,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Siyah kaplama dikişlerde ilk yağmurda soyuldu, kötü koku (küflü kauçuk)",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel olarak düşük kalite, eskisi gibi değil, ucuz yapım (Çin üretimi)",
+      "yorum_numaralari": [
+        7,
+        10,
+        14,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Paketi açınca ayakkabılar kötü kokuyor",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Üretim yeri 'Made in America' iddiasıyla uyuşmuyor, yabancı ülke üretimi",
+      "yorum_numaralari": [
+        11,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

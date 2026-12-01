@@ -1,0 +1,13 @@
+ASIN:         B09SFCHBMW
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 5, 6, 14 | sayfa iddiası: '100% Polyester'
+  - Beden/Kalıp: yorum 3, 8, 9, 11, 15 | sayfa iddiası: 'LONGER - Full length to cover you from head to toe. Ideal mens robe for men 5 ft 7 in or taller.'
+ana_risk:     Sayfada '100% Polyester' iddiası var, ancak kullanıcılar ürünün sürekli tüy bıraktığını belirtiyor; ayrıca 'LONGER' iddiası ile ilgili kolların çok kısa olduğu şikayeti var.
+öneriler:
+  - [Malzeme | değiştir] Ürün açıklamasında '100% Polyester' ifadesinin yanına 'Ancak bazı kullanıcılar tüy bırakma sorunu yaşadığını belirtmektedir.' ekleyin.
+      sayfa: '100% Polyester' | müşteri: Yorum 2, 5, 6, 14: Robe sürekli tüy bırakıyor.
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında 'Beden/Kalıp' ile ilgili olarak 'Bazı kullanıcılar kolların kısa olduğunu ve bedenin uyumsuz olduğunu belirtmiştir.' ifadesini ekleyin.
+      sayfa: 'LONGER - Full length to cover you from head to toe. Ideal mens robe for men 5 ft 7 in or taller.' | müşteri: Yorum 3, 8, 9, 11, 15: Kollar çok kısa, beden uyumsuz.

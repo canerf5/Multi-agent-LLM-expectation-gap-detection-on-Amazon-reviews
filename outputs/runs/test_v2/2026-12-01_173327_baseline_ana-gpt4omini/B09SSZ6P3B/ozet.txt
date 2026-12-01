@@ -1,0 +1,13 @@
+ASIN:         B09SSZ6P3B
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3 | sayfa iddiası: 'Non See-through & Moisture Wicking Material: Build-in shorts provide you extra coverage.'
+ana_risk:     Sayfa, bedenin küçük olduğu iddiasında bulunmuyor; ancak müşteriler bu ürünün küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasında 'kalıp küçük; bir veya iki beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Çok küçük geldi, bir veya iki beden büyük alınmalı.
+  - [Malzeme | değiştir] Sayfada 'beyaz etek şeffaf; dikkatli giyin' uyarısı ekleyin.
+      sayfa: 'Non See-through & Moisture Wicking Material: Build-in shorts provide you extra coverage.' | müşteri: Yorum 3: Beyaz etek çok şeffaf, ince bir malzemeden yapılmış.

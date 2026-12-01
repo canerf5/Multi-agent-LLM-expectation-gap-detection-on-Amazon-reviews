@@ -1,0 +1,10 @@
+ASIN:         B015XMYIPM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4 | sayfa iddiası: 'Bootie construction'
+ana_risk:     Sayfa "Bootie construction" iddiasını vermesine rağmen müşteriler ayakkabının burun kısmında dar geldiğini, ayağı sıktığını ve tam oturmadığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Bootie construction" ifadesinin yanına kalıp uyarısı ekle: "Burun kısmı dardır, ayak önünü sıkabilir; geniş ayaklar için bir beden büyük alınması önerilir."
+      sayfa: 'Bootie construction' | müşteri: Yorum 1, 4: Ayakkabı dar geliyor; burun kısmı küçük ve ayak önünü sıkıştırıyor, ayağa tam oturmuyor.

@@ -1,0 +1,13 @@
+ASIN:         B00I4SKHJO
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 6, 7, 10, 11, 13 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 4, 5, 9, 15 | sayfa iddiası: 'All Terrain Grip outsole provides a specific lug pattern for ideal traction'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok ve müşteriler botların bir beden küçük geldiğini bildiriyor; ayrıca sayfa 'All Terrain Grip outsole provides a specific lug pattern for ideal traction' diyor, müşteriler ise tabanda kar birikmesi nedeniyle botların karda kaygan ve tehlikeli olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp küçük geliyor; bir beden büyük alın, geniş ayaklar için dar kalıp olabilir.' Ayrıca liner takılıyken ve çıkarılmışken iç hacim hakkında not ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6, 7, 10, 11, 13: botlar küçük geliyor, bir tam beden büyük alınması gerekiyor; Yorum 7 ve 10: geniş ayaklar için dar.
+  - [Kalite | değiştir] 'ideal traction' ifadesini kaldır veya yumuşat; sayfaya 'Taban kar ve çamurda kar birikmesine yol açabilir; yağmur ve çamur için uygundur, yoğun karda dikkatli kullanın' uyarısı ekle.
+      sayfa: 'All Terrain Grip outsole provides a specific lug pattern for ideal traction' | müşteri: Yorum 4, 5, 9, 15: taban desenine kar ve buz yapışıp birikiyor, karda yürümek kaygan ve tehlikeli hale geliyor.

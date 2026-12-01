@@ -1,0 +1,13 @@
+ASIN:         B08LHG3ZC8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 8 | sayfa iddiası: "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12)."
+  - Malzeme: yorum 2, 3 | sayfa iddiası: '100 PERCENT COTTON SOCKS WOMEN - Buster Brown non elastic socks for women made from hypo-allergenic, 100% cotton for sensitive feet are recommended for those with allergies to synthetic fibers.'
+ana_risk:     Sayfada 100% pamuk olduğu iddiası var, ancak müşteriler soketlerin ince olduğunu ve 100% pamuk olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının daha dar olduğunu belirtin.
+      sayfa: "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12)." | müşteri: Yorum 1, 8: Soketler çok büyük ve bol geliyor.
+  - [Malzeme | değiştir] Soketlerin kalitesinin daha iyi olduğunu belirtin.
+      sayfa: '100 PERCENT COTTON SOCKS WOMEN - Buster Brown non elastic socks for women made from hypo-allergenic, 100% cotton for sensitive feet are recommended for those with allergies to synthetic fibers.' | müşteri: Yorum 2, 3: Soketler çok ince ve kullanışsız.

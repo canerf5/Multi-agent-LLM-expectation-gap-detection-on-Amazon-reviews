@@ -1,0 +1,13 @@
+ASIN:         B00PS37QFG
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 2 | sayfa iddiası: '78% Nylon, 22% Spandex'
+  - Beden/Kalıp: yorum 4, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Kumaşın ince olduğu ve destek sağlamadığı iddiası var, ancak müşteriler bu konuda şikayet ediyor; ayrıca kalıbın küçük veya garip olduğu belirtiliyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın ince olduğu ve destek sağlamadığı bilgisini ekleyin.
+      sayfa: '78% Nylon, 22% Spandex' | müşteri: Yorum 1, 2: Kumaş ince ve destek yok.
+  - [Beden/Kalıp | ekle] Kalıp hakkında daha net bilgi verin; kalıbın normalden küçük olduğu bilgisini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6: Kalıp küçük veya garip.

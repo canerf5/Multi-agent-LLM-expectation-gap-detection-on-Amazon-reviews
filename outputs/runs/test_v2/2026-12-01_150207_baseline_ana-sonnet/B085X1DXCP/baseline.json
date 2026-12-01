@@ -1,0 +1,84 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite",
+    "Dayanıklılık",
+    "Renk",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        11
+      ],
+      "sayfa_iddiasi": "We manufacture our tees to be the best super soft high quality shirts."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        14,
+        15
+      ],
+      "sayfa_iddiasi": "Machine washable (inside out in cold water, hang dry,)"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        6,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "We manufacture our tees to be the best super soft high quality shirts."
+    }
+  ],
+  "ana_risk": "Sayfa 'Machine washable (inside out in cold water, hang dry,)' diyor, ancak müşteriler etikete uygun yıkamadan sonra tişörtün çekip bozulduğunu bildiriyor; ayrıca gelen ürünün rengi sayfadaki görselden farklı çıkıyor ve sayfada renk konusunda bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Machine washable (inside out in cold water, hang dry,)",
+      "musteri_deneyimi": "Yorum 4, 14, 15: Tek yıkamadan sonra tişört çekti (XL ürün M oldu), şekli bozuldu, etikete uygun yıkamada bile giyilemez hale geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Yıkama ifadesini 'ilk yıkamada çekme ve şekil bozulması olabilir; soğuk suda ters çevirip yıkayın, kurutucu kullanmayın, bir beden büyük almayı düşünün' şeklinde uyarıyla güncelle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "to ensure vibrant colors and lasting durability",
+      "musteri_deneyimi": "Yorum 4, 14, 15: Yıkama sonrası çekme ve çarpılma yaşandı, ürün dayanmadı.",
+      "islem": "kaldır",
+      "duzeltme": "'lasting durability' ifadesini sayfadan kaldır."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "We manufacture our tees to be the best super soft high quality shirts.",
+      "musteri_deneyimi": "Yorum 1, 11: Yan dikişler bükülmüş, biri öne biri arkaya kayıyor; tişört burulmuş duruyor.",
+      "islem": "kaldır",
+      "duzeltme": "'best super soft high quality shirts' ifadesini kaldır; yerine ölçülebilir üretim bilgisini yaz (ör. dikiş yapısı ve baskı yöntemi)."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 8, 9: Gelen tişört parlak kırmızı; sayfadaki görselde rus/bordo (maroon) tonundaydı.",
+      "islem": "ekle",
+      "duzeltme": "Her renk seçeneği için sayfadaki görselin gerçek renk adını yaz ve görselin gerçek rengi yansıttığından emin ol; kırmızı ve bordo tonlarını ayrı seçenek olarak göster."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "We manufacture our tees to be the best super soft high quality shirts.",
+      "musteri_deneyimi": "Yorum 6, 10, 13: Kumaş sert pamuklu, ince/şeffaf ve yumuşak değil; plus beden farklı marka (Fruit of the Loom) geldi, kumaşı daha düşük kalitede.",
+      "islem": "değiştir",
+      "duzeltme": "'super soft' ifadesini kaldırıp kumaş kalınlığı, gerçek kumaş karışımı ve bedene göre farklı marka/kumaş gelebilecek bilgisini ekle."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B09M23LHWK
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Renk
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 1, 14, 3, 13, 15, 7, 9 | sayfa iddiası: 'wear all day everyday'
+  - Renk: yorum 8, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa 'wear all day everyday' diyerek genel bir günlük kullanım vaadi veriyor, oysa müşteriler ayakkabının, mantar tabanın ve kayışların kısa sürede çatlayıp dağıldığını söylüyor; ayrıca sayfada renk konusunda bilgi yok ve müşteriler çiçek desenli görsel yerine koyu bej/taba ürün aldı.
+öneriler:
+  - [Dayanıklılık | değiştir] 'wear all day everyday' ifadesini kaldırıp yerine gerçekçi bir kullanım notu yaz: mantar tabanın bükülen bölgesinin ve kayış/tokaların yoğun günlük kullanımda çatlama, gevşeme veya yıpranma yaşayabileceğini belirt.
+      sayfa: 'wear all day everyday' | müşteri: Yorum 1, 14: mantar taban bükülen yerde birkaç kullanımda çatlıyor. Yorum 3, 13, 15: ayakkabı kısa sürede dağılıyor, yıpranıyor ve parçalanıyor. Yorum 7, 9: kayışlar ve toka/elastik kısa kullanımda gevşiyor ya da yırtılıyor.
+  - [Renk | ekle] Her renk/desen seçeneği için net renk adını (ör. koyu bej/taba ile çiçek desenli ayrı seçenekler) sayfaya yaz, seçilen varyanta ait doğru fotoğrafı göster ve çiçek desenli seçeneğin ayrı bir varyant olup olmadığını belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 8, 10: çiçek desenli görseldeki ürün yerine koyu bej/taba renkli ürün geldi.

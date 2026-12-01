@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "With a great mid-rise fit, and hint of give, you'll love these comfortable everyday favorites."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "We use only the highest quality materials, expert craftsmanship, and durable stitching."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        11,
+        13
+      ],
+      "sayfa_iddiasi": "Soft, durable fabric and a fit that's made for you, and the Columbia Women’s Anytime Casual Capri is a prime example."
+    }
+  ],
+  "ana_risk": "Sayfa \"Soft, durable fabric\" ve \"durable stitching\" ile dayanıklı kumaş ve iyi bir kalıp vaat ederken, müşteriler pantolonun çok küçük geldiğini, ilk yıkamada dikişlerin söküldüğünü, kumaşta tüylenme yaşandığını ve kumaşın ince ve yapışkan olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "With a great mid-rise fit, and hint of give, you'll love these comfortable everyday favorites.",
+      "musteri_deneyimi": "Yorum 3, 5, 10: Pantolon beklenenden küçük geliyor, bir beden büyük alınması gerektiği belirtiliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: \"Kalıp küçük geliyor; bir beden büyük almanız önerilir.\" Beden tablosunu görünür şekilde öne çıkar."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "We use only the highest quality materials, expert craftsmanship, and durable stitching.",
+      "musteri_deneyimi": "Yorum 9, 12: İlk yıkamadan sonra dikişler sökülmeye başladı, birkaç kullanımda tüylenme ve çekme oluştu.",
+      "islem": "kaldır",
+      "duzeltme": "\"We use only the highest quality materials, expert craftsmanship, and durable stitching\" ifadesini sayfadan kaldır veya doğrulanabilir bir bakım ve kullanım bilgisiyle değiştir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Soft, durable fabric and a fit that's made for you, and the Columbia Women’s Anytime Casual Capri is a prime example.",
+      "musteri_deneyimi": "Yorum 11, 13: Kumaş çok ince, kötü yapılmış ve esneme payı olmadan vücuda yapışıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Soft, durable fabric\" ifadesini kumaşın hafif ve ince yapıda olduğunu, esnemenin sınırlı olduğunu ve vücuda oturduğunu belirten net bir açıklamayla değiştir."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B09M7J9C3Y
+gap_var:      Evet
+gap_tipleri:  Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 3 | sayfa iddiası: '100% Cotton, soft and flexible'
+  - Kalite: yorum 4, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün %100 pamuk ve yumuşak olduğunu iddia ediyor; ancak müşteriler ürünün yumuşak olmadığını ve kimyasal koku yaydığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Ürün %100 pamuk olduğu belirtiliyor, ancak yumuşaklık ve kimyasal koku sorunları için uyarı ekleyin.
+      sayfa: '100% Cotton, soft and flexible' | müşteri: Yorum 2, 3: Ürün yumuşak değil ve kimyasal koku yayıyor.
+  - [Kalite | ekle] Ürünün yıkama sonrası küçülme riski hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6: Ürün yıkandıktan sonra 3 beden küçüldü ve kötü kalitede geldi.

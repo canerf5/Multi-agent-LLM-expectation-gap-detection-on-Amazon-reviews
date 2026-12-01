@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        9,
+        10,
+        13
+      ],
+      "sayfa_iddiasi": "Waterproof,Windproof,Durable,Lightweight and Breathable."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4,
+        7,
+        8,
+        14
+      ],
+      "sayfa_iddiasi": "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''."
+    }
+  ],
+  "ana_risk": "Sayfa pantolonu \"Waterproof,Windproof,Durable,Lightweight and Breathable.\" diye tanıtırken müşteriler pantolonun suyu emdiğini ve su geçirmediğini, ayrıca bedenlerin küçük ve dar geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Waterproof,Windproof,Durable,Lightweight and Breathable.",
+      "musteri_deneyimi": "Yorum 2, 9, 10, 13: Pantolon su geçirmiyor, suyu emiyor; su geçirmezlik iddiasıyla uyuşmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Waterproof\" ifadesini kaldır; yerine kumaşın suyu emebildiğini belirten, su geçirmezlik seviyesini doğru anlatan ifade yaz (ör. \"su itici değil, hafif yağmurda sınırlı koruma\") ve kullanım sınırını açıkça belirt."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Waist size: XS fits for 28''-29''.S fits for 30''-31'';M fits for 32''-34'';L fits for 36''-38'';XL fits for 40''-42'';XXL fits for 44''-46''.",
+      "musteri_deneyimi": "Yorum 3, 4, 7, 8, 14: Beden küçük ve dar geliyor, kalıp normal bedenden küçük.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına \"Kalıp dardır, normal bedeninizden bir beden büyük almanız önerilir\" uyarısı ekle ve tablodaki bel aralıklarının kalıba göre doğruluğunu bu uyarıyla netleştir."
+    }
+  ]
+}

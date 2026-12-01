@@ -1,0 +1,59 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        10
+      ],
+      "sayfa_iddiasi": "2-year waterproof warranty"
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        12
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada '2-year waterproof warranty' iddiası var, ancak kullanıcılar ürünün dayanıklılığı ile ilgili sorunlar yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "2-year waterproof warranty",
+      "musteri_deneyimi": "Yorum 2, 10: İç kısım birkaç giyişten sonra yırtıldı; taban 3 ay sonra patladı.",
+      "islem": "değiştir",
+      "duzeltme": "Dayanıklılık garantisi ile ilgili daha net bilgi verin; ürünün dayanıklılığı hakkında kullanıcı deneyimlerini ekleyin."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 6, 12: Beden çok dar, özellikle parmak ve orta ayakta.",
+      "islem": "ekle",
+      "duzeltme": "Beden kalıbı hakkında bilgi ekleyin; 'Dar kalıp, bir beden büyük almanız önerilir' notunu ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 8, 9: Sole (taban) ayrıldı, yapım kalitesi kötü.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalitesi hakkında daha fazla bilgi ekleyin; 'Yüksek kaliteli malzeme kullanıldığı belirtiliyor' ifadesini ekleyin."
+    }
+  ]
+}

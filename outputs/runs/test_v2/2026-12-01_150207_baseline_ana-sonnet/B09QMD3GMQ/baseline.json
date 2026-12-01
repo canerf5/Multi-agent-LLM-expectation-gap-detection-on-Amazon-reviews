@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        9,
+        13
+      ],
+      "sayfa_iddiasi": "loose fit"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        15
+      ],
+      "sayfa_iddiasi": "this kimono maxi dress features wrap v neck top"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"loose fit\" ve \"wrap v neck top\" diyor, ancak müşteriler elbiseyi kutu gibi, hantal ve aşırı kumaşlı buluyor, gerçek bir kruvaze (wrap) olmadığını ve baskının fotoğraftan farklı göründüğünü söylüyor. Kalite konusunda sayfada bilgi yok, müşteriler ise elbiseyi ucuz yapılmış buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "loose fit",
+      "musteri_deneyimi": "Yorum 1, 9, 13: Elbise hantal, kutu gibi (boxy) duruyor; belde çok fazla kumaş toplanıyor ve kemer kıvrılıp aşağı kayıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"loose fit\" ifadesini, kalıbın çok bol ve kutu gibi olduğunu, belde fazladan kumaş toplandığını ve vücut hatlarını belirgin göstermediğini belirten bir notla değiştir; beden tablosuna bu kalıp uyarısını ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "this kimono maxi dress features wrap v neck top",
+      "musteri_deneyimi": "Yorum 3, 15: Baskı fotoğraftakine benzemiyor; elbise gerçek bir wrap değil, göğüste dikişli ve belde elastik olduğu için vücuda sarılamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"wrap v neck top\" ifadesini, üst kısmın göğüste dikişli, belin elastikli olduğunu ve elbisenin gerçek bir kruvaze gibi sarılmadığını belirtecek şekilde düzelt; seçilebilen her baskı seçeneği için gerçek ürün fotoğrafı ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5: Elbise ucuz yapılmış ve ucuz görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya astar ve kumaşın yapısı, dokusu ve kalınlığı hakkında açık bilgi ile gerçek ürün yakın çekim fotoğrafları ekle; ürünün fiyat segmentindeki yapım kalitesine dair beklentiyi gerçekçi şekilde belirt."
+    }
+  ]
+}

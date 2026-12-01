@@ -1,0 +1,10 @@
+ASIN:         B085K33QYV
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının dar ve küçük geldiğini, çocuk bedeni beklerken bebek numarası aldıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya beden tablosu ekle: numaranın bebek/küçük çocuk/büyük çocuk hangi yaş grubuna denk geldiğini açıkça belirt ve 'kalıp dar ve küçük geliyor; bir beden büyük almanız önerilir' notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Ayakkabı küçük ve dar kalıplı geliyor; bir müşteri 12 numarayı çocuk bedeni sanırken bebek bedeni olduğunu fark etti.

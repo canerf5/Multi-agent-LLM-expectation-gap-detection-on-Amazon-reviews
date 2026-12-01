@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Double-knit fabric on back wings for smoothing"
+    }
+  ],
+  "ana_risk": "Sayfa sırt kanatlarında 'Double-knit fabric on back wings for smoothing' iddiasını sunarken, müşteriler kumaşın çok ince olduğunu, dolgu/destek sağlamadığını ve göğüs ucunu kapatmadığını söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Double-knit fabric on back wings for smoothing",
+      "musteri_deneyimi": "Yorum 1, 2: Kumaş çok ince, dolgu/destek yok; göğüs ucunu kapatmıyor",
+      "islem": "değiştir",
+      "duzeltme": "Sutyenin dolgusuz (unlined) olduğunu ve kumaşın ince olduğunu açıkça belirt; göğüs ucunu kapatmayabileceği uyarısını ürün açıklamasına ekle; double-knit ifadesini yalnızca sırt kanatlarıyla sınırla."
+    }
+  ]
+}

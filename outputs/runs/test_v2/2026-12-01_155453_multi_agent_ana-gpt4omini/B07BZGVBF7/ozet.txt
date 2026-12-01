@@ -1,0 +1,16 @@
+ASIN:         B07BZGVBF7
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 7, 9, 12, 15 | sayfa iddiası: 'hook and loop closure that ensures a secure fit'
+  - Malzeme: yorum 4, 14 | sayfa iddiası: 'Textile'
+  - Dayanıklılık: yorum 6, 8 | sayfa iddiası: 'absorbs shock without adding weight'
+ana_risk:     Ürün sayfasında 'hook and loop closure that ensures a secure fit' iddiası var, ancak müşteriler ürünün küçük veya dar geldiğini belirtiyor; bu durum ciddi bir uyumsuzluk yaratıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının dar olduğu bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'hook and loop closure that ensures a secure fit' | müşteri: Yorum 1, 5, 7, 9, 12, 15: Küçük veya dar geliyor
+  - [Malzeme | değiştir] Ürünün iç kısmındaki desenlerin kalitesi hakkında bilgi verilmeli; 'İç kısmındaki desenler zamanla soyulabilir' uyarısı ekleyin.
+      sayfa: 'Textile' | müşteri: Yorum 4, 14: İç kısmındaki desenler soyuluyor
+  - [Dayanıklılık | değiştir] Ürünün dayanıklılığı hakkında bilgi verilmeli; 'Ürün ikinci kullanımda taban ayrılabilir' uyarısı ekleyin.
+      sayfa: 'absorbs shock without adding weight' | müşteri: Yorum 6, 8: İkinci kullanımda taban ayrıldı

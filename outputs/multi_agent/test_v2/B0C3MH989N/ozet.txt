@@ -1,0 +1,13 @@
+ASIN:         B0C3MH989N
+gap_var:      Evet
+gap_tipleri:  Kalite, Eksik Bilgi
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 4, 1 | sayfa iddiası: 'Super lightweight fit for comfort.'
+  - Eksik Bilgi: yorum 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada 'Super lightweight fit for comfort.' iddiası var, ancak müşteriler ürünün kalitesinin düşük olduğunu ve rahat olmadığını belirtiyor; ayrıca ürün açıklamasında kaç adet olduğu bilgisi yok.
+öneriler:
+  - [Kalite | değiştir] Ürün kalitesinin düşük olduğunu belirtin ve daha fazla bilgi verin.
+      sayfa: 'Super lightweight fit for comfort.' | müşteri: Yorum 4, 1: Ürün kalitesi düşük, rahat değil.
+  - [Eksik Bilgi | ekle] Ürün açıklamasına kaç adet olduğu bilgisini ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Açıklamada kaç adet olduğu yazmıyordu.

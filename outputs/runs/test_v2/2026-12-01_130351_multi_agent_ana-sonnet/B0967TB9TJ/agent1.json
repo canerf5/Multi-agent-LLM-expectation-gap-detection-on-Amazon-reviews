@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "92% Polyester, 8% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Fabric super is lightweight, quick-drying, breathable and comfortable",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "UPF 50+ and outer water resistant finish helps resist UV rays and fend off light moisture.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Drawstring closure",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "5 pockets including 2 side zipper pockets, 2 cargo pockets with hook-and-loop closure and 1 right-hip zipper pocket",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Elastic wasitband with drawstring for a adjustable fit.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Stretchy ankle cuffs for a sporty look and easy wear",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Perfect for lounge, traveling, hiking, workout, walking",
+      "iddia_turu": "genel"
+    }
+  ]
+}

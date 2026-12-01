@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada fermuarın dayanıklılığı konusunda bilgi yok; müşteriler fermuarın birkaç yıkama veya kullanım sonrası bozulduğunu ya da koptuğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 3: Fermuar ilk yıkamada, 3 haftada 5 kullanımda ve 3 yıkamada bozuldu veya koptu.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya fermuar bakımıyla ilgili uyarı ekle: fermuarın yıkamada zarar görebileceği, yıkamadan önce fermuar ve düğmenin kapatılması ve yıkama talimatının buna göre güncellenmesi. Fermuarın birkaç yıkama sonrası bozulabileceğine dair şikayetleri yansıtan bir not ekle."
+    }
+  ]
+}

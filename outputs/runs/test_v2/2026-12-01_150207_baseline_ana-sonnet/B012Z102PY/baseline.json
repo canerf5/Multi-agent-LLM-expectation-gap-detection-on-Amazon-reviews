@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "Soft Elastic Waistband"
+    }
+  ],
+  "ana_risk": "Sayfa \"Soft Elastic Waistband\" derken müşteriler bel lastiğini yaklaşık 1 inç genişliğinde dar, sert, kauçuk gibi ve kıvrılan bir bant olarak deneyimliyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Soft Elastic Waistband",
+      "musteri_deneyimi": "Yorum 2, 3, 5: Bel lastiği yaklaşık 1 inç genişliğinde dar bir bant, kauçuk bant gibi rahatsız edici, pantolona dikilmemiş ve takarken kıvrılıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Soft Elastic Waistband\" ifadesini, bel lastiğinin yaklaşık 1 inç genişliğinde dar bir bant olduğunu belirten somut bir açıklamayla değiştir ve görseldeki geniş bel görünümünün gerçek lastik yapısını yansıtmasını sağla."
+    }
+  ]
+}

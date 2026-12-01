@@ -1,0 +1,10 @@
+ASIN:         B096XZ7YBC
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'good choice to match with your favorite skinny jeans or leggings, make you look very cute'
+ana_risk:     Sayfa kalıp konusunda yalnızca genel pazarlama dili kullanıyorken ('good choice to match with your favorite skinny jeans or leggings, make you look very cute'), müşteriler normal veya bir beden büyük sipariş verseler bile ürünün çok küçük geldiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel pazarlama cümlesini kaldırıp yerine kalıp uyarısı yaz: 'Kalıp dar/küçük çalışır; normal bedeninizden en az bir beden büyük sipariş vermeniz önerilir.' Ayrıca beden tablosu ekle.
+      sayfa: 'good choice to match with your favorite skinny jeans or leggings, make you look very cute' | müşteri: Yorum 1, 2, 3: Beden çok küçük geliyor; normal bedenden veya bir beden büyüğünden sipariş verilse bile küçük kalıyor.

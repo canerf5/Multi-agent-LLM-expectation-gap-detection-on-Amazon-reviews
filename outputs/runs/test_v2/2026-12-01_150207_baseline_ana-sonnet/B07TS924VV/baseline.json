@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        6,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa gövde için \"A roomy fit throughout the body\" vaat ediyor ancak müşteriler kolların çok bol olduğunu ve manşet bulunmadığını söylüyor; ayrıca sayfada dayanıklılık/boncuklanma konusunda bilgi yok, müşteriler birkaç yıkama veya kullanımda yoğun boncuklanma yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "STANDARD FIT. A roomy fit throughout the body allows you to wear undershirts for layered warmth in cooler weather.",
+      "musteri_deneyimi": "Yorum 3, 5, 7: Kalıp kutu gibi, kollar çok bol/hacimli, kolda manşet yok; ceketin altına sığmıyor ve eski Gordon Lyons modelinden farklı.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp açıklamasına kolların bol kesim olduğunu ve kol ağızlarında manşet bulunmadığını ekle; kalıbın önceki Gordon Lyons modelinden farklı olabileceğini belirt; manşetsiz kolları gösteren bir görsel ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 6, 8: İlk yıkamadan veya birkaç kullanımdan sonra yoğun boncuklanma oluşuyor, ceket eski ve yıpranmış görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Bakım bölümüne geri dönüşümlü kumaş karışımında yıkamadan sonra boncuklanma (pilling) görülebileceği notunu ekle; yıkama talimatlarını (ters çevirip soğuk ve narin programda yıkama) ayrıntılı yaz."
+    }
+  ]
+}

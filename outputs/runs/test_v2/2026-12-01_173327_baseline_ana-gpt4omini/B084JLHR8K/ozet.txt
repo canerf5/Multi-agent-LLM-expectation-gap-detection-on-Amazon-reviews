@@ -1,0 +1,13 @@
+ASIN:         B084JLHR8K
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 7, 8, 9, 12 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 6, 10, 11, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, sandalın kalıbı ve kalitesi hakkında bilgi vermiyor; ancak müşteriler, ürünün dar ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sandalın kalıbının dar olduğu ve geniş ayaklar için uygun olmadığı bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 4, 7, 8, 9, 12: Sandal kalıbı dar ve beklenenden küçük geliyor.
+  - [Kalite | ekle] Ürünün kalitesi hakkında daha net bilgi verilmeli; dikişlerin ve malzemenin kalitesi hakkında açıklama eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 10, 11, 13: Ürün kalitesi düşük, dikişler ve malzeme kalitesiz görünüyor.

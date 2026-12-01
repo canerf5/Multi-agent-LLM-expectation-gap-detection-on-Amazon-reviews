@@ -1,0 +1,76 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Görsel",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        5,
+        7,
+        15
+      ],
+      "sayfa_iddiasi": "Polo Slim Fit Mens Clothe Business Casual Long Sleeve Turtleneck Sweater"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        9,
+        14
+      ],
+      "sayfa_iddiasi": "multi-color options"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa ürünü \"Polo Slim Fit Mens Clothe Business Casual Long Sleeve Turtleneck Sweater\" diye sunarken müşteriler ürünün slim fit olmadığını, bol ve bir iki beden büyük geldiğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Polo Slim Fit Mens Clothe Business Casual Long Sleeve Turtleneck Sweater",
+      "musteri_deneyimi": "Yorum 5, 7, 15: Ürün büyük/bol geliyor, slim fit değil, bir iki beden büyük.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki \"Slim Fit\" ifadesini kaldır; kalıbın bol olduğunu ve bir beden küçük almanın önerildiğini belirten bir kalıp uyarısı ekle."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "multi-color options",
+      "musteri_deneyimi": "Yorum 9, 14: Beyaz yerine krem renkte geldi, renk fotoğraftakinden farklı.",
+      "islem": "değiştir",
+      "duzeltme": "\"multi-color options\" yerine her rengin adını yaz, beyaz seçeneğin gerçek tonunu (krem tonuna yakın olabileceğini) belirt ve renk fotoğraflarını gerçek ürün tonuna göre güncelle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Omuz kısımları kirli görünüyor, fotoğraflardaki gibi değil; manken üzerinde iğnelerle sabitlenmiş gibi duruyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün omuz ve genel duruşunu gösteren, iğnesiz ve işlenmemiş gerçek ürün fotoğraflarını ekle; mankende sabitlenmiş görseller varsa bunu belirt."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 10, 11: Genel kalite kötü, ucuz yapılmış.",
+      "islem": "ekle",
+      "duzeltme": "Dikiş, omuz ve kumaş yüzeyinin yakın çekim gerçek ürün fotoğraflarını ekle ki müşteri işçilik ve görünümü satın almadan önce görebilsin."
+    }
+  ]
+}

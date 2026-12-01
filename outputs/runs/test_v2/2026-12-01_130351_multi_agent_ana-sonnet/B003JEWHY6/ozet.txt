@@ -1,0 +1,13 @@
+ASIN:         B003JEWHY6
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 4 | sayfa iddiası: 'Rubber'
+  - Dayanıklılık: yorum 3, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa yalnızca kauçuk malzemeden söz ederken müşteriler çok güçlü kauçuk/plastik kokusu yaşıyor; ayrıca sayfada dayanıklılık konusunda bilgi yok ve bot kısa sürede çatlıyor veya yırtılıyor.
+öneriler:
+  - [Malzeme | değiştir] "Rubber" ifadesini, ürünün kauçuk malzemeden yapıldığını ve ilk kullanımda güçlü kauçuk/plastik kokusu olabileceğini belirten bir notla değiştir.
+      sayfa: 'Rubber' | müşteri: Yorum 2, 4: Kauçuk/plastik kokusu çok güçlü, dolabı ve odayı kaplıyor.
+  - [Dayanıklılık | ekle] Sayfaya dayanıklılık uyarısı ekle: kauçuk yapı sık kullanımda kısa sürede çatlayabilir veya yırtılabilir. Bakım ve saklama önerilerini de ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5: Bot birkaç hafta/ay içinde, yaklaşık 20 kullanımdan az sürede çatlıyor, yırtılıyor veya ikiye ayrılıyor.

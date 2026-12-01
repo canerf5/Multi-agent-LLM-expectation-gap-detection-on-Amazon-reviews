@@ -1,0 +1,16 @@
+ASIN:         B0C3MH989N
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3 | sayfa iddiası: 'Super lightweight fit for comfort.'
+  - Kalite: yorum 1, 4, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalitesinin yüksek olduğunu ve konforlu bir oturuş sunduğunu vaat ediyor; ancak müşteriler kalitesiz ve rahat olmayan bir ürün aldıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Çorapların kalıbının küçük olduğu ve ayakkabı numarası 6-12 arası için uygun olduğu bilgisi eklenmeli.
+      sayfa: 'Super lightweight fit for comfort.' | müşteri: Yorum 3: Ayakkabı numaram 11 ama çoraplar topukta kısa kalıyor.
+  - [Kalite | ekle] Ürünün kalitesiz olduğu ve çabuk yıprandığına dair uyarı eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 4, 5: Kalite çok düşük, rahat değil, çabuk yırtılıyor.
+  - [Malzeme | ekle] Kullanılan malzemenin kalitesi hakkında daha net bilgi verilmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5: Çoraplar 2-3 giyimde delik açıyor.

@@ -1,0 +1,21 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [1]",
+    "Kalite: en az 2 farklı destekleyen yorum gerekli, 1 var [2]",
+    "Dayanıklılık: en az 2 farklı destekleyen yorum gerekli, 1 var [3]"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [1]",
+    "Kalite: en az 2 farklı destekleyen yorum gerekli, 1 var [2]",
+    "Dayanıklılık: en az 2 farklı destekleyen yorum gerekli, 1 var [3]",
+    "şu gap tipleri için öneri yok: ['Kalite', 'Dayanıklılık']"
+  ],
+  "parent_asin": "B0C96SM2W9",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 3,
+  "sure_duvar_sn": 13.427,
+  "time": "2026-12-01T15:34:24+00:00"
+}

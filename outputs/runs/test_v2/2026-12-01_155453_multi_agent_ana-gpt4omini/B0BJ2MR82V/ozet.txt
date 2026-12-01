@@ -1,0 +1,10 @@
+ASIN:         B0BJ2MR82V
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün bedeni ile ilgili bilgi vermiyor, ancak müşteriler ürünün çok küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün sayfasına 'Beden küçük, bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Ürün bedeni çok küçük.

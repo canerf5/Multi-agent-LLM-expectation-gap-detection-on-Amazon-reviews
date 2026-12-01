@@ -1,0 +1,10 @@
+ASIN:         B07ZZZJD7J
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 6 | sayfa iddiası: "Men's sizing."
+ana_risk:     Sayfa "Men's sizing." diyerek standart erkek bedeni vaat ederken, müşteriler ürünün Asya bedeni gibi çok küçük geldiğini ve 3-4 numara büyük almak gerektiğini yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Men's sizing" ifadesini kaldırıp yerine "Kalıp küçük (Asya bedeni); normal numaranızdan 3-4 numara büyük almanız önerilir" notunu yaz ve buna uygun beden tablosu ekle.
+      sayfa: "Men's sizing." | müşteri: Yorum 3, 4, 6: Ürün belirtilen numaraya göre küçük geliyor, kalıp Asya bedeni gibi; 3-4 numara büyük almak gerekiyor.

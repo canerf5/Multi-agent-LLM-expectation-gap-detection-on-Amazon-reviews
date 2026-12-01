@@ -1,0 +1,62 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Bot kısa kullanımdan sonra çatlıyor, yırtılıyor veya ikiye ayrılıyor (birkaç hafta/ay, 20 kullanım altı)",
+      "yorum_numaralari": [
+        3,
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Yeni gelen çiftlerde taban ile burun arasındaki dikiş/yapıştırma çatlak veya eksik, ürün kötü yapılmış; iki kez değiştirilmesi gerekti",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kauçuk/plastik kokusu çok güçlü, dolabı ve odayı kaplıyor",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Giyilmediği halde birkaç haftada parlak yüzey mat/donuk hale geldi",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Bot su geçiriyor, ayaklar ıslanıyor; çatlaklardan ve alt/yanlardan su sızıyor",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Botun içinde taban/astar yok, kalın çorap gerekiyor",
+      "yorum_numaralari": [
+        5
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

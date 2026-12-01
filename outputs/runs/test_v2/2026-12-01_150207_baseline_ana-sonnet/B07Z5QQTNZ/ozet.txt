@@ -1,0 +1,10 @@
+ASIN:         B07Z5QQTNZ
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada dayanıklılık/yıkama sonrası form koruma konusunda bilgi yok; müşteriler yaka kısmının gevşediğini ve dikişlerin yıkamada söküldüğünü bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Bakım bölümüne yıkama sonrası yaka ve dikiş dayanıklılığına dair bilgi ekle: yaka kısmının yıkamalarda gevşeyebildiği ve dikişlerin söküldüğü yönünde müşteri geri bildirimi olduğunu belirt; hassas/soğuk yıkama ve ısısız kurutma talimatını açıkça yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4: Yıkamadan sonra dikişler söküldü ve yaka gevşeyip şeklini kaybetti; Yorum 4'te soğuk yıkama ve ısısız kurutmaya rağmen oluyor.

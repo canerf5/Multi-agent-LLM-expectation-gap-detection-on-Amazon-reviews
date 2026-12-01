@@ -1,0 +1,10 @@
+ASIN:         B09JRYTDP5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4 | sayfa iddiası: 'Adjustable Hook and loop closure for a secure fit and easy on/off, to keep your little one safe, no matter at home or outdoor.'
+ana_risk:     Sayfada 'ayarlanabilir kapanma' iddiası var, ancak kalıp küçük olduğu için bir beden büyük alınması gerektiği belirtiliyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp küçük geldiği için bir beden büyük alınması gerektiği bilgisini ekleyin.
+      sayfa: 'Adjustable Hook and loop closure for a secure fit and easy on/off, to keep your little one safe, no matter at home or outdoor.' | müşteri: Yorum 3, 4: Kalıp küçük, bir beden büyük alınmalı.

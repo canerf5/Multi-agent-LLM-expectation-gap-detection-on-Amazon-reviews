@@ -1,0 +1,66 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        9,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "MENS FIT: This is a fitted men's shirt made of ring spun cotton."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        7,
+        10,
+        11,
+        14
+      ],
+      "sayfa_iddiasi": "SUPERIOR DESIGN: All our tees are designed and printed in the USA. We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "They are made from ringspun cotton to get that comfortable vintage fit and feel."
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbı ve kalite ile ilgili somut iddialarda bulunuyor; ancak müşteriler, ürünün kalıbının yanlış olduğunu ve kalitesinin düşük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "MENS FIT: This is a fitted men's shirt made of ring spun cotton.",
+      "musteri_deneyimi": "Yorum 4, 9, 12, 15: Beden kalıbı yanlış; yıkama sonrası küçülüyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi verin; 'Yıkama sonrası küçülme riski var, bir beden büyük almanız önerilir.' ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "SUPERIOR DESIGN: All our tees are designed and printed in the USA. We screen print our graphic tees with state of the art equipment to ensure vibrant colors and lasting durability.",
+      "musteri_deneyimi": "Yorum 1, 2, 7, 10, 11, 14: Kalite düşük; yıkama sonrası bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite ile ilgili iddiaları gözden geçirin; 'Ürün yıkama sonrası bozulma riski taşımaktadır.' uyarısını ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "They are made from ringspun cotton to get that comfortable vintage fit and feel.",
+      "musteri_deneyimi": "Yorum 1, 13, 14: Malzeme kalitesi düşük; ince ve dayanıksız.",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesi hakkında daha net bilgi verin; 'Ürün ince ve hafif bir kumaştan yapılmıştır.' ekleyin."
+    }
+  ]
+}

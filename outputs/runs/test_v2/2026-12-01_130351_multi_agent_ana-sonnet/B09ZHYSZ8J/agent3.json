@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada fermuarın dayanıklılığı konusunda bilgi yok, oysa müşteriler fermuarın 1-4 giyimde, yaklaşık 1 ay içinde bozulduğunu veya koptuğunu yaşadı.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Fermuar birkaç kullanım sonrasında (1-4 giyim, yaklaşık 1 ay) bozuldu veya koptu.",
+      "islem": "ekle",
+      "duzeltme": "Fermuarın birkaç kullanımda bozulabildiğine dair müşteri deneyimini yansıtan bir not ekle; fermuarın nasıl kullanılacağı ve nazikçe çekilmesi gerektiği uyarısını, fermuar tipi ve malzemesi bilgisini sayfaya yaz."
+    }
+  ]
+}

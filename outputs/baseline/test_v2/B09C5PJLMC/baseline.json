@@ -1,0 +1,60 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "Boys grow fast, maybe you can buy one size up! Recommended only."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4,
+        7
+      ],
+      "sayfa_iddiasi": "Soft and comfy pajama bottoms: These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Soft and comfy pajama bottoms: These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well."
+    }
+  ],
+  "ana_risk": "Sayfa, 'Boys grow fast, maybe you can buy one size up!' diyerek beden konusunda öneride bulunuyor; ancak müşteriler bu ürünün kalıbının küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Boys grow fast, maybe you can buy one size up! Recommended only.",
+      "musteri_deneyimi": "Yorum 3, 5: Çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp dar; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Soft and comfy pajama bottoms: These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.",
+      "musteri_deneyimi": "Yorum 2, 4, 7: Kumaş kalitesi kötü ve ince.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'kumaş kalitesi düşük' uyarısını ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Soft and comfy pajama bottoms: These night pants are made from high-quality 95% polyester and 5% spandex fabric, which are stain-resistant and not easy to wrinkle, which washes well.",
+      "musteri_deneyimi": "Yorum 2, 4: Kalite düşük, dikişler ve kumaş sorunlu.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite hakkında daha net bilgi verin; 'kalite sorunları olabilir' uyarısını ekleyin."
+    }
+  ]
+}

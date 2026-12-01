@@ -1,0 +1,13 @@
+ASIN:         B07XFQL8JM
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 7 | sayfa iddiası: 'Various sizes optionable: Different size options, S, M, L, XL, XXL are available for customers.'
+  - Kalite: yorum 3, 5, 8 | sayfa iddiası: 'Comfy to wear: Material Cute Graphic T-Shirt is blended cotton which is breathable, soft and delivers a soothing feeling when customers wear it.'
+ana_risk:     Ürün sayfasında farklı beden seçenekleri olduğu belirtiliyor, ancak müşteriler ürünün küçük veya dar geldiğini bildiriyor; ayrıca kalitenin düşük olduğu şikayetleri var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının küçük geldiğine dair uyarı ekleyin; 'Kalıp küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'Various sizes optionable: Different size options, S, M, L, XL, XXL are available for customers.' | müşteri: Yorum 1, 2, 4, 7: Ürün küçük veya dar geliyor.
+  - [Kalite | değiştir] Kalite ile ilgili daha net bilgi verin; 'Kalite standartları yüksek değil, dikkatli inceleyin.'
+      sayfa: 'Comfy to wear: Material Cute Graphic T-Shirt is blended cotton which is breathable, soft and delivers a soothing feeling when customers wear it.' | müşteri: Yorum 3, 5, 8: Kalite düşük, malzeme rahatsız edici.

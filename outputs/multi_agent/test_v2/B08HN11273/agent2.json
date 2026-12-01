@@ -1,0 +1,41 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Jacket fits small, order a larger size.",
+      "yorum_numaralari": [
+        1,
+        2,
+        7,
+        11,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Zipper malfunctions and poor construction.",
+      "yorum_numaralari": [
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Velcro cuffs do not hold and wear out quickly.",
+      "yorum_numaralari": [
+        2,
+        3,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

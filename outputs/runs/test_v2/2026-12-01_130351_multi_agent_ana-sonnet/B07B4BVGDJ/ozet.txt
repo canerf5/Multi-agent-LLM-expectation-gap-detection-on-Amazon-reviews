@@ -1,0 +1,10 @@
+ASIN:         B07B4BVGDJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün beden tablosuna rağmen çok küçük ve kısa geldiğini, bir veya birkaç beden küçük olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasına kalıp uyarısı ekle: 'Kalıp küçük ve kısa dikilmiştir; bir veya birkaç beden büyük almanız önerilir.' Beden tablosunun ürünün gerçek kalıbıyla uyumlu olduğunu belirt veya tabloyu güncelle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Ürün beden tablosuna rağmen çok küçük ve kısa geliyor; çocuk/genç bedeni gibi, bir ya da birkaç beden küçük

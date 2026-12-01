@@ -1,0 +1,10 @@
+ASIN:         B00JL5WCKQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 1 | sayfa iddiası: 'Dunham makes outdoor, work and casual shoes in more sizes and widths than anyone else.'
+ana_risk:     Beden iddiası var ama bazı kullanıcılar bedenin çok büyük ve çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüleri hakkında daha net bilgi ver; bedenin büyük veya küçük geldiğine dair uyarı ekle.
+      sayfa: 'Dunham makes outdoor, work and casual shoes in more sizes and widths than anyone else.' | müşteri: Yorum 2, 1: Beden çok büyük geliyor; beden çok küçük ve rahatsız.

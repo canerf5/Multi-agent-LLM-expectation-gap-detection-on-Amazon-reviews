@@ -1,0 +1,13 @@
+ASIN:         B098D3VTD5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 6, 8 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 5, 7 | sayfa iddiası: 'Leather Upper with Leather Lining'
+ana_risk:     Sayfada kalıp/beden uyumu hakkında bilgi yok, müşteriler ise botların beklenenden küçük geldiğini ve bir beden büyük almak gerektiğini belirtiyor; ayrıca sayfa deri astar vaat ederken müşteriler iç kısmı sert/pürüzlü ve plastik gibi buluyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp küçük/dar fallıyor; normal bedeninizden bir beden büyük almanız önerilir.' Beden tablosu da ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 6, 8: Bot beklenenden küçük geliyor; müşteriler normal bedenlerinin altında oturduğunu ve bir beden büyük alınması gerektiğini belirtiyor.
+  - [Malzeme | değiştir] Deri tipini ve iç astarın dokusunu açıkla; yeni botlarda iç kısmın başlangıçta sert olabileceğini, kullanım öncesi tabanlık/blister bandı önerildiğini ve ilk kullanımda koku olabileceğini belirt.
+      sayfa: 'Leather Upper with Leather Lining' | müşteri: Yorum 5, 7: İç kısım çok pürüzlü ve blister yapıyor; malzeme plastik gibi hissediliyor ve keskin kokuyor.

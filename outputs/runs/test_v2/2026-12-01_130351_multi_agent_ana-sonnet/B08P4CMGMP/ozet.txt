@@ -1,0 +1,10 @@
+ASIN:         B08P4CMGMP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4 | sayfa iddiası: 'Also available in Big and Tall sizes'
+ana_risk:     Sayfa yalnızca 'Also available in Big and Tall sizes' diyerek beden seçeneklerinden söz ediyor ve omuz kalıbı hakkında bilgi vermiyor; müşteriler omuzlarda darlık, arkada sivrilik veya omuz dikişlerinde fazladan 1-2 inç yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden bölümüne omuz kalıbı notu ekle: 'Omuz kısmı dar olabilir, arkada sivri duruş yapabilir veya omuz dikişlerinde 1-2 inç fazlalık hissedilebilir; omuz ölçüsüne dikkat edin.' Ayrıca omuz genişliği ölçüsünü içeren bir beden tablosu ekle.
+      sayfa: 'Also available in Big and Tall sizes' | müşteri: Yorum 2, 3, 4: Omuz kalıbı hatalı; omuzlarda dar geliyor, arkada sivri şekil oluşuyor veya omuz dikişlerinde fazladan 1-2 inç var.

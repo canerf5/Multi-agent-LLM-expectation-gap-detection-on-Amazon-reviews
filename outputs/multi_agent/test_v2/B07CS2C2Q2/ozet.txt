@@ -1,0 +1,10 @@
+ASIN:         B07CS2C2Q2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: '50% Polyester, 50% Cotton'
+ana_risk:     Malzeme iddiası var, ancak ürün beklenenden küçük geliyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün kalıbının küçük olduğu bilgisi eklenmeli.
+      sayfa: '50% Polyester, 50% Cotton' | müşteri: Yorum 1, 2: Ürün beklenenden küçük geldi.

@@ -1,0 +1,10 @@
+ASIN:         B01LQU6ORU
+gap_var:      Evet
+gap_tipleri:  Görsel
+seviye:       Orta
+gerekçeler:
+  - Görsel: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada ürün fotoğrafları ile ilgili bilgi yok, ancak gelen ürün fotoğraflarla uyuşmuyor.
+öneriler:
+  - [Görsel | ekle] Ürün sayfasında gerçek ürün fotoğraflarını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: Ürün fotoğraflarla uyuşmuyor.

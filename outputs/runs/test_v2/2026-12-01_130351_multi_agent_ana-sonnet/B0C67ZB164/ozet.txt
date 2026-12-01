@@ -1,0 +1,17 @@
+ASIN:         B0C67ZB164
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 10, 2, 6, 7, 8, 14, 11 | sayfa iddiası: 'Our Secretly Shapes Regular Fit Straight Leg Jean features a patented tummy panel for a slimmer, trimmer look & feel.'
+  - Malzeme: yorum 1, 5 | sayfa iddiası: '69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex'
+ana_risk:     Sayfa düz paça (Straight Leg) ve Regular kalıp vaat ederken müşteriler paçanın bootcut/flare geldiğini, ürünün boyunun uzun ve belinin dar/sıkı olduğunu, kumaşın da aşırı tüy/tiftik topladığını yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Straight Leg' ifadesini kaldırıp paça kesimini gerçek haliyle yaz (paçanın bootcut/flare'e yakın geldiğini belirt) ve paça görselini buna uygun güncelle.
+      sayfa: 'Our Secretly Shapes Regular Fit Straight Leg Jean features a patented tummy panel for a slimmer, trimmer look & feel.' | müşteri: Yorum 4, 10: Düz paça değil, bootcut/flare paça geliyor.
+  - [Beden/Kalıp | değiştir] 'Fit Type: Regular' yanına kalıp uyarısı ekle: 'Kalıp dar oturuyor, normalde giydiğiniz bedenden bir beden büyük almanız önerilir.'
+      sayfa: 'Fit Type: Regular' | müşteri: Yorum 8, 14, 11: Dar/küçük geliyor, aynı beden diğer ürünlerden daha sıkı, tayt gibi oturuyor.
+  - [Beden/Kalıp | değiştir] Boy ölçülerinin yanına 'Boy uzun gelebilir, kısa boy seçeneğinde bile paça uzun kalabilir; belde boşluk olabilir' uyarısını ekle ve ölçü tablosunu beden bazında açıkça göster.
+      sayfa: 'Rise: 10 inches, leg opening: 15 inches, n: short: 29 inches, medium: 31 inches, long: 33 inches' | müşteri: Yorum 2, 6, 7: Petite/kısa beden alınmasına rağmen boy çok uzun geliyor, belde boşluk var.
+  - [Malzeme | ekle] Ürün açıklamasına 'Kumaş tüy/toz çekebilir, özellikle siyah renkte tiftiklenme görülebilir' notunu ve bakım önerisini ekle.
+      sayfa: '69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex' | müşteri: Yorum 1, 5: Kumaş tüy/toz çekiyor, özellikle siyah pantolon aşırı tiftik topluyor.

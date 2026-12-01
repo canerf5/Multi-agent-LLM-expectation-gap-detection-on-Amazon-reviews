@@ -1,0 +1,10 @@
+ASIN:         B01N3S8E2Y
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Pull On closure'
+ana_risk:     Sayfada 'Pull On closure' iddiası var, ancak müşteriler beden ölçüsünün yanlış olduğunu ve çok küçük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden ölçüsüyle ilgili daha net bilgi verin; 'normal beden almanız önerilir' gibi bir not ekleyin.
+      sayfa: 'Pull On closure' | müşteri: Yorum 2, 3: Beden ölçüsü yanlış, çok küçük geliyor.

@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3,
+        6
+      ],
+      "sayfa_iddiasi": "100% Cotton, soft and flexible"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        5,
+        6
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün %100 pamuk ve yumuşak olduğu iddiasında bulunuyor; ancak müşteriler, ürünün sert olduğunu ve kimyasal kokular içerdiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Cotton, soft and flexible",
+      "musteri_deneyimi": "Yorum 2: Ürün yumuşak değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün yumuşaklığı hakkında daha net bilgi ver; 'Ürün bazı kullanıcılar tarafından yumuşak bulunmamıştır.' ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5, 6: Ürün yıkandığında küçülüyor ve kalitesi düşük.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün yıkama sonrası küçülme riski hakkında bilgi ekleyin; 'Yıkama sonrası küçülme riski vardır.'"
+    }
+  ]
+}

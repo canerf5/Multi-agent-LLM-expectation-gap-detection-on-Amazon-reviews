@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Casual Loose Chiffon Dress"
+    }
+  ],
+  "ana_risk": "Sayfa 'Casual Loose Chiffon Dress' diyerek elbise vaat ederken müşteriler ürünün çok kısa olduğunu, elbise olarak giyilemeyip üstte şort gerektirdiğini ve geniş ama kısa kesimli olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Casual Loose Chiffon Dress",
+      "musteri_deneyimi": "Yorum 2, 3: Ürün çok kısa, geniş ama boyu kısa; elbise olarak giyildiğinde kısa kalıyor, şort gerektiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün boyunun çok kısa olduğunu belirt: 'Elbise boyu kısadır, elbise olarak giymek için altına şort giyilmesi önerilir.' Sayfaya boy ölçüsünü içeren beden tablosu ekle."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+ASIN:         B09M23LHWK
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık, Beden/Kalıp, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 6, 11 | sayfa iddiası: '100% Leather'
+  - Dayanıklılık: yorum 1, 3, 7 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 5, 12 | sayfa iddiası: 'bilgi yok'
+  - Görsel: yorum 8, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada 100% Leather iddiası var, ancak müşteriler kullanılan malzemenin kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'kalitesiz malzeme' ifadesini kaldırın.
+      sayfa: '100% Leather' | müşteri: Yorum 6, 11: Kullanılan malzeme kalitesiz ve rahatsız.
+  - [Dayanıklılık | ekle] Ürünün dayanıklılığı hakkında bilgi ekleyin; 'Ürün birkaç gün içinde parçalanabilir' uyarısını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 3, 7: Ürün birkaç gün içinde parçalandı.
+  - [Beden/Kalıp | ekle] Beden kalıbı hakkında bilgi ekleyin; 'Ayakkabılar normalden küçük kalabilir' uyarısını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 12: Ayakkabılar çok küçük geldi.
+  - [Görsel | ekle] Görselin gerçek ürünü yansıtması gerektiği hakkında bilgi ekleyin; 'Görseldeki ürün ile gelen ürün arasında farklılık olabilir' uyarısını ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 8, 10: Gelen ürün, sipariş edilenle aynı değil.

@@ -1,0 +1,13 @@
+ASIN:         B0B2LJ6F93
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'This long maxi dress is versatile for all ages and body types'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: '100% Cotton'
+ana_risk:     Sayfada 'her bedene uygun' iddiası var, ancak müşteriler 'çok küçük geldi' diyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Bedeninizden bir beden büyük almanız önerilir' ifadesi ekleyin.
+      sayfa: 'This long maxi dress is versatile for all ages and body types' | müşteri: Yorum 1, 2: Çok küçük geldi
+  - [Malzeme | değiştir] Sayfada 'Kumaş ince; daha dayanıklı bir his için kalın bir kumaş beklemeyin' ifadesi ekleyin.
+      sayfa: '100% Cotton' | müşteri: Yorum 2, 3: Kumaş çok ince

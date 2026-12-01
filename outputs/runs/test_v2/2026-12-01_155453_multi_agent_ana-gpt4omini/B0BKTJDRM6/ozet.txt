@@ -1,0 +1,13 @@
+ASIN:         B0BKTJDRM6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 5, 6, 9, 11, 12 | sayfa iddiası: 'the high waist belt embraces everything comfortably, creating a sexy hourglass shape and slender legs while increasing the thermal effect'
+  - Malzeme: yorum 8, 10 | sayfa iddiası: 'fleece lined'
+ana_risk:     Sayfa, kalıp ve kumaş kalitesi ile ilgili somut iddialarda bulunuyor; ancak müşteriler bu iddiaların aksine ürünün çok küçük geldiğini ve kumaş kalitesinin kötü olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün kalıbının dar olduğu bilgisi eklenmeli; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'the high waist belt embraces everything comfortably, creating a sexy hourglass shape and slender legs while increasing the thermal effect' | müşteri: Yorum 1, 2, 3, 4, 5, 6, 9, 11, 12: Çok küçük geldi
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verilmeli; 'Kumaş kalitesi ile ilgili şikayetler var' notu eklenmeli.
+      sayfa: 'fleece lined' | müşteri: Yorum 8, 10: Kumaş kalitesi kötü

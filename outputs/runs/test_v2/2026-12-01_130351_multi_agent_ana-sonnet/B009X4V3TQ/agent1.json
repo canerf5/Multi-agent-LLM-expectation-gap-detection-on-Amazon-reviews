@@ -1,0 +1,69 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Leather",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Leather sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Ultra soft, flexible leather upper with full suede non-slip sole for added durability",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Ultra soft, flexible leather upper with full suede non-slip sole for added durability",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Naturally breathable leather lining helps feet stay dry and cool",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Flexible and non-constricting, our baby shoes promote good balance and unrestricted growth while providing protection",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Sizing is roomy to accommodate a range of sizes for growing feet and an elasticized ankle makes this baby shoe easy to put on and stay on - please see size chart",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "They stay on too, with elasticized ankles to ensure a perfectly snug fit.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Approved by the American Podiatric Medical Association",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Using high quality leather and materials, Robeez shoes are both comfortable and durable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Using high quality leather and materials, Robeez shoes are both comfortable and durable",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "with a soft sole design built to flex and bend",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "their softer soles cushion feet and allow toes a better grip, helping balance, encouraging muscle growth and preventing slipping",
+      "iddia_turu": "genel"
+    }
+  ]
+}

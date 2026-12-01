@@ -1,0 +1,10 @@
+ASIN:         B005YO0GZ6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'Tummy-slimming panel, distinctive stretch fabric delivers a slim, flattering silhouette.'
+ana_risk:     Sayfa, beden ve kalıp konusunda 'slim, flattering silhouette' vaadinde bulunuyor; ancak müşteriler bu kalıbın beklenenden küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden hakkında daha net bilgi ver; 'kalıp dar; bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'Tummy-slimming panel, distinctive stretch fabric delivers a slim, flattering silhouette.' | müşteri: Yorum 2, 3: Pantolonlar normal bedenden küçük geliyor.

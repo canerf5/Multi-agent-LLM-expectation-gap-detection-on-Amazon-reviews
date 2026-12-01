@@ -1,0 +1,13 @@
+ASIN:         B0BMQBH14S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2 | sayfa iddiası: 'The high waistband of the office pants for women sits above your belly button, creating a smooth and streamlined silhouette.'
+  - Kalite: yorum 1, 3 | sayfa iddiası: 'These stretch pants for women are soft, stretchy, and breathable, keeping you comfortable all day long.'
+ana_risk:     Sayfa, ürünün yüksek belinin düzgün bir siluet oluşturduğunu vaat ediyor; ancak müşteriler, kalıbın çok dar olduğunu ve kalitenin düşük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp hakkında daha net bilgi ver; 'kalıp dar, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'The high waistband of the office pants for women sits above your belly button, creating a smooth and streamlined silhouette.' | müşteri: Yorum 2: Çok dar, kalıp beklenenden küçük.
+  - [Kalite | değiştir] Kalite hakkında daha net bilgi ver; 'fermuar kalitesi düşük, dikkatli yıkanması önerilir' notu ekle.
+      sayfa: 'These stretch pants for women are soft, stretchy, and breathable, keeping you comfortable all day long.' | müşteri: Yorum 1, 3: Fermuar ilk yıkamada kırıldı.

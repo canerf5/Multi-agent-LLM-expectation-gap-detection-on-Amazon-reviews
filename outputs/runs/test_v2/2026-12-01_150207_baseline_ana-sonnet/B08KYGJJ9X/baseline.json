@@ -1,0 +1,50 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Glitter/Fabric Upper: The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit."
+    }
+  ],
+  "ana_risk": "Sayfa \"Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.\" diyerek geniş ve rahat bir kalıp vaat ediyor, oysa müşteriler ayakkabıların çok küçük geldiğini ve bir veya iki beden büyük alınması gerektiğini söylüyor; ayrıca pullar/glitter birkaç kullanımda veya günlerde dökülüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Spacious Design: Providing enough space for toes, these mary jane shoes for girls offer a comfortable fit.",
+      "musteri_deneyimi": "Yorum 9, 12: Ayakkabı çok küçük geliyor, ayağı sıkıyor; bir veya iki beden büyük alınması gerekiyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Spacious Design\" ve \"enough space for toes\" ifadesini kaldırıp yerine \"Kalıp dar/küçük geliyor; bir beden büyük almanız önerilir\" uyarısını yaz ve beden tablosuna bu notu ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Glitter/Fabric Upper: The carefully selected materials for these girls’ dress shoes were chosen to provide an exquisite feeling that offers a simple yet fashionable design.",
+      "musteri_deneyimi": "Yorum 2, 3, 7, 10, 11, 13: Glitter/pullar birkaç kullanımda, günlerde hatta saatler içinde dökülüyor; Yorum 4, 8, 14: Ayakkabılar soyuluyor, çabuk yıpranıyor ve günlük kullanıma dayanmıyor.",
+      "islem": "ekle",
+      "duzeltme": "Glitter yüzeyin zamanla dökülebileceği ve yoğun günlük oyun/okul kullanımına uygun olmayabileceği, daha çok özel günler için uygun olduğu uyarısını sayfaya ekle; \"carefully selected materials\" ifadesini bu uyarıyla dengele."
+    }
+  ]
+}

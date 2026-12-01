@@ -1,0 +1,101 @@
+{
+  "tag": "agent2:B07ZTPBMGC",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 3091,
+    "output_tokens": 328,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.00066045,
+  "sure_sn": 4.588,
+  "created": "2026-12-01T14:09:18+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [2★] Runs wide — I loved the color but unfortunately there were way too wide. I love the tie is roomy but way too wide. Could not keep them on. Will be returned\n\n2) [1★] Horribly Cheap — All I wanted was a pair of slip on shoes to keep by the door so I could go out to the mail box or maybe drag the trash can to the street on Garbage Eve. I was appalled at how awful these shoes were. Narrow, with coarse fabric and just all over worse than Walmart shoes. Sent them back the next day.\n\n3) [2★] Not the typical comfy Vionic shoe! — I have several pairs of Vionic shoes and sandles and these come no where close to being as comfy for someone who has planter faciitis! The sole of the shoes is way too thin! I do not want to feel every pebble I walk over. Take these back to the P & D department Vionic and put a sturdier sole on them so they can be worn everywhere instead of just a sandy beach...becaue then they would ne perfect!\n\n4) [2★] Not why I buy Vionic — I have Vionic flip flops which keep arch problems and heel spurs at bay. I recently bought Vionic shoes which also seem to do the job, but these Beach Malibu Casuals do not give me the same support that I expect from Vionics plus they actually cause the ball of my foot to hurt. I wore them so I guess I now own them but I would not buy them again nor recommend them.\n\n5) [1★] Looks comfortable but not. — I liked the casual style and soft terry cloth type interior. Unfortunately the shoe does not have much arch support and is cumbersome to put on. These may have been better as a backless slide because the fabric of the shoe is so soft, the heel collapses when you try to slide your foot into the shoe.\n\n6) [1★] 2 right shoes — I bought this pair and put the box in my closet for when I needed a new pair. Today I took them out for the first time and found I had 2 right shoes. Yikes. Obviously I should have tried them BOTH on when the box first arrived. Now it’s been too long and I can’t return them.\n\n7) [2★] WAY too small — I ordered a 10 up after the first pair didn't fit and they are still too small. I think I would need an 11 in these. They also do not feel very supportive like others have said. If I'm going to get something this light I'll defer to my Vionic flip flops. Disappointed.\n\n8) [2★] Not the correct color — I have a pair of Vionics like this. The problem is they were shown as white. I thought I was getting another pair of white beach shoes. They turned out to be a tan color. Dissatisfied by the color\n\n9) [1★] I do like some of Vionic’s shoes, this is not one of them. — I work in a school setting. Within 30 days of light wear, the bottom of these shoes has already started falling apart. Cheap material. There is no arch support. I do like some of Vionics products. This is not one of them.\n\n10) [1★] Not very supportive — These shoes are super cute but they are not supportive enough for my feet.\n\n11) [1★] Thin footbed — The ball of the foot wore thin after a week of wearing with normal steps per day. Completely useless after a couple of weeks.\n\n12) [1★] Like walking on a hard bar of plastic — I will try to do as suggested. To wear the shoes for a couple of hours for the first few days. However, it hurts so bad I'm not sure I can do that? Feels like there is a hard bar across my arch....how can this be comfortable for anyone?\n\n13) [1★] I have all Vionic shoes — I always buy Vionic but these I sent back the same day. They felt cheap, no support, uncomfortable.I had to look again to see if they were Vionic. Dont waste your money\n\n14) [2★] Disappointed — Never owned Vionic before but I have heard how they are to be great for people with feet issues. These are cute and offer the arch support...but nothing else. They didn't feel like they had any cushioning throughout the foot bed at all so I am in the process of returning them. I may give Vionic another try in the future but this particular shoe, other than the style, was very disappointing.\n\n15) [1★] Didn’t last for the price of the shoes — The felt-like stuff on the bottom of the tread start peeling and curling up and I didn’t even have them a month, nor did I wear them every day. I returned them.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Çok geniş geliyor",
+        "yorum_numaralari": [
+          1
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Çok küçük geliyor",
+        "yorum_numaralari": [
+          7
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Renk",
+        "ozet": "Yanlış renk geldi",
+        "yorum_numaralari": [
+          8
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Ucuz malzeme, destek yok",
+        "yorum_numaralari": [
+          2,
+          9,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kötü kumaş, rahatsız",
+        "yorum_numaralari": [
+          5,
+          10,
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Bir ayda bozuldu",
+        "yorum_numaralari": [
+          9,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Yetersiz destek, rahatsız",
+        "yorum_numaralari": [
+          3,
+          4,
+          11,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "İlk günden itibaren rahatsız",
+        "yorum_numaralari": [
+          6
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

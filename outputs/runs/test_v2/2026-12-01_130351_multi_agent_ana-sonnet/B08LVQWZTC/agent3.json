@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Note:This is the tile size clothes, the fabrics have elastic, you can stretch 5 cm or 1.96 inch space."
+    }
+  ],
+  "ana_risk": "Sayfa ölçü tablosu ve esneklik notuyla beden uyumu vaat ederken, müşteriler elbisenin kalıbının/kesiminin garip durduğunu ve oturuşunun kötü olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Note:This is the tile size clothes, the fabrics have elastic, you can stretch 5 cm or 1.96 inch space.",
+      "musteri_deneyimi": "Yorum 2, 3: Kalıp/kesim garip duruyor, oturuş kötü; elbise daha çok geniş kalçalı biri için uygun gibi duruyor.",
+      "islem": "değiştir",
+      "duzeltme": "Esneklik notunu, kalıbın vücutta nasıl oturduğunu anlatan bir uyarıyla değiştir: 'Kesim kalça bölgesinde bol duruyor, geniş kalçalı kullanıcılara daha uygun olabilir; kalça ölçünüzü tablodaki Hip değerleriyle karşılaştırarak beden seçin.' Ayrıca elbiseyi vücut üzerinde gösteren bir görsel ekle."
+    }
+  ]
+}

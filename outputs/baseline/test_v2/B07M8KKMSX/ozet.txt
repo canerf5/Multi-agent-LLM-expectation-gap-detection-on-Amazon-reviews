@@ -1,0 +1,13 @@
+ASIN:         B07M8KKMSX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 6 | sayfa iddiası: 'Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.'
+  - Malzeme: yorum 7, 8 | sayfa iddiası: 'Fabric has some stretch, not see-through, silky touch.'
+ana_risk:     Sayfa, ürünün bedeni ve kalıbı hakkında 'regular fit' iddiasında bulunuyor, ancak birçok müşteri bu kalıbın uygun olmadığını belirtiyor; ayrıca kumaşın kalitesiyle ilgili de şikayetler var.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden uyumu hakkında daha net bilgi ver; 'Kalıp dar, bir beden büyük almanız önerilir' gibi bir not ekle.
+      sayfa: 'Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.' | müşteri: Yorum 2, 3, 4, 6: Ürün bedeni çok büyük ve kalıbı uygun değil.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi ver; 'Kumaş ince, destek sağlamıyor' gibi bir not ekle.
+      sayfa: 'Fabric has some stretch, not see-through, silky touch.' | müşteri: Yorum 7, 8: Kumaş çok ince ve kalitesiz, destek sağlamıyor.

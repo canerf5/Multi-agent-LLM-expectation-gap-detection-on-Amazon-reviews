@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "About Size: S: |Waist: 26.7”|Length: 37.7” |Hip:40.9” | M: |Waist: 28.3”|Length: 38.1” |Hip:41.7” | L: |Waist: 28.7”|Length: 38.9” |Hip:44.0” | XL: |Waist: 30.7”|Length: 40.1” |Hip:44.8” | XXL: |Waist: 32.2”|Length: 41.3” |Hip:48.7” | 3XL: |Waist: 33.8”|Length: 41.7” |Hip:49.5” |"
+    }
+  ],
+  "ana_risk": "Sayfa S'den 3XL'e kadar belirli bel/boy/kalça ölçüleri vaat ediyor, ancak müşteriler pantolonların çok küçük geldiğini, Large'ın çocuk bedeni gibi, 3XL'in ise USA Medium gibi olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "About Size: S: |Waist: 26.7”|Length: 37.7” |Hip:40.9” | M: |Waist: 28.3”|Length: 38.1” |Hip:41.7” | L: |Waist: 28.7”|Length: 38.9” |Hip:44.0” | XL: |Waist: 30.7”|Length: 40.1” |Hip:44.8” | XXL: |Waist: 32.2”|Length: 41.3” |Hip:48.7” | 3XL: |Waist: 33.8”|Length: 41.7” |Hip:49.5” |",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 4, 5: Ürün çok küçük geliyor; Large çocuk bedeni gibi, 3XL ise USA Medium gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunu gerçek ölçülere göre düzelt ve 'Kalıp küçük geliyor; en az bir veya daha fazla beden büyük almanız önerilir' uyarısını ekle; ölçülerin ürün üzerinde doğrulanmış olduğunu belirt."
+    }
+  ]
+}

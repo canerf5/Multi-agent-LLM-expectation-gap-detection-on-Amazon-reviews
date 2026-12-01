@@ -1,0 +1,13 @@
+ASIN:         B07DK79QC8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 4 | sayfa iddiası: 'Faux suede elbow patches.'
+ana_risk:     Beden ve kalıp ile ilgili sorunlar var; sayfada bu konuda bilgi yok, ancak yorumlar kalıbın dar olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Kalıp dar, zor geçiyor.
+  - [Kalite | değiştir] Ürünün kalitesi hakkında daha net bilgi verin; renk akma sorununa dikkat çekin.
+      sayfa: 'Faux suede elbow patches.' | müşteri: Yorum 3, 4: Kalite sorunları var, renk akıyor.

@@ -1,0 +1,19 @@
+ASIN:         B08NTSSY97
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Kalite, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 11, 8 | sayfa iddiası: 'Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18). Please refer to the size measurement chart to find the best size before you purchase.'
+  - Görsel: yorum 4, 6, 10 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3, 14, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 10, 14 | sayfa iddiası: 'Skin-friendly fabric,breathable and soft'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri ürünün büyük geldiğini ve uygun oturmadığını belirtiyor; ayrıca kalite ile ilgili şikayetler de mevcut.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu daha net ve açıklayıcı hale getir; 'Küçük beden, bazı kullanıcılar için büyük gelebilir' notunu ekle.
+      sayfa: 'Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18). Please refer to the size measurement chart to find the best size before you purchase.' | müşteri: Yorum 1, 5, 11, 8: Küçük beden büyük geliyor ve uygun oturmuyor.
+  - [Görsel | ekle] Ürün görsellerinin gerçekçi ve yanıltıcı olmaması için açıklama ekle; 'Ürün görseldeki gibi görünmeyebilir, lütfen dikkat edin.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 6, 10: Ürün görseldeki gibi değil, beklenen görünümden uzak.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha fazla bilgi ver; 'Ürün kalitesi kullanıcı yorumlarına göre değişiklik gösterebilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 14, 15: Kalite ile ilgili şikayetler var, dikişler ve malzeme kalitesi düşük.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver; 'Malzeme kalitesi kullanıcı yorumlarına göre değişiklik gösterebilir.'
+      sayfa: 'Skin-friendly fabric,breathable and soft' | müşteri: Yorum 10, 14: Malzeme kalitesi düşük, rahatsız edici.

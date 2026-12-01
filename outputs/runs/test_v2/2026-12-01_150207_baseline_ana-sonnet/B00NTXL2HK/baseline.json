@@ -1,0 +1,35 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Classic pea coat, regular fit"
+    }
+  ],
+  "ana_risk": "Sayfa \"Classic pea coat, regular fit\" diyerek normal kalıp vaat ederken müşteriler, birkaç beden büyük sipariş etseler bile ceketin çok küçük geldiğini ve giyilemediğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Classic pea coat, regular fit",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ceket çok küçük geliyor; iki beden büyük alınmasına rağmen omuzlara sığmadı, 5XL giyilemedi, 3X'in bile yakınında değil.",
+      "islem": "değiştir",
+      "duzeltme": "\"Regular fit\" ifadesini kaldırıp yerine \"Kalıp çok dar; normal bedeninizden en az iki beden büyük sipariş edin\" uyarısını yaz ve bedenlerin gerçek ölçülerini gösteren bir beden tablosu ekle."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SIZE NOTICE: Asian sizes are 1-2 sizes smaller than EU or US. Please refer to the detailed size chart on the left",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Müşteriler beden uyarısına rağmen ceketi hâlâ çok küçük buluyor; Yorum 1'de iki beden büyük alınmasına rağmen omuzlar sığmadı.",
+      "islem": "değiştir",
+      "duzeltme": "Beden uyarısını güncelleyerek \"1-2 beden küçük\" ifadesinin yetersiz kalabileceğini belirt ve özellikle 3XL-5XL için omuz genişliği ve göğüs ölçülerini beden tablosunda ver."
+    }
+  ]
+}

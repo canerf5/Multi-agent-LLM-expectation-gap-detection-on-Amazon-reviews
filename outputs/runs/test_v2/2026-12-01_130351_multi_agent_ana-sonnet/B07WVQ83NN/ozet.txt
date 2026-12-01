@@ -1,0 +1,13 @@
+ASIN:         B07WVQ83NN
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 4, 5 | sayfa iddiası: 'Please read the size chart in the pictures in order to choose your own size!'
+  - Renk: yorum 3, 6 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa yalnızca beden tablosuna bakılmasını söylerken müşteriler tabloya göre bile ürünün 1–2 numara küçük ve dar geldiğini, ayrıca rengin fotoğraftakinden farklı olduğunu yaşıyor; sayfada renk konusunda bilgi yok.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bu cümlenin yanına kalıp uyarısı ekle: "Kalıp dardır; beden tablosuna göre seçseniz bile 1–2 beden küçük gelebilir, bir beden büyük almanız önerilir."
+      sayfa: 'Please read the size chart in the pictures in order to choose your own size!' | müşteri: Yorum 2, 4, 5: Beden tablosuna göre bile ürün 1–2 numara küçük geliyor, kalıp çok dar.
+  - [Renk | ekle] Sayfaya ürünün gerçek renk adını (royal mavi) yaz ve fotoğraftaki rengin ekran nedeniyle mor tonunda görünebildiğini belirten bir not ekle; gerçek rengi gösteren bir fotoğraf ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6: Renk fotoğraftakinden farklı; mor görünen ürün gerçekte royal mavi geliyor.

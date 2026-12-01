@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4,
+        5,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "Please read the size chart in the pictures in order to choose your own size!"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "sayfa_iddiasi": "100% Polyester"
+    }
+  ],
+  "ana_risk": "Beden uyumsuzluğu ve düşük kumaş kalitesi iddiaları var, ancak sayfada bu konularda yeterli bilgi verilmemiş.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please read the size chart in the pictures in order to choose your own size!",
+      "musteri_deneyimi": "Yorum 2, 4, 5, 8, 9: Küçük geldi, beden uyumsuzluğu var.",
+      "islem": "değiştir",
+      "duzeltme": "Beden uyumu hakkında daha net bilgi verin; 'Bedeninizden bir beden büyük almanız önerilir.' ekleyin."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Polyester",
+      "musteri_deneyimi": "Yorum 1, 7: Kumaş kalitesi çok düşük, polyester.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi verin; 'Kumaşın kalitesi yüksek polyester ve pamuk karışımıdır.' ekleyin."
+    }
+  ]
+}

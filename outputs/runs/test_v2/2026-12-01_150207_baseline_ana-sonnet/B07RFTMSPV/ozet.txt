@@ -1,0 +1,10 @@
+ASIN:         B07RFTMSPV
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalite veya topuk yapısı hakkında bilgi yok; müşteriler ayakkabıyı ucuz hissettiren, içi boş topuklu ve düşük kaliteli buluyor.
+öneriler:
+  - [Kalite | ekle] Topuğun içi boş yapıda olduğunu ve kalite hissinin önceki Yasmina modellerinden farklı olabileceğini açıklamaya ekle; topuk yapısı ve taban/tabanlık malzemesi bilgisini belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Topuk içi boş ve ucuz hissettiriyor, genel kalite düşük bulunuyor.

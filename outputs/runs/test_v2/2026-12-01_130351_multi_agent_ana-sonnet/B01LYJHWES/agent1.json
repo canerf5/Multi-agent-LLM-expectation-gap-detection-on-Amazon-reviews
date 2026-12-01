@@ -1,0 +1,54 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Elastic,Polyester,Spandex,Wool",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "QUALITY MATERIAL: Made of 30% Blend Wool, Spongy Weight but Super Thick and Warm; 10% Spandex, Stretchable and Comfortable; 60% Polyester, Durable and Long-last Shape Keeping.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "60% Polyester, Durable and Long-last Shape Keeping.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Each pair of Socks Is Measured Precisely to Fit Shoe Sizes From 5 to 10.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "The Cuff Part Around Ankle Is Soft and Elastic, but Still Stay in Place Without Slipping.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Saying Goodbye to \"too short to put on\" \"too large to fit\"",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Around the Toes, the Stitching Is Dense and Soft, Getting Away From the Agony of Holes and Pain Caused By Poor Socks",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Classic Geometric Printed, Adorable and Vibrant",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "1 Set =8 Pairs, Multi-Choice and Alternative for Whole Week.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Hand Wash Only",
+      "iddia_turu": "somut"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "tag": "agent2:B09SFCHBMW",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 3279,
+    "output_tokens": 233,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.00063165,
+  "sure_sn": 3.468,
+  "created": "2026-12-01T13:23:37+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] Totally disappointed.... — Warm and cozy and very comfortable......However within the first 2 two month both pockets came apart from the robe itself. I am completely disappointed because I read the reviews and they were almost to good to be true. I would definitely rethink buying this. I wish that more things were made with pride. I shall make my own robes for myself and my fiance. Why pay the price for something that sounds so wonderful and it falls apart.\n\n2) [1★] Warm Fuzzies - Not the ones you think — Imagine luxury. Imagine comfort. Imagine ending your shower with soft, amazing bliss. Keep imagining that because this robe offers none of that. Reasons you should buy this robe: 1. If you want your electric bill to go up because of how many times you have to vacuum the little fuzzies it always leaves behind. 2. If you want your water bill to go up because of how many times you have to wash it in an attempt to get it to stop leaving fuzzies behind. 3. If you want to stay warm, not because of the robe, but because you set it on fire in your living room because of ALL THE FUZZIES IT LEAVES BEHIND. Reasons not to buy this robe: all of the above. Also, all of the fuzzies it leaves behind. This product is utterly useless. The fuzzies stick to everything. You'll take another shower the minute you put it on because you'll be covered in dead robe particles (a.k.a. all the fuzzies). If you are thinking of buying this robe, stop. Think of something else. If you already bought it, at least you'll be warm for the duration of the fire.\n\n3) [1★] Inconsistent fit — Several months ago my husband bought this robe in grey. The fit was perfect. He wanted a second one in a different color. Tag stated it was the same size but it wasn't. Sleeves too short. Overall length too short. Fit around too small. The robe was returned and another grey one purchased. Length and fit was good but sleeves ended about 5-6\" above the wrist. It's being returned too. Terrible manufacturing and quality control in this company.\n\n4) [1★] Lot of debris — Poor quality, lot of debris\n\n5) [1★] Ridiculous amount of shedding — I was looking forward to snuggling up on chilly evenings, but my evenings are now spent picking up blue lint from anything that the robe has touched. Wearing socks or PJs under the robe? Lint all over them. Washing/drying with other items? Lint all over the robe, and anything else that may have been in the same load. I thought this issue would resolve itself after a few washes, but no. Little lint balls appear all over the house like Tribbles. I feel like Cinderella where the robe plays the part of the Ugly Sisters.. :-(\n\n6) [1★] Fabric pills a LOT when you wash it! — This product develops pills of fabric if you wash it. I do not recommend that part unless you have a brush for that.\n\n7) [2★] Thinner — Much thinner and cheaper feeling than previous purchase of the same robe just 2 years ago.\n\n8) [2★] Arms are too short — They seem to only have one length of arms and just sew them onto larger torsos. I'm 5'9\" and got the L/XL first. The arms were about 3 inches too short. I went up a size to the 1XL/2XL thinking the extra arm length and chest size would compensate. The arms hung lower because of the extra chest width, but the arm length was still the same putting the arm pit around my elbow. Returning them both and looking elsewhere. The fabric was typical cheap blanket fleece and was soft, but nothing impressive.\n\n9) [1★] Alexander Del Rossa Men's Warm Fleece Robe with Hood, Big and Tall Contrast Bathrobe — Arms are way too short. For midgets?\n\n10) [1★] Amazon failed to give me 10% off as advertised. Customer Service difficult. — Falsely advertised. Code offered for 10% was not applied as it should be. Was a hassle with customer service. Phone rep wanted me to not talk to a supervisor. Stubbornness, false advertising. Buyer beware. Hassle. Cheap robe. Not as long as advertised. Lightweight. Cheap robe. More like a $30. If on a budget, worth it. Pain in the butt. Glitch that should be easy to fix.\n\n11) [1★] Perhaps a defect — I’ve ordered a couple of the women’s robes, best ever if you love soft comfy extra long robes. I ordered a men’s L/XL as a gift for a man who wears a medium in shirts. The robe was great in every way except for the sleeves, they hit above his wrists. Thinking the wrong size sleeves were sewn on this item. For this I have to return the item.\n\n12) [1★] Christmas gift — This is a Xmas gift for my husband it look soft please sent me this again after Christmas\n\n13) [2★] Too long — Too long and is a static magnet. I couldn't wear it at all.\n\n14) [1★] Do not purchase! — Bought this for my husband, washed it, it started shedding and we had red balls EVERYWHERE. Returned it for a refund. Don’t waste you time and money!\n\n15) [2★] Nice hefty fabric, way oversized, short sleeves — The fabric has a nice hefty quality to it. It is very long, only an inch from the floor & I'm 6' tall. The belt loops are in the strange place as a result. The the sleeves are very short. I kind of regret buying it.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "İlk iki ayda cepler ayrıldı.",
+        "yorum_numaralari": [
+          1
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Robe sürekli tüy bırakıyor.",
+        "yorum_numaralari": [
+          2,
+          5,
+          6,
+          14
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Kollar çok kısa, beden uyumsuz.",
+        "yorum_numaralari": [
+          3,
+          8,
+          9,
+          11,
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Kötü kalite, çok fazla kalıntı var.",
+        "yorum_numaralari": [
+          4
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Eksik Bilgi",
+        "ozet": "Ürün açıklamasında belirtilen indirim uygulanmadı.",
+        "yorum_numaralari": [
+          10
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": "satıcı/iade"
+      }
+    ]
+  }
+}

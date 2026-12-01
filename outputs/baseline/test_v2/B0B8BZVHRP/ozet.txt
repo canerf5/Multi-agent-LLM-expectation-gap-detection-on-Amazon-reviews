@@ -1,0 +1,13 @@
+ASIN:         B0B8BZVHRP
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 5, 6, 8, 9, 10, 11, 12, 13 | sayfa iddiası: 'Fit most standard and wide foot sizes.'
+  - Kalite: yorum 4, 7 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında 'standart ve geniş ayak numaralarına uyum sağlıyor' deniyor, ancak birçok müşteri ayakkabıların çok küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Küçük kalıp uyarısı ekleyin; 'Bir beden büyük almanız önerilir' notu ekleyin.
+      sayfa: 'Fit most standard and wide foot sizes.' | müşteri: Yorum 1, 2, 5, 6, 8, 9, 10, 11, 12, 13: Küçük geliyor, bir beden büyük alınmalı.
+  - [Kalite | ekle] Ürünün kalitesi hakkında bilgi ekleyin; 'Yüksek kaliteli malzeme kullanılmıştır' gibi bir ifade ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 7: Kalite sorunları var, çabuk yıpranıyor.

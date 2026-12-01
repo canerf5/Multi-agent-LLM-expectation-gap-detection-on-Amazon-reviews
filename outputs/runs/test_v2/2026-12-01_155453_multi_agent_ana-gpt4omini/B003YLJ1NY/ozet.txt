@@ -1,0 +1,10 @@
+ASIN:         B003YLJ1NY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Elastic panel offers great comfort and fit'
+ana_risk:     Sayfa, 'Elastic panel offers great comfort and fit' iddiasında bulunuyor, ancak kullanıcılar bacak kısmının dar olduğunu ve uymadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının dar olduğu bilgisini ekleyin.
+      sayfa: 'Elastic panel offers great comfort and fit' | müşteri: Yorum 1, 2: Bacak kısmı dar, uymuyor.

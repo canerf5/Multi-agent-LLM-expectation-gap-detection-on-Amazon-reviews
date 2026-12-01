@@ -1,0 +1,95 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden genel olarak küçük geliyor, bir veya birkaç beden büyük sipariş etmek gerekiyor",
+      "yorum_numaralari": [
+        1,
+        4,
+        5,
+        8,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kollar kısa geliyor, boyu uzun kişilere uymuyor",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Elbisenin bel çizgisi çok yüksek, genç yetişkin ve yetişkinlere değil çocuklara uygun görünüyor",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kollar fazla uzun",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Elbisenin şekli/kalıbı fotoğraftakinden farklı (akıcı değil, dikdörtgen gibi, etek büstten genişliyor, yere kadar uzun, süveter farklı)",
+      "yorum_numaralari": [
+        3,
+        6,
+        10,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ince ve ucuz, kostüm kumaşı gibi",
+      "yorum_numaralari": [
+        4,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Satıcı iade talebine yanıt vermiyor, iade/geri ödeme sorunu",
+      "yorum_numaralari": [
+        5,
+        11
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    },
+    {
+      "tip": null,
+      "ozet": "Üzerindeki silah desenlerinden rahatsızlık",
+      "yorum_numaralari": [
+        2
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "Elbise çirkin bulundu, paraya değmedi",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    }
+  ]
+}

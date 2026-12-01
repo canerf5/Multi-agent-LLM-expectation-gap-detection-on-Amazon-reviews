@@ -1,0 +1,59 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bot beklenenden küçük geliyor; ayağı sokmak zor, 1 numara ve üstü büyük almak gerekiyor",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bot dayanılmaz derecede dar, geniş ayaklara uymuyor",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Tabanda kar ve buz birikiyor; yürümek tehlikeli ve kaygan, ayak bileği burkulacak gibi oluyor",
+      "yorum_numaralari": [
+        4,
+        5,
+        8,
+        9,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Taban yumuşak, darbe emmiyor, ortası çöküyor; ayakları sıcak tutmuyor ve rahatsız",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "İlk kullanımda büzme ipi koptu, botun üstü sıkılamıyor",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

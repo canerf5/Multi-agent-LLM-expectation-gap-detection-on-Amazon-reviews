@@ -1,0 +1,19 @@
+ASIN:         B07VVCQJFX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Renk, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 8, 10 | sayfa iddiası: 'bilgi yok'
+  - Renk: yorum 1, 5, 12, 14 | sayfa iddiası: 'The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.'
+  - Görsel: yorum 13, 6 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 9, 11 | sayfa iddiası: 'the vest is made of high quality sherpa material, not easy to shed'
+ana_risk:     Sayfa gri leopar renginin gerçek olduğunu vaat ederken müşteriler farklı renk/baskı ve pembe tonu aldığını, ayrıca ürünün çok küçük geldiğini ve sayfada beden/kalıp bilgisi olmadığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıbın dar/küçük geldiğini belirten uyarı ve 'normal bedeninizden bir veya iki beden büyük alın' notu ekle; ölçü tablosunu gerçek ölçülerle güncelle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 8, 10: Ölçü tablosuna uyulsa bile ürün 1-2 beden küçük geliyor; XL ve large bile dar kaldı.
+  - [Renk | değiştir] Renk iddiasını gerçek ürün rengini yansıtacak şekilde düzelt ve renk görsellerini gerçek ürün fotoğraflarıyla değiştir; renk tonunun ışığa göre değişebileceğini belirt.
+      sayfa: 'The Leopard-grey color has real grey leopard color, not yellow brown color, which is unique and different.' | müşteri: Yorum 1, 5, 12, 14: Gelen ürünün rengi/baskısı fotoğraftakinden farklı; biri haki yerine pembe tonu aldı.
+  - [Görsel | ekle] Fermuarı kapalı halde ve vücut üzerinde gerçek ürün fotoğrafları ekle; ceplerin ve boyun gerçek boyutunu gösteren görsel koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 13, 6: Ürün fotoğrafa benzemiyor; fermuarı kapalı fotoğraf yok, kalıp garip ve kısa, cepler çok küçük.
+  - [Kalite | kaldır] 'high quality' ifadesini sayfadan kaldır; yerine doğrulanabilir malzeme ve fermuar bilgisini yaz.
+      sayfa: 'the vest is made of high quality sherpa material, not easy to shed' | müşteri: Yorum 9, 11: Fermuar ilk gün koptu, ürün ucuz görünüyor ve ucuz yapılmış.

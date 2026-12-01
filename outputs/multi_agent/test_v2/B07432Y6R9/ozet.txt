@@ -1,0 +1,19 @@
+ASIN:         B07432Y6R9
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Görsel, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4 | sayfa iddiası: 'comes with a slightly longer silhouette and a loose fit'
+  - Malzeme: yorum 2, 3 | sayfa iddiası: 'crafted from 100% durable cotton'
+  - Görsel: yorum 6, 8 | sayfa iddiası: 'This shapely windproof parka also combines the contemporary casual style.'
+  - Kalite: yorum 9, 12 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada 'slightly longer silhouette and a loose fit' iddiası var, ancak müşteriler bedenin çok küçük olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin dar olduğu bilgisini ekleyin; 'Bir beden büyük almanız önerilir'.
+      sayfa: 'comes with a slightly longer silhouette and a loose fit' | müşteri: Yorum 1, 4: Çok küçük geldi, bir beden büyük almama rağmen hala dar.
+  - [Malzeme | değiştir] Zipper kalitesinin düşük olduğu bilgisini ekleyin; 'Zipper kalitesi hakkında daha fazla bilgi verin'.
+      sayfa: 'crafted from 100% durable cotton' | müşteri: Yorum 2, 3: Zipper kalitesi kötü, hemen bozuldu.
+  - [Görsel | değiştir] Ürünün gerçek rengi hakkında daha net bilgi verin; 'Renk farklılıkları olabilir'.
+      sayfa: 'This shapely windproof parka also combines the contemporary casual style.' | müşteri: Yorum 6, 8: Ürün fotoğraftaki gibi değil, rengi soluk.
+  - [Kalite | ekle] Kalite ile ilgili daha fazla bilgi ekleyin; 'Ürün kalitesi hakkında detaylı bilgi verin'.
+      sayfa: 'bilgi yok' | müşteri: Yorum 9, 12: Kalite çok kötü, dikişler ve parçalar sorunlu.

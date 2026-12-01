@@ -1,0 +1,13 @@
+ASIN:         B07CL3HG92
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 2, 4, 7 | sayfa iddiası: 'Faux Fur'
+  - Beden/Kalıp: yorum 5, 8 | sayfa iddiası: 'If your feet is wider than normal, please choose one size up'
+ana_risk:     Kumaş kalitesiz olduğu ve küçük numara geldiği belirtiliyor; sayfada ise kaliteli malzeme iddiası var.
+öneriler:
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi verin; 'kalitesiz kumaş' ifadesini kaldırın.
+      sayfa: 'Faux Fur' | müşteri: Yorum 2, 4, 7: Kumaş kalitesiz ve rahatsız.
+  - [Beden/Kalıp | değiştir] Beden seçimi ile ilgili daha net bilgi verin; 'küçük numara geldi' sorununu belirtin.
+      sayfa: 'If your feet is wider than normal, please choose one size up' | müşteri: Yorum 5, 8: Küçük numara geldi.

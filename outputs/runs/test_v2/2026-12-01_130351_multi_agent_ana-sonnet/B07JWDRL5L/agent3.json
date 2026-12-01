@@ -1,0 +1,69 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        11
+      ],
+      "sayfa_iddiasi": "Runs smaller: Half sizes order up"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        6,
+        5,
+        7
+      ],
+      "sayfa_iddiasi": "A flexible outsole on these western boots allow you to run, dance and jump around while feeling totally comfortable and in control."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        10,
+        12,
+        15
+      ],
+      "sayfa_iddiasi": "They are 100% original high quality boots that look great with jeans, shorts, dresses, and just about everything you can think of."
+    }
+  ],
+  "ana_risk": "Sayfa botların küçük geldiğini söyleyip yarım beden yukarı sipariş edilmesini önerirken müşteriler botların normal numarada bir-iki numara büyük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Runs smaller: Half sizes order up",
+      "musteri_deneyimi": "Yorum 4, 11: Normal numara büyük geliyor; bir-iki numara büyük, bol ve ayakta kayıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Runs smaller: Half sizes order up\" ifadesini kaldırıp yerine \"Kalıp bol; normal numaranızdan bir numara küçük almanız önerilir\" uyarısını yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "A flexible outsole on these western boots allow you to run, dance and jump around while feeling totally comfortable and in control.",
+      "musteri_deneyimi": "Yorum 3, 6: Taban düz ve kaygan, sert zeminde tutuş yok, yürümesi zor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Run, dance and jump around ... in control\" ifadesini kaldırıp tabanın düz olduğunu ve sert/kaygan zeminlerde tutuşun sınırlı olabileceğini belirten bir not yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5, 7: Plastik gibi görünüyor ve ucuz hissettiriyor; iç kısımdaki köpük kumaş kötü.",
+      "islem": "ekle",
+      "duzeltme": "Bot üst yüzeyinin ve iç astarın/köpük dolgunun malzemesini (deri mi, sentetik mi) açıkça yaz; sentetikse bunu belirt."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "They are 100% original high quality boots that look great with jeans, shorts, dresses, and just about everything you can think of.",
+      "musteri_deneyimi": "Yorum 10, 12, 15: Ucuz görünüyor, fiyatına göre kalitesiz.",
+      "islem": "değiştir",
+      "duzeltme": "\"100% original high quality\" ifadesini kaldırıp yerine ürünün malzemesi ve yapısını açıklayan nesnel, doğrulanabilir bilgileri (malzeme, taban yapısı) yaz."
+    }
+  ]
+}

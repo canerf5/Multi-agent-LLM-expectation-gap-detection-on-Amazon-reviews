@@ -1,0 +1,90 @@
+{
+  "tag": "agent2:B002OHE4D6",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "input_tokens": 3407,
+    "output_tokens": 335,
+    "model_returned": "gpt-4o-mini-2024-07-18"
+  },
+  "cost_usd": 0.00071205,
+  "sure_sn": 4.556,
+  "created": "2026-12-01T13:39:56+00:00",
+  "request": {
+    "system": "Sen bir müşteri yorumu analistisin (Ajan 2: Review Mining Agent).\n\nGÖREV\nSana yalnızca bir ürünün numaralı negatif müşteri yorumları (1–2 yıldız) verilecek. Ürün sayfasını görmüyorsun. Müşterilerin GERÇEKTE neyden şikayet ettiğini gruplandır.\n\nHer şikayet grubu için:\n- tip: Şikayetin konusu; aşağıdaki konu tanımlarındaki 7 konudan biri. İlgisiz şikayette null. Eksik Bilgi'yi yalnızca yorum, sayfada veya açıklamada bir bilginin YER ALMADIĞINI açıkça söylüyorsa kullan (ör. \"açıklamada yazmıyordu\"); ürünün beklentiyi karşılamaması tek başına Eksik Bilgi değildir, o durumda sorunun kendi konusunu seç. Üründe bir özelliğin bulunmaması veya yetersiz olması da Eksik Bilgi değildir; o özelliğin konusudur (ör. kumaşla ilgili bir özellik Malzeme'dir). Yorum sayfadan veya açıklamadan söz etmiyorsa Eksik Bilgi kullanma.\n- ozet: Şikayetin kısa Türkçe özeti (ne söyleniyor; ör. \"1–2 numara küçük geliyor\").\n- yorum_numaralari: Bu şikayeti dile getiren yorumların numaraları.\n- ilgili: Şikayet ürün sayfasının yarattığı beklentiyle ilgili olabilir mi (true) yoksa kapsam dışı mı (false).\n- ilgisiz_sebebi: ilgili = false ise kurallardaki \"Sayılmayanlar\" listesine göre \"kargo/paketleme\", \"satıcı/iade\", \"kullanılmış ürün\" veya \"kişisel zevk\"; ilgili = true ise null.\n\nKURALLAR\n- Aynı sorunu dile getiren yorumları, farklı kelimelerle anlatılsa bile TEK grupta topla; farklı sorunları ayrı gruplara ayır (kurallarda bir konu, en az 2 yorum \"aynı sorundan\" bahsettiğinde sayılır; aynı tipteki farklı sorunlar ayrı gruptur).\n- Kurallardaki \"Tek konu kuralı\"na uy: bir yorum ilgili gruplardan yalnızca BİRİNDE yer alır; birden fazla konuya uyan şikayeti \"Konu tanımları\"ndaki öncelik sırasına göre ata.\n- Tek yorumda geçen bir sorunu da grup olarak yaz (yorum_numaralari tek elemanlı olur); hangisinin sayılacağına sonraki aşama karar verir.\n- \"Sayılmayanlar\" listesindeki şikayetleri ilgili = false olarak işaretle.\n- Sadece yorumlarda yazanı kullan; tahmin etme. Yorum numaraları yalnızca verilen numaralardan olmalı.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (bağlayıcı):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "1) [1★] and those are great shoes. Bought in brown and they came with ... — Had these in black, and those are great shoes. Bought in brown and they came with a non-removable insole that is crazy uncomfortable to the point of pain. The heel has a pad that sits between your heel and mid-foot creating a pressure point- the whole point of these shoes is to be comfortable and they are not. Update: These shoes gave me plantar fasciitis. Went away when I stopped wearing them. Don't buy.\n\n2) [2★] Poorly constructed — The picture does not properly reflect how poorly constructed the shoe is made. My balls of my feet ached badly and the heel did not support the back making as though I was walking in flip-flops. The soles were heavier than most shoes I buy. Luckily, Amazon promptly refunded my purchase.\n\n3) [2★] Run very large — They just ran really large. Sent back.\n\n4) [1★] One Star — Could not get them on my feet.\n\n5) [2★] Chrysler 300 of office loafers — The shoes were bulky and fit much bigger than usual for the size I ordered (10). I couldn't see myself wearing them regularly so sent them back for something a little sleeker. Basically I consider this style like a Chrysler 300 -- a sporty tank sedan. Not for me.\n\n6) [2★] 5 and they're easily a half size too long — I normally wear a 7.5 or an 8. I ordered a 7.5 and they're easily a half size too long, even so they were still comfortable enough for the light usage I put them through. What bothers me is after only 6 months is the leather is badly cracking and I expect to be able to see my socks after just a couple more wears. The leather is paper thin and for some reason it is badly creased where my foot pivots while walking. In addition, many of the threads are coming undone and if it wasn't the leather cracking in 6 months it would've been the seams bursting in 12. I will not buy again. They get 1 star back since I got hired for my dream job wearing them, pretty sure they had nothing to do with it :).\n\n7) [2★] not the usual fit. — I have ordered these exact shoes several years in a row as I like the look, size and confort. However this last pair I received are terribly uncomfortable. They are rubbing in various places and the hard toe section of the shoe is inflicting pain with every step on my big toe. And the cherry on top is that the thread is alreay coming a part in some places. I have worn them less than a week. I don't think I will be buying again.\n\n8) [1★] Way to large. — I have a size 8 foot, I ordered a size 8, the shoe says it's a size 8, the shoe does not come close to fitting like a size 8.\n\n9) [1★] not the right shoe — I normally wear a 9.5. So I ordered the 9.5. When it arrived it had the gel heal insert but the size was HUGE! No problem I reordered them. This time in a 8.5. They arrived today. Well they are still to large and now the shoe is missing the gel insert. WTH. Not sure I'm going to try a third time\n\n10) [2★] Fool me once... — After sending 2 pairs of these back, I am moving on to another brand. The first pair was my regular size and they were huge. My heel slipped out the back and could not walk in them at all (picture Agador Spartacus in \"Birdcage\".) I returned those and ordered 1/2 size smaller. Although the front to back fit was fine on the replacements, my heel still slipped out when trying to walk. I am not going a whole size smaller. I believe that the opening for your foot is much too large no matter what the size (and the edge is too high. It cuts into my ankle bone.) I'll stick to Docker pants but leave the shoes to someone else. Best tip yet; shoes are one of those items you really need to try on before buying. Just saying.\n\n11) [1★] Only had these eight months and only wore them maybe ... — Only had these eight months and only wore them maybe 5 times and the sole came off the shoe.\n\n12) [2★] Shoes have aged terribly. 4 months old, worn 3 days a week. Unacceptable. — I wear these shoes at work, maybe 3 days a week. At the 4 month mark, the color on the toes are gone. I can't believe how poorly these shoes have aged. I work in IT, in an office or executive setting and these shoes are pretty embarrassing. I thought the Docker brand was better than this. Stop reading this and find another shoe to buy. Good luck!\n\n13) [1★] Poor Insoles — The insoles in my shoes wore out after 1.5 weeks. The jelly inside the insole leaked out and ruined my socks. The shoes look great but their structural integrity is predicated upon the design of the insoles, which deteriorate rapidly. Be wary of these shoes.\n\n14) [2★] Not very good — I'm not really happy with these at all, in fact they've been sitting my closet for almost a year because I was dumb enough to wear them outside thinking \"I just need break them in\". The leather is hard as is the rubber sole, which is also very thick. They also have a look to them that I can't describe but they somehow look different than a more expensive pair. I'll be staying clear of Dockers from now on.\n\n15) [2★] SOLES DISINTEGRATE ON THEIR OWN< GOOGLE FLORSHEIM SOLE & HEEL DISINTEGRATION. — I DECIDED TO WEAR MY DRESSY LOAFERS TO DINNER. THEY HAVE BEEN IN MY SHOE CADDY FOR A YEAR. THE HEELS AND SOLES STARTED PULVERISING IN THE RESTAURANT LEAVING BITS AND PIECES WITH RACH STEP. THEY KNOW ABOUT THE ISSUE< GOOGLE FLORSHEIM SOLES AND HEELS DISOLVE. I AM SAD BECAUSE I\"VE WORN FLORSHEIMS ALL MY LIFE.",
+    "schema": "review_mining"
+  },
+  "response": {
+    "sikayet_gruplari": [
+      {
+        "tip": "Malzeme",
+        "ozet": "İç tabanları çok rahatsız ve ağrı yapıyor.",
+        "yorum_numaralari": [
+          1,
+          2,
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Beden/Kalıp",
+        "ozet": "Ayakkabılar çok büyük geliyor.",
+        "yorum_numaralari": [
+          3,
+          5,
+          8,
+          9,
+          10
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Dayanıklılık",
+        "ozet": "Ayakkabılar 4 ayda kötüleşti ve rengi gitti.",
+        "yorum_numaralari": [
+          12
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Sadece 8 ayda tabanı koptu.",
+        "yorum_numaralari": [
+          11
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Malzeme",
+        "ozet": "Kullanımda 1.5 haftada iç tabanlar bozuldu.",
+        "yorum_numaralari": [
+          13
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Kalite",
+        "ozet": "Ayakkabılar 1 yıl içinde kendiliğinden parçalanıyor.",
+        "yorum_numaralari": [
+          15
+        ],
+        "ilgili": true,
+        "ilgisiz_sebebi": null
+      },
+      {
+        "tip": "Eksik Bilgi",
+        "ozet": "Açıklamada ayakkabının yapısı hakkında bilgi yoktu.",
+        "yorum_numaralari": [
+          14
+        ],
+        "ilgili": false,
+        "ilgisiz_sebebi": null
+      }
+    ]
+  }
+}

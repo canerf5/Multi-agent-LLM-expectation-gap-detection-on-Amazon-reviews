@@ -1,0 +1,13 @@
+ASIN:         B0BJD6H546
+gap_var:      Evet
+gap_tipleri:  Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 3, 4, 5, 6, 7, 10 | sayfa iddiası: 'Wool lining'
+  - Görsel: yorum 1, 2 | sayfa iddiası: 'You can refer to our size chart in the product picture to find your best fit.'
+ana_risk:     Sayfa "Wool lining" vaat ederken müşteriler kumaşın ince, yetersiz sıcak tutan ve astarsız olduğunu söylüyor; ayrıca ürün görseldeki gibi çıkmıyor.
+öneriler:
+  - [Malzeme | değiştir] "Wool lining" ifadesini kaldırın veya düzeltin; kumaşın ince ve hafif olduğunu, astar bulunup bulunmadığını ve kalınlık bilgisini yazın, kışlık sıcak tutma iddiasını kaldırın.
+      sayfa: 'Wool lining' | müşteri: Yorum 4, 10: astar yok, kumaş çok ince; Yorum 3, 5, 6, 7: kış için ince, sıcak tutmuyor, çok hafif.
+  - [Görsel | ekle] Ürün açıklamasına ürünün cepsiz olduğunu ve kemer lastiği/halkası bulunmadığını açıkça yazın; görselleri gerçek ürünü gösterecek şekilde güncelleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: kemer lastikleri ve cepler görseldeki gibi değil, fotoğraftan çok farklı; Yorum 2: kumaş üstte düzgün durmuyor, görünümü beklenenden farklı.

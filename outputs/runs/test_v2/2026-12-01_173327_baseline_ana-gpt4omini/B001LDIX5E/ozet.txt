@@ -1,0 +1,16 @@
+ASIN:         B001LDIX5E
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 6, 9, 10 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 2, 7, 12, 15 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 8, 11, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün konfor ve kalitesini vurguluyor; ancak müşteriler, ayakkabıların rahatlık ve kalite açısından beklentilerini karşılamadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden ölçüleri hakkında daha net bilgi ver; 'Beden ölçüleri standart dışı olabilir, bir beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 6, 9, 10: Beden ölçüleri tutarsız, ayakkabılar büyük geliyor.
+  - [Kalite | ekle] Ürün kalitesi hakkında daha net bilgi ver; 'Ürün kalitesi önceki modellerle kıyaslandığında düşmüş olabilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 7, 12, 15: Kalite düşmüş, ayakkabılar kısa sürede bozuluyor.
+  - [Malzeme | ekle] Malzeme kalitesi hakkında daha net bilgi ver; 'Ayakkabılar suya maruz kaldığında kötü koku yapabilir' notu ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 8, 11, 14: Malzeme kalitesi düşük, ayakkabılar kötü kokuyor.

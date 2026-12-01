@@ -1,0 +1,33 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        8,
+        9,
+        12,
+        13,
+        2,
+        3,
+        10
+      ],
+      "sayfa_iddiasi": "adjustable DRing closure and straps that hold your foot in all the right places"
+    }
+  ],
+  "ana_risk": "Sayfada 'ayak sığmadı' şikayetleri var, ancak sayfada kalıp ile ilgili somut iddialar mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "adjustable DRing closure and straps that hold your foot in all the right places",
+      "musteri_deneyimi": "Yorum 4, 8, 9, 12, 13, 2, 3, 10: Sandalın kalıbı dar, ayak sığmadı.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp dar olduğu için bir beden büyük almanız önerilir."
+    }
+  ]
+}

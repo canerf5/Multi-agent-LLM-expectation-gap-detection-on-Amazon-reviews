@@ -1,0 +1,16 @@
+ASIN:         B0838WMMVJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 6, 11 | sayfa iddiası: "This Ruffled Top Is US Standard Size, It's A Loose Fit And Flowy Camisole, Please Choose Your Normal Size Refer The Size Chart In Picture Or Description. No Need To Order Size Up!!!"
+  - Kalite: yorum 2, 5, 10 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 2, 7, 10 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün standart bedende ve bol kesim olduğunu belirtirken, müşteriler bu ürünün kısa ve geniş olduğunu, ayrıca büyük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve beden bilgisi ile ilgili daha net bilgi ver; 'Kısa ve geniş kesimdir, normal bedeninizi almanız önerilir.' ekleyin.
+      sayfa: "This Ruffled Top Is US Standard Size, It's A Loose Fit And Flowy Camisole, Please Choose Your Normal Size Refer The Size Chart In Picture Or Description. No Need To Order Size Up!!!" | müşteri: Yorum 1, 6, 11: Ürün kısa ve geniş, büyük geliyor.
+  - [Kalite | ekle] Ürünün kalitesi hakkında daha net bilgi ver; 'Dikiş kalitesi standartların altındadır, dikkatli kullanılmalıdır.' ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 5, 10: Dikiş kalitesi düşük, ürün çabuk yıpranıyor.
+  - [Dayanıklılık | ekle] Ürünün dayanıklılığı hakkında daha net bilgi ver; 'Ürün yıkama sonrası dikkatli kullanılmalıdır.' ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 7, 10: Ürün yıkama sonrası hemen yırtılıyor.

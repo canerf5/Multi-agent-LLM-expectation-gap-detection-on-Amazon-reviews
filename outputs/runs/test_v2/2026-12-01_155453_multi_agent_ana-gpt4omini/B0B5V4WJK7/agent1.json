@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "95% Cotton & 5% Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Ultra soft natural cotton fabric which keep you cool and dry for all day comfort.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "This stretchy cotton mens underwear is made in standard american size, available in size : S 28”-30”; M 32”-34”; L 36”-38”; XL 40”-42”; XXL 44”-46”; XXXL 48”-50%.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Suggest to buy a larger size if you prefer loose fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Double stitched for durability",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "7 pack multicolored mens underwear boxer briefs comes in one set.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Functional long leg design makes this mens underwear comfortable to wear without experiencing tight or pulling, stay put in place all day long",
+      "iddia_turu": "genel"
+    }
+  ]
+}

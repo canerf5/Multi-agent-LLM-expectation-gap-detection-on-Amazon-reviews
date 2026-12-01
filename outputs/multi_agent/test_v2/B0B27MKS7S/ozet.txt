@@ -1,0 +1,13 @@
+ASIN:         B0B27MKS7S
+gap_var:      Evet
+gap_tipleri:  Malzeme, Dayanıklılık
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 2, 6 | sayfa iddiası: '100% Cotton'
+  - Dayanıklılık: yorum 5, 7 | sayfa iddiası: 'Prewashed fabric for added softness and minimal shrinkage'
+ana_risk:     Sayfa, %100 pamuk iddiasında bulunuyor ancak kumaşın yıkandığında mavi renk akması ve her yere lif bırakması şikayetleri var; dayanıklılık iddiası da, ürünün kısa sürede yırtılması ve düğmelerin düşmesi ile çelişiyor.
+öneriler:
+  - [Malzeme | değiştir] Kumaşın yıkama sonrası renk akma riski olduğu ve lif bırakabileceği bilgisi eklenmeli.
+      sayfa: '100% Cotton' | müşteri: Kumaş yumuşak ama her yere lif bırakıyor; yıkandığında mavi renk akıyor.
+  - [Dayanıklılık | değiştir] Ürünün düğmelerinin dayanıklılığı hakkında bilgi eklenmeli ve yıpranma riski belirtilmeli.
+      sayfa: 'Prewashed fabric for added softness and minimal shrinkage' | müşteri: 5 hafta içinde düğmeler düştü; bir kez giyilip yıkandıktan sonra yırtıldı.

@@ -1,0 +1,13 @@
+ASIN:         B0BLVSW8KS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 4, 12, 13, 14 | sayfa iddiası: 'Heel height: 0.51" , Shoe Height: 13.19", Boot opening of size 8 : 16.14"'
+  - Malzeme: yorum 2, 5 | sayfa iddiası: 'Synthetic Leather'
+ana_risk:     Beden kalıbı ile ilgili iddia var, ancak kullanıcılar bedenlerin çok büyük geldiğini belirtiyor; ayrıca malzeme iddiası var ama kışın ayakları sıcak tutmadığı şikayet ediliyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının daha dar olduğu bilgisi eklenmeli; 'Bedenler normalden büyük, bir beden küçük almanız önerilir' notu ekleyin.
+      sayfa: 'Heel height: 0.51" , Shoe Height: 13.19", Boot opening of size 8 : 16.14"' | müşteri: Yorum 1, 4, 12, 13, 14: Bedenler çok büyük geliyor
+  - [Malzeme | değiştir] Kışın sıcak tutma özelliği ile ilgili daha net bilgi verilmeli; 'Kış aylarında daha iyi sıcak tutması için kalın çorap önerilir' notu ekleyin.
+      sayfa: 'Synthetic Leather' | müşteri: Yorum 2, 5: Kışın ayakları sıcak tutmuyor

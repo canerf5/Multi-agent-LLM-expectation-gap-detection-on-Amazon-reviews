@@ -1,0 +1,26 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1
+      ],
+      "sayfa_iddiasi": "100% Leather"
+    }
+  ],
+  "ana_risk": "Sayfada '100% Leather' iddiası var, ancak kullanıcılar ayakkabının rahat olmadığını ve sert olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Leather",
+      "musteri_deneyimi": "Yorum 1: Ayakkabı rahat değil, sert",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme ile ilgili daha net bilgi verin; 'sert malzeme kullanılmıştır' gibi bir ifade ekleyin."
+    }
+  ]
+}

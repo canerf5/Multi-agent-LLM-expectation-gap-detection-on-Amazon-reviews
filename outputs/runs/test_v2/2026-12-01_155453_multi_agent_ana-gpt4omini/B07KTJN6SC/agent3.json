@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Renk"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, malzeme ile ilgili iddialar sunarken, müşteriler ürünün renk uyumu konusunda sorunlar yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Renk fotoğraftakinden farklı, çok parlak pembe geldi.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün renk seçenekleri hakkında daha net bilgi verin."
+    }
+  ]
+}

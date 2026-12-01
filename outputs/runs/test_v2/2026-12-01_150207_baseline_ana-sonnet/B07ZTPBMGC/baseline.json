@@ -1,0 +1,72 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Dayanıklılık",
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        4,
+        5,
+        10,
+        12,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "The innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        9,
+        11,
+        15
+      ],
+      "sayfa_iddiasi": "The extreme temperature may cause the shoes to shrink for lasting usage."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        7
+      ],
+      "sayfa_iddiasi": "unmatched fit"
+    }
+  ],
+  "ana_risk": "Sayfa \"superior forefoot cushioning, and ultimate arch support midsole\" diyor, ancak müşteriler tabanın ince, sert ve kemer desteğinin yetersiz olduğunu, ayrıca dar/küçük geldiğini ve kısa sürede aşındığını bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "The innovative biomechanics of THREE-ZONE COMFORT deliver enhanced stability with a deep heel cup, superior forefoot cushioning, and ultimate arch support midsole.",
+      "musteri_deneyimi": "Yorum 3, 11, 14: taban ince ve yastıklama yok; Yorum 4, 5, 10, 13: kemer desteği yetersiz; Yorum 12: kemer bölgesinde sert bir bar gibi hissettiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"ultimate arch support\" ve \"superior forefoot cushioning\" ifadelerini kaldırıp yerine taban/tabanlığın ince ve hafif olduğunu, plaj/günlük rahat kullanım için tasarlandığını ve plantar fasiit gibi rahatsızlıklarda yoğun destek beklentisine tam uymayabileceğini belirten bir not yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Super soft and fashion-frayed slip-on, Malibu is made with nautral materials, making womens shoes very light and comfortable.",
+      "musteri_deneyimi": "Yorum 5: kumaş çok yumuşak olduğu için topuk çöküyor, giyilmesi zor; Yorum 12: sert bir bar gibi hissediliyor.",
+      "islem": "ekle",
+      "duzeltme": "Topuğun yumuşak kumaş nedeniyle çökebileceğini ve ayakkabının arkasının sert olmadığını açıkça belirten bir not ekle."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "The extreme temperature may cause the shoes to shrink for lasting usage.",
+      "musteri_deneyimi": "Yorum 9, 15: taban 30 gün içinde dökülmeye, keçe benzeri kaplama soyulmaya başladı; Yorum 11: bir haftada ön taban aşındı.",
+      "islem": "ekle",
+      "duzeltme": "Taban kaplamasının ve tabanlığın yoğun günlük kullanımda hızlı aşınabileceğini belirten bir kullanım notu ekle; ayakkabının plaj/hafif kullanım için uygun olduğunu belirt."
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "unmatched fit",
+      "musteri_deneyimi": "Yorum 2: dar; Yorum 7: bir numara büyüğüne rağmen hâlâ küçük, 11 gerekir gibi.",
+      "islem": "değiştir",
+      "duzeltme": "\"unmatched fit\" ifadesini kaldır; yerine kalıbın dar/küçük geldiğini ve yarım ya da bir beden büyük alınması önerildiğini belirten bir beden notu yaz."
+    }
+  ]
+}

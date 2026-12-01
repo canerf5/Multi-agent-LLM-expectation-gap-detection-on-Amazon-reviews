@@ -1,0 +1,13 @@
+ASIN:         B0967TB9TJ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 6 | sayfa iddiası: 'Elastic wasitband with drawstring for a adjustable fit.'
+  - Malzeme: yorum 6, 9 | sayfa iddiası: '92% Polyester, 8% Spandex'
+ana_risk:     Sayfada 'Elastic wasitband with drawstring for a adjustable fit.' iddiası var, ancak müşteriler 2 beden küçük geldiğini ve malzemenin kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün sayfasında beden önerisi olarak 'Bir beden büyük almanız önerilir' ifadesi ekleyin.
+      sayfa: 'Elastic wasitband with drawstring for a adjustable fit.' | müşteri: Yorum 4, 6: Pantolonlar yaklaşık 2 beden küçük geliyor.
+  - [Malzeme | değiştir] Malzeme açıklamasına 'Kalite kontrolü yapılmıştır; kesim ve dikiş hatalarına karşı dikkat edilmiştir' ifadesi ekleyin.
+      sayfa: '92% Polyester, 8% Spandex' | müşteri: Yorum 6, 9: Kalite düşük, malzeme ucuz ve kesim doğru değil.

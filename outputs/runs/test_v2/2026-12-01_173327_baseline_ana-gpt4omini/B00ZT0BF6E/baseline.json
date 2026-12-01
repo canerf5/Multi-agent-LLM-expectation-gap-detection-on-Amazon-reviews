@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "SIZING: Size 4-6: Height - 39\"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs. Size 12-14: Height - 52”-60” / Weight – 70-90 Lbs. Size A: Height - 60”-63” / Weight – 90-110 Lbs. Size B: Height - 63”-66” / Weight – 90-125 Lbs."
+    }
+  ],
+  "ana_risk": "Beden ile ilgili iddialar var, ancak müşteriler ürünün küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "SIZING: Size 4-6: Height - 39\"- 45” / Weight – 40-51 Lbs. Size 7-10: Height - 45”-52” / Weight - 52-70 Lbs. Size 12-14: Height - 52”-60” / Weight – 70-90 Lbs. Size A: Height - 60”-63” / Weight – 90-110 Lbs. Size B: Height - 63”-66” / Weight – 90-125 Lbs.",
+      "musteri_deneyimi": "Yorum 1, 2: Çok küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden ölçülerinin daha net ve doğru bir şekilde belirtildiği bir açıklama ekleyin; örneğin, 'Bu ürün normalden küçük kalıp yapısına sahiptir, bir beden büyük almanız önerilir.'"
+    }
+  ]
+}

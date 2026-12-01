@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "good choice to match with your favorite skinny jeans or leggings, make you look very cute"
+    }
+  ],
+  "ana_risk": "Sayfa kalıp konusunda yalnızca genel pazarlama dili kullanıyorken ('good choice to match with your favorite skinny jeans or leggings, make you look very cute'), müşteriler normal veya bir beden büyük sipariş verseler bile ürünün çok küçük geldiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "good choice to match with your favorite skinny jeans or leggings, make you look very cute",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Beden çok küçük geliyor; normal bedenden veya bir beden büyüğünden sipariş verilse bile küçük kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Genel pazarlama cümlesini kaldırıp yerine kalıp uyarısı yaz: 'Kalıp dar/küçük çalışır; normal bedeninizden en az bir beden büyük sipariş vermeniz önerilir.' Ayrıca beden tablosu ekle."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ASIN:         B0722PCXMG
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Dayanıklılık, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 7, 9, 10, 11 | sayfa iddiası: 'bilgi yok'
+  - Dayanıklılık: yorum 1, 6, 8 | sayfa iddiası: 'Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.'
+  - Kalite: yorum 2, 3, 5 | sayfa iddiası: 'Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.'
+ana_risk:     Sayfada beden/kalıp hakkında bilgi yok ve ürün 1-2 beden küçük geliyor; ayrıca "high quality Chevy Corvette graphics" denmesine rağmen müşteriler logoların ince/aplike gibi durduğunu ve yıkamada döküldüğünü, fermuar ve dikişlerin çabuk bozulduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıbın dar/küçük geldiği uyarısını ekle: "Kalıp küçüktür; en az bir beden büyük sipariş etmeniz önerilir. Yıkamada çekebilir." Beden ölçü tablosu da ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 7, 9, 10, 11: Ürün beklenenden çok küçük geliyor, XL bir medium gibi; en az bir beden büyük alınması gerekiyor, yıkamada da çekiyor.
+  - [Dayanıklılık | değiştir] "high quality ... graphics" ifadesini kaldırıp grafiklerin baskı/aplike olduğunu açıkça belirt ve yıkama bakım talimatı ekle (ör. ters çevirip yıkama).
+      sayfa: 'Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.' | müşteri: Yorum 1, 6, 8: Bir yıkamada logolar döküldü, kollar dikişten söküldü, fermuar 10 kullanımda alttan ayrıldı.
+  - [Kalite | değiştir] "Premium" ve "high quality" ifadelerini kaldır; logoların nakış değil serigrafi/aplike olduğunu yaz ve gerçek ürün görselleri ekle.
+      sayfa: 'Premium Cotton-Poly blend hoodie imported with high quality Chevy Corvette graphics embellished in the USA.' | müşteri: Yorum 2, 3, 5: Logolar ince serigrafi baskı veya ucuz aplike/ütü-yapıştırma gibi görünüyor, nakış değil; kumaş beklenenden ince.

@@ -1,0 +1,12 @@
+ASIN:         B0BQ8FZ7NT
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 4, 7, 8, 5, 6 | sayfa iddiası: 'This flat-front chino short features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities'
+ana_risk:     Sayfa ayarlanabilir elastik belle rahat bir kalıp vaat ederken müşteriler şortun birkaç beden küçük geldiğini, bacak kısmının aşırı dar ve rahatsız edici olduğunu söylüyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Comfortable fit' ifadesini kaldırıp yerine kalıp uyarısı yaz: 'Kalıp dar ve küçük geliyor; normal bedeninizden daha büyük bir beden almanız önerilir.'
+      sayfa: 'This flat-front chino short features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities' | müşteri: Yorum 4, 7, 8: Beden küçük geliyor, numara birkaç beden küçük çıkıyor, kesim çok dar.
+  - [Beden/Kalıp | değiştir] Açıklamaya kalıp notu ekle: 'Bacak kısmı dardır, bel kısmı ise elastik sayesinde bol kalabilir; bacak genişliğine göre beden seçin.' Beden tablosuna bacak genişliği satırını ekle.
+      sayfa: 'This flat-front chino short features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities' | müşteri: Yorum 5, 6: Bacak kısmı çok dar ve rahatsız edici, bel ise bol geliyor.

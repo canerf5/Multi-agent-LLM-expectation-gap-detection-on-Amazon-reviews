@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "It is thin stretchy soft and comfortable to wear all the year around."
+    }
+  ],
+  "ana_risk": "Sayfa kumaşı \"It is thin stretchy soft and comfortable to wear all the year around.\" diye tanımlıyor, ancak müşteriler kumaşın aşırı ince olduğunu ve vücut hatlarını belli ettiğini yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "It is thin stretchy soft and comfortable to wear all the year around.",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş aşırı ince; vücut hatları ve dikişler iç çamaşırı/spanx altında bile görünüyor, polyester çok ince.",
+      "islem": "değiştir",
+      "duzeltme": "\"Thin\" ifadesini \"çok ince kumaş; vücut hatları ve iç çamaşırı dikişleri görünebilir, astarsızdır\" şeklinde netleştir ve \"all the year around\" ifadesini kumaşın inceliğini yansıtacak şekilde düzelt."
+    }
+  ]
+}

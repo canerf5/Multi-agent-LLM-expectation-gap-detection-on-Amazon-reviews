@@ -1,0 +1,13 @@
+ASIN:         B08LHG3ZC8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 8, 9, 10, 14, 15 | sayfa iddiası: "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12)."
+  - Malzeme: yorum 2, 3, 4, 11 | sayfa iddiası: 'INCREDIBLY COMFORTABLE LADIES COTTON SOCKS'
+ana_risk:     Sayfa ayak numarasına göre 'Small (5-7), Medium (7 1/2-9)' gibi net bir beden aralığı vaat ederken müşteriler çoraplardan beklenenden çok daha büyük, bol ve erkek çorabı gibi uzun geldiğini, ayrıca kumaşın çok ince olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunu düzeltip kalıp uyarısı ekle: 'Çoraplar bol/büyük kalıplıdır; bir beden küçük almanız önerilir.' Ayrıca 'Oversized' ifadesinin çorapların normalden belirgin şekilde büyük ve uzun olduğu anlamına geldiğini yaz."
+      sayfa: "Order by women's shoe size: Small (5-7), Medium (7 1/2-9), Large (9 1/2-10 1/2), X-Large (11-12)." | müşteri: Yorum 8, 9, 10, 14, 15: Belirtilen ayak numarasına göre alınan çoraplar çok büyük ve bol geliyor (small bile büyük, medium 'extra large' gibi); Yorum 1: erkek çorabı gibi uzun.
+  - [Malzeme | değiştir] Genel 'INCREDIBLY COMFORTABLE' ifadesini kaldırıp yerine kumaş kalınlığı bilgisini ekle (örn. 'hafif/ince pamuklu kumaş') ve ince olduğunu belirten bir not yaz.
+      sayfa: 'INCREDIBLY COMFORTABLE LADIES COTTON SOCKS' | müşteri: Yorum 2, 3, 4, 11: Çoraplar aşırı ince bulunuyor, kullanışsız ve eski Buster Brown çoraplarından farklı.

@@ -1,0 +1,16 @@
+ASIN:         B07VR39YM1
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Görsel
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 8, 9 | sayfa iddiası: 'Different style is depended on your wearing ways-you can wear it as a maxi dress, halter dress, strapless dress,off shoudler dress and so on.'
+  - Malzeme: yorum 5, 7, 10, 11, 14 | sayfa iddiası: 'Made of 100% polyester, Super soft,stretchy,breathable and skin-touch,very comfortable to wear.'
+  - Görsel: yorum 3, 6, 12, 13, 15 | sayfa iddiası: 'vintage african floral print with vibrant colors combination,high waist＆wrap swing dress design, unique and beautiful, makes you charming and eye-catching in the crowed.'
+ana_risk:     Ürün sayfasında belirtilen kalıp ve malzeme özellikleri, müşterilerin deneyimleriyle çelişiyor; birçok müşteri elbisenin kısa, kalitesiz ve görseldeki gibi olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Kalıp ve oturuş hakkında daha net bilgi ver; 'Kalıp dar, bir beden büyük almanız önerilir' notu ekle.
+      sayfa: 'Different style is depended on your wearing ways-you can wear it as a maxi dress, halter dress, strapless dress,off shoudler dress and so on.' | müşteri: Yorum 1, 2, 8, 9: Elbise çok kısa ve kalıp hatalı.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi ver; 'Bu ürün ince ve hafif bir kumaştan yapılmıştır' notunu ekle.
+      sayfa: 'Made of 100% polyester, Super soft,stretchy,breathable and skin-touch,very comfortable to wear.' | müşteri: Yorum 5, 7, 10, 11, 14: Malzeme kalitesiz ve bekleneni karşılamıyor.
+  - [Görsel | değiştir] Görselin gerçek üründen farklı olabileceğine dair uyarı ekle.
+      sayfa: 'vintage african floral print with vibrant colors combination,high waist＆wrap swing dress design, unique and beautiful, makes you charming and eye-catching in the crowed.' | müşteri: Yorum 3, 6, 12, 13, 15: Ürün görseldeki gibi değil, farklı bir görünümde geldi.

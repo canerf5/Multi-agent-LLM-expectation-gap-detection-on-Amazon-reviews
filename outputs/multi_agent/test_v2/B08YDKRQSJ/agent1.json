@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "81%Polyester 13%Cotton 6%Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Model is 189cm, 89kg, Wearing Size 32.Please Go One Size up if You Like More Relaxed.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "The style is ankle length.The inseam length is about 30 inch.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Our chinos come in a skinny fit, tapered right down to the ankle in our new chino fabric in bespoke checked pattern.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Work made better: we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

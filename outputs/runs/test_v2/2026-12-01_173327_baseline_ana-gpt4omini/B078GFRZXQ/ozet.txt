@@ -1,0 +1,13 @@
+ASIN:         B078GFRZXQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'PLEASE MIND THE SIZE CHART BEFORE BUYING TO ENSURE THE BOOTS FIT YOU.'
+  - Kalite: yorum 1, 4 | sayfa iddiası: 'TideWe Muck Boot 100% SATISFACTION GUARANTEED - Please contact us at the first time if you have any question,and we will be very glad to help solve issues you come across.'
+ana_risk:     Beden ve kalite ile ilgili iddialar var, ancak müşteriler bu ürünün kalitesiz olduğunu ve beden ölçülerinin yanlış olduğunu belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden tablosunun doğruluğunu vurgulamak için 'Beden tablosu güncellenmiştir, lütfen doğru bedeni seçin' ifadesi ekleyin.
+      sayfa: 'PLEASE MIND THE SIZE CHART BEFORE BUYING TO ENSURE THE BOOTS FIT YOU.' | müşteri: Yorum 2: Beden tablosu yanlış, 9 numara çok büyük geldi.
+  - [Kalite | değiştir] Ürün kalitesinin artırılması gerektiğini belirtin ve 'Ürünlerimiz yüksek kalite standartlarına uygun olarak üretilmektedir' ifadesini gözden geçirin.
+      sayfa: 'TideWe Muck Boot 100% SATISFACTION GUARANTEED - Please contact us at the first time if you have any question,and we will be very glad to help solve issues you come across.' | müşteri: Yorum 1, 4: Kalite düşük, dikişler ve topuklar hemen bozuluyor.

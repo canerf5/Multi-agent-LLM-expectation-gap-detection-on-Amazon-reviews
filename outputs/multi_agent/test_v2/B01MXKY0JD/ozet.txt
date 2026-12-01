@@ -1,0 +1,13 @@
+ASIN:         B01MXKY0JD
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 10, 11 | sayfa iddiası: '19" Inseam Leggings'
+  - Beden/Kalıp: yorum 2, 6, 4, 9 | sayfa iddiası: 'X-Large'
+ana_risk:     Sayfa, X-Large beden iddiasında bulunuyor ancak müşteriler bedenlerin tutarsız olduğunu ve çok bol olduğunu belirtiyor; ayrıca 19" Inseam Leggings malzeme iddiası var ama ürünün çok ince ve şeffaf olduğu şikayet ediliyor.
+öneriler:
+  - [Malzeme | değiştir] Ürünün ince ve şeffaf olduğu bilgisi eklenmeli.
+      sayfa: '19" Inseam Leggings' | müşteri: Yorum 1, 10, 11: Ürün çok ince ve şeffaf.
+  - [Beden/Kalıp | değiştir] Bedenlerin tutarsız olduğu ve kalıbın bol olduğu bilgisi eklenmeli.
+      sayfa: 'X-Large' | müşteri: Yorum 2, 6, 4, 9: Bedenler tutarsız, farklı kalıplar var; çok bol ve rahat değil.

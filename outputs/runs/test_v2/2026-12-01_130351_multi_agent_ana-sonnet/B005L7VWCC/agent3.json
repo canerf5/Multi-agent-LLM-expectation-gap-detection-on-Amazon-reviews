@@ -1,0 +1,29 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "sayfa_iddiasi": "A self-adjusting tunnel waistband provides a reliable fit that stays secure on the move"
+    }
+  ],
+  "ana_risk": "Sayfa ayarlanabilir belin güvenilir oturuş sağladığını vaat ediyor, ancak müşteriler pantolonun etiket bedenine göre küçük geldiğini, bel ve basenin dar olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "A self-adjusting tunnel waistband provides a reliable fit that stays secure on the move",
+      "musteri_deneyimi": "Yorum 1, 2, 3, 5: Beden etiketten küçük geliyor; bel ve basen dar, normal bedenler sıkı oluyor (ör. 32-34 bel Medium çok dar, 54 beden 52 gibi, 33x30 Medium dar).",
+      "islem": "değiştir",
+      "duzeltme": "Bel bandı ifadesinin yanına kalıp uyarısı ekle: \"Kalıp dar; bel ve basen etiket bedenine göre sıkı oturur, bir beden büyük almanız önerilir.\" ve beden tablosunda bel/basen ölçülerini göster."
+    }
+  ]
+}

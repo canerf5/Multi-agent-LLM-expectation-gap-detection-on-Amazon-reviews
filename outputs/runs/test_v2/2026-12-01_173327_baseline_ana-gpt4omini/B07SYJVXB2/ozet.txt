@@ -1,0 +1,10 @@
+ASIN:         B07SYJVXB2
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, beden kalıbı hakkında bilgi vermiyor; müşteriler yanlış bedenle karşılaştıklarını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden kalıbı hakkında bilgi ekleyin; 'Bedenler normalden küçük, bir beden büyük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Bedenler yanlış; normalde giydiğim numara uymuyor.

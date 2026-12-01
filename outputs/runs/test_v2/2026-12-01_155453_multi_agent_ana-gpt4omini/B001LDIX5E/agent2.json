@@ -1,0 +1,70 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Ayakkabının bedeni önceki New Balance ayakkabılardan farklı.",
+      "yorum_numaralari": [
+        3,
+        8,
+        10,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Ayakkabının kalitesi önceki modellere göre kötüleşmiş.",
+      "yorum_numaralari": [
+        7,
+        11,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ayakkabının işçiliği kötü, çabuk bozuluyor.",
+      "yorum_numaralari": [
+        12,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ayakkabının rengi ve görünümü beklenenden kötü.",
+      "yorum_numaralari": [
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Ürünün nerede üretildiği hakkında bilgi yok.",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ayakkabının kalitesi düşük, rahat değil.",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        6,
+        9,
+        10,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

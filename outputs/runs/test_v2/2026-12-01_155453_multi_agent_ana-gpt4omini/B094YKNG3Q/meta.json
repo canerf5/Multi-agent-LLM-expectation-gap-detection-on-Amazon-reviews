@@ -1,0 +1,20 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "tek konu kuralı: yorum 10 hem Malzeme hem Kalite için sayılmış"
+  ],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B094YKNG3Q",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [],
+  "agent2_uyarilari": [
+    "yorum 13 birden fazla ilgili grupta (grup 3 ve 5)",
+    "yorum 10 birden fazla ilgili grupta (grup 2 ve 6)",
+    "yorum 14 birden fazla ilgili grupta (grup 2 ve 6)"
+  ],
+  "sure_duvar_sn": 22.422,
+  "time": "2026-12-01T13:21:02+00:00"
+}

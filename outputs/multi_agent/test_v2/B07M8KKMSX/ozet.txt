@@ -1,0 +1,13 @@
+ASIN:         B07M8KKMSX
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 4, 8 | sayfa iddiası: 'Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.'
+  - Malzeme: yorum 6, 7 | sayfa iddiası: '97% Polyester, 3% Spandex'
+ana_risk:     Sayfa, ürünün regular fit olduğunu iddia ediyor; ancak müşteriler bedeni çok büyük buluyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Bedenin büyük geldiğine dair uyarı ekleyin; 'Bir beden küçük almanız önerilir.'
+      sayfa: 'Regular fit, perfect for casual, going out, dating, night out, club ,beach and daily wear.' | müşteri: Yorum 2, 3, 4: Ürün bedeni çok büyük geliyor.
+  - [Malzeme | değiştir] Kumaşın ince olduğunu belirtin; 'Kumaş ince, destek vermiyor.'
+      sayfa: '97% Polyester, 3% Spandex' | müşteri: Yorum 6, 7: Kumaş çok ince ve destek vermiyor.

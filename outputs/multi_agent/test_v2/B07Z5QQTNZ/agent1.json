@@ -1,0 +1,14 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100% Cotton; Rib: 95% Cotton, 5% Elastane",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Dry cell: highly functional materials draw sweat away from your skin and help keep you dry and comfortable during exercise",
+      "iddia_turu": "somut"
+    }
+  ]
+}

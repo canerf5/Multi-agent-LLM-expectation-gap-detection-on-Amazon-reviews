@@ -1,0 +1,10 @@
+ASIN:         B0756FNP2S
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 3, 5, 6, 7, 9, 10, 11 | sayfa iddiası: 'Otherwise it might happen that the Shirt runs too small for you.'
+ana_risk:     Sayfa bedenlerin standart EU ölçülerine uymadığını ve ürünün küçük gelebileceğini söylüyor, ancak müşteriler kalıbın ciddi şekilde dar olduğunu ve 2-3 beden büyük almak gerektiğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Genel 'küçük gelebilir' uyarısını net bir kalıp uyarısıyla değiştir: 'Kalıp çok dar; normal bedeninizden 2-3 beden büyük sipariş etmeniz önerilir.' Yanına ABD ölçülerine göre beden karşılaştırma tablosu ekle.
+      sayfa: 'Otherwise it might happen that the Shirt runs too small for you.' | müşteri: Yorum 2, 3, 5, 6, 7, 9, 10, 11: Beden çok küçük geliyor, kalıp ABD ölçülerine göre ciddi şekilde dar; 2-3 beden büyük almak gerekiyor.

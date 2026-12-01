@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "super-soft polyester lining"
+    }
+  ],
+  "ana_risk": "Sayfa, soğuk hava koşullarında etkili olacağı iddiasında bulunuyor; ancak müşteriler ürünün soğuk hava koşullarında etkisiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "super-soft polyester lining",
+      "musteri_deneyimi": "Yorum 1, 4: Soğuk hava koşullarında etkisiz.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün soğuk hava koşullarında performansı hakkında bilgi ekleyin; 'Soğuk hava koşullarında etkili olduğu test edilmiştir' gibi bir ifade ekleyin."
+    }
+  ]
+}

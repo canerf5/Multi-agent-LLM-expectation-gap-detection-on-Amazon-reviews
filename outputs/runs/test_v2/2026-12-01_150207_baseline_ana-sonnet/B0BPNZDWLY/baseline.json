@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "100% Synthetic"
+    }
+  ],
+  "ana_risk": "Sayfa yalnızca malzeme bilgisi olarak \"100% Synthetic\" ifadesini veriyor ve dayanıklılık hakkında bir söz vermiyor; müşteriler ise ayakkabının kısa süre kullanımdan sonra yanlardan ve burun bölgesinden yırtılıp söküldüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4: Kısa süre kullanımdan sonra ayakkabı yanlardan ve burun bölgesinden yırtılmaya, sökülmeye başlıyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya üst kumaşın yapısını ve dikiş/burun bölgesinin dayanıklılığına dair bilgiyi ekle; yoğun veya iş ortamında kullanımda yan ve burun bölgelerinde yıpranma/yırtılma bildirildiğini belirten kullanım notu koy."
+    }
+  ]
+}

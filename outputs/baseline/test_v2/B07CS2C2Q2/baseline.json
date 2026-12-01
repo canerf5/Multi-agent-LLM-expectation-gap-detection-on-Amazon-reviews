@@ -1,0 +1,30 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Vintage Fit (50% Cotton / 50% Polyester)"
+    }
+  ],
+  "ana_risk": "Sayfa, unisex fit iddiasında bulunuyor ancak müşteriler ürünün kadın kesimine yakın olduğunu ve beklenenden küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Vintage Fit (50% Cotton / 50% Polyester)",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 5: Ürün beklenenden küçük ve kadın kesimine yakın.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasına 'kalıp dar; bir beden büyük almanız önerilir' notu ekleyin."
+    }
+  ]
+}

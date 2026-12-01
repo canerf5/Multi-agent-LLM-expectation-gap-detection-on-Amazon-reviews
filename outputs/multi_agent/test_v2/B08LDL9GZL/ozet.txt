@@ -1,0 +1,13 @@
+ASIN:         B08LDL9GZL
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 7, 11 | sayfa iddiası: 'Size Note : Do not use Amazon Size Chart Which is Not Ours.Please Check Size Chart Below the Picture Before Placing an Order.'
+  - Malzeme: yorum 2, 5, 6, 8, 13, 14 | sayfa iddiası: 'Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear.'
+ana_risk:     Beden kalıbı ile ilgili sayfada belirtilen ölçülerle, müşterilerin yaşadığı büyük beden uyumsuzluğu var; kumaş kalitesi iddiası ile de müşteriler kalitesiz ve ince kumaş bulmuş.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında daha net bilgi ver; 'Bedenler normalden büyük, bir beden küçük almanız önerilir' notunu ekle.
+      sayfa: 'Size Note : Do not use Amazon Size Chart Which is Not Ours.Please Check Size Chart Below the Picture Before Placing an Order.' | müşteri: Yorum 1, 7, 11: Çok büyük geldi.
+  - [Malzeme | değiştir] Kumaş kalitesi hakkında daha net bilgi ver; 'Kumaş ince ve hafif, dikkatli kullanılması önerilir' notunu ekle.
+      sayfa: 'Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear.' | müşteri: Yorum 2, 5, 6, 8, 13, 14: Kumaş kalitesiz ve ince.

@@ -1,0 +1,18 @@
+{
+  "deneme": 2,
+  "ilk_ihlaller": [
+    "Beden/Kalıp: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Fitted Y Neck 4-way stretch scrub top features contrasted co'",
+    "tek konu kuralı: yorum 2 hem Malzeme hem Kalite için sayılmış",
+    "öneri 1: sayfa_iddiasi sayfa iddialarında birebir geçmiyor: 'Fitted Y Neck 4-way stretch scrub top features contrasted co'"
+  ],
+  "tutarsiz": true,
+  "ihlaller": [
+    "tek konu kuralı: yorum 2 hem Malzeme hem Kalite için sayılmış"
+  ],
+  "parent_asin": "B08YRY3TTC",
+  "split": "test_v2",
+  "run_id": "2026-12-01_173327_baseline_ana-gpt4omini",
+  "n_reviews": 7,
+  "sure_duvar_sn": 16.618,
+  "time": "2026-12-01T15:08:56+00:00"
+}

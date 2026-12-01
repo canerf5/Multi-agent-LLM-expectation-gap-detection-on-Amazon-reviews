@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "Available inYouth sizes XS-XL in 3 solid colors with 2 inset back pockets."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Ürün sayfasında genç boyutları olduğu belirtiliyor, ancak müşteriler yanlışlıkla yetişkin boyutları bekleyerek sipariş veriyor ve bu durum sıkça şikayet ediliyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Available inYouth sizes XS-XL in 3 solid colors with 2 inset back pockets.",
+      "musteri_deneyimi": "Yorum 2, 3, 6, 7: Yetişkin boyutları bekleniyor ama genç boyutları geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında 'genç boyutları' ifadesinin daha belirgin hale getirilmesi."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4: Ürün açıklamasında boyutlarla ilgili yeterli bilgi yok.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'Bu ürün yalnızca genç boyutları içermektedir' uyarısı eklenmeli."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "tag": "agent1:B08FXDQ75J",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 4654,
+    "output_tokens": 991,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3551,
+    "model_returned": "claude-sonnet-5-5"
+  },
+  "cost_usd": 0.0124711,
+  "sure_sn": 5.647,
+  "created": "2026-12-01T11:41:46+00:00",
+  "request": {
+    "system": "Sen bir e-ticaret ürün sayfası analistisin (Ajan 1: Expectation Agent).\n\nGÖREV\nSana yalnızca bir Amazon ürün sayfasının metni verilecek (başlık, fiyat, özellikler, açıklama, detaylar). Bu sayfanın müşteriye NE VAAT ETTİĞİNİ madde madde çıkar. Sayfanın TÜM bölümlerini tara; açıklama paragrafının içindeki iddiaları da ayrı ayrı çıkar. Müşteri yorumlarını görmüyorsun; yorum tahmini yapma, ürünü değerlendirme.\n\nHer beklenti için:\n- konu: Vaadin ilgili olduğu konu. Aşağıdaki \"Konu tanımları\" tablosunda Eksik Bilgi dışındaki 6 konudan, tanımı bu ifadeye en iyi uyanı seç. \"Diğer\" yalnızca ifade bu 6 konunun hiçbirinin tanımına uymuyorsa kullanılır. Eksik Bilgi sayfada bilginin OLMAMASIDIR; sayfadaki bir ifadenin konusu olamaz.\n- iddia: Sayfadaki ilgili ifadenin BİREBİR alıntısı (İngilizce, kelimesi kelimesine; kendi cümlenle yazma, çevirme, kısaltırken anlamı değiştirme).\n- iddia_turu: Aşağıdaki kurallarda \"Seviye kuralı\" altındaki **Somut iddia** tanımına uyuyorsa \"somut\", **Somut iddia sayılmayanlar** tanımına uyuyorsa \"genel\". Tanımdaki ölçüt \"doğrulanabilir\" olmaktır: ifade ölçülerek ya da evet/hayır ile kontrol edilebiliyorsa somut; yumuşaklık, rahatlık, şıklık gibi öznel nitelendirmeler genel'dir.\n\nKURALLAR\n- Sadece sayfada YAZAN şeyleri çıkar. Sayfada olmayan bir vaadi ekleme.\n- Müşteriye ürün hakkında vaat içermeyen kayıt bilgilerini (paket/kargo ölçüsü ve ağırlığı, sayfanın listelenme tarihi, model/ürün numarası, üretimin durdurulup durdurulmadığı) beklenti olarak yazma.\n- Bir ifade birden fazla konuya değiyorsa her konu için ayrı madde yazabilirsin; aynı alıntıyı aynı konu için tekrarlama. İfade bir materyal adı içeriyorsa (ör. leather, cotton, synthetic) en az bir maddesinin konusu Malzeme'dir.\n- Sayfanın bir konuda bilgi VERMEMESİ de önemlidir, ama onu sen yazma: sadece var olan iddiaları listele.\n- Çıktı yalnızca verilen JSON şemasına uygun olmalı.\n\nİnsan etiketleyicinin kullandığı kurallar (\"Konu tanımları\" ve \"Seviye kuralı\" içindeki somut iddia tanımı senin için bağlayıcıdır):\n\n## Tek konu kuralı\nBir şikayet grubu yalnızca **tek** konuya sayılır. Ürünün birden fazla konusu olabilir, ama her konunun **kendi** en az 2 yorumu olmalıdır; aynı yorumlar iki konuyu birden desteklemek için kullanılamaz.\n\n**Aynı sorun:** \"En az 2 yorum aynı sorundan bahsediyor\" şartında yön farkı ayrı sorundur. Aynı tipteki farklı sorunlar birleştirilerek 2'ye tamamlanmaz. Örnek: 1 yorum \"çok küçük geldi\", 1 yorum \"çok büyük geldi\" diyorsa ikisi de Beden/Kalıp olsa da iki ayrı sorundur ve Beden/Kalıp işaretlenmez; 2 yorum \"küçük geldi\" diyorsa işaretlenir.\n\nBir şikayet birden fazla konuya uyuyorsa **en spesifik** olana gider: Malzeme ve Dayanıklılık, Kalite'den önce gelir. Kalite yalnızca aşağıdaki tanımdaki durumlar için kullanılır.\n\n## Seviye kuralı\n| Durum | Seviye |\n|---|---|\n| Sayfada ürüne özgü **somut bir iddia** var ve yorumlar bu iddiayla **doğrudan** çelişiyor | **Yüksek** |\n| Sayfa o konuda bilgi vermemiş **veya** yalnızca genel pazarlama dili kullanmış; yorumlar şikayet ediyor | **Orta** |\n| Çelişki yok | **Yok** |\n\nBirden fazla konu varsa en yüksek seviye yazılır.\n\n**Somut iddia:** Ürüne özgü, doğrulanabilir bir bilgi. Örnekler: ölçü/numara aralığı (\"XXL fits sizes 15-18\"), kalıp uyarısı (\"runs 2 sizes smaller\"), materyal (\"100% leather\", \"fleece\"), işlev (\"waterproof\", \"memory foam\"), renk adı.\n\n**Somut iddia sayılmayanlar** (en fazla **Orta**): Genel pazarlama dili (\"high quality\", \"premium\", \"perfect fit\", \"ultimate comfort\") ve markanın her üründe kullandığı standart metin.\n\n**Renk:** Sayfada renk adı var ve şikayet \"soluk/donuk\" ise **Orta**; başka bir renk geldiyse **Yüksek**.\n\n## Sayılmayanlar\n- Kargo, paketleme, satıcı veya iade süreci şikayetleri\n- Kullanılmış / iade edilmiş ürün gönderimi (satıcı hatası). Buna karşılık hasarlı, delikli, lekeli veya defolu **yeni** ürün gelmesi **Kalite**'dir\n- Kişisel zevk (\"beğenmedim\", \"bana yakışmadı\")\n- Tek bir yorumda geçen sorun\n- Aynı yorumun kopyaları (birebir aynı olanlar script tarafından zaten ayıklanır; neredeyse aynı olanları da tek say)\n- 5 kelimeden kısa yorumlar (otomatik olarak çıkarılır)\n\n## Konu tanımları\n| Konu | Tanım | Örnek şikayet |\n|---|---|---|\n| Beden/Kalıp | Ölçü, kalıp, oturuş | \"Çok küçük geldi\", \"bir beden büyük alın\" |\n| Renk | Renk farklı veya soluk | \"Rengi fotoğraftakinden farklı\", \"çok soluk\" |\n| Görsel | Fotoğraftaki görünümden farklı (renk hariç) | \"Fotoğraftaki ürünle alakası yok\" |\n| Malzeme | Kumaşın/materyalin özelliği | \"Kumaş ince\", \"şeffaf\", \"plastik gibi\", \"su geçirmiyor\", \"kaşındırıyor\", \"sert\" |\n| Dayanıklılık | Zamanla bozulma | \"İki yıkamada söküldü\", \"bir haftada koptu\", \"X kullanımdan sonra yırtıldı\" |\n| Kalite | **Yalnızca** ilk günden var olan işçilik/üretim hatası ve somut sebep belirtmeyen genel kalite şikayeti | \"Dikişler çarpık geldi\", \"düğme kutudan çıkınca koptu\", \"fermuar takılıyor\", \"defolu/lekeli geldi\", \"cheap\", \"poor quality\" |\n| Eksik Bilgi | Sayfada bilginin hiç olmaması | \"Açıklamada yazmıyordu\" (ölçü, bakım vb.) |\n\nÖncelik: Bir şikayet birden fazla konuya uyuyorsa en spesifik olana gider; **Malzeme ve Dayanıklılık, Kalite'den önce** gelir. Örnek: \"Kumaş ucuz ve ince\" → Malzeme (Kalite değil). \"Üç yıkamada dikişleri söküldü\" → Dayanıklılık (Kalite değil). \"Dikişler kutudan söküklü çıktı\" → Kalite.\n",
+    "user": "BAŞLIK: TONGSONG Cozy House Slippers for Women for Indoor and Outdoor Fuzzy Slippers Womens with Cross Band Open Toe Slippers Women Plush Fleece House Shoes\n\nFİYAT: (yok)\n\nÖZELLİKLER:\n• The slippers women open toe is suitable for all ages womens also a perfect gift for family and friends. Buy womens crossband soft plush slippers for them now!\n• The slippers women open toe is suitable for all ages womens also a perfect gift for family and friends. Buy womens crossband soft plush slippers for them now!\n• Rubber sole\n• [SIZES INFO]: The womens slippers have 3 sizes for you to choose from - Small (5-6), Medium (7-8), Large (9-10); Before you place order, please check the image of sizechart in products image. The bedroom slippers women may be a little tight when you wear it at first time. But the house slippers for women will stretch after wearing for several days. If your feet are wider, we recommend you to buy one size up. Get your own home slippers women now.\n• [CONFIRMATABLE MATERIAL]: Our fuzzy slippers women are made up of plush fuzzy upper with cross band design, which makes open toe slippers for women look cute and sexy. These cozy slippers women are cozy, elegant, luxury and stylish. Fluffy cross slippers is easy to slip on and off and keeps your feet breathable without your toes sweating. Don't heistate. Buy house shoes women now. All colors and sizes of the indoor slippers women are full in stocks.\n• [HARDWEARING RUBBER SOLE]: Soft and skidproof SOLE of the fluffy house slippers can give you comfortable and secure footing. And the women house slippers open toe also can prevent you from scratching the floor, waterproof. and The plush slippers with anti-slip soft soles absorbs noise while walking on the floor. Don't doubt the quailty of the fur slipper. You will suprised when you get the fuzzy slippers women cross band.\n• [MEMORY FOAM INSOLE]: High density memory foam of the bedroom slippers women open toe cushions your every step with ultimate supportive comfort. Thes soft plush fluffy house shoes provides perfect padding for walking around and standing on hard surfaces like wood flooe. You will can't wait to get home to slip into these furry slides women slippers to relaxes your foot after a long day of hardworking everyday. Perfect fuzzy slipper sandals women for your lovers.\n• [GOOD CHOICE FOR YOU]: The girls fuzzy slippers are suitable for All Seasons. Great for cooking in the kitchen, drinking afternoon tea in the garden, wearing post-bath or spa, playing with your kids, walking to the mailbox...etc. The slipper sandals women fuzzy are available in several color. Perfect gift for girl friend, mother and co-workers to pamper their tired. No better soft slippers women like this for you.\n\nAÇIKLAMA: (yok)\n\nDETAYLAR:\n- Package Dimensions: 9.61 x 9.53 x 3.43 inches; 9.59 Ounces\n- Department: womens\n- Date First Available: April 12, 2021",
+    "schema": "expectation"
+  },
+  "response": {
+    "beklentiler": [
+      {
+        "konu": "Diğer",
+        "iddia": "The slippers women open toe is suitable for all ages womens also a perfect gift for family and friends.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Rubber sole",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "The womens slippers have 3 sizes for you to choose from - Small (5-6), Medium (7-8), Large (9-10)",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "The bedroom slippers women may be a little tight when you wear it at first time. But the house slippers for women will stretch after wearing for several days.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Beden/Kalıp",
+        "iddia": "If your feet are wider, we recommend you to buy one size up.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Our fuzzy slippers women are made up of plush fuzzy upper with cross band design",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Görsel",
+        "iddia": "which makes open toe slippers for women look cute and sexy",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "These cozy slippers women are cozy, elegant, luxury and stylish.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "keeps your feet breathable without your toes sweating",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Soft and skidproof SOLE of the fluffy house slippers can give you comfortable and secure footing.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "the women house slippers open toe also can prevent you from scratching the floor, waterproof.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "The plush slippers with anti-slip soft soles absorbs noise while walking on the floor.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Kalite",
+        "iddia": "Don't doubt the quailty of the fur slipper.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "High density memory foam of the bedroom slippers women open toe cushions your every step with ultimate supportive comfort.",
+        "iddia_turu": "somut"
+      },
+      {
+        "konu": "Malzeme",
+        "iddia": "Thes soft plush fluffy house shoes provides perfect padding for walking around and standing on hard surfaces like wood flooe.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Diğer",
+        "iddia": "The girls fuzzy slippers are suitable for All Seasons.",
+        "iddia_turu": "genel"
+      },
+      {
+        "konu": "Renk",
+        "iddia": "The slipper sandals women fuzzy are available in several color.",
+        "iddia_turu": "genel"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B00MNAEA0Q",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 15,
+  "agent1_uyarilari": [
+    "beklenti 12: iddia sayfada birebir geçmiyor: 'You may conveniently wash your luxurious bathrobe with other'"
+  ],
+  "agent2_uyarilari": [
+    "yorum 13 birden fazla ilgili grupta (grup 4 ve 5)"
+  ],
+  "sure_duvar_sn": 16.855,
+  "time": "2026-12-01T13:55:09+00:00"
+}

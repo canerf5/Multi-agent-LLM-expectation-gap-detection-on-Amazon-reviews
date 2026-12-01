@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        5
+      ],
+      "sayfa_iddiasi": "Ariat works with global suppliers to develop new materials that are lighter, cooler, and more durable than anything in the market."
+    }
+  ],
+  "ana_risk": "Sayfa malzemelerin piyasadaki her üründen daha dayanıklı olduğunu vaat ederken, müşteriler botların birkaç ay içinde bozulduğunu (kanca sökülmesi, taban ayrılması, bir buçuk ay dayanması) bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "Ariat works with global suppliers to develop new materials that are lighter, cooler, and more durable than anything in the market.",
+      "musteri_deneyimi": "Yorum 1: Üç bağcık kancası 4 ay içinde deriden koptu; Yorum 2: Bot bir buçuk ay dayandı; Yorum 5: Bir yıl bile dayanmadan taban söküldü.",
+      "islem": "kaldır",
+      "duzeltme": "Sayfadaki 'more durable than anything in the market' iddiasını kaldır; dayanıklılık vaadini ölçülebilir bir bilgiye (ör. taban ve kanca bağlantısının nasıl yapıldığı) dayandır veya genel ifadeyle sınırla."
+    }
+  ]
+}

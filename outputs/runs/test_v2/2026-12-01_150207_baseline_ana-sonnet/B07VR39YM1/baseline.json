@@ -1,0 +1,66 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        8
+      ],
+      "sayfa_iddiasi": "Length: 29.5"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3,
+        6,
+        11,
+        13,
+        15
+      ],
+      "sayfa_iddiasi": "vintage african floral print with vibrant colors combination"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        4,
+        5,
+        7,
+        10,
+        12
+      ],
+      "sayfa_iddiasi": "Super soft,stretchy,breathable and skin-touch,very comfortable to wear."
+    }
+  ],
+  "ana_risk": "Sayfa 'Super soft,stretchy,breathable and skin-touch,very comfortable to wear.' diyerek kaliteli bir kumaş vaat ederken müşteriler kumaşı ucuz, ince ve parlak bulduğunu, elbisenin fotoğraftan ve beklenen Afrika kumaşından farklı göründüğünü ve çok kısa geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Length: 29.5",
+      "musteri_deneyimi": "Yorum 1, 2, 8: Elbise çok kısa geliyor; uzun boylu ve geniş kalçalı kişilerde eğilince açıkta bırakıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden tablosunun yanına elbisenin kısa geldiği, uzun boylu veya geniş kalçalı müşterilerin dikkat etmesi gerektiği uyarısı ekle ve model boyunu/giydiği bedeni belirt."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "vintage african floral print with vibrant colors combination",
+      "musteri_deneyimi": "Yorum 3, 6, 11, 13, 15: Gelen elbise fotoğraftaki gibi görünmüyor, şekli ve kumaşı farklı, gerçek Afrika kumaşı değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün gerçek fotoğraflarını kullan; desenin baskı olduğunu, gerçek Afrika kumaşı olmadığını ve elbisenin duruşunun akışkan/esnek olduğunu açıkça yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Super soft,stretchy,breathable and skin-touch,very comfortable to wear.",
+      "musteri_deneyimi": "Yorum 4, 5, 7, 10, 12: Kumaş ucuz, ince ve parlak mayo kumaşı gibi.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın ince, parlak ve mayo kumaşına benzer esnek polyester olduğunu belirt; kumaş kalınlığı bilgisini ekle."
+    }
+  ]
+}

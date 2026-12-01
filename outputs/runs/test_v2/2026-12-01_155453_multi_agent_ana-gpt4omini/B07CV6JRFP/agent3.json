@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Material: Cork sole, synthetic leather, premium man made material durable"
+    }
+  ],
+  "ana_risk": "Malzeme kalitesi ile ilgili somut bir iddia var, ancak müşteriler kötü malzeme ve ucuz görünümden şikayet ediyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material: Cork sole, synthetic leather, premium man made material durable",
+      "musteri_deneyimi": "Yorum 2, 3: Kötü malzeme, ucuz ve gerçekçi görünmüyor",
+      "islem": "değiştir",
+      "duzeltme": "Malzeme kalitesinin yüksek olduğunu vurgulayan bir ifade ekleyin."
+    }
+  ]
+}

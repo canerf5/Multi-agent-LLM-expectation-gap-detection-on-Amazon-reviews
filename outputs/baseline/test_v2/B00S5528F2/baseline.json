@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "Use sizing chart below to order accurately. Sizes are athletic fit so order a larger size to ensure a looser fit."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve kalıp iddiası var, ancak kullanıcılar ürünün küçük geldiğini belirtiyor; ayrıca kalite ile ilgili de şikayetler mevcut.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Use sizing chart below to order accurately. Sizes are athletic fit so order a larger size to ensure a looser fit.",
+      "musteri_deneyimi": "Yorum 3, 4: Beden küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının dar olduğu ve bir beden büyük alınması gerektiği bilgisi eklenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Ürün kalitesi düşük, dikişleri bozuluyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında bilgi eklenmeli; dikişlerin dayanıklılığına dair uyarı yapılmalı."
+    }
+  ]
+}

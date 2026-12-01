@@ -1,0 +1,13 @@
+ASIN:         B00NNJJ5SS
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 3, 4, 6, 7, 10, 11, 13, 14 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 1, 2, 5, 6, 9, 12 | sayfa iddiası: "It's a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy."
+ana_risk:     Beden ve kalıp hakkında bilgi yok, ancak müşteriler ürünün çok küçük olduğunu ve beklediklerinden daha düşük kaliteli bir malzeme ile karşılaştıklarını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden ölçülerinin yanı sıra, kalıp hakkında daha net bilgi verin; 'kalıp dar, bir beden büyük almanız önerilir' gibi bir not ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 4, 6, 7, 10, 11, 13, 14: Çok küçük ve yanlış beden geliyor.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha net bilgi verin; 'malzeme ince, altına bir tişört giymeniz gerekebilir' gibi bir not ekleyin.
+      sayfa: "It's a simple top, with a basic sheer chiffon material, but it's not cheap feeling at all, it's soft and suitably flowy." | müşteri: Yorum 1, 2, 5, 6, 9, 12: Malzeme çok ince ve kalitesiz.

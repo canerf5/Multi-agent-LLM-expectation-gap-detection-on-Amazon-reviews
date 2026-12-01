@@ -1,0 +1,45 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "There is no feeling quite as luxurious as that of playing in Fila, and that is the reason for our existence."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "We continue to enrich the athletic experience by improving comfort and performance with Italian design, quality craftsmanship and refined materials."
+    }
+  ],
+  "ana_risk": "Ürün sayfasında yüksek kalite ve dayanıklılık vaat ediliyor, ancak müşteriler ürünün kısa sürede bozulduğunu ve kalitesiz olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "There is no feeling quite as luxurious as that of playing in Fila, and that is the reason for our existence.",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Ürün 2-3 ay içinde bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün dayanıklılığı hakkında daha net bilgi ver."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "We continue to enrich the athletic experience by improving comfort and performance with Italian design, quality craftsmanship and refined materials.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Ürün kalitesiz, kısa sürede bozuluyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalite iddiasını gözden geçir ve gerçekçi bir açıklama ekle."
+    }
+  ]
+}

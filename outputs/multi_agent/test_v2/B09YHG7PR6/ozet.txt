@@ -1,0 +1,13 @@
+ASIN:         B09YHG7PR6
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 5 | sayfa iddiası: "elastic strap provides a secure fit that won't let your feet slide"
+  - Malzeme: yorum 3, 4 | sayfa iddiası: 'decorated with sparkle rhinestone chain decoration'
+ana_risk:     Sayfa, ayakkabıların güvenli bir oturuş sağladığını iddia ediyor; ancak müşteriler ayakkabıların dar geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Sayfada 'Dar kalıp; bir beden büyük almanız önerilir' ifadesi ekleyin.
+      sayfa: "elastic strap provides a secure fit that won't let your feet slide" | müşteri: Yorum 2, 5: Ayakkabılar dar geliyor, ayaklar taşma yapıyor.
+  - [Malzeme | değiştir] Sayfada 'Mücevherlerin kalitesi kontrol edilmiştir; ilk kullanımda dökülme olmamalıdır' ifadesi ekleyin.
+      sayfa: 'decorated with sparkle rhinestone chain decoration' | müşteri: Yorum 3, 4: Mücevherler ilk kullanımda dökülmeye başladı, malzeme ve işçilik kalitesi düşük.

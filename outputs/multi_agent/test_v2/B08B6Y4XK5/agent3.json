@@ -1,0 +1,28 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Size 2T pajama set comes with size 3/4 slipper, size 3T comes with size 5/6 slipper, size 4T comes with size 7/8 slipper, size 5T comes with a size 9/10 slipper, and size 6 pajama set comes with size 11/12 slipper."
+    }
+  ],
+  "ana_risk": "Sayfada belirtilen beden kalıbı ile müşterilerin yaşadığı beden uyumsuzluğu var.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size 2T pajama set comes with size 3/4 slipper, size 3T comes with size 5/6 slipper, size 4T comes with size 7/8 slipper, size 5T comes with a size 9/10 slipper, and size 6 pajama set comes with size 11/12 slipper.",
+      "musteri_deneyimi": "Yorum 1, 2, 3: Çok küçük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbının küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir'."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Viscose,Polyester,Spandex",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material :83% Polyester, 15% viscose, 2% Spandex for outer, Refined Fabric for Year Round Use.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Blazer: Single Breasted, Two Buttons, Notch Lapel, Fully Lined, Dual Side Vent.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Pants: Flat Front Trousers, Lined to the Knee, Zip Fly, Unfinshied hem pants & Tailor-Ready.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Classic Fit",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Pls check the size table on 2nd picture",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Dry Clean Only",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Suitable for Wedding, Date, Party, Graduation, Prom, Business, Work and other Formal Occasions.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

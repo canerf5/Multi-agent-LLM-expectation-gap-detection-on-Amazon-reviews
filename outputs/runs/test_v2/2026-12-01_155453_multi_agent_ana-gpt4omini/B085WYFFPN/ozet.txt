@@ -1,0 +1,10 @@
+ASIN:         B085WYFFPN
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Orta
+gerekçeler:
+  - Kalite: yorum 3, 4 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, 'ürün üretim hatası var, dikişler kötü' iddiasında bulunmuyor, ancak müşteriler dikişlerin kötü olduğunu belirtiyor.
+öneriler:
+  - [Kalite | ekle] Ürün sayfasına üretim hatası olabileceği bilgisi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Ürün üretim hatası var, dikişler kötü; Yorum 3, 4.

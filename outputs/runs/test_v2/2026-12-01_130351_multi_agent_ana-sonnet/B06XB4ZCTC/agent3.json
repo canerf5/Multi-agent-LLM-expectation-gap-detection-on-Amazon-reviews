@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalite/işçilik konusunda bilgi yok; müşteriler yeni mayonun üretim hatalı (altın halkaların altında kumaş birleşmemiş) veya yırtık/hasarlı geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 4: Mayo yeni olarak hasarlı geldi; bağcıkların geçtiği altın halkaların altında kumaş birleşmemiş, üst ön kısım yırtık.",
+      "islem": "ekle",
+      "duzeltme": "Bağcık geçişli altın halkaların ve üst ön kısmın yakın çekim fotoğraflarını ve bu bölgelerin dikiş/birleşim detayını açıklayan bir not ekle; hasarlı veya defolu ürün gelirse değişim yapılacağını ürün sayfasında belirt."
+    }
+  ]
+}

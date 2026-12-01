@@ -1,0 +1,33 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        12
+      ],
+      "sayfa_iddiasi": "Begin 1/2 size up from street shoe size, For high instep, choose wide width, Child size 2 is equivalent to Women size 4"
+    }
+  ],
+  "ana_risk": "Sayfa, 'normal bedene uygun' iddiasında bulunuyor ama müşteriler ayakkabıların 2 beden küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Begin 1/2 size up from street shoe size, For high instep, choose wide width, Child size 2 is equivalent to Women size 4",
+      "musteri_deneyimi": "Yorum 1, 2, 4, 12: Ayakkabılar 2 beden küçük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfa ifadesini 'Ayakkabılar normalden 2 beden küçük geliyor; lütfen bir veya iki beden büyük sipariş verin.' şeklinde değiştir."
+    }
+  ]
+}

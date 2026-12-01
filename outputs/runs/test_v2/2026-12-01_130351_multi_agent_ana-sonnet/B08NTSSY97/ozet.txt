@@ -1,0 +1,16 @@
+ASIN:         B08NTSSY97
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 5, 9, 11 | sayfa iddiası: 'Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18).'
+  - Görsel: yorum 4, 6, 10 | sayfa iddiası: 'U-neck solid color swimsuit, backless triangle bathing suit'
+  - Kalite: yorum 13, 14 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa S-XL arası US beden aralıkları sunuyor, ancak müşteriler mayonun büyük geldiğini, askılar ayarlansa bile bol durduğunu ve sırt ile yanlarda boşluk oluştuğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden aralığı bilgisinin yanına 'Kalıp büyük gelmektedir; bir beden küçük almanız önerilir' uyarısı ekle.
+      sayfa: 'Various sizes to choose from: S(US 4-6), M(US 8-10), L(US 12-14), XL(US 16-18).' | müşteri: Yorum 1, 5, 9, 11: Beden büyük geliyor, askılar ayarlansa bile bol; sırt ve yanlarda boşluk oluşuyor, çuval gibi oturuyor.
+  - [Görsel | değiştir] Ürün fotoğraflarını gerçek ürünü yansıtacak şekilde güncelle; tokanın sarı plastik göründüğünü ve kumaşın parlak olmadığını belirt, kesimin fotoğraftakinden daha kapalı olabileceğini yaz.
+      sayfa: 'U-neck solid color swimsuit, backless triangle bathing suit' | müşteri: Yorum 4, 6, 10: Ürün fotoğraftakinden farklı; parlaklık yok, toka altın yerine sarı plastik görünüyor, fotoğrafta göründüğünden daha kapalı.
+  - [Kalite | ekle] Ürün açıklamasına göğüs bölgesindeki iç destek ve dikiş hattının dışarıdan görünebileceği bilgisini ekle ve bu bölgenin yakın çekim fotoğrafını koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 13, 14: Göğüs bölgesinde garip dikiş/iç destek hattı dışarıdan görünüyor, dikişler kötü yapılmış.

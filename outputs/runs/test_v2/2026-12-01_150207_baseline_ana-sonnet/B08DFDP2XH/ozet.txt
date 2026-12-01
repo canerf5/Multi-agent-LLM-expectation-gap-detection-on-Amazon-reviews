@@ -1,0 +1,16 @@
+ASIN:         B08DFDP2XH
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Renk, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3, 5, 6, 9, 11, 13 | sayfa iddiası: 'handle well in the wash without losing shape or running color'
+  - Renk: yorum 10, 12, 14 | sayfa iddiası: 'handle well in the wash without losing shape or running color'
+  - Kalite: yorum 4, 8 | sayfa iddiası: 'Everything from the stitching to the hem lining is beautifully done'
+ana_risk:     Sayfa ürünün 'handle well in the wash without losing shape or running color' olduğunu vaat ediyor, ancak müşteriler ilk yıkamada çekme, şekil bozulması ve boya akması yaşadığını, ayrıca dikiş ve işçilik hataları olduğunu bildiriyor.
+öneriler:
+  - [Dayanıklılık | değiştir] 'Handles well in the wash without losing shape' ifadesini kaldırıp yerine 'Yıkamada çekebilir; soğuk suda yıkayın, havada kurutun, bir beden büyük almanız önerilir' uyarısını yazın.
+      sayfa: 'handle well in the wash without losing shape or running color' | müşteri: Yorum 2, 3, 6, 9, 11: tişört ve pantolon ilk yıkamadan sonra belirgin şekilde çekiyor; Yorum 5: yaka yıkamadan sonra uzuyor; Yorum 13: ilk yıkamada yırtılıyor.
+  - [Renk | değiştir] 'without ... running color' ifadesini kaldırın; yerine 'Elde boyandığı için ilk kullanımdan önce tek başına yıkayın, açık renklerle temas ettirmeyin' uyarısı ekleyin.
+      sayfa: 'handle well in the wash without losing shape or running color' | müşteri: Yorum 10, 12, 14: boya kıyafete sürülünce ve ilk kullanımda akıyor; yatak çarşafı, eller, tişört ve deri koltuk renklendi.
+  - [Kalite | kaldır] 'Everything from the stitching to the hem lining is beautifully done' cümlesini sayfadan kaldırın; elde boyama nedeniyle desen ve ölçülerde farklılık olabileceğini belirten bir not ekleyin.
+      sayfa: 'Everything from the stitching to the hem lining is beautifully done' | müşteri: Yorum 4: desenli pantolonun baskısı dikişte hizalanmamış; Yorum 8: paçaların manşetleri iki farklı ölçüde, dikişler zayıf.

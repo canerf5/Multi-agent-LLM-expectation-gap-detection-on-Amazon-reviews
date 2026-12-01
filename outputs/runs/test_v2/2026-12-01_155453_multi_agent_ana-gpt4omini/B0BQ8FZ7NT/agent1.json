@@ -1,0 +1,19 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "97% Cotton, 3% Elastane",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "features an adjustable elastic waist for a comfortable fit that will keep up with everyday activities",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "we listen to customer feedback and fine-tune every detail to ensure quality, fit, and comfort",
+      "iddia_turu": "genel"
+    }
+  ]
+}

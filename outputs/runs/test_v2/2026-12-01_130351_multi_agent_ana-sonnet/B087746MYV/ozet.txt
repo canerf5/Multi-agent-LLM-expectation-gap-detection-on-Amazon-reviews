@@ -1,0 +1,19 @@
+ASIN:         B087746MYV
+gap_var:      Evet
+gap_tipleri:  Renk, Görsel, Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Renk: yorum 4, 7, 8, 11 | sayfa iddiası: 'bilgi yok'
+  - Görsel: yorum 1, 2, 13 | sayfa iddiası: 'Letter Printed Graphic'
+  - Beden/Kalıp: yorum 3, 10 | sayfa iddiası: 'Size Could Be 0.5-1inch Difference Due To Manual Measurment,Please Check'
+  - Malzeme: yorum 9, 12, 14 | sayfa iddiası: "Material :Cotton Blend,It's comfortable to wear."
+ana_risk:     Sayfada renk konusunda bilgi yok; müşteriler fotoğraftaki mavi yerine düz, parlak royal/elektrik mavisi bir ürün aldıklarını belirtiyor.
+öneriler:
+  - [Renk | ekle] Renk adını açıkça yaz (ör. düz parlak royal/elektrik mavisi), ürünün gerçek rengini yansıtan fotoğraf ekle ve ekranlara göre renk farkı olabileceği notunu koy.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 7, 8, 11: Mavi renk fotoğraftakinden farklı; soluk/koyu bebek mavisi yerine düz parlak royal/elektrik mavisi geldi.
+  - [Görsel | değiştir] Fotoğrafları ürünün gerçek görünümüyle değiştir; kumaşın düz renk olduğunu, melanj/heather doku içermediğini açıklamaya yaz.
+      sayfa: 'Letter Printed Graphic' | müşteri: Yorum 1, 2, 13: Fotoğraftaki melanj (heather) doku yok; ürün düz renk ve resimdeki gibi değil.
+  - [Beden/Kalıp | değiştir] Ölçü notunun yanına kalıbın dar/küçük geldiği uyarısını ekle: bir beden büyük almanız önerilir.
+      sayfa: 'Size Could Be 0.5-1inch Difference Due To Manual Measurment,Please Check' | müşteri: Yorum 3, 10: Beden küçük/dar geliyor, bir beden küçük.
+  - [Malzeme | değiştir] "It's comfortable to wear" ifadesini kaldır; yerine kumaşın kalın ve sert dokulu olduğunu belirt, kumaş kalınlığı bilgisini ekle.
+      sayfa: "Material :Cotton Blend,It's comfortable to wear." | müşteri: Yorum 9, 12, 14: Kumaş sert ve kalın, yumuşak değil; ucuz basic tişört hissi veriyor.

@@ -8,3 +8,11 @@ run_id,sistem,split,urun,tamamlandi,not,git_commit,kod_degisikligi_var,prompt_ha
 2026-10-30_212510_baseline_faz7-tam-kosu,baseline,all,200,1,faz7 tam kosu,3536efa259,False,afcd0444d25e,160,114,360,10,0.35828445,0.3680685,1657.301
 2026-12-01_125356_multi_agent_olcum-sonnet,multi_agent,dev,5,1,olcum sonnet,a5bf90420c,True,7e81fcc7f726,0,0,15,0,0.1314184,0.1314184,65.176
 2026-12-01_125502_baseline_olcum-sonnet,baseline,dev,5,1,olcum sonnet,a5bf90420c,True,afcd0444d25e,0,0,5,0,0.0573501,0.0573501,26.207
+2026-12-01_130351_multi_agent_ana-sonnet,multi_agent,test_v2,400,1,ana sonnet,267a675fb7,False,7e81fcc7f726,0,0,1200,0,11.6877624,11.6877624,7080.774
+2026-12-01_150207_baseline_ana-sonnet,baseline,test_v2,400,1,ana sonnet,267a675fb7,False,afcd0444d25e,24,1,424,0,5.3037552,5.3037552,3165.688
+2026-12-01_155453_multi_agent_ana-gpt4omini,multi_agent,test_v2,400,1,ana gpt4omini,267a675fb7,False,7e81fcc7f726,218,61,1418,0,0.9107463,0.9107463,5912.318
+2026-12-01_173327_baseline_ana-gpt4omini,baseline,test_v2,400,1,ana gpt4omini,267a675fb7,False,afcd0444d25e,310,224,710,0,0.7280007,0.7280007,4676.76
+2026-12-01_190728_multi_agent_ana-yedek-sonnet,multi_agent,reserve_v2,2,1,ana yedek sonnet,267a675fb7,True,7e81fcc7f726,0,0,6,0,0.1039136,0.1039136,43.808
+2026-12-01_190812_baseline_ana-yedek-sonnet,baseline,reserve_v2,2,1,ana yedek sonnet,267a675fb7,True,afcd0444d25e,0,0,2,0,0.0499254,0.0499254,20.501
+2026-12-01_190833_multi_agent_ana-yedek-gpt4omini,multi_agent,reserve_v2,2,1,ana yedek gpt4omini,267a675fb7,True,7e81fcc7f726,1,1,7,0,0.00498075,0.00498075,42.65
+2026-12-01_190916_baseline_ana-yedek-gpt4omini,baseline,reserve_v2,2,1,ana yedek gpt4omini,267a675fb7,True,afcd0444d25e,0,0,2,0,0.0020157,0.0020157,13.185

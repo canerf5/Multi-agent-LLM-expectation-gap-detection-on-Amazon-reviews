@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp hakkında bilgi yok, müşteriler dar kalıp olarak gördükleri ayakkabının çok geniş geldiğini ve kötü oturduğunu yaşıyor; ayrıca sayfada işçilik kalitesi konusunda bilgi yok ve müşteriler ayakkabıyı kalitesiz buluyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Dar (narrow) kalıp olarak satılan ayakkabı çok geniş geliyor, kalıp garip oturuyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Dar (narrow) kalıp olarak listelense de müşteriler ayakkabıyı geniş buluyor ve oturuşu garip geliyor; sipariş vermeden önce bu duruma dikkat edin.' Ayrıca kalıp genişliğini gösteren bir beden/kalıp tablosu ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 4: Ayakkabı kalitesiz, iyi yapılmamış.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya ayakkabının dikiş, taban yapıştırma ve topuk metal ek parçasının yakın çekim fotoğraflarını ekle, böylece işçilik gerçek haliyle görülsün."
+    }
+  ]
+}

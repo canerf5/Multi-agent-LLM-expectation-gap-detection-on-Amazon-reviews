@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "Perfect for casual occations, sport wear, daily wear, lounge wear, active, exercise, fitness, workout, gym, running, jogging etc."
+    }
+  ],
+  "ana_risk": "Ürün sayfasında bedenlerin uygun olduğu iddiası var, ancak müşteriler bedenlerin küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Perfect for casual occations, sport wear, daily wear, lounge wear, active, exercise, fitness, workout, gym, running, jogging etc.",
+      "musteri_deneyimi": "Yorum 2, 3: Bedenler küçük, 2XL beden büyük gibi geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenlerin küçük olduğu bilgisi eklenmeli; 'Bedenler küçük, bir beden büyük almanız önerilir.'"
+    }
+  ]
+}

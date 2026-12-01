@@ -1,0 +1,13 @@
+ASIN:         B09C5Y1NH8
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Görsel
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 15 | sayfa iddiası: 'Size from 14W-50W. Please refer to the below size chart in descriptions before place an order.'
+  - Görsel: yorum 9, 12, 13 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa 14W-50W beden aralığı ve beden tablosuna bakılmasını söylüyor, ancak müşteriler ürünün sipariş edilen bedenden çok büyük geldiğini yaşıyor; ayrıca fotoğraftaki görünüm konusunda sayfada bilgi yok ve omuz askısı düşüyor, ürün fotoğraftaki gibi durmuyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden bilgisine kalıp uyarısı ekle: kalıp bol geliyor, normal bedeninizden bir veya iki beden küçük almanız önerilir; üst kısmın bol olduğunu belirt.
+      sayfa: 'Size from 14W-50W. Please refer to the below size chart in descriptions before place an order.' | müşteri: Yorum 1, 2, 15: Ürün sipariş edilen bedenden çok büyük geliyor, üst kısım gevşek; normal bedenden 1-2 beden küçük alınması gerektiği belirtiliyor.
+  - [Görsel | ekle] Omuzdan düşen (cold shoulder) tasarımın gerçek duruşunu gösteren yeni müşteri/model fotoğrafları ekle ve askının omuzdan kayabileceği notunu yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 9, 12, 13: Omuz askısı sürekli omuzdan düşüyor, ürün fotoğraftaki gibi durmuyor, kesim kare ve omuz kesimi farklı görünüyor.

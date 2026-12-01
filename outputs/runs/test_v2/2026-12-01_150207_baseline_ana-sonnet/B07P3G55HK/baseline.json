@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        6,
+        7
+      ],
+      "sayfa_iddiasi": "Wide calf Boot Dimensions: shaft Width 8.26 inches, Shaft Circumference 16.53 inches, Shaft height 14.96 inches"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        8
+      ],
+      "sayfa_iddiasi": "Premium leather"
+    }
+  ],
+  "ana_risk": "Sayfa geniş baldır (wide calf) ölçüleri vaat ederken müşteriler bot şaftının baldırda fazla geniş olduğunu, boşluk bıraktığını ve açıldığını, ayrıca derinin sert olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Wide calf Boot Dimensions: shaft Width 8.26 inches, Shaft Circumference 16.53 inches, Shaft height 14.96 inches",
+      "musteri_deneyimi": "Yorum 3, 6, 7: Baldır kısmı çok geniş, bot baldırda açılıyor ve her yanda boşluk kalıyor; yorum 6'ya göre kalıp büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Wide calf ifadesinin yanına uyarı ekle: şaft baldırda geniş duruyor ve kalıp büyük geliyor; ince veya normal baldırlı müşteriler için baldırda boşluk kalabilir. Şaft çevresi ve yüksekliğinin kısa boylu kullanıcılarda nasıl durduğunu belirten bir ölçü rehberi ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Premium leather",
+      "musteri_deneyimi": "Yorum 1, 8: Bot sert ve katı hissediliyor, şaft yürümeyi ve hareketi kısıtlıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Genel 'Premium leather' ifadesinin yanına deri ve şaftın başlangıçta sert olduğunu, alışması için kullanım gerektiğini belirten bir not ekle."
+    }
+  ]
+}

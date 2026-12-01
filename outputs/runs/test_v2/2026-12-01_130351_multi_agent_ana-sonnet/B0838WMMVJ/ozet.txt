@@ -1,0 +1,16 @@
+ASIN:         B0838WMMVJ
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık, Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Dayanıklılık: yorum 2, 7, 10 | sayfa iddiası: 'Machine Wash'
+  - Kalite: yorum 5, 12 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 1, 6, 8, 9 | sayfa iddiası: 'Long Length Which Can Cover Bottom Makes This Tunic Top Is Great To Pair With Leggings'
+ana_risk:     Sayfa tuniğin uzun boyunun kalçayı örttüğünü ve taytla çok yakıştığını vaat ederken müşteriler kalıbın kısa, geniş, üçgen ve hamile giysisi gibi durduğunu, dikişlerin de yıkama veya birkaç kullanımdan sonra söküldüğünü yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'Kalçayı örten uzun boy' ifadesini kaldırıp yerine kalıbın kısa ve geniş olduğunu, kesimin hamile giysisi gibi durabileceğini ve vücuda oturmayan bol bir duruşu olduğunu belirten kalıp uyarısı yaz.
+      sayfa: 'Long Length Which Can Cover Bottom Makes This Tunic Top Is Great To Pair With Leggings' | müşteri: Yorum 1, 6, 8, 9: Kalıp kısa, geniş ve üçgen gibi duruyor; kesim hamile giysisi gibi, vücuda oturmuyor.
+  - [Dayanıklılık | değiştir] 'Machine Wash' ifadesini, dikişlerin yıkama veya birkaç kullanım sonrası sökülebildiğini belirten bir bakım uyarısıyla (hassas yıkama notu) değiştir.
+      sayfa: 'Machine Wash' | müşteri: Yorum 2, 7, 10: Dikişler yıkama veya birkaç kullanımdan sonra söküldü/yırtıldı.
+  - [Kalite | ekle] Ürün açıklamasına dikiş yapısı bilgisini ve ilk giyişte dikişlerin açılabildiğine dair 'ilk kullanımda dikişleri kontrol edin' notunu ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 5, 12: Dikişler ilk giyişte veya giyer giymez söküldü/yırtıldı.

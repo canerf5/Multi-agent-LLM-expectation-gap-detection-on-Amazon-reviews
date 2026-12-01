@@ -1,0 +1,29 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Ethylene Vinyl Acetate sole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "easy to slip-on and feel great on the foot thanks to the smooth textile linings",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "ideal for barefoot wear",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "Durable EVA outsole",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "fully removable Ortholite footbed and cushion soft padding to make each step A breeze",
+      "iddia_turu": "genel"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+ASIN:         B0BL6W8FPV
+gap_var:      Evet
+gap_tipleri:  Kalite, Dayanıklılık, Beden/Kalıp, Eksik Bilgi
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 2, 7, 9, 11, 13 | sayfa iddiası: '5 heating pads will warm you up to 60-65℃/149℉ across core body areas (left waist, right waist, left flank, right flank, and mid-back)'
+  - Dayanıklılık: yorum 4, 8 | sayfa iddiası: 'bilgi yok'
+  - Beden/Kalıp: yorum 3, 10 | sayfa iddiası: 'Rrtizan heating jacket with elastic band design, it will fit you better and more comfortable to wear.'
+  - Eksik Bilgi: yorum 6, 15 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa 5 ısıtma pedinin çekirdek vücut bölgelerini 60-65℃'ye kadar ısıtacağını vaat ederken müşteriler ürünün hiç ısınmadığını veya çalışmadığını ve defolu geldiğini yaşıyor.
+öneriler:
+  - [Kalite | değiştir] Kesin ısınma vaadini yumuşat; ısınmanın uyumlu bir powerbank'e bağlı olduğunu ve ürünün ısınmaması halinde ilk kullanımda test edip hemen iade/değişim talep edilmesi gerektiğini belirt.
+      sayfa: '5 heating pads will warm you up to 60-65℃/149℉ across core body areas (left waist, right waist, left flank, right flank, and mid-back)' | müşteri: Yorum 2, 7, 9, 11, 13: Ürün hiç ısınmıyor veya çalışmıyor, defolu geliyor
+  - [Dayanıklılık | ekle] Sayfaya USB bağlantısının gevşeyip ısıtmanın kesilebildiği ve kısa süre çalıştıktan sonra kapanabildiği uyarısını ekle; bağlantının sıkı takılması gerektiğini yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 4, 8: Isıtma kısa süre çalıştıktan sonra kapanıyor, USB bağlantısı gevşeyip kesiliyor
+  - [Beden/Kalıp | değiştir] Genel rahat oturma ifadesini kaldırıp yerine 'kalıp dar; bir beden büyük almanız önerilir' notunu yaz.
+      sayfa: 'Rrtizan heating jacket with elastic band design, it will fit you better and more comfortable to wear.' | müşteri: Yorum 3, 10: Beden küçük/dar geliyor, bir beden büyük alınmalı
+  - [Eksik Bilgi | ekle] Ürün başlığına ve açıklamasına 'Powerbank/pil pakete dahil değildir, ayrıca satın alınmalıdır' ifadesini ekle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 6, 15: Powerbank/pil ürünle gelmiyor, sayfada net belirtilmemiş; satın alınması gereken pil üründen pahalı

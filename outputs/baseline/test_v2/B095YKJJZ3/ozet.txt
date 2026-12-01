@@ -1,0 +1,10 @@
+ASIN:         B095YKJJZ3
+gap_var:      Evet
+gap_tipleri:  Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 1, 2, 3 | sayfa iddiası: 'High-stitch density, so it lasts longer,suitable for all kinds of everyday life.'
+ana_risk:     Sayfa, ürünün uzun ömürlü olduğu iddiasında bulunuyor; ancak müşteriler, fermuarın kalitesiz olduğunu ve kısa sürede bozulduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Fermuarın kalitesi hakkında daha net bilgi ver; 'Fermuar kalitesi standarttır, dikkatli kullanım önerilir.' gibi bir not ekle.
+      sayfa: 'High-stitch density, so it lasts longer,suitable for all kinds of everyday life.' | müşteri: Yorum 1, 2, 3: Fermuar kalitesiz, kısa sürede bozuluyor.

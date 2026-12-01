@@ -1,0 +1,12 @@
+ASIN:         B00NTXL2HK
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'Classic pea coat, regular fit'
+ana_risk:     Sayfa "Classic pea coat, regular fit" diyerek normal kalıp vaat ederken müşteriler, birkaç beden büyük sipariş etseler bile ceketin çok küçük geldiğini ve giyilemediğini bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Regular fit" ifadesini kaldırıp yerine "Kalıp çok dar; normal bedeninizden en az iki beden büyük sipariş edin" uyarısını yaz ve bedenlerin gerçek ölçülerini gösteren bir beden tablosu ekle.
+      sayfa: 'Classic pea coat, regular fit' | müşteri: Yorum 1, 2, 3: Ceket çok küçük geliyor; iki beden büyük alınmasına rağmen omuzlara sığmadı, 5XL giyilemedi, 3X'in bile yakınında değil.
+  - [Beden/Kalıp | değiştir] Beden uyarısını güncelleyerek "1-2 beden küçük" ifadesinin yetersiz kalabileceğini belirt ve özellikle 3XL-5XL için omuz genişliği ve göğüs ölçülerini beden tablosunda ver.
+      sayfa: 'SIZE NOTICE: Asian sizes are 1-2 sizes smaller than EU or US. Please refer to the detailed size chart on the left' | müşteri: Yorum 1, 2, 3: Müşteriler beden uyarısına rağmen ceketi hâlâ çok küçük buluyor; Yorum 1'de iki beden büyük alınmasına rağmen omuzlar sığmadı.

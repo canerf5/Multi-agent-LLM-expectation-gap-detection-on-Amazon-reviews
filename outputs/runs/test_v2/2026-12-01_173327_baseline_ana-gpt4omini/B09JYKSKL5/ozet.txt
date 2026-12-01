@@ -1,0 +1,16 @@
+ASIN:         B09JYKSKL5
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5, 7, 8, 10, 11, 12, 15 | sayfa iddiası: 'Slimming Tummy Control Tankini Top: Sexy halter v neck tankini swimsuits, Ruched high waisted tankini, Push up tankini tops with molded cups'
+  - Malzeme: yorum 9, 13, 14 | sayfa iddiası: 'Material: Polyester and spandex, Full lined, Soft and stretchy'
+  - Kalite: yorum 2, 3, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Beden ve kalıp iddiası var, ancak birçok müşteri uygun oturuş ve destek bulamadığını belirtiyor; ayrıca kalite sorunları da yaşanıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Ürün açıklamasında beden uyumu ve destek hakkında daha net bilgi ver.
+      sayfa: 'Slimming Tummy Control Tankini Top: Sexy halter v neck tankini swimsuits, Ruched high waisted tankini, Push up tankini tops with molded cups' | müşteri: Yorum 1, 5, 7, 10, 15: Üst kısımda destek yok ve beden uyumsuzluğu var.
+  - [Malzeme | değiştir] Malzeme kalitesi hakkında daha fazla bilgi ekle; su geçirdiği veya ağır olduğu belirtilmeli.
+      sayfa: 'Material: Polyester and spandex, Full lined, Soft and stretchy' | müşteri: Yorum 9, 13, 14: Malzeme ince ve ağır, kalitesiz görünüyor.
+  - [Kalite | ekle] Ürün kalitesi ve dikiş detayları hakkında bilgi ekleyin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3, 5: Dikiş kalitesi kötü, ürün hasarlı geldi.

@@ -1,0 +1,57 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Renk",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Renk",
+      "yorum_numaralari": [
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        5
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalıbı ve uyumu hakkında bilgi vermiyor; müşteriler büyük ve kötü oturan ayakkabılar aldıklarını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Ayakkabının kalıbı büyük, doğru bedeni bulmak zor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'kalıp büyük; bir beden küçük almanız önerilir' notu ekleyin."
+    },
+    {
+      "tip": "Renk",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4: Renk, beklenenden çok daha koyu ve farklı.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'renk tonları değişiklik gösterebilir; lütfen dikkat edin' uyarısı ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 5: Derinin kokusu rahatsız edici.",
+      "islem": "ekle",
+      "duzeltme": "Ürün sayfasına 'deri kokusu olabilir; havalandırarak kullanmanız önerilir' notu ekleyin."
+    }
+  ]
+}

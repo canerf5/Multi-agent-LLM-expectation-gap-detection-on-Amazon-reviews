@@ -1,0 +1,66 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş şeffaf, içini gösteriyor; ince ve ucuz/ince kumaş",
+      "yorum_numaralari": [
+        1,
+        10,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Kalıp küçük geliyor, bir beden büyük alınmalı",
+      "yorum_numaralari": [
+        2,
+        4,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok bol/gevşek kalıp, belden ve kalçadan düşüyor, bacaklarda bol",
+      "yorum_numaralari": [
+        3,
+        5,
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Aynı beden farklı siparişlerde tutarsız beden ölçüleri",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkamalardan sonra bel bandı söküldü, birkaç ay yıkamada delik oluştu",
+      "yorum_numaralari": [
+        5,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Tatilden dönünce iade/değişim süresi geçmiş, ücretsiz kargo olmaması",
+      "yorum_numaralari": [
+        5,
+        10
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

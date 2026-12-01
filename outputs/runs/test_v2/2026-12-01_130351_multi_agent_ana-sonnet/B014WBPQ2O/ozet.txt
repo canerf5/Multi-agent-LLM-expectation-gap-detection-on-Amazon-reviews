@@ -1,0 +1,16 @@
+ASIN:         B014WBPQ2O
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme, Renk
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 2, 6, 8, 9 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 4, 7 | sayfa iddiası: '6.8 oz., 100% Peruvian Pima cotton'
+  - Renk: yorum 1, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa "6.8 oz., 100% Peruvian Pima cotton" diyerek Pima pamuk vaat ediyor, ancak müşteriler kumaşı Pima gibi yumuşak bulmuyor; ayrıca kalıp ve renk konusunda sayfada bilgi yok ve ürün 1-2 beden büyük geliyor, kırmızı renk farklı çıkıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Beden tablosunun yanına kalıp uyarısı ekle: "Kalıp büyük; normal bedeninizden bir beden küçük sipariş etmeniz önerilir."
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 6, 8, 9: Ürün belirtilen bedenden 1-2 numara büyük geliyor (L yerine XL/2XL, S yerine M).
+  - [Malzeme | değiştir] Pima iddiasını kumaşın gerçek dokusunu ve yumuşaklık seviyesini açıklayan ifadeyle değiştir; kumaşın beklenen yumuşaklıkta olmayabileceğini ve kumaş içeriğini netleştir.
+      sayfa: '6.8 oz., 100% Peruvian Pima cotton' | müşteri: Yorum 4, 7: Kumaş Pima pamuk gibi hissettirmiyor, yeterince yumuşak değil.
+  - [Renk | ekle] Kırmızı rengin gerçek tonunu gösteren doğal ışıkta fotoğraf ekle ve renk tonunun ekranda farklı görünebileceği ile boyamada hafif ton farkı olabileceği notunu yaz.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 5: Kırmızı renk beklenenden farklı geliyor; boya rengi eşit değil.

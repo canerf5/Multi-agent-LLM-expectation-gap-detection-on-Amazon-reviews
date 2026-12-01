@@ -1,0 +1,13 @@
+ASIN:         B07ZJTW1Q8
+gap_var:      Evet
+gap_tipleri:  Kalite, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Kalite: yorum 3, 7 | sayfa iddiası: 'SHELL : 100% POLYAMIDE LINING : 100% POLYESTER'
+  - Beden/Kalıp: yorum 4, 5 | sayfa iddiası: 'MEASUREMENTS (Inches) AAWCJL0054 S - Chest : 38 / Shoulder : 16 / Sleeve : 24 / Length : 32 M - Chest : 40 / Shoulder : 17 / Sleeve : 24.5 / Length : 32.5 L - Chest : 42 / Shoulder : 18 / Sleeve : 25 / Length : 33 XL - Chest : 44 / Shoulder : 18.5 / Sleeve : 25.5 / Length : 33.5 2XL - Chest : 46 / Shoulder : 19 / Sleeve : 26 / Length : 34'
+ana_risk:     Ürün sayfasında malzeme kalitesi ile ilgili somut bir iddia var, ancak müşteriler dikişlerin çarpık olduğunu ve kalitesiz olduğunu belirtiyor.
+öneriler:
+  - [Kalite | değiştir] Malzeme kalitesini vurgulayan ifadeyi gözden geçirerek, dikiş kalitesinin kontrol edildiğine dair bilgi ekleyin.
+      sayfa: 'SHELL : 100% POLYAMIDE LINING : 100% POLYESTER' | müşteri: Yorum 3, 7: Dikişler çarpık ve kalitesiz, bir düğme koptu.
+  - [Beden/Kalıp | değiştir] Beden ölçülerinin yanı sıra, 'Bir beden büyük almanız önerilir' ifadesini ekleyin.
+      sayfa: 'MEASUREMENTS (Inches) AAWCJL0054 S - Chest : 38 / Shoulder : 16 / Sleeve : 24 / Length : 32 M - Chest : 40 / Shoulder : 17 / Sleeve : 24.5 / Length : 32.5 L - Chest : 42 / Shoulder : 18 / Sleeve : 25 / Length : 33 XL - Chest : 44 / Shoulder : 18.5 / Sleeve : 25.5 / Length : 33.5 2XL - Chest : 46 / Shoulder : 19 / Sleeve : 26 / Length : 34' | müşteri: Yorum 4, 5: Ürün çok küçük ve kısa geldi.

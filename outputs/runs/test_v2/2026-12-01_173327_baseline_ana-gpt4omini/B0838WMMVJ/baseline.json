@@ -1,0 +1,62 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        11
+      ],
+      "sayfa_iddiasi": "This Ruffled Top Is US Standard Size, It's A Loose Fit And Flowy Camisole, Please Choose Your Normal Size Refer The Size Chart In Picture Or Description. No Need To Order Size Up!!!"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        7,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün standart bedende ve bol kesim olduğunu belirtirken, müşteriler bu ürünün kısa ve geniş olduğunu, ayrıca büyük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "This Ruffled Top Is US Standard Size, It's A Loose Fit And Flowy Camisole, Please Choose Your Normal Size Refer The Size Chart In Picture Or Description. No Need To Order Size Up!!!",
+      "musteri_deneyimi": "Yorum 1, 6, 11: Ürün kısa ve geniş, büyük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kalıp ve beden bilgisi ile ilgili daha net bilgi ver; 'Kısa ve geniş kesimdir, normal bedeninizi almanız önerilir.' ekleyin."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 5, 10: Dikiş kalitesi düşük, ürün çabuk yıpranıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün kalitesi hakkında daha net bilgi ver; 'Dikiş kalitesi standartların altındadır, dikkatli kullanılmalıdır.' ekleyin."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 7, 10: Ürün yıkama sonrası hemen yırtılıyor.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün dayanıklılığı hakkında daha net bilgi ver; 'Ürün yıkama sonrası dikkatli kullanılmalıdır.' ekleyin."
+    }
+  ]
+}

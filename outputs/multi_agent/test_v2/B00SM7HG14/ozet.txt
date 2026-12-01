@@ -1,0 +1,10 @@
+ASIN:         B00SM7HG14
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 3 | sayfa iddiası: 'Relaxed fit'
+ana_risk:     Sayfada 'Relaxed fit' iddiası var, ancak müşteriler bedenin çok büyük geldiğini belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden kalıbının daha dar olduğunu belirtin.
+      sayfa: 'Relaxed fit' | müşteri: Yorum 1, 3: Beden çok büyük geldi.

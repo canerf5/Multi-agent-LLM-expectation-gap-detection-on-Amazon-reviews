@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        1,
+        3,
+        6
+      ],
+      "sayfa_iddiasi": "Wide bell leg, sweetheart neckline, side-zipper closure"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        5,
+        8,
+        9
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa \"Wide bell leg, sweetheart neckline, side-zipper closure\" diyerek fotoğraftaki görünümü vaat ediyor, ancak müşteriler ürünün fotoğrafa benzemediğini, yaka çizgisinin ve bacak yırtmacının farklı olduğunu söylüyor; ayrıca sayfada kumaş hakkında bilgi yok ve müşteriler kumaşı ince, astarsız ve ucuz buluyor.",
+  "oneriler": [
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Wide bell leg, sweetheart neckline, side-zipper closure",
+      "musteri_deneyimi": "Yorum 1, 3, 6: Ürün fotoğrafa benzemiyor; yaka kalp yaka yerine daha kare, bacak açıklığı/yırtmaç fotoğraftaki gibi belirgin değil.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün gerçek halini gösteren fotoğraflar koy (yaka çizgisi ve bacak yırtmacı yakın çekim). \"Wide bell leg, sweetheart neckline\" ifadesini gerçek görünüme göre düzelt; yırtmacın ve bacak açıklığının gerçekte nasıl göründüğünü ve yakanın daha kare olabileceğini belirt."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 5, 8, 9: Kumaş ince, astarsız ve içini gösteriyor; kalitesiz ve ucuz görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Kumaş türü/içeriği ve kalınlığı bilgisini ekle; ürünün ince olduğunu ve astarsız olduğu için iç göstermeye yatkın olabileceğini sayfada belirt."
+    }
+  ]
+}

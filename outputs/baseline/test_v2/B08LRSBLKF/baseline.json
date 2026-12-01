@@ -1,0 +1,41 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Eksik Bilgi"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "yorum_numaralari": [
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa, beden kalıbı hakkında bilgi vermiyor; müşteriler kalıbın küçük olduğunu ve soğuk havada yeterince sıcak tutmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3: Kalıp küçük; bir beden büyük alınması öneriliyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalıp küçük; bir beden büyük almanız önerilir."
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Soğuk havada yeterince sıcak tutmuyor.",
+      "islem": "ekle",
+      "duzeltme": "Soğuk havalarda yeterince sıcak tutmadığına dair bilgi ekleyin."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+ASIN:         B09LGQCZBQ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Malzeme
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4, 5 | sayfa iddiası: 'bilgi yok'
+  - Malzeme: yorum 3, 5 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, ürünün kalıbı ve malzeme özellikleri hakkında bilgi vermiyor; müşteriler ise ayakkabıların büyük, sert ve esnek olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp hakkında bilgi ekleyin; 'Ayakkabılar büyük kalıp; bir beden küçük almanız önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 4, 5: Ayakkabılar büyük ve rahatsız; kalıp sorunları var.
+  - [Malzeme | ekle] Malzeme hakkında bilgi ekleyin; 'Sert taban yapısı nedeniyle esneklik sunmaz.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 3, 5: Ayakkabılar sert ve esnek değil; malzeme kalitesi düşük.

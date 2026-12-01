@@ -1,0 +1,16 @@
+ASIN:         B07GDVYXH6
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp, Kalite
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: '92% Polyester Brushed, 8% Spandex'
+  - Beden/Kalıp: yorum 6, 7, 10 | sayfa iddiası: 'PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart'
+  - Kalite: yorum 2, 3, 8 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa, %92 polyester malzeme iddiasında bulunuyor ancak müşteriler pamuk geldiğini ve yan kısımların sert olduğunu belirtiyor; ayrıca bedenlerin küçük geldiği ve kalitenin düşük olduğu şikayetleri var.
+öneriler:
+  - [Malzeme | değiştir] Ürün açıklamasında kullanılan malzeme bilgisi net bir şekilde belirtilmeli; '92% Polyester Brushed, 8% Spandex' olarak güncellenmeli.
+      sayfa: '92% Polyester Brushed, 8% Spandex' | müşteri: Yorum 1: Ürün açıklamasında pamuk yazmasına rağmen polyester geldi. Yorum 4, 10: Yan kısımlar sert ve kaşındırıyor.
+  - [Beden/Kalıp | değiştir] Beden kalıbı hakkında daha net bilgi verilmeli; 'Bedenler küçük geliyor, bir beden büyük almanız önerilir.' şeklinde güncellenmeli.
+      sayfa: 'PERFECT FIT SIZES SMALL TO 2XL : True to USA Size Chart' | müşteri: Yorum 6: En büyük beden bile çok sıkı. Yorum 7, 10: Bedenler küçük geliyor, bazıları tam oturuyor bazıları küçük.
+  - [Kalite | ekle] Kalite ile ilgili bilgi eklenmeli; 'Ürünlerin kalitesi düşük, dikkatli kullanılmalı.' şeklinde bilgi eklenmeli.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2: Ucuz yapım, rahatsız. Yorum 3, 8: 6 ay sonra tamamen parçalandı.

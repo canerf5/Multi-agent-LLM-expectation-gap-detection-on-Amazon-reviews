@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        10,
+        15
+      ],
+      "sayfa_iddiasi": "These slippers hug your feet entirely so they won't fly off when walking, especially on stairs."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        5,
+        6,
+        7,
+        9,
+        12
+      ],
+      "sayfa_iddiasi": "Midsole padded with high-density memory foam and two support foams for extra cushioning"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        8,
+        11
+      ],
+      "sayfa_iddiasi": "no need to ever worry about damaging or creasing the material"
+    }
+  ],
+  "ana_risk": "Sayfa terliklerin ayağı tamamen sardığını ve yüksek yoğunluklu hafıza köpüğü ile destek köpükleri sunduğunu vaat ederken müşteriler terliklerin bol olduğunu, ayakta kalmadığını ve tabanda ayak desteği bulunmadığını yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "These slippers hug your feet entirely so they won't fly off when walking, especially on stairs.",
+      "musteri_deneyimi": "Yorum 1, 10, 15: Terlik büyük ve geniş geliyor, ayakta durmuyor, bol ve kaygan.",
+      "islem": "değiştir",
+      "duzeltme": "'Ayağı tamamen sarar, merdivende bile çıkmaz' ifadesini kaldırıp yerine 'kalıp bol ve geniş olabilir, ayağa tam oturmayabilir' uyarısını yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Midsole padded with high-density memory foam and two support foams for extra cushioning",
+      "musteri_deneyimi": "Yorum 5, 6, 7, 9, 12: Tabanda ve tabanlıkta ayak desteği yok, arch/ball support yetersiz, reklamı yapılan destek bulunmuyor.",
+      "islem": "değiştir",
+      "duzeltme": "Köpük katmanlarının destek sağladığı vurgusunu yumuşat; tabanın düz olduğunu, belirgin ayak kemeri veya ayak ön kısmı desteği sunmadığını sayfada belirt."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "no need to ever worry about damaging or creasing the material",
+      "musteri_deneyimi": "Yorum 3, 8, 11: Terlik kısa sürede esniyor ve genişliyor, hafıza köpüğü şeklini koruyamıyor, destek kayboluyor.",
+      "islem": "kaldır",
+      "duzeltme": "'Malzemenin zarar görmesi veya buruşması konusunda endişelenmeye gerek yok' ifadesini sayfadan sil; yerine 'kısa süre kullanımdan sonra terlik esneyip genişleyebilir' uyarısını ekle."
+    }
+  ]
+}

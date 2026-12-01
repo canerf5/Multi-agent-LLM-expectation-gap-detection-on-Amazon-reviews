@@ -1,0 +1,44 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "RUNS SMALL, SIZE UP!!",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Canvas",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Soft Terry cloth lining inside and Textile upper with elasticisized collar",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Flexible TPR injected outsole with molded arch detail.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "This versatile sneaker is a breeze to slip on with your favorite skinny jeans, leggings, or cutoff shorts.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Pair with a white tee and a lightweight bomber jacket and you instantly have a look that is effortlessly cool",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "A flexible, lightweight vulcanized sneaker construction.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "Very Comfortable slip on shoes with Memory foam Gel insoles and Slip On Style for easy on / off.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

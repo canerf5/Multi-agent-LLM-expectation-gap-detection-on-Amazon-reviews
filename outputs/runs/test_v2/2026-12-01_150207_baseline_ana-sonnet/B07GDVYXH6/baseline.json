@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        6,
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "True to USA Size Chart"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4,
+        10
+      ],
+      "sayfa_iddiasi": "Flexible Fabric No Rub"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfa 'True to USA Size Chart' ve 'Flexible Fabric No Rub' diyor, ancak müşteriler ürünün küçük ve sıkı geldiğini, yan kısımların sert, kaşındırıcı ve esnemez olduğunu, ayrıca dikişlerin aylar içinde söküldüğünü bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "True to USA Size Chart",
+      "musteri_deneyimi": "Yorum 6, 7, 9: En büyük beden bile sıkıyor, sipariş edilen large küçük geldi, alışılmış beden küçük kaldı.",
+      "islem": "değiştir",
+      "duzeltme": "'True to USA Size Chart' ifadesini kaldırıp 'Kalıp dar; bir beden büyük almanız önerilir' notu ekle ve beden tablosunu görünür yap."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Flexible Fabric No Rub",
+      "musteri_deneyimi": "Yorum 1, 4, 10: Yan kenarlardaki elastik sert, kaşındırıcı ve esnemiyor; kumaş yumuşak değil.",
+      "islem": "değiştir",
+      "duzeltme": "'Flexible Fabric No Rub' ifadesini düzelt; yan bant/elastik kısmının ön kumaşa göre daha az esnek olabileceğini belirt ve yan bantların malzemesini ve esnekliğini açıkça yaz."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 8: Dikişler söküldü, elastik gevşedi, ürünler ilk giyimde veya birkaç ay içinde dağıldı.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya dikiş ve elastik dayanımı ile yıkama/bakım uyarısı ekle; dikişlerin ve elastiğin zamanla gevşeyebileceğini belirten bakım notu yaz."
+    }
+  ]
+}

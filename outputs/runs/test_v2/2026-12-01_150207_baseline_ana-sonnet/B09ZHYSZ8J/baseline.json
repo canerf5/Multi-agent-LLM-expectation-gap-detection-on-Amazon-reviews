@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "High-quality and quick-drying fabrics, which are softer and more comfortable than normal fabrics, sewing well with four threads flatlock stitch."
+    }
+  ],
+  "ana_risk": "Sayfa \"High-quality and quick-drying fabrics, which are softer and more comfortable than normal fabrics, sewing well with four threads flatlock stitch.\" diyerek genel bir kalite vaadi veriyor, ancak müşterilerin fermuarı birkaç kullanım ya da bir ay içinde bozuluyor.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "High-quality and quick-drying fabrics, which are softer and more comfortable than normal fabrics, sewing well with four threads flatlock stitch.",
+      "musteri_deneyimi": "Yorum 2, 4: Fermuar 2 kullanımda ya da yaklaşık 4 kullanımla bir ay içinde bozuldu; yorum 4'te kumaş da çekmeye başladı.",
+      "islem": "değiştir",
+      "duzeltme": "Genel \"High-quality\" ifadesini kaldır; yerine fermuarın dayanıklılığına dair gerçekçi bir not ekle (fermuar malzemesi/tipi belirtilsin, fermuarı yavaş ve dikkatli kullanma uyarısı yazılsın) ve kumaş çekmesine karşı bakım talimatı ekle."
+    }
+  ]
+}

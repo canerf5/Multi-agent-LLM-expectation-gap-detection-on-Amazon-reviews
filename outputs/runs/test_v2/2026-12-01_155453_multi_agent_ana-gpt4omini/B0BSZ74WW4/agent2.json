@@ -1,0 +1,51 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çok küçük ve dar geliyor.",
+      "yorum_numaralari": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "İç kısımda sert plastik var, ayağı rahatsız ediyor.",
+      "yorum_numaralari": [
+        6,
+        11,
+        12,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Dikişler ve tasarım kalitesi kötü.",
+      "yorum_numaralari": [
+        7,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Eksik Bilgi",
+      "ozet": "Açıklamada yeterli bilgi yok.",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

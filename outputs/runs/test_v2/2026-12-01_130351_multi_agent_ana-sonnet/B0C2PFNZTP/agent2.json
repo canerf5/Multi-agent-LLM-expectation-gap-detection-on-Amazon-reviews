@@ -1,0 +1,119 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş çok ince, flimsy, şeffaf, pijama gibi ve şekilsiz",
+      "yorum_numaralari": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        9,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ceplerin dikişle kapalı gelmesi (ilk günden işçilik hatası)",
+      "yorum_numaralari": [
+        3,
+        9,
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Üst/ceket kısa, belden kısa kalıyor, kalçayı örtmüyor",
+      "yorum_numaralari": [
+        3,
+        5,
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş tüy/havlı döküyor, evin her yerine siyah tüyler yayılıyor",
+      "yorum_numaralari": [
+        5,
+        6,
+        10,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Bir kez giyimde dikişler söküldü/yırtıldı",
+      "yorum_numaralari": [
+        9,
+        13
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkamadan sonra renk solması/pembe ile siyahın birbirine geçmesi",
+      "yorum_numaralari": [
+        10,
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Genel kalitesiz, ucuz görünümlü, kötü işçilik, yıpranmış/hasarlı kumaş",
+      "yorum_numaralari": [
+        1,
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Velur kumaş beklenen klasik velur değil, şekilsiz",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Yıkamadan sonra kumaş bozuldu, statik yapıyor, şeklini kaybetti",
+      "yorum_numaralari": [
+        6
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Renkler yakışmadı, beğenilmedi",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "kişisel zevk"
+    },
+    {
+      "tip": null,
+      "ozet": "İki parçalı üründe sadece üst geldi, pantolon eksik",
+      "yorum_numaralari": [
+        14
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
+    }
+  ]
+}

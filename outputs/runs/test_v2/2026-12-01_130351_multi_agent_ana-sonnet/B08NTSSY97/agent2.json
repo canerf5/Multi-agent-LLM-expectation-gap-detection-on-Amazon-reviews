@@ -1,0 +1,101 @@
+{
+  "sikayet_gruplari": [
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Beden büyük geliyor, askılar ayarlansa bile bol; sırt ve yanlarda boşluk oluşuyor, askı/gövde sarkıyor",
+      "yorum_numaralari": [
+        1,
+        5,
+        11
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Bacak kesimi çok yüksek, arka kısım yeterince kapatmıyor",
+      "yorum_numaralari": [
+        2,
+        8
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Gövde/bel uzunluğu kısa geliyor",
+      "yorum_numaralari": [
+        12
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Göğüs kısmında oturmuyor; göğüs dışarı taşıyor ve arka kısmı kapatmak için sürekli çekiştirmek gerekiyor, rahatsız ve pratik değil",
+      "yorum_numaralari": [
+        7
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Dayanıklılık",
+      "ozet": "Birkaç gün içinde dağılıyor",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Görsel",
+      "ozet": "Ürün fotoğraftakinden farklı: parlaklık yok, toka altın yerine sarı plastik görünüyor; fotoğrafta göründüğünden daha kapalı",
+      "yorum_numaralari": [
+        4,
+        6,
+        10
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş ucuz; dolgu dışarıdan belli oluyor, dolgu çıkarılınca göğüs uçları görünüyor",
+      "yorum_numaralari": [
+        10,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Göğüs bölgesinde garip dikiş/iç destek hattı dışarıdan görünüyor, dikişler kötü yapılmış",
+      "yorum_numaralari": [
+        13,
+        14
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "İki katman arasına kum doluyor ve çıkarılamıyor",
+      "yorum_numaralari": [
+        15
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Beden/Kalıp",
+      "ozet": "Çuval gibi oturuyor",
+      "yorum_numaralari": [
+        9
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    }
+  ]
+}

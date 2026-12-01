@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden kalıbı hakkında bilgi yok, ancak müşteriler beden açıklamasının yanlış olduğunu ve ürünün büyük veya küçük geldiğini belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1: Beden açıklaması yanlış, çok büyük geldi. Yorum 2: Biraz küçük geldi.",
+      "islem": "ekle",
+      "duzeltme": "Ürün bedenleri hakkında net bilgi ekleyin; 'Bedenler standart kalıplara göre tasarlanmıştır, beden seçiminizi yaparken dikkat ediniz.' ifadesini ekleyin."
+    }
+  ]
+}

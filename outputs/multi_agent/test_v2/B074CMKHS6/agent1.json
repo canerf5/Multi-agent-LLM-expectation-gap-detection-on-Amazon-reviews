@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "50/50 cotton/polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Cotton-Poly blend pullover hooded sweatshirt",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "designed and decorated in the USA with high quality inks and fabrics so your item will last wash after wash",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Please order one size up on Youth Size Hoodies",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Sizes up to 5XL and down to youth small are available in most designs we sell",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Double-lined hood with matching drawstring",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "1x1 athletic rib knit cuffs and waistband with Lycra",
+      "iddia_turu": "somut"
+    }
+  ]
+}

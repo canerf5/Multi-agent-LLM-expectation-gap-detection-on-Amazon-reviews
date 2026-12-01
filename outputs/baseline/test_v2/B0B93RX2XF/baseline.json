@@ -1,0 +1,63 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "Slim fit but not too tight."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        10
+      ],
+      "sayfa_iddiasi": "breathable, fast wicking and quick dry"
+    }
+  ],
+  "ana_risk": "Sayfa, 'Slim fit but not too tight' iddiasında bulunuyor; ancak birçok müşteri bedenin küçük olduğunu ve sıkı oturduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Slim fit but not too tight.",
+      "musteri_deneyimi": "Yorum 1, 3, 5, 6, 7, 9: Beden küçük ve dar geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Bedenin küçük ve dar oturduğu bilgisi eklenmeli."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 11: Ürün kalitesiz, dikişleri hatalı.",
+      "islem": "ekle",
+      "duzeltme": "Ürünün dikiş kalitesi hakkında bilgi eklenmeli."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "breathable, fast wicking and quick dry",
+      "musteri_deneyimi": "Yorum 2, 10: Kumaş kalın ve ağır.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaşın kalın olduğu bilgisi eklenmeli."
+    }
+  ]
+}

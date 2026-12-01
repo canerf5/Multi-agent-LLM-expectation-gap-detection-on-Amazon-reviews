@@ -1,0 +1,46 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "sayfa_iddiasi": "Regular inseam length is 32\" / Short inseam length is 29\". Model is 5'9\" wearing size 4."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Our pants with classic high quality super stretch twill blend fabric that resists stains fading & wrinkles, soft handle, anti-crease and very easy to take care."
+    }
+  ],
+  "ana_risk": "Sayfa kısa paça (29\") seçeneği ve 5'9\" boyundaki modelle ölçü vaat ederken, kısa boylu müşteriler (kısa seçeneği sipariş edenler dahil) pantolonların çok uzun geldiğini ve kumaşın ağır ya da şeffaf olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Regular inseam length is 32\" / Short inseam length is 29\". Model is 5'9\" wearing size 4.",
+      "musteri_deneyimi": "Yorum 3, 5, 6, 7, 9: Kısa boy seçeneği dahil pantolonlar çok uzun geliyor; 5'2\" boyundaki müşteri en az 6 inç uzun buldu, 5'4\" boyundaki müşteri de çok uzun buldu.",
+      "islem": "değiştir",
+      "duzeltme": "Boy bilgisini şu uyarıyla güncelle: 5'4\" ve altı boy için kısa seçenek bile uzun gelebilir, paçanın kısaltılması gerekebilir. Modelin giydiği paça uzunluğunu (regular mı short mu) de açıkça yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Our pants with classic high quality super stretch twill blend fabric that resists stains fading & wrinkles, soft handle, anti-crease and very easy to take care.",
+      "musteri_deneyimi": "Yorum 2, 4: Kumaş çok ağır ve rahatsız edici bulundu; beyaz renk şeffaf, içi gösteriyor.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş açıklamasına kumaşın ağır/kalın bir dokuya sahip olduğunu ekle; açık renkli (beyaz) modelin ince ışık altında şeffaf kalabileceği uyarısını ekle."
+    }
+  ]
+}

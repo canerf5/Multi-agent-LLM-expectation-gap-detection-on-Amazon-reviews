@@ -1,0 +1,10 @@
+ASIN:         B01CF4A8GY
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3, 4, 6, 7 | sayfa iddiası: 'S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10 - Model is wearing size S/M.'
+ana_risk:     Sayfa S/M için 0-4, M/L için 6-10 beden aralığını vaat ediyor, ancak müşteriler ürünün küçük ve dar geldiğini, büyük beden alınsa bile olmadığını bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] Beden aralığı ifadesini kaldırıp yerine kalıp uyarısı yaz: 'Kalıp dar ve küçük geliyor; birçok müşteri ürünü beklediğinden küçük buldu, büyük beden seçse bile bazı müşterilere olmadı.' Beden tablosuna gerçek ürün ölçülerini ekle.
+      sayfa: 'S/M Fits Sizes 0 - 4 | M/L Fits Sizes 6 - 10 - Model is wearing size S/M.' | müşteri: Yorum 1, 2, 3, 4, 6, 7: Beden küçük geliyor, kalıp dar; büyük beden alınsa bile olmuyor.

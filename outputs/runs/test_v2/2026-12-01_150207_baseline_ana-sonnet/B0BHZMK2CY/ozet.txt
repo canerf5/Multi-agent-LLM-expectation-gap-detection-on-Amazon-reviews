@@ -1,0 +1,13 @@
+ASIN:         B0BHZMK2CY
+gap_var:      Evet
+gap_tipleri:  Malzeme, Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Malzeme: yorum 1, 6, 7 | sayfa iddiası: "Aero Tech Women's Compression Spandex Unpadded Fitness Capri"
+  - Beden/Kalıp: yorum 9, 10, 11 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfa başlığı ürünü "Compression Spandex" capri olarak sunuyor, ancak müşteriler kumaşın ince olduğunu, sıkıştırma hissi vermediğini ve bazı yorumlarda şeffaf kaldığını söylüyor; ayrıca sayfada kalıp/beden uyumu hakkında bilgi yok ve müşteriler kesimi gevşek buluyor.
+öneriler:
+  - [Malzeme | değiştir] Başlıktaki "Compression" ifadesini kaldır veya sıkıştırma seviyesini açıkça belirt; sayfaya kumaşın ince/hafif olduğunu ve ışığa karşı şeffaflık riski olabileceğini ekle.
+      sayfa: "Aero Tech Women's Compression Spandex Unpadded Fitness Capri" | müşteri: Yorum 1, 6, 7: Başlıkta compression yazmasına rağmen ürün sıkıştırma hissi vermiyor, kumaş ince; Yorum 1'de şeffaflık da var.
+  - [Beden/Kalıp | ekle] Sayfaya beden tablosu ve kalıp notu ekle: kesim bel ve diz bölgesinde bol/gevşek olabilir, vücuda tam oturma beklentisi için bir beden küçük almayı düşünün.
+      sayfa: 'bilgi yok' | müşteri: Yorum 9, 10, 11: Kesim beklenen kadar vücuda oturmuyor, bol geliyor; diz bölgesi gevşek ve sarkıyor.

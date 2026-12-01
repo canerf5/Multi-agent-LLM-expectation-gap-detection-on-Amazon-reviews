@@ -1,0 +1,10 @@
+ASIN:         B07GJR8JMZ
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'Runs true to size.'
+ana_risk:     Sayfa "Runs true to size." diyerek bedenin tam oturacağını vaat ederken, müşteriler ayakkabıların en az iki beden büyük geldiğini ve topukta bol olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "Runs true to size." ifadesini kaldırıp yerine "Kalıp büyük; en az iki beden küçük almanız önerilir" uyarısını yazın ve bu uyarıyı beden seçimi bölümünde de gösterin.
+      sayfa: 'Runs true to size.' | müşteri: Yorum 1, 2: Ayakkabı iki beden büyük geliyor, topukta çok bol; iki farklı müşteri birden çok kez daha küçük beden denemek zorunda kaldı.

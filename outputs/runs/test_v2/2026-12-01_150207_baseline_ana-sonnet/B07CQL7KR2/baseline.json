@@ -1,0 +1,79 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Dayanıklılık",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        7,
+        8
+      ],
+      "sayfa_iddiasi": "Adjustible Strap"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        4,
+        5,
+        10
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        3,
+        6,
+        15
+      ],
+      "sayfa_iddiasi": "Stylish"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        9,
+        11,
+        12
+      ],
+      "sayfa_iddiasi": "100% Synthetic"
+    }
+  ],
+  "ana_risk": "Sayfa \"Adjustible Strap\" ifadesiyle ayarlanabilir bir bağ vaat ederken müşteriler topuk bağının ayakta durmadığını, malzemenin ucuz ve gevşek olduğunu, tabanın birkaç günde bozulduğunu ve işçilik hataları olduğunu bildiriyor; dayanıklılık konusunda sayfada bilgi yok.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Adjustible Strap",
+      "musteri_deneyimi": "Yorum 2, 7, 8: Topuk bağı ne kadar sıkılırsa sıkılsın ayakta durmuyor, sandalet kolayca çıkıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Adjustible Strap\" ifadesini, topuk bağının ince ve esnek olduğunu, bazı ayaklarda yerinde durmayabileceğini belirten bir notla değiştir; ayağa tam oturma beklentisi yaratma."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5, 10: Tabanın ilk gün soyulduğu, birkaç günde bozulduğu, 5-6 kullanımda ayrıldığı bildiriliyor.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya taban ve bağların dayanıklılığıyla ilgili uyarı ekle: ürün düşük fiyatlıdır, hafif ve kısa süreli kullanım içindir, yoğun yürüyüşe uygun olmayabilir."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Stylish",
+      "musteri_deneyimi": "Yorum 3, 6, 15: Toka delikleri düzgün hizalı değil, ürün ucuz görünüyor, bazı ürünler defolu ve bükük geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Stylish\" gibi genel ifadeyi, ürünün ekonomik sınıfta olduğunu ve gerçek görünüm ile malzeme dokusunu yansıtan yakın çekim fotoğraflarla destekleyen açıklamayla değiştir."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "100% Synthetic",
+      "musteri_deneyimi": "Yorum 9, 11, 12: Bağlar aşırı esnek ve yapısız, siyah rugan ucuz görünüyor, arka bağ ayağı sürtüyor.",
+      "islem": "ekle",
+      "duzeltme": "Malzeme bölümüne bağların ince ve esnek yapıda olduğunu, siyah modelin parlak suni rugan görünümde olduğunu ve arka bağın sürtebileceğini ekle."
+    }
+  ]
+}

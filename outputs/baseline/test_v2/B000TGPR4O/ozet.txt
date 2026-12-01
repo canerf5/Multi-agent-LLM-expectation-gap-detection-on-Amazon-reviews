@@ -1,0 +1,13 @@
+ASIN:         B000TGPR4O
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp, Kalite
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1 | sayfa iddiası: 'bilgi yok'
+  - Kalite: yorum 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Ürün sayfasında beden uyumu ve kalite ile ilgili bilgi yok; müşteriler bu konularda sorun yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Kalıp dar; bir beden büyük almanız önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1: Çok küçük geldi, giyemedim.
+  - [Kalite | ekle] Ürün kalitesi hakkında bilgi ekleyin; dayanıklılık garantisi verin.
+      sayfa: 'bilgi yok' | müşteri: Yorum 3: İlk ayda tabanı açıldı.

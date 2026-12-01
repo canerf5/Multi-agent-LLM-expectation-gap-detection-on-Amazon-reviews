@@ -1,0 +1,48 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        7,
+        11
+      ],
+      "sayfa_iddiasi": "Size Note : Do not use Amazon Size Chart Which is Not Ours.Please Check Size Chart Below the Picture Before Placing an Order."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        5,
+        6,
+        8,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear."
+    }
+  ],
+  "ana_risk": "Beden kalıbı ile ilgili sayfada belirtilen ölçülerle, müşterilerin yaşadığı büyük beden uyumsuzluğu var; kumaş kalitesi iddiası ile de müşteriler kalitesiz ve ince kumaş bulmuş.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Size Note : Do not use Amazon Size Chart Which is Not Ours.Please Check Size Chart Below the Picture Before Placing an Order.",
+      "musteri_deneyimi": "Yorum 1, 7, 11: Çok büyük geldi.",
+      "islem": "değiştir",
+      "duzeltme": "Beden kalıbı hakkında daha net bilgi ver; 'Bedenler normalden büyük, bir beden küçük almanız önerilir' notunu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Material :Cotton,Skin-friendly, Soft, Warm and Stretchy, Light and breathable,Smooth surface and lightweight, Very soft to touch and wear.",
+      "musteri_deneyimi": "Yorum 2, 5, 6, 8, 13, 14: Kumaş kalitesiz ve ince.",
+      "islem": "değiştir",
+      "duzeltme": "Kumaş kalitesi hakkında daha net bilgi ver; 'Kumaş ince ve hafif, dikkatli kullanılması önerilir' notunu ekle."
+    }
+  ]
+}

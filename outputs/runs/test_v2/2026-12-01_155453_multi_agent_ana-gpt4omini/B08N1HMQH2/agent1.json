@@ -1,0 +1,24 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "Made of 100% Acrylic",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Fleece",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Medium Weight, Crew Neck, Ribbed Cuff and Waist Band",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Officially Licensed Grateful Dead Adult Unisex Knit Sweater",
+      "iddia_turu": "genel"
+    }
+  ]
+}

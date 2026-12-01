@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        4,
+        5
+      ],
+      "sayfa_iddiasi": "Vintage Fit (50% Cotton / 50% Polyester)"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "Made in USA"
+    }
+  ],
+  "ana_risk": "Sayfa 'Vintage Fit (50% Cotton / 50% Polyester)' ile kalıp hakkında net bir uyarı vermezken müşteriler ürünün küçük ve dar geldiğini, baskı harflerinin yanık göründüğünü ve fiyatına göre işçiliğin ucuz kaldığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Vintage Fit (50% Cotton / 50% Polyester)",
+      "musteri_deneyimi": "Yorum 4, 5: Ürün beklenenden küçük ve dar geliyor, kalıp küçük.",
+      "islem": "değiştir",
+      "duzeltme": "'Vintage Fit' ifadesinin yanına kalıp uyarısı ekle: 'Kalıp dar ve küçük; bir beden büyük almanız önerilir.' Ayrıca beden tablosunu sayfaya ekle."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "Made in USA",
+      "musteri_deneyimi": "Yorum 1, 2: Baskı harfleri yanık/kötü görünüyor, işçilik fiyatına göre ucuz kalıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Baskının gerçek görünümünü gösteren yakın çekim görseller ekle ve baskı yöntemini ile baskı görünümünü (doku, renk tonu) açıkla; 'Made in USA' ifadesini kalite vaadi gibi kullanma."
+    }
+  ]
+}

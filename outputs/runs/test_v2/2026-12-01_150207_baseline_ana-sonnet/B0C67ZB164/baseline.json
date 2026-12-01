@@ -1,0 +1,61 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "sayfa_iddiasi": "Fit Type: Regular"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        4,
+        10
+      ],
+      "sayfa_iddiasi": "Lee Women's Misses Secretly Shapes Regular Fit Straight Leg Jean"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        5
+      ],
+      "sayfa_iddiasi": "69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex"
+    }
+  ],
+  "ana_risk": "Sayfa \"Regular Fit Straight Leg Jean\" ve \"Fit Type: Regular\" vaat ediyor, ancak müşteriler pantolonun dar/küçük geldiğini ve straight değil bol paçalı (flare) olduğunu söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Fit Type: Regular",
+      "musteri_deneyimi": "Yorum 8, 11, 13, 14: Aynı beden başka yerden alınanlara göre çok dar, tayt gibi oturuyor; 12 beden alan 10 gibi geldiğini söylüyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Fit Type: Regular\" ifadesini kalıbın dar geldiğini belirten bir notla değiştir: \"Kalıp dar oturuyor; bir beden büyük almanız önerilir.\" Beden tablosuna da ekle."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Lee Women's Misses Secretly Shapes Regular Fit Straight Leg Jean",
+      "musteri_deneyimi": "Yorum 4, 10: Pantolon straight leg değil, paçası bot kesim (flare) geliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Başlıktaki \"Straight Leg\" ifadesini düzelt veya paça kesiminin hafif bol/flare olduğunu belirt. Paça genişliğini gösteren yan profil fotoğrafı ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "69% Cotton, 15% Rayon, 13% Polyester, 3% Spandex",
+      "musteri_deneyimi": "Yorum 1, 5: Özellikle siyah renk tiftik, toz ve tüyü aşırı çekiyor.",
+      "islem": "ekle",
+      "duzeltme": "Malzeme bölümüne koyu renklerin tiftik ve tüyü çekebildiği uyarısını ekle; lint roller önerisi yaz."
+    }
+  ]
+}

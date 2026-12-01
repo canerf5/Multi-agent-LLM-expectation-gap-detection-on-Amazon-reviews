@@ -1,0 +1,39 @@
+{
+  "beklentiler": [
+    {
+      "konu": "Malzeme",
+      "iddia": "100%Polycotton",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "Material Quality：100% Polyester",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "About Size: S: |Waist: 26.7”|Length: 37.7” |Hip:40.9” | M: |Waist: 28.3”|Length: 38.1” |Hip:41.7” | L: |Waist: 28.7”|Length: 38.9” |Hip:44.0” | XL: |Waist: 30.7”|Length: 40.1” |Hip:44.8” | XXL: |Waist: 32.2”|Length: 41.3” |Hip:48.7” | 3XL: |Waist: 33.8”|Length: 41.7” |Hip:49.5” |",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Elastic Waist Sweatpants Are Designed With Side Hand Pockets, Single Patch Pocket At Back For Carrying Daily Essentials.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "Featured Elastic And Adjustable Waistband And Banded Ankle Cuffs Can Suit Your Body.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Jogging Pants For Men Are Good Choices For Running, Cycling, Travelling, Fishing, Outdoor Workout And Any Type Of Exercise Or Fitness-Related Activities Or Just For Your Daily Casual Wear.",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "The Fabric Of Mens Sweatpants Is Easy To Clean.",
+      "iddia_turu": "genel"
+    }
+  ]
+}

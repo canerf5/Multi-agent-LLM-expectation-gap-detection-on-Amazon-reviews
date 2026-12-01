@@ -1,0 +1,44 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        7,
+        6,
+        4
+      ],
+      "sayfa_iddiasi": "Please select size according to our size guide in product description before purchase."
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        8
+      ],
+      "sayfa_iddiasi": "super soft and comfortable to wear"
+    }
+  ],
+  "ana_risk": "Sayfa genel olarak beden tablosuna göre seçim yapılmasını ve kumaşın çok yumuşak ve rahat olduğunu söylüyor, ancak müşteriler pantolonun dar/küçük geldiğini, bir beden büyük alınsa da giyilemediğini ve kumaşın ince ve ucuz olduğunu yaşıyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please select size according to our size guide in product description before purchase.",
+      "musteri_deneyimi": "Yorum 7, 6, 4: Pantolon bedene uygun değil, küçük/dar geliyor; bir beden büyük sipariş edilse de giyilemedi.",
+      "islem": "değiştir",
+      "duzeltme": "Genel beden tablosu uyarısını, pantolon kalıbının dar/küçük geldiğini belirten net bir nota çevir; bir beden büyük alınması önerilir, ancak bazı müşteriler bir beden büyükte de sığdıramadı notunu ekle."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "super soft and comfortable to wear",
+      "musteri_deneyimi": "Yorum 3, 8: Kumaş çok ince ve ucuz hissettiriyor.",
+      "islem": "değiştir",
+      "duzeltme": "'Super soft' ifadesini gerçekçi bir tanımla değiştir; kumaşın ince olduğunu yaz ve kumaş kalınlığı/ağırlığı bilgisini ekle."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "Fleece pants are flame resistant"
+    }
+  ],
+  "ana_risk": "Sayfa, fleece pantolonların alev geciktirici olduğunu iddia ediyor; ancak müşteriler ürünün fleece olmadığını ve bekleneni karşılamadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Fleece pants are flame resistant",
+      "musteri_deneyimi": "Yorum 2, 4: Ürün açıklamasıyla uyuşmuyor, fleece değil ince pamuk; fleece değil, bekleneni karşılamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "Sayfada 'Fleece pantolonlar alev geciktirici' ifadesini 'Fleece pantolonlar değil, ince pamuk' olarak değiştir."
+    }
+  ]
+}

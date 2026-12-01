@@ -1,0 +1,10 @@
+ASIN:         B093S5T1T4
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1 | sayfa iddiası: '100% Leather'
+ana_risk:     Sayfada '100% Leather' iddiası var, ancak kullanıcılar ayakkabının rahat olmadığını ve sert olduğunu belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] Malzeme ile ilgili daha net bilgi verin; 'sert malzeme kullanılmıştır' gibi bir ifade ekleyin.
+      sayfa: '100% Leather' | müşteri: Yorum 1: Ayakkabı rahat değil, sert

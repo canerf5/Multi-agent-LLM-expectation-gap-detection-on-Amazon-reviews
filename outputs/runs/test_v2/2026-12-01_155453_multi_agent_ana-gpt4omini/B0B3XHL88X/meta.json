@@ -1,0 +1,16 @@
+{
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
+  "parent_asin": "B0B3XHL88X",
+  "split": "test_v2",
+  "run_id": "2026-12-01_155453_multi_agent_ana-gpt4omini",
+  "n_reviews": 11,
+  "agent1_uyarilari": [
+    "beklenti 6: iddia sayfada birebir geçmiyor: 'Relaxed modern contouring featuring anatomical arch support '"
+  ],
+  "agent2_uyarilari": [],
+  "sure_duvar_sn": 9.778,
+  "time": "2026-12-01T12:55:54+00:00"
+}

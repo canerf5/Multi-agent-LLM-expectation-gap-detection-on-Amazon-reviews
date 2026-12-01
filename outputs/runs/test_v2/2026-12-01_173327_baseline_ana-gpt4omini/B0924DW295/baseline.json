@@ -1,0 +1,42 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Görsel"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        2,
+        4
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Görsel",
+      "yorum_numaralari": [
+        3
+      ],
+      "sayfa_iddiasi": "Capped sleeves and a V-neckline give it a fashion-forward look worthy of any museum tour or upscale restaurant."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün kalıbının rahat ve konforlu olduğunu iddia ediyor; ancak müşteriler kalıbın çok küçük ve rahatsız olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2: Küçük geldi, bedenimden bir büyük aldım ama yine de çok küçük.",
+      "islem": "ekle",
+      "duzeltme": "Ürün kalıbının küçük olduğu ve bir beden büyük almanın önerildiği bilgisi eklenmeli."
+    },
+    {
+      "tip": "Görsel",
+      "sayfa_iddiasi": "Capped sleeves and a V-neckline give it a fashion-forward look worthy of any museum tour or upscale restaurant.",
+      "musteri_deneyimi": "Yorum 3: Tarzı fotoğraftaki gibi değil, kumaşı sıkı ve esnek bir rayon tipi malzeme.",
+      "islem": "değiştir",
+      "duzeltme": "Ürünün görünümünün fotoğraftaki gibi olmayabileceği ve kumaşın esnek yapıda olduğu bilgisi eklenmeli."
+    }
+  ]
+}

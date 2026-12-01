@@ -1,0 +1,10 @@
+ASIN:         B07HHZP8DR
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ürünün göğüs ve karında dar, boyca kısa geldiğini ve beden tablosunun yanıltıcı olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Kalıp dar ve boy kısadır; göğüs ve karın bölgesinde sıkabilir, bir beden büyük almanız önerilir.' Beden tablosunu bu uyarıya göre güncelle.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2, 3: Beden tablosu yanıltıcı; ürün çok küçük/dar geliyor, göğüs ve karın bölgesi dar, boy kısa.

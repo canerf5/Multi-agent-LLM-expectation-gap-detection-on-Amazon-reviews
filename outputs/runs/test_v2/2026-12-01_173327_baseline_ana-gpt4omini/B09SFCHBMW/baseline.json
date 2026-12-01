@@ -1,0 +1,65 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Dayanıklılık"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        3,
+        8,
+        9,
+        11
+      ],
+      "sayfa_iddiasi": "LONGER - Full length to cover you from head to toe. Ideal mens robe for men 5 ft 7 in or taller."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        1,
+        4,
+        5,
+        6,
+        14
+      ],
+      "sayfa_iddiasi": "THICKER - 2.5x thicker than the average fleece mens robe."
+    },
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        1,
+        5,
+        14
+      ],
+      "sayfa_iddiasi": "WARMER - Extra thick, means extra warm."
+    }
+  ],
+  "ana_risk": "Sayfa, ürünün uzunluğu ve kalitesi hakkında somut iddialarda bulunuyor; ancak müşteriler, ürünün kalitesiz olduğunu ve beklenen uzunlukta olmadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "LONGER - Full length to cover you from head to toe. Ideal mens robe for men 5 ft 7 in or taller.",
+      "musteri_deneyimi": "Yorum 3, 8, 9, 11: Kolları çok kısa, uzunluk beklenenden az.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün açıklamasında kolların uzunluğu hakkında bilgi verin; 'Kolları standart uzunluktadır, uzun kollar için bir beden büyük almanız önerilir.'"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "THICKER - 2.5x thicker than the average fleece mens robe.",
+      "musteri_deneyimi": "Yorum 1, 4, 5, 6, 14: Kalite düşük, ürün hemen yıpranıyor ve tüyleniyor.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında kalite kontrolü hakkında bilgi verin; 'Ürün, yüksek kalite standartlarına göre üretilmiştir.'"
+    },
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "WARMER - Extra thick, means extra warm.",
+      "musteri_deneyimi": "Yorum 1, 5, 14: Ürün çabuk yıpranıyor ve dayanıklılığı düşük.",
+      "islem": "değiştir",
+      "duzeltme": "Ürün sayfasında dayanıklılık hakkında bilgi verin; 'Ürün, uzun süreli kullanım için tasarlanmıştır.'"
+    }
+  ]
+}

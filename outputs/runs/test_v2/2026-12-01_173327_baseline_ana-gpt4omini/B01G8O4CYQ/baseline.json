@@ -1,0 +1,64 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp",
+    "Kalite",
+    "Malzeme"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        6,
+        8,
+        7
+      ],
+      "sayfa_iddiasi": "Please order 1-2 size up."
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        4,
+        5,
+        10,
+        11
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    },
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        3,
+        9,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Beden ve kalite ile ilgili iddialar var, ancak müşteriler ürünün kalitesiz ve küçük olduğunu belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "Please order 1-2 size up.",
+      "musteri_deneyimi": "Yorum 1, 6, 8, 7: Beden küçük geliyor, 1-2 beden büyük alınması öneriliyor.",
+      "islem": "değiştir",
+      "duzeltme": "Beden önerisini daha net ifade et; 'Küçük kalıp, 1-2 beden büyük almanız önerilir.' yaz."
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 4, 5, 10, 11: Kalite düşük, dikişler kötü, ürün kısa ve kalitesiz görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Kalite kontrolü hakkında bilgi ekleyin; 'Kalite kontrolü yapılmıştır, ancak bazı ürünlerde sorun yaşanabilir.' yaz."
+    },
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 3, 9, 2: Kumaş kalitesiz, ucuz görünüyor.",
+      "islem": "ekle",
+      "duzeltme": "Kumaş kalitesi hakkında bilgi ekleyin; 'Kumaşın kalitesi değişkenlik gösterebilir.' yaz."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme",
+    "Kalite"
+  ],
+  "seviye": "Yüksek",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Manufactured with a lightweight and opaque four way stretch fabric"
+    },
+    {
+      "tip": "Kalite",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "LOS OJOS High Waisted Yoga Pants for Women bring together the deluxe materials with perfect craftsmanship"
+    }
+  ],
+  "ana_risk": "Sayfa 'opaque' kumaş ve 'perfect craftsmanship' vaat ederken müşteriler pantolonun şeffaf ve çok ince olduğunu, ayrıca dikiş/üretim hatalarıyla geldiğini bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Manufactured with a lightweight and opaque four way stretch fabric",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş çok ince ve şeffaf, squat testini geçmiyor.",
+      "islem": "değiştir",
+      "duzeltme": "'opaque' ifadesini sayfadan kaldırıp yerine kumaşın ince olduğunu ve egzersiz sırasında şeffaflaşabileceğini belirten bir uyarı yaz; kumaş kalınlığı bilgisini ekle.}"
+    },
+    {
+      "tip": "Kalite",
+      "sayfa_iddiasi": "LOS OJOS High Waisted Yoga Pants for Women bring together the deluxe materials with perfect craftsmanship",
+      "musteri_deneyimi": "Yorum 2, 3: Ürünler yanlış dikilmiş, dikişte delik var, kalite kontrol yok.",
+      "islem": "kaldır",
+      "duzeltme": "'perfect craftsmanship' ve 'deluxe materials' ifadelerini sayfadan kaldır; yerine doğrulanabilir üretim bilgisi (ör. Türkiye'de üretildi) bırak."
+    }
+  ]
+}

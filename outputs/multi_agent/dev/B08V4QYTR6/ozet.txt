@@ -1,5 +1,10 @@
 ASIN:         B08V4QYTR6
-gap_var:      Hayır
-gap_tipleri:  -
-seviye:       Yok
-ana_risk:     -
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'Buttery Soft'
+ana_risk:     Sayfa kumaşı "Buttery Soft" olarak tanıtıyor, ancak müşteriler kumaşın ince olduğunu, esnekliğinin az olduğunu ve kompresyon desteği vermediğini söylüyor.
+öneriler:
+  - [Malzeme | değiştir] "Buttery Soft" ifadesini kumaşın gerçek özelliklerini anlatan bir açıklamayla değiştir: kumaşın ince ve hafif olduğunu, esnekliğinin sınırlı olduğunu, kompresyon veya sıkma desteği vermediğini yaz; kumaş kalınlığı ve esneklik bilgisini de ekle.
+      sayfa: 'Buttery Soft' | müşteri: Yorum 1, 4: Kumaş ince, esnekliği az; kompresyon ve sıkma desteği vermiyor

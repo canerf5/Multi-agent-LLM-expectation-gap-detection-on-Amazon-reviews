@@ -1,20 +1,12 @@
 {
-  "deneme": 2,
-  "ilk_ihlaller": [
-    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [3]",
-    "Renk: en az 2 farklı destekleyen yorum gerekli, 1 var [1]",
-    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [2]"
-  ],
-  "tutarsiz": true,
-  "ihlaller": [
-    "Beden/Kalıp: en az 2 farklı destekleyen yorum gerekli, 1 var [3]",
-    "Renk: en az 2 farklı destekleyen yorum gerekli, 1 var [1]",
-    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [2]"
-  ],
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
   "parent_asin": "B0747LCQB1",
   "split": "dev",
-  "run_id": "2026-10-30_201505_baseline_deneme1",
+  "run_id": "2026-12-01_125502_baseline_olcum-sonnet",
   "n_reviews": 3,
-  "sure_duvar_sn": 13.75,
-  "time": "2026-10-30T17:15:32+00:00"
+  "sure_duvar_sn": 2.336,
+  "time": "2026-12-01T09:55:09+00:00"
 }

@@ -7,11 +7,6 @@
     },
     {
       "konu": "Malzeme",
-      "iddia": "the fabric of these leggings contains active particles that attract and trap odor-causing molecules, later releasing them in the wash",
-      "iddia_turu": "somut"
-    },
-    {
-      "konu": "Malzeme",
       "iddia": "VaporActive, powered by patented 37.5 technology, attracts moisture at the vapor level and rapidly removes sweat, keeping you cool, dry and comfortable",
       "iddia_turu": "somut"
     },
@@ -21,19 +16,39 @@
       "iddia_turu": "somut"
     },
     {
-      "konu": "Görsel",
-      "iddia": "these flattering leggings will make you look and feel great",
-      "iddia_turu": "genel"
+      "konu": "Dayanıklılık",
+      "iddia": "Permanently embedded at the fiber level, the fast-drying, odor-control technology never degrades or washes out.",
+      "iddia_turu": "somut"
     },
     {
-      "konu": "Görsel",
-      "iddia": "ergonomic flatlock seams and mesh panels, these leggings allow for increased airflow and ventilation while running or holding a yoga pose",
-      "iddia_turu": "genel"
+      "konu": "Malzeme",
+      "iddia": "Fabric contains 37.5 active particles that attract and trap odor-causing molecules, releasing them later in the wash",
+      "iddia_turu": "somut"
     },
     {
       "konu": "Beden/Kalıp",
       "iddia": "Fitted cropped legging with super soft waistband to allow for maximum movement and flexibility",
       "iddia_turu": "genel"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Cropped at the mid-calf, these flattering leggings will make you look and feel great.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "With ergonomic flatlock seams and mesh panels, these leggings allow for increased airflow and ventilation while running or holding a yoga pose.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Stash your key or credit card in hidden internal pocket",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Diğer",
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
     }
   ]
 }

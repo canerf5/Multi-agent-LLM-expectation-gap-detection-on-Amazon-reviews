@@ -1,10 +1,9 @@
 {
   "gap_var": true,
   "gap_tipleri": [
-    "Beden/Kalıp",
-    "Malzeme"
+    "Beden/Kalıp"
   ],
-  "seviye": "Yüksek",
+  "seviye": "Orta",
   "tip_gerekceleri": [
     {
       "tip": "Beden/Kalıp",
@@ -13,30 +12,16 @@
         2
       ],
       "sayfa_iddiasi": "bilgi yok"
-    },
-    {
-      "tip": "Malzeme",
-      "yorum_numaralari": [
-        3
-      ],
-      "sayfa_iddiasi": "100% Syntheitc"
     }
   ],
-  "ana_risk": "Sayfa, ürünün kalıbı ve oturuşu hakkında bilgi vermiyor; müşteriler ise ayakkabıların dar ve rahatsız olduğunu belirtiyor.",
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının topuk ve ayak yatağı bölümünün dar olduğunu ve geniş ayaklara uymadığını belirtiyor.",
   "oneriler": [
     {
       "tip": "Beden/Kalıp",
       "sayfa_iddiasi": "bilgi yok",
-      "musteri_deneyimi": "Yorum 1, 2: Ayakkabılar dar; kalıp küçük geliyor.",
+      "musteri_deneyimi": "Yorum 1, 2: Topuk ve ayak yatağı dar, geniş ayaklara uymuyor; Yorum 2'de normal numaradan bir beden büyük sipariş edilmesi gerekti.",
       "islem": "ekle",
-      "duzeltme": "Kalıp dar; bir beden büyük almanız önerilir."
-    },
-    {
-      "tip": "Malzeme",
-      "sayfa_iddiasi": "100% Syntheitc",
-      "musteri_deneyimi": "Yorum 3: Ürün, sayfada belirtilen deri değil, sentetik malzeme içeriyor.",
-      "islem": "değiştir",
-      "duzeltme": "Ürün açıklamasında '100% sentetik' ifadesinin yanına 'deri değil' uyarısı ekleyin."
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Ayak yatağı ve topuk bölümü dardır; ayağı normalden geniş olanlar için uygun değildir, yarım/bir beden büyük alınması önerilir.'"
     }
   ]
 }

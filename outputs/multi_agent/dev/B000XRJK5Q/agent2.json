@@ -2,7 +2,7 @@
   "sikayet_gruplari": [
     {
       "tip": "Beden/Kalıp",
-      "ozet": "Ayakkabılar dar kalıp, numara uyumsuzluğu var.",
+      "ozet": "Kalıp dar (özellikle topuk ve taban kısmı); geniş ayaklara uymuyor, ayak öne/arkaya taşıyor, yürümesi zor",
       "yorum_numaralari": [
         1,
         2
@@ -12,7 +12,7 @@
     },
     {
       "tip": "Malzeme",
-      "ozet": "Ürün açıklamasında deri olduğu belirtilmesine rağmen sentetik malzeme geldi.",
+      "ozet": "Ürün deri değil, sentetik/yapay malzeme; deri olarak tanıtıldığı belirtiliyor",
       "yorum_numaralari": [
         3
       ],

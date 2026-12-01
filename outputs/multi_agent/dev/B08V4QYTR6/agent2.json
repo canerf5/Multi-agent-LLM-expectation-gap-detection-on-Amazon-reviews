@@ -2,34 +2,17 @@
   "sikayet_gruplari": [
     {
       "tip": "Malzeme",
-      "ozet": "Şortlar ince ve yeterince esnek değil",
+      "ozet": "Kumaş ince, esnekliği az; kompresyon ve sıkma desteği vermiyor",
       "yorum_numaralari": [
+        1,
         4
       ],
       "ilgili": true,
       "ilgisiz_sebebi": null
     },
     {
-      "tip": "Kalite",
-      "ozet": "Ürün kalitesi düşük, kötü işçilik",
-      "yorum_numaralari": [
-        3
-      ],
-      "ilgili": true,
-      "ilgisiz_sebebi": null
-    },
-    {
-      "tip": "Beden/Kalıp",
-      "ozet": "Bel lastiği rahatsız edici, kemer gibi hissettiriyor",
-      "yorum_numaralari": [
-        2
-      ],
-      "ilgili": true,
-      "ilgisiz_sebebi": null
-    },
-    {
       "tip": "Dayanıklılık",
-      "ozet": "Yıkandıktan sonra ürün kalitesi düştü, dikişler bozuldu",
+      "ozet": "Yıkamadan sonra çekiyor, uyluk dikişi sıkılaşıp rahatsız ediyor",
       "yorum_numaralari": [
         5
       ],
@@ -37,13 +20,31 @@
       "ilgisiz_sebebi": null
     },
     {
-      "tip": "Eksik Bilgi",
-      "ozet": "Ürün yeterince destek sağlamıyor, açıklamada yoktu",
+      "tip": "Beden/Kalıp",
+      "ozet": "Bel bandı kemer gibi sıkıyor (M beden)",
       "yorum_numaralari": [
-        1
+        2
       ],
       "ilgili": true,
       "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Kalite",
+      "ozet": "Ucuz ve kötü yapılmış, genel kalite şikayeti",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Çin'e iade zorunluluğu ve fiyatın yüksek bulunması (satıcı/iade süreci)",
+      "yorum_numaralari": [
+        4
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
     }
   ]
 }

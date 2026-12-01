@@ -1,41 +1,27 @@
 {
   "gap_var": true,
   "gap_tipleri": [
-    "Beden/Kalıp",
-    "Kalite"
+    "Dayanıklılık"
   ],
   "seviye": "Orta",
   "tip_gerekceleri": [
     {
-      "tip": "Beden/Kalıp",
+      "tip": "Dayanıklılık",
       "yorum_numaralari": [
-        1
-      ],
-      "sayfa_iddiasi": "Fitted cropped legging with super soft waistband to allow for maximum movement and flexibility"
-    },
-    {
-      "tip": "Kalite",
-      "yorum_numaralari": [
+        2,
         3
       ],
-      "sayfa_iddiasi": "bilgi yok"
+      "sayfa_iddiasi": "With ergonomic flatlock seams and mesh panels, these leggings allow for increased airflow and ventilation while running or holding a yoga pose."
     }
   ],
-  "ana_risk": "Beden kalıbı iddiası var, ancak müşteriler bedenin çok küçük olduğunu belirtiyor; ayrıca kalite sorunları da yaşanıyor.",
+  "ana_risk": "Sayfa dikişler ve file panellerle havalandırma ve rahat hareket vaat ediyor, ancak müşteriler birkaç kullanımda (1-3) tayt ve file panellerde delik ve dikiş ayrılması yaşadı.",
   "oneriler": [
     {
-      "tip": "Beden/Kalıp",
-      "sayfa_iddiasi": "Fitted cropped legging with super soft waistband to allow for maximum movement and flexibility",
-      "musteri_deneyimi": "Yorum 1: Beden çok küçük, ayak deliklerinden geçemedim.",
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "With ergonomic flatlock seams and mesh panels, these leggings allow for increased airflow and ventilation while running or holding a yoga pose.",
+      "musteri_deneyimi": "Yorum 2, 3: Bir ile üç kullanım sonrasında file panelde dikişlerden ayrılma ve küçük delikler, tayt üzerinde delik oluştu.",
       "islem": "değiştir",
-      "duzeltme": "Beden kalıbının küçük olduğu bilgisi eklenmeli; 'kalıp dar, bir beden büyük almanız önerilir' notu ekleyin."
-    },
-    {
-      "tip": "Kalite",
-      "sayfa_iddiasi": "bilgi yok",
-      "musteri_deneyimi": "Yorum 3: Ürün 3 kez giyildikten sonra delik açıldı.",
-      "islem": "ekle",
-      "duzeltme": "Ürünün kalitesi hakkında bilgi ekleyin; 'Ürün kalitesiz, dikkatli kullanın' uyarısı ekleyin."
+      "duzeltme": "Açıklamada file panellerin ve dikişlerin güçlü dayanıklılık sağladığı izlenimi verilmesin; file panellerin dikiş yerlerinde delik veya ayrılma yapabileceği ve hassas kullanım gerektiği uyarısı eklensin, yıkama ve bakım talimatı netleştirilsin."
     }
   ]
 }

@@ -127,9 +127,9 @@ class TestAnthropicRequest(ProfileReset, TempOutputs):
 
     def test_real_api_blocked_until_verified(self):
         llm.set_profile("sonnet")
-        self.assertFalse(llm.cfg()["model_verified"])
-        with self.assertRaisesRegex(llm.LLMError, "model_verified"):
-            llm.call_llm("s", "benzersiz-" + self.tmp.name, schemas.RESULT_SCHEMA, "t")
+        with mock.patch.dict(llm.cfg(), {"model_verified": False}):    # config'teki değerden bağımsız
+            with self.assertRaisesRegex(llm.LLMError, "model_verified"):
+                llm.call_llm("s", "benzersiz-" + self.tmp.name, schemas.RESULT_SCHEMA, "t")
 
 
 class TestV2Split(TempOutputs):

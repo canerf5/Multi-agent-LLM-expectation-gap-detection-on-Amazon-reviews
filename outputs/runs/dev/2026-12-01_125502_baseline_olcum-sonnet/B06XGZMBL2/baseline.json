@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Dayanıklılık"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Dayanıklılık",
+      "yorum_numaralari": [
+        2,
+        3
+      ],
+      "sayfa_iddiasi": "With ergonomic flatlock seams and mesh panels, these leggings allow for increased airflow and ventilation while running or holding a yoga pose."
+    }
+  ],
+  "ana_risk": "Sayfa dikişler ve file panellerle havalandırma ve rahat hareket vaat ediyor, ancak müşteriler birkaç kullanımda (1-3) tayt ve file panellerde delik ve dikiş ayrılması yaşadı.",
+  "oneriler": [
+    {
+      "tip": "Dayanıklılık",
+      "sayfa_iddiasi": "With ergonomic flatlock seams and mesh panels, these leggings allow for increased airflow and ventilation while running or holding a yoga pose.",
+      "musteri_deneyimi": "Yorum 2, 3: Bir ile üç kullanım sonrasında file panelde dikişlerden ayrılma ve küçük delikler, tayt üzerinde delik oluştu.",
+      "islem": "değiştir",
+      "duzeltme": "Açıklamada file panellerin ve dikişlerin güçlü dayanıklılık sağladığı izlenimi verilmesin; file panellerin dikiş yerlerinde delik veya ayrılma yapabileceği ve hassas kullanım gerektiği uyarısı eklensin, yıkama ve bakım talimatı netleştirilsin."
+    }
+  ]
+}

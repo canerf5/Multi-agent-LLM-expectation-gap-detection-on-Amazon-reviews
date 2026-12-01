@@ -1,0 +1,49 @@
+ASIN:         B08V4QYTR6
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'Buttery Soft'
+ana_risk:     Sayfa kumaşı "Buttery Soft" olarak tanıtıyor, ancak müşteriler kumaşın ince olduğunu, esnekliğinin az olduğunu ve kompresyon desteği vermediğini söylüyor.
+öneriler:
+  - [Malzeme | değiştir] "Buttery Soft" ifadesini kumaşın gerçek özelliklerini anlatan bir açıklamayla değiştir: kumaşın ince ve hafif olduğunu, esnekliğinin sınırlı olduğunu, kompresyon veya sıkma desteği vermediğini yaz; kumaş kalınlığı ve esneklik bilgisini de ekle.
+      sayfa: 'Buttery Soft' | müşteri: Yorum 1, 4: Kumaş ince, esnekliği az; kompresyon ve sıkma desteği vermiyor
+
+ASIN:         B0747LCQB1
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -
+
+ASIN:         B06XGZMBL2
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada mesh panellerin ve dikişlerin dayanıklılığı hakkında bilgi yok; müşteriler mesh kısmın dikiş yerlerinden ayrılıp bir-üç kullanımda delindiğini bildiriyor.
+öneriler:
+  - [Dayanıklılık | ekle] Sayfaya mesh panellerin ve dikiş yerlerinin hassas olduğunu belirten bir uyarı ekle: mesh kısımlar dikiş yerlerinden ayrılabilir veya delinebilir; dikkatli kullanım ve nazik yıkama önerilir.
+      sayfa: 'bilgi yok' | müşteri: Yorum 2, 3: Mesh kısım bir kez giyildikten sonra dikiş yerlerinden ayrılıp küçük delikler oluştu; capri 3 kullanımda delindi.
+
+ASIN:         B09P9QFB67
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Yüksek
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL.'
+ana_risk:     Sayfa ürünün US regular fit beden aralığına göre olduğunu vaat ederken müşteriler ürünün beden etiketine göre küçük geldiğini, bir beden büyük alınsa bile dar ve göğüste sıkı olduğunu yaşıyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] 'US regular fit' ifadesini kaldırıp yerine 'Kalıp dardır, beden etiketine göre küçük gelir; bir beden büyük almanız önerilir' uyarısını yaz.
+      sayfa: 'This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL.' | müşteri: Yorum 1, 2, 4: Ürün beden etiketine göre küçük geliyor; bir beden büyük alınsa bile dar ve göğüste sıkı, XL'ler XXL gibi olmalı.
+
+ASIN:         B000XRJK5Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada kalıp veya beden uyarısı yokken müşteriler kalıbın özellikle topuk ve taban kısmında dar olduğunu, ayağın öne veya arkaya taştığını ve yürümenin zor olduğunu bildiriyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Ürün açıklamasına kalıp uyarısı ekle: "Kalıp dardır, özellikle topuk ve taban kısmı; geniş ayaklı kullanıcılar için uygun olmayabilir." Bedeni seçerken bu notu dikkate almalarını belirt.
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Kalıp dar, özellikle topuk ve taban kısmı; geniş ayaklara uymuyor, ayak öne veya arkaya taşıyor, yürümesi zor.

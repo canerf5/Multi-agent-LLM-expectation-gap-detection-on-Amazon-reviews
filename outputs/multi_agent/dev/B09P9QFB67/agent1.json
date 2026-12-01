@@ -7,7 +7,27 @@
     },
     {
       "konu": "Malzeme",
-      "iddia": "lightweight, moisture wicking, quick dry, UPF 30+, soft hand-feel, 4 way stretch, comfortable and breathable keep you cool.",
+      "iddia": "This mens golf shirts short sleeve made from Polyester Spandex Striped Jersey",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "lightweight, moisture wicking, quick dry, UPF 30+",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "4 way stretch",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "soft hand-feel",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Malzeme",
+      "iddia": "comfortable and breathable keep you cool",
       "iddia_turu": "genel"
     },
     {
@@ -21,18 +41,43 @@
       "iddia_turu": "genel"
     },
     {
-      "konu": "Diğer",
-      "iddia": "Our golf shirts for men dry fit, perfect for golf, tennis and other outdoor sport activities, also for business, work and casual wear everyday.",
+      "konu": "Beden/Kalıp",
+      "iddia": "The model is 5'11\"height, 172lbs wearing a size Medium for reference.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Beden/Kalıp",
+      "iddia": "Please refer to the size chart in product image or description before you order it.",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Görsel",
+      "iddia": "This golf polo makes two tone striped collared",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "special construction to achieve no curl and keep good shape",
+      "iddia_turu": "somut"
+    },
+    {
+      "konu": "Kalite",
+      "iddia": "well-made stitching",
+      "iddia_turu": "genel"
+    },
+    {
+      "konu": "Dayanıklılık",
+      "iddia": "easy care",
       "iddia_turu": "genel"
     },
     {
       "konu": "Diğer",
-      "iddia": "Great gift for husband, families, friends or boyfriends!",
-      "iddia_turu": "genel"
+      "iddia": "Machine Wash",
+      "iddia_turu": "somut"
     },
     {
       "konu": "Diğer",
-      "iddia": "This golf polo makes two tone striped collared with special construction to achieve no curl and keep good shape, well-made stitching, easy care.",
+      "iddia": "perfect for golf, tennis and other outdoor sport activities, also for business, work and casual wear everyday",
       "iddia_turu": "genel"
     }
   ]

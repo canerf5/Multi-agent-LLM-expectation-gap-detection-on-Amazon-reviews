@@ -6,3 +6,5 @@ run_id,sistem,split,urun,tamamlandi,not,git_commit,kod_degisikligi_var,prompt_ha
 2026-10-30_201505_baseline_deneme1,baseline,dev,5,1,deneme1,185b313fe4,True,afcd0444d25e,5,4,10,0,0.00978405,0.00978405,53.903
 2026-10-30_204205_multi_agent_faz7-tam-kosu,multi_agent,all,200,1,faz7 tam kosu,3536efa259,False,7e81fcc7f726,105,33,705,16,0.4376175,0.44611515,2568.91
 2026-10-30_212510_baseline_faz7-tam-kosu,baseline,all,200,1,faz7 tam kosu,3536efa259,False,afcd0444d25e,160,114,360,10,0.35828445,0.3680685,1657.301
+2026-12-01_125356_multi_agent_olcum-sonnet,multi_agent,dev,5,1,olcum sonnet,a5bf90420c,True,7e81fcc7f726,0,0,15,0,0.1314184,0.1314184,65.176
+2026-12-01_125502_baseline_olcum-sonnet,baseline,dev,5,1,olcum sonnet,a5bf90420c,True,afcd0444d25e,0,0,5,0,0.0573501,0.0573501,26.207

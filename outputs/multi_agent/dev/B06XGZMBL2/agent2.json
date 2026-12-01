@@ -2,7 +2,16 @@
   "sikayet_gruplari": [
     {
       "tip": "Beden/Kalıp",
-      "ozet": "Bedenler çok küçük geliyor",
+      "ozet": "Beden çok küçük geliyor; normal bedeni olmasına rağmen bacak girmiyor (tek yorum)",
+      "yorum_numaralari": [
+        1
+      ],
+      "ilgili": true,
+      "ilgisiz_sebebi": null
+    },
+    {
+      "tip": "Malzeme",
+      "ozet": "Kumaş kaşındırıyor, kalitesiz hissettiriyor (tek yorum)",
       "yorum_numaralari": [
         1
       ],
@@ -11,13 +20,22 @@
     },
     {
       "tip": "Dayanıklılık",
-      "ozet": "Ürün kısa sürede delik açtı",
+      "ozet": "Mesh kısım bir kez giyildikten sonra dikiş yerlerinden ayrılıp küçük delikler oluştu; capri 3 kullanımda delindi",
       "yorum_numaralari": [
         2,
         3
       ],
       "ilgili": true,
       "ilgisiz_sebebi": null
+    },
+    {
+      "tip": null,
+      "ozet": "Satıcı kusurlu ürünü iade/değişim için kabul etmedi",
+      "yorum_numaralari": [
+        3
+      ],
+      "ilgili": false,
+      "ilgisiz_sebebi": "satıcı/iade"
     }
   ]
 }

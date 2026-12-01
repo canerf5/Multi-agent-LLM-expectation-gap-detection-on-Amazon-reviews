@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Buttery Soft"
+    }
+  ],
+  "ana_risk": "Sayfa kumaşı \"Buttery Soft\" olarak tanıtıyor, ancak müşteriler kumaşın ince olduğunu, esnekliğinin az olduğunu ve kompresyon desteği vermediğini söylüyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Buttery Soft",
+      "musteri_deneyimi": "Yorum 1, 4: Kumaş ince, esnekliği az; kompresyon ve sıkma desteği vermiyor",
+      "islem": "değiştir",
+      "duzeltme": "\"Buttery Soft\" ifadesini kumaşın gerçek özelliklerini anlatan bir açıklamayla değiştir: kumaşın ince ve hafif olduğunu, esnekliğinin sınırlı olduğunu, kompresyon veya sıkma desteği vermediğini yaz; kumaş kalınlığı ve esneklik bilgisini de ekle."
+    }
+  ]
+}

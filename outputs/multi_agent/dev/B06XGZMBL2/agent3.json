@@ -3,7 +3,7 @@
   "gap_tipleri": [
     "Dayanıklılık"
   ],
-  "seviye": "Yüksek",
+  "seviye": "Orta",
   "tip_gerekceleri": [
     {
       "tip": "Dayanıklılık",
@@ -11,17 +11,17 @@
         2,
         3
       ],
-      "sayfa_iddiasi": "Permanently embedded at the fiber level and engineered to never wash out, our fast-drying technology never quits"
+      "sayfa_iddiasi": "bilgi yok"
     }
   ],
-  "ana_risk": "Sayfada dayanıklılık ile ilgili 'asla çıkmaz' iddiası var, ancak müşteriler ürünün kısa sürede delik açtığını bildiriyor.",
+  "ana_risk": "Sayfada mesh panellerin ve dikişlerin dayanıklılığı hakkında bilgi yok; müşteriler mesh kısmın dikiş yerlerinden ayrılıp bir-üç kullanımda delindiğini bildiriyor.",
   "oneriler": [
     {
       "tip": "Dayanıklılık",
-      "sayfa_iddiasi": "Permanently embedded at the fiber level and engineered to never wash out, our fast-drying technology never quits",
-      "musteri_deneyimi": "Yorum 2, 3: Ürün kısa sürede delik açtı",
-      "islem": "değiştir",
-      "duzeltme": "Ürünün dayanıklılığı hakkında daha net bilgi verin; 'Ürün kısa sürede delik açabilir' uyarısını ekleyin."
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 2, 3: Mesh kısım bir kez giyildikten sonra dikiş yerlerinden ayrılıp küçük delikler oluştu; capri 3 kullanımda delindi.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya mesh panellerin ve dikiş yerlerinin hassas olduğunu belirten bir uyarı ekle: mesh kısımlar dikiş yerlerinden ayrılabilir veya delinebilir; dikkatli kullanım ve nazik yıkama önerilir."
     }
   ]
 }

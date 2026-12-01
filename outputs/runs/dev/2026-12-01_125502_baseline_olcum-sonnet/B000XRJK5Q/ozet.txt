@@ -1,0 +1,10 @@
+ASIN:         B000XRJK5Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının topuk ve ayak yatağı bölümünün dar olduğunu ve geniş ayaklara uymadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Ayak yatağı ve topuk bölümü dardır; ayağı normalden geniş olanlar için uygun değildir, yarım/bir beden büyük alınması önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Topuk ve ayak yatağı dar, geniş ayaklara uymuyor; Yorum 2'de normal numaradan bir beden büyük sipariş edilmesi gerekti.

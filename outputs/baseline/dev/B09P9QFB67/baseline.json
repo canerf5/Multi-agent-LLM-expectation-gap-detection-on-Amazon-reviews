@@ -3,7 +3,7 @@
   "gap_tipleri": [
     "Beden/Kalıp"
   ],
-  "seviye": "Yüksek",
+  "seviye": "Orta",
   "tip_gerekceleri": [
     {
       "tip": "Beden/Kalıp",
@@ -12,17 +12,17 @@
         2,
         4
       ],
-      "sayfa_iddiasi": "This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL."
+      "sayfa_iddiasi": "This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL. Allowing for great mobility in any directions yet they still have a fitted look."
     }
   ],
-  "ana_risk": "Beden uyumu ile ilgili iddia var, ancak müşteriler ürünün küçük geldiğini belirtiyor.",
+  "ana_risk": "Sayfa \"based on US regular fit\" ve \"Allowing for great mobility in any directions yet they still have a fitted look\" diyerek normal kalıp vaat ediyor, ancak müşteriler bedenlerin dar/küçük geldiğini, bir beden büyük alsalar bile olmadığını belirtiyor.",
   "oneriler": [
     {
       "tip": "Beden/Kalıp",
-      "sayfa_iddiasi": "This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL.",
-      "musteri_deneyimi": "Yorum 1, 2, 4: Ürün kalıbı küçük, doğru bedeni bulmak zor.",
+      "sayfa_iddiasi": "This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL. Allowing for great mobility in any directions yet they still have a fitted look.",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Bedenler küçük ve dar geliyor; göğüs kısmı sıkı, bir beden büyük sipariş edilse bile küçük kalıyor, aynı sipariş içinde XL bedenler tutarsız.",
       "islem": "değiştir",
-      "duzeltme": "Kalıp hakkında 'normal bedene göre küçük' uyarısı ekle."
+      "duzeltme": "\"based on US regular fit\" ifadesini kaldırıp \"Kalıp dar/küçük geliyor, göğüs kısmı sıkıdır; bir beden büyük almanız önerilir\" notunu ekle ve beden tablosunu ürün görselinin yanında açıkça göster."
     }
   ]
 }

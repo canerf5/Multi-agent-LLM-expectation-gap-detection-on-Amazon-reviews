@@ -1,16 +1,12 @@
 {
-  "deneme": 2,
-  "ilk_ihlaller": [
-    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [3]"
-  ],
-  "tutarsiz": true,
-  "ihlaller": [
-    "Malzeme: en az 2 farklı destekleyen yorum gerekli, 1 var [3]"
-  ],
+  "deneme": 1,
+  "ilk_ihlaller": [],
+  "tutarsiz": false,
+  "ihlaller": [],
   "parent_asin": "B000XRJK5Q",
   "split": "dev",
-  "run_id": "2026-10-30_201505_baseline_deneme1",
+  "run_id": "2026-12-01_125502_baseline_olcum-sonnet",
   "n_reviews": 3,
-  "sure_duvar_sn": 7.751,
-  "time": "2026-10-30T17:15:59+00:00"
+  "sure_duvar_sn": 4.956,
+  "time": "2026-12-01T09:55:28+00:00"
 }

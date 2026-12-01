@@ -65,7 +65,7 @@ llm_profiles:
   sonnet:
     provider: anthropic
     model: claude-sonnet-5-5
-    model_verified: false     # erişim doğrulanınca true
+    model_verified: true      # erişim 1 Aralık 2026'da model listesinden doğrulandı
     effort: medium            # düşünme derinliği; iki sistemde aynı
     max_tokens: 16000
     # USD / 1 milyon token (Anthropic fiyat tablosu, 30 Kasım 2026'da skill referansından; doğrulanacak)

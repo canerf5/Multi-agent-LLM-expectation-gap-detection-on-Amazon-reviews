@@ -15,14 +15,14 @@
       "sayfa_iddiasi": "This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL."
     }
   ],
-  "ana_risk": "Beden/Kalıp iddiası var, ancak müşteriler bedenlerin küçük geldiğini belirtiyor.",
+  "ana_risk": "Sayfa ürünün US regular fit beden aralığına göre olduğunu vaat ederken müşteriler ürünün beden etiketine göre küçük geldiğini, bir beden büyük alınsa bile dar ve göğüste sıkı olduğunu yaşıyor.",
   "oneriler": [
     {
       "tip": "Beden/Kalıp",
       "sayfa_iddiasi": "This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL.",
-      "musteri_deneyimi": "Yorum 1, 2, 4: Bedenler küçük geliyor.",
+      "musteri_deneyimi": "Yorum 1, 2, 4: Ürün beden etiketine göre küçük geliyor; bir beden büyük alınsa bile dar ve göğüste sıkı, XL'ler XXL gibi olmalı.",
       "islem": "değiştir",
-      "duzeltme": "Bedenlerin küçük geldiğine dair uyarı ekleyin; 'Bir beden büyük almanız önerilir'."
+      "duzeltme": "'US regular fit' ifadesini kaldırıp yerine 'Kalıp dardır, beden etiketine göre küçük gelir; bir beden büyük almanız önerilir' uyarısını yaz."
     }
   ]
 }

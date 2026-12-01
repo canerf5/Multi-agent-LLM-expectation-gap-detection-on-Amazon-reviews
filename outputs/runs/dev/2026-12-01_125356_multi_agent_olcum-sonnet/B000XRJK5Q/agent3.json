@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada kalıp veya beden uyarısı yokken müşteriler kalıbın özellikle topuk ve taban kısmında dar olduğunu, ayağın öne veya arkaya taştığını ve yürümenin zor olduğunu bildiriyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Kalıp dar, özellikle topuk ve taban kısmı; geniş ayaklara uymuyor, ayak öne veya arkaya taşıyor, yürümesi zor.",
+      "islem": "ekle",
+      "duzeltme": "Ürün açıklamasına kalıp uyarısı ekle: \"Kalıp dardır, özellikle topuk ve taban kısmı; geniş ayaklı kullanıcılar için uygun olmayabilir.\" Bedeni seçerken bu notu dikkate almalarını belirt."
+    }
+  ]
+}

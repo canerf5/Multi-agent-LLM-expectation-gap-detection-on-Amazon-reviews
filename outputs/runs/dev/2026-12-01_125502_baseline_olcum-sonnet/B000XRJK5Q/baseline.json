@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Beden/Kalıp"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Beden/Kalıp",
+      "yorum_numaralari": [
+        1,
+        2
+      ],
+      "sayfa_iddiasi": "bilgi yok"
+    }
+  ],
+  "ana_risk": "Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının topuk ve ayak yatağı bölümünün dar olduğunu ve geniş ayaklara uymadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Beden/Kalıp",
+      "sayfa_iddiasi": "bilgi yok",
+      "musteri_deneyimi": "Yorum 1, 2: Topuk ve ayak yatağı dar, geniş ayaklara uymuyor; Yorum 2'de normal numaradan bir beden büyük sipariş edilmesi gerekti.",
+      "islem": "ekle",
+      "duzeltme": "Sayfaya kalıp uyarısı ekle: 'Ayak yatağı ve topuk bölümü dardır; ayağı normalden geniş olanlar için uygun değildir, yarım/bir beden büyük alınması önerilir.'"
+    }
+  ]
+}

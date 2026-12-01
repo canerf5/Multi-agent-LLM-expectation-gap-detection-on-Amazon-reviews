@@ -2,7 +2,7 @@
   "sikayet_gruplari": [
     {
       "tip": "Beden/Kalıp",
-      "ozet": "Bedenler küçük geliyor.",
+      "ozet": "Ürün beden etiketine göre küçük geliyor; bir beden büyük sipariş edilse bile dar, göğüste sıkı, XL'ler XXL gibi olmalı",
       "yorum_numaralari": [
         1,
         2,
@@ -13,7 +13,7 @@
     },
     {
       "tip": "Renk",
-      "ozet": "Renkler Amazon'daki gibi değil.",
+      "ozet": "Renk Amazon'daki görselden farklı, çok parlak geliyor",
       "yorum_numaralari": [
         3
       ],

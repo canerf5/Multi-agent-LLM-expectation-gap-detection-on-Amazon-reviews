@@ -1,0 +1,49 @@
+ASIN:         B08V4QYTR6
+gap_var:      Evet
+gap_tipleri:  Malzeme
+seviye:       Orta
+gerekçeler:
+  - Malzeme: yorum 1, 4 | sayfa iddiası: 'Buttery Soft Biker Shorts for Women'
+ana_risk:     Sayfa "Buttery Soft Biker Shorts for Women" ifadesiyle yalnızca genel bir yumuşaklık vaadi veriyor; müşteriler ise kumaşın ince olduğunu, esnemediği ve sıkıştırma/destek sağlamadığını belirtiyor.
+öneriler:
+  - [Malzeme | değiştir] "Buttery Soft" ifadesini kumaşın yumuşak ama ince, hafif esneyen ve sıkıştırma (compression) desteği vermeyen bir yapıda olduğunu belirten net bir ifadeyle değiştir; kumaş kompozisyonunu (poly/pamuk oranı) ve kumaş kalınlığı/esneklik bilgisini sayfaya ekle.
+      sayfa: 'Buttery Soft Biker Shorts for Women' | müşteri: Yorum 1, 4: Şort rahat ve yumuşak ama sıkıştırma/destek sağlamıyor; kumaş ince poly/pamuk karışımı ve az esniyor, vücudu toparlamıyor.
+
+ASIN:         B0747LCQB1
+gap_var:      Hayır
+gap_tipleri:  -
+seviye:       Yok
+ana_risk:     -
+
+ASIN:         B06XGZMBL2
+gap_var:      Evet
+gap_tipleri:  Dayanıklılık
+seviye:       Orta
+gerekçeler:
+  - Dayanıklılık: yorum 2, 3 | sayfa iddiası: 'With ergonomic flatlock seams and mesh panels, these leggings allow for increased airflow and ventilation while running or holding a yoga pose.'
+ana_risk:     Sayfa dikişler ve file panellerle havalandırma ve rahat hareket vaat ediyor, ancak müşteriler birkaç kullanımda (1-3) tayt ve file panellerde delik ve dikiş ayrılması yaşadı.
+öneriler:
+  - [Dayanıklılık | değiştir] Açıklamada file panellerin ve dikişlerin güçlü dayanıklılık sağladığı izlenimi verilmesin; file panellerin dikiş yerlerinde delik veya ayrılma yapabileceği ve hassas kullanım gerektiği uyarısı eklensin, yıkama ve bakım talimatı netleştirilsin.
+      sayfa: 'With ergonomic flatlock seams and mesh panels, these leggings allow for increased airflow and ventilation while running or holding a yoga pose.' | müşteri: Yorum 2, 3: Bir ile üç kullanım sonrasında file panelde dikişlerden ayrılma ve küçük delikler, tayt üzerinde delik oluştu.
+
+ASIN:         B09P9QFB67
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2, 4 | sayfa iddiası: 'This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL. Allowing for great mobility in any directions yet they still have a fitted look.'
+ana_risk:     Sayfa "based on US regular fit" ve "Allowing for great mobility in any directions yet they still have a fitted look" diyerek normal kalıp vaat ediyor, ancak müşteriler bedenlerin dar/küçük geldiğini, bir beden büyük alsalar bile olmadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | değiştir] "based on US regular fit" ifadesini kaldırıp "Kalıp dar/küçük geliyor, göğüs kısmı sıkıdır; bir beden büyük almanız önerilir" notunu ekle ve beden tablosunu ürün görselinin yanında açıkça göster.
+      sayfa: 'This mens golf polo shirts short sleeve based on US regular fit: S, M, L, XL, XXL, 3XL. Allowing for great mobility in any directions yet they still have a fitted look.' | müşteri: Yorum 1, 2, 4: Bedenler küçük ve dar geliyor; göğüs kısmı sıkı, bir beden büyük sipariş edilse bile küçük kalıyor, aynı sipariş içinde XL bedenler tutarsız.
+
+ASIN:         B000XRJK5Q
+gap_var:      Evet
+gap_tipleri:  Beden/Kalıp
+seviye:       Orta
+gerekçeler:
+  - Beden/Kalıp: yorum 1, 2 | sayfa iddiası: 'bilgi yok'
+ana_risk:     Sayfada beden/kalıp konusunda bilgi yok; müşteriler ayakkabının topuk ve ayak yatağı bölümünün dar olduğunu ve geniş ayaklara uymadığını belirtiyor.
+öneriler:
+  - [Beden/Kalıp | ekle] Sayfaya kalıp uyarısı ekle: 'Ayak yatağı ve topuk bölümü dardır; ayağı normalden geniş olanlar için uygun değildir, yarım/bir beden büyük alınması önerilir.'
+      sayfa: 'bilgi yok' | müşteri: Yorum 1, 2: Topuk ve ayak yatağı dar, geniş ayaklara uymuyor; Yorum 2'de normal numaradan bir beden büyük sipariş edilmesi gerekti.

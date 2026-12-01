@@ -1,0 +1,27 @@
+{
+  "gap_var": true,
+  "gap_tipleri": [
+    "Malzeme"
+  ],
+  "seviye": "Orta",
+  "tip_gerekceleri": [
+    {
+      "tip": "Malzeme",
+      "yorum_numaralari": [
+        1,
+        4
+      ],
+      "sayfa_iddiasi": "Buttery Soft Biker Shorts for Women"
+    }
+  ],
+  "ana_risk": "Sayfa \"Buttery Soft Biker Shorts for Women\" ifadesiyle yalnızca genel bir yumuşaklık vaadi veriyor; müşteriler ise kumaşın ince olduğunu, esnemediği ve sıkıştırma/destek sağlamadığını belirtiyor.",
+  "oneriler": [
+    {
+      "tip": "Malzeme",
+      "sayfa_iddiasi": "Buttery Soft Biker Shorts for Women",
+      "musteri_deneyimi": "Yorum 1, 4: Şort rahat ve yumuşak ama sıkıştırma/destek sağlamıyor; kumaş ince poly/pamuk karışımı ve az esniyor, vücudu toparlamıyor.",
+      "islem": "değiştir",
+      "duzeltme": "\"Buttery Soft\" ifadesini kumaşın yumuşak ama ince, hafif esneyen ve sıkıştırma (compression) desteği vermeyen bir yapıda olduğunu belirten net bir ifadeyle değiştir; kumaş kompozisyonunu (poly/pamuk oranı) ve kumaş kalınlığı/esneklik bilgisini sayfaya ekle."
+    }
+  ]
+}

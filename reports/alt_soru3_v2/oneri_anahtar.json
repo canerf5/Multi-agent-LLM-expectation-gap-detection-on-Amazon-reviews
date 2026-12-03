@@ -1,0 +1,97 @@
+{
+  "tohum": 42,
+  "urun": 20,
+  "kume": "ana çalışma (değerlendirilen 400 ürün)",
+  "kosular": {
+    "multi_agent": [
+      "2026-12-01_130351_multi_agent_ana-sonnet",
+      "2026-12-01_190728_multi_agent_ana-yedek-sonnet"
+    ],
+    "baseline": [
+      "2026-12-01_150207_baseline_ana-sonnet",
+      "2026-12-01_190812_baseline_ana-yedek-sonnet"
+    ]
+  },
+  "eslesme": {
+    "B07FB5VBPS": {
+      "A": "multi_agent",
+      "B": "baseline"
+    },
+    "B08C6C6T8S": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B007H52DW4": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B09M8M5HFN": {
+      "A": "multi_agent",
+      "B": "baseline"
+    },
+    "B093S5T1T4": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B00U776S1G": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B08P2FTTY6": {
+      "A": "multi_agent",
+      "B": "baseline"
+    },
+    "B082HHK2D8": {
+      "A": "multi_agent",
+      "B": "baseline"
+    },
+    "B00LK1BB10": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B01LQU6ORU": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B07JYYTXPJ": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B0BCYNBTK2": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B014SLXFBM": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B09C8NY8KP": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B07W7LNK1W": {
+      "A": "multi_agent",
+      "B": "baseline"
+    },
+    "B000SP5ZXY": {
+      "A": "multi_agent",
+      "B": "baseline"
+    },
+    "B08DQT8J7D": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B08DDWW5QS": {
+      "A": "multi_agent",
+      "B": "baseline"
+    },
+    "B0967TB9TJ": {
+      "A": "baseline",
+      "B": "multi_agent"
+    },
+    "B01KGGSA5O": {
+      "A": "baseline",
+      "B": "multi_agent"
+    }
+  }
+}

@@ -243,4 +243,3 @@ __marimo__/
 
 # Alt Soru 3 kör puanlama anahtarı — puanlama bitene kadar commit'lenmez (özeti ilerleme.md'de)
 reports/degerlendirme/*/oneri_anahtar.json
-reports/alt_soru3_v2/oneri_anahtar.json

@@ -1,0 +1,41 @@
+parent_asin,sistem,taraf,puan,not
+B07FB5VBPS,multi_agent,A,5,
+B07FB5VBPS,baseline,B,2,
+B08C6C6T8S,baseline,A,4,
+B08C6C6T8S,multi_agent,B,3,
+B007H52DW4,baseline,A,4,
+B007H52DW4,multi_agent,B,3,
+B09M8M5HFN,multi_agent,A,4,
+B09M8M5HFN,baseline,B,4,
+B093S5T1T4,baseline,A,3,
+B093S5T1T4,multi_agent,B,4,
+B00U776S1G,baseline,A,3,
+B00U776S1G,multi_agent,B,4,
+B08P2FTTY6,multi_agent,A,4,
+B08P2FTTY6,baseline,B,4,
+B082HHK2D8,multi_agent,A,5,
+B082HHK2D8,baseline,B,4,
+B00LK1BB10,baseline,A,5,
+B00LK1BB10,multi_agent,B,4,
+B01LQU6ORU,baseline,A,4,
+B01LQU6ORU,multi_agent,B,5,
+B07JYYTXPJ,baseline,A,,öneri yok
+B07JYYTXPJ,multi_agent,B,,öneri yok
+B0BCYNBTK2,baseline,A,,öneri yok
+B0BCYNBTK2,multi_agent,B,,öneri yok
+B014SLXFBM,baseline,A,,öneri yok
+B014SLXFBM,multi_agent,B,,öneri yok
+B09C8NY8KP,baseline,A,4,
+B09C8NY8KP,multi_agent,B,4,
+B07W7LNK1W,multi_agent,A,,öneri yok
+B07W7LNK1W,baseline,B,,öneri yok
+B000SP5ZXY,multi_agent,A,,öneri yok
+B000SP5ZXY,baseline,B,,öneri yok
+B08DQT8J7D,baseline,A,,öneri yok
+B08DQT8J7D,multi_agent,B,,öneri yok
+B08DDWW5QS,multi_agent,A,4,
+B08DDWW5QS,baseline,B,3,
+B0967TB9TJ,baseline,A,3,
+B0967TB9TJ,multi_agent,B,4,
+B01KGGSA5O,baseline,A,4,
+B01KGGSA5O,multi_agent,B,4,

@@ -68,7 +68,8 @@ llm_profiles:
     model_verified: true      # erişim 1 Aralık 2026'da model listesinden doğrulandı
     effort: medium            # düşünme derinliği; iki sistemde aynı
     max_tokens: 16000
-    # USD / 1 milyon token (Anthropic fiyat tablosu, 30 Kasım 2026'da skill referansından; doğrulanacak)
+    # USD / 1 milyon token (Anthropic fiyat tablosu, 30 Kasım 2026). Doğrulandı (3 Aralık 2026): bu fiyatlarla
+    # loglanan toplam ($17,33; ölçüm + ana + yedek koşular) Anthropic konsolundaki gerçek harcamayla aynı.
     price_input_per_1m: 2.00
     price_output_per_1m: 10.00
     price_cache_write_per_1m: 2.50

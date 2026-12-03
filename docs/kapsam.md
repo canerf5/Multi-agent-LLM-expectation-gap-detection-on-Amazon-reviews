@@ -96,7 +96,7 @@ Tutarlılık kontrolünden ikinci denemede de geçemeyen ("tutarsız") kararlar 
 
 **Alt sorular ve hata analizi:**
 
-- **Alt Soru 2:** Pilotun 200 ürününün çok ajanlı sistem çıktısı (GPT-4o-mini) üzerinde gap tiplerinin sıklığı ve her tip için tipe sahip olan / olmayan ürünlerin ortalama puan farkı (Mann-Whitney U, 7 tip için Holm düzeltmesi); puan, veri setindeki yorumlardan hesaplanır.
+- **Alt Soru 2:** Ana çalışmanın değerlendirilen 400 ürününün çok ajanlı sistem çıktısı (Claude Sonnet 5.5) üzerinde gap tiplerinin sıklığı ve her tip için tipe sahip olan / olmayan ürünlerin ortalama puan farkı (Mann-Whitney U, 7 tip için Holm düzeltmesi); puan, veri setindeki yorumlardan hesaplanır. Aynı analiz pilotta 200 ürün ve GPT-4o-mini ile yapılmış, pilot sonucu olarak raporlanır.
 - **Alt Soru 3:** Ana çalışmanın değerlendirilen 400 ürününden sabit tohumla (seed = 42) seçilen 20 ürünün Claude Sonnet 5.5 önerileri, iki sistemin önerileri sistem adı gizlenip karışık sırada sunularak araştırmacı tarafından sayfa bağlamıyla tutarlılık açısından 1–5 ölçeğinde puanlanır (rubrik: `docs/yontem.md`); sonuç betimsel olarak raporlanır.
 - **Hata analizi:** Ana çalışmada (Claude Sonnet 5.5) yanlış tahmin edilen test ürünlerinde hatanın hangi ajandan kaynaklandığı incelenir; keşifsel olarak raporlanır.
 
@@ -156,7 +156,7 @@ ana_risk:     Sayfa 'true to size' diyor ama müşteriler 1-2 beden küçük gel
 - Eksik Bilgi tipine pilot test setinde rastlanmamış, ana çalışmada yalnızca 3 üründe rastlanmıştır; bu tip ana metriğin dışında kalmıştır ve sistemlerin bu tipteki başarısı güvenilir biçimde ölçülememiştir. Ön kayıt Eksik Bilgi'nin "support = 0 ise" çıkarılacağını belirtiyordu; ana çalışmada support 3 olmasına rağmen ön kayıttaki 6 tip tanımı korunmuştur (sapma; 7 tipli nokta tahmini sonucu değiştirmemektedir).
 - Bazı gap tipleri az örneklidir (pilotta Görsel 2, Renk 5, Kalite 5; ana çalışmada Renk 13 ürün). Bu tiplerin F1 değerleri birkaç tahmine bağlı olarak büyük ölçüde değişebilir ve 6 tip üzerinden hesaplanan macro-F1'i belirgin biçimde etkiler; bu nedenle ana metrik micro-F1 olarak seçilmiş, tip bazında sonuçlar bu uyarıyla birlikte yorumlanmıştır.
 - GPT-4o-mini koşulundaki anlamlı farklar ön kayıtlı ikincil analizdir; ön kayıtta çoklu karşılaştırma düzeltmesi tanımlı değildir.
-- Alt Soru 2, elle etiket yerine çok ajanlı sistemin çıktısına dayanır; sistem hataları bu analize yansır. Alt Soru 2 yalnızca pilot verisiyle (GPT-4o-mini) yapılmıştır.
+- Alt Soru 2, elle etiket yerine çok ajanlı sistemin çıktısına dayanır; sistem hataları bu analize yansır.
 - Alt Soru 3'te puanlayıcı tektir ve puanlanan 20 ürünü daha önce etiketlemiştir (ürünlere aşinalık; körleme yalnızca sistem kimliğini gizler); puanlanan ürün sayısı küçüktür (14 ürün iki sistemde de puanlandı) ve istatistik testi önceden tanımlanmamıştır.
 - Ürün başına en fazla 15 negatif yorum kullanılır; daha fazla yorumu olan ürünlerde kalan şikayetler değerlendirilmez.
 - Pilotta altın standart etiketlemenin son turunda fiyat ve detay alanları etiketleyiciye gösterilmemiştir; sistemler bu alanları görür (`docs/yontem.md`). Ana çalışmada etiketleyiciye sistemlere verilen metnin aynısı gösterilmiştir.
@@ -204,4 +204,4 @@ Ayrıntılı gerekçeler: `docs/yontem.md`, Ek A.
 | 2.1 | Açık kararlar | Ajan 1 girdisinden "marka" çıkarıldı; tutarsız kararlar olduğu gibi değerlendirilir; seviye isabetine çoğunluk referansı ve 3 seviye macro-F1 eklendi. |
 | 2.1 | Alt Soru 2 ve 3 yöntemi | Alt Soru 2 için Mann-Whitney U (Holm düzeltmeli), Alt Soru 3 için kalan kümeden 20 ürünlük kör puanlama tanımlandı. |
 | 2.1 | Girdi sınırı | Ürün başına en fazla 15 negatif yorum (dosya sırasına göre) kullanıldığı belgelendi. |
-| 3.0 | Pilot → ana çalışma | Pilottaki farkın anlamlılığı küçük test kümesi nedeniyle belirlenemediğinden, pilottan bağımsız 400 ürünlük test kümesi ve iki model koşulu (Sonnet 5.5 birincil, GPT-4o-mini ikincil) ile ön kayıtlı ana çalışma yapıldı; Alt Soru 3 ana çalışmada yapıldı. |
+| 3.0 | Pilot → ana çalışma | Pilottaki farkın anlamlılığı küçük test kümesi nedeniyle belirlenemediğinden, pilottan bağımsız 400 ürünlük test kümesi ve iki model koşulu (Sonnet 5.5 birincil, GPT-4o-mini ikincil) ile ön kayıtlı ana çalışma yapıldı; Alt Soru 2 ve 3 ana çalışmada yapıldı. |

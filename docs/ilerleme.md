@@ -19,7 +19,7 @@ Son güncelleme: 3 Aralık 2026 (kapsam 3.0)
 | A2. 400 ürün etiketleme (altın standart v2) | ✅ Bitti (donduruldu) | 30 Kasım 2026 | `8442fe0`, tag `v0.4-data` |
 | A3. Model profili (Sonnet 5.5) + 4 tam koşu | ✅ Bitti | 1 Aralık 2026 | `a5bf904`, `267a675`; `outputs/runs/test_v2/`, `outputs/runs/reserve_v2/` |
 | A4. Değerlendirme (iki model) | ✅ Bitti | 2 Aralık 2026 | `133acbb`, tag `v0.5-results`; `reports/degerlendirme_v2/`, `docs/degerlendirme_hesaplama.md` |
-| **9. Hata analizi + alt sorular** | ✅ Bitti (Alt Soru 2 pilotta; Alt Soru 3 ve hata analizi ana çalışmada) | — | — |
+| **9. Hata analizi + alt sorular** | ✅ Bitti (Alt Soru 2, Alt Soru 3 ve hata analizi ana çalışmada) | — | — |
 | 10. Tez yazımı | Bekliyor | — | tag `v1.0-final` |
 
 ## Biten fazların özeti
@@ -143,6 +143,8 @@ Toplam ödenen: $18,79 (Sonnet $17,15; GPT-4o-mini $1,65). Sonuçlara bakarak hi
 
 **Alt Soru 2 (bitti, 31 Ekim 2026):** `src/06_alt_soru2.py` → `reports/alt_soru2/`. 200 ürünün 3 ajanlı çıktısında gap 176/200 üründe; tip sıklıkları: Beden/Kalıp 134, Malzeme 83, Kalite 40, Dayanıklılık 27, Görsel 15, Eksik Bilgi 6, Renk 5. Hiçbir tipte, tipe sahip olan ve olmayan ürünlerin ortalama puanları arasında anlamlı fark yok (Mann-Whitney U, Holm sonrası tüm p = 1,00; |r| ≤ 0,24).
 
+**Alt Soru 2 — ana çalışma (bitti, 3 Aralık 2026; kullanıcı kararı):** `src/06_alt_soru2.py --v2` → `reports/alt_soru2_v2/`. Değerlendirilen 400 ürünün Sonnet 5.5 3 ajanlı çıktısı; gap 339/400 üründe. Tip sıklıkları: Beden/Kalıp 262, Malzeme 151, Dayanıklılık 93, Kalite 59, Görsel 28, Renk 18, Eksik Bilgi 1. Hiçbir tipte anlamlı puan farkı yok (Holm sonrası en küçük p = 0,13, Görsel; ham p = 0,018; |r| ≤ 0,27). Pilot sonucuyla aynı yönde.
+
 **Alt Soru 3 — pilot (kullanılmayacak, 2 Aralık 2026 kararı; puanlanmadı):** `src/05_alt_soru3.py make` → `reports/degerlendirme/2026-10-30_215304/oneri_puanlama.xlsx` (20 ürün, 39 puanlanacak hücre, 1 hücrede öneri yok). Anahtar `oneri_anahtar.json` puanlama bitene kadar açılmaz ve commit'lenmez (`.gitignore`); SHA-256: `e267f83460a85ebd2abb0bb463cf5c69c8ca1a3ae6f6bc164e08e06092997a42`.
 
 **Alt Soru 3 — ana çalışma (2 Aralık 2026, kullanıcı kararı; pilot puanlama dosyası kullanılmayacak):** `src/05_alt_soru3.py make --v2` → `reports/alt_soru3_v2/oneri_puanlama.xlsx` (değerlendirilen 400 üründen seed 42 ile 20 ürün, Sonnet 5.5 önerileri, 28 puanlanacak hücre, 12 hücrede öneri yok). Anahtar `reports/alt_soru3_v2/oneri_anahtar.json` puanlama bitene kadar açılmaz ve commit'lenmez; SHA-256: `0063e873c5753659e4490c24946a17fc9ec389a8229957e1939c74d931cc71a1`. Puanlayıcı bu 20 ürünü etiketlemiştir (ürünlere aşinalık; körleme sistem kimliğini gizler). **Bitti (3 Aralık 2026):** 28 hücrenin hepsi puanlandı; anahtar açılmadan önce puan dosyasının SHA-256'sı `4f8bcfa57353ec2f2fc9782e0cfe27c624f962e93f4a4559b8fb62c78a3bd427`, anahtarın SHA-256'sı kayıtlı değerle aynı. `ozet --v2` → `reports/alt_soru3_v2/oneri_puanlama.csv`, `oneri_puanlama_ozet.md`; anahtar commit'lendi, `.gitignore` satırı kaldırıldı.
@@ -175,10 +177,10 @@ Toplam ödenen: $18,79 (Sonnet $17,15; GPT-4o-mini $1,65). Sonuçlara bakarak hi
 | 26 Kasım 2026 | Pilot sonucu anlamlı çıkmadı; 400 ürünlük bağımsız ana çalışmaya geçildi. | Pilot, pilot çalışma olarak raporlanır; ana çalışmanın tasarımı etiketlemeden önce ön kayda işlendi. | `docs/on_kayit_v2.md`; yeni örneklem pilotla kesişmez. |
 | 1 Aralık 2026 | Değerlendirmede, "veri uygun değil" çıkan 2 ürünün yerine etiketlenen 2 yedek ürünün koşularda olmadığı görüldü (koşular yalnızca `test_v2` kümesini işlemişti). | Bu 2 ürün dört sistemden aynı model ve prompt'larla ayrıca geçirildi ($0,16). | `pipeline.py` `reserve_v2` kümesi; `evaluate.py` ana + yedek koşuyu birleştirir (aynı ürün iki koşuda olamaz, model aynı olmalı). Metrik kodu değişmedi. |
 | 2 Aralık 2026 | Eksik Bilgi support'u ana çalışmada 3 (ön kayıt "support = 0 ise" diyordu). | Ana metrik ön kayıttaki gibi 6 tip; 7 tipli duyarlılık analizi yapılmadı. | `docs/degerlendirme_hesaplama.md` §13.4; tezde sapma olarak belirtilir. |
+| 3 Aralık 2026 | Alt Soru 2 ana çalışmada tekrarlandı (Sonnet 5.5, 400 ürün). | Üç alt soru aynı veri ve modele dayanır; pilot sonucu pilot olarak raporlanır. | Pilot modu aynı çıktıyı birebir üretiyor (doğrulandı). |
 | 2 Aralık 2026 | Alt Soru 3 ana çalışmada yapılacak (pilot puanlama dosyası kullanılmayacak). | 20 ürün değerlendirilen 400 üründen seçildi; puanlayıcı ürünleri etiketlemiştir. | Anahtar SHA-256 puanlamadan önce kaydedildi; tezde aşinalık belirtilir. |
 
 ## Açık notlar
-- Alt Soru 2 yalnızca pilotun 200 ürünüyle yapıldı (kapsam 3.0 ve yontem §9.7'de bu şekilde yazıldı); ana çalışmada tekrarlanması istenirse kapsam değişikliği gerekir.
 - Ana çalışmada tek etiketleyici vardır; etiketleyiciler arası uyum ölçülmedi (sınırlılık).
 - Az örnekli tipler (Görsel 2, Renk 5, Kalite 5) ve "gap yok" sınıfının 4 ürüne dayanması sınırlılıklarda belirtildi.
 - `kapsam.md` §4 "Zaman tutarlılığı": yorum tarih aralığı örneklem raporunda var (2008-06-17 – 2023-09-02); tez metnine taşınacak.

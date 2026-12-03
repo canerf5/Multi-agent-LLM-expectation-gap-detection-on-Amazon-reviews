@@ -14,9 +14,16 @@ FAZ 9 — Alt Soru 3: önerilerin sayfa bağlamıyla tutarlılığının kör pu
   ozet   Doldurulmuş puanları anahtarla eşler; oneri_puanlama.csv (ürün, sistem, puan) ve
          oneri_puanlama_ozet.md yazar. Puanlar eksikse durur.
 
+Ana çalışma (--v2): aynı yöntem; ürünler ana çalışmanın değerlendirilen 400 ürününden (products_v2.jsonl
+dosya sırasıyla) seed = 42 ile 20 ürün, öneriler Sonnet 5.5 koşularından (ana koşu + yedek ürün koşusu).
+Değerlendirilen 400 ürünün listesi reports/degerlendirme_v2/sonnet/urun_bazinda.csv'nin YALNIZCA
+parent_asin sütunundan alınır. Çıktılar: reports/alt_soru3_v2/.
+
 Kullanım:
-    python src/05_alt_soru3.py make
+    python src/05_alt_soru3.py make            # pilot
     python src/05_alt_soru3.py ozet
+    python src/05_alt_soru3.py make --v2       # ana çalışma
+    python src/05_alt_soru3.py ozet --v2
 """
 import argparse
 import csv
@@ -37,6 +44,41 @@ ROOT = Path(__file__).resolve().parents[1]
 EVAL_DIR = ROOT / "reports" / "degerlendirme" / "2026-10-30_215304"
 RUNS = {"multi_agent": ROOT / "outputs" / "runs" / "all" / "2026-10-30_204205_multi_agent_faz7-tam-kosu",
         "baseline": ROOT / "outputs" / "runs" / "all" / "2026-10-30_212510_baseline_faz7-tam-kosu"}
+KUME = "rest"
+
+# Ana çalışma (Sonnet 5.5): ana koşu + yedek ürün koşusu (her sistem için sırayla aranır)
+V2_EVAL_DIR = ROOT / "reports" / "alt_soru3_v2"
+V2_RUNS = {"multi_agent": [ROOT / "outputs" / "runs" / "test_v2" / "2026-12-01_130351_multi_agent_ana-sonnet",
+                           ROOT / "outputs" / "runs" / "reserve_v2" / "2026-12-01_190728_multi_agent_ana-yedek-sonnet"],
+           "baseline": [ROOT / "outputs" / "runs" / "test_v2" / "2026-12-01_150207_baseline_ana-sonnet",
+                        ROOT / "outputs" / "runs" / "reserve_v2" / "2026-12-01_190812_baseline_ana-yedek-sonnet"]}
+V2_EVALUATED = ROOT / "reports" / "degerlendirme_v2" / "sonnet" / "urun_bazinda.csv"
+
+
+def use_v2():
+    """Ana çalışma ayarlarına geçer (RUNS her sistem için klasör listesi olur)."""
+    global EVAL_DIR, RUNS, KUME
+    EVAL_DIR, RUNS, KUME = V2_EVAL_DIR, V2_RUNS, "ana çalışma (değerlendirilen 400 ürün)"
+
+
+def v2_products():
+    """Değerlendirilen 400 ürün, products_v2.jsonl dosya sırasıyla (yalnızca parent_asin sütunu okunur)."""
+    with open(V2_EVALUATED, encoding="utf-8", newline="") as f:
+        asins = {r["parent_asin"] for r in csv.DictReader(f)}
+    with open(pipeline.V2_FILE, encoding="utf-8") as f:
+        prods = [p for p in map(json.loads, f) if p["parent_asin"] in asins]
+    if len(prods) != 400:
+        raise SystemExit(f"değerlendirilen ürün sayısı 400 değil: {len(prods)}")
+    return prods
+
+
+def result_path(system, asin):
+    dirs = RUNS[system] if isinstance(RUNS[system], list) else [RUNS[system]]
+    for d in dirs:
+        f = d / asin / RESULT_FILE[system]
+        if f.exists():
+            return f
+    raise SystemExit(f"{system}: {asin} sonucu bulunamadı")
 RESULT_FILE = {"multi_agent": "agent3.json", "baseline": "baseline.json"}
 N, SEED = 20, 42
 SHEET, NO_SUGGESTION = "Puanlama", "yok"
@@ -63,13 +105,13 @@ HOWTO = [
     "RUBRİK",
     *[f"  {p} = {t}" for p, t in RUBRIC],
     "",
-    "Bitince: python src/05_alt_soru3.py ozet",
+    "Bitince asistana haber ver (özet: python src/05_alt_soru3.py ozet; ana çalışma için --v2 ile).",
 ]
 
 
 def select_products():
     """Kalan kümeden (dosya sırasıyla) seed = 42 ile 20 ürün; aynı üreteçle ürün başına A/B ataması."""
-    rest = pipeline.load_products("rest")
+    rest = v2_products() if RUNS is V2_RUNS else pipeline.load_products("rest")
     rng = random.Random(SEED)
     chosen = rng.sample(rest, N)
     key = {p["parent_asin"]: dict(zip("AB", rng.sample(list(RUNS), 2))) for p in chosen}
@@ -112,8 +154,7 @@ def make(out_dir=EVAL_DIR):
     for i, p in enumerate(chosen, 1):
         texts = {}
         for side in "AB":
-            res = json.loads((RUNS[key[p["parent_asin"]][side]] / p["parent_asin"] /
-                              RESULT_FILE[key[p["parent_asin"]][side]]).read_text(encoding="utf-8"))
+            res = json.loads(result_path(key[p["parent_asin"]][side], p["parent_asin"]).read_text(encoding="utf-8"))
             texts[side] = suggestions_text(res)
         ws.append([i, p["parent_asin"], agents.page_text(p), agents.reviews_text(p),
                    texts["A"] or "(Bu sistem bu üründe gap bulmadı; öneri yok)", None if texts["A"] else NO_SUGGESTION,
@@ -143,8 +184,9 @@ def make(out_dir=EVAL_DIR):
     wb.active = wb.sheetnames.index(SHEET)
     out_dir.mkdir(parents=True, exist_ok=True)
     wb.save(xlsx)
-    key_file.write_text(json.dumps({"tohum": SEED, "urun": N, "kume": "rest",
-                                    "kosular": {s: d.name for s, d in RUNS.items()}, "eslesme": key},
+    key_file.write_text(json.dumps({"tohum": SEED, "urun": N, "kume": KUME,
+                                    "kosular": {s: ([x.name for x in d] if isinstance(d, list) else d.name)
+                                                for s, d in RUNS.items()}, "eslesme": key},
                                    ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Yazıldı: {xlsx}\nAnahtar (puanlama bitene kadar açılmaz): {key_file}")
 
@@ -175,7 +217,7 @@ def ozet(out_dir=EVAL_DIR):
         w = csv.DictWriter(f, fieldnames=list(out[0]))
         w.writeheader()
         w.writerows(out)
-    L = ["# Alt Soru 3 — Öneri puanlaması", "", f"{len(key)} ürün (kalan küme, tohum {SEED}), kör puanlama, rubrik 1–5.", "",
+    L = ["# Alt Soru 3 — Öneri puanlaması", "", f"{len(key)} ürün ({KUME}, tohum {SEED}), kör puanlama, rubrik 1–5.", "",
          "| Sistem | Puanlanan ürün | Öneri yok | Ortalama | Medyan | 1 | 2 | 3 | 4 | 5 |", "|---|---|---|---|---|---|---|---|---|---|"]
     for s in RUNS:
         sc = [o["puan"] for o in out if o["sistem"] == s and o["puan"] != ""]
@@ -190,8 +232,11 @@ def ozet(out_dir=EVAL_DIR):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["make", "ozet"])
+    ap.add_argument("--v2", action="store_true", help="ana çalışma (Sonnet 5.5, 400 üründen 20)")
     args = ap.parse_args(argv)
-    make() if args.cmd == "make" else ozet()
+    if args.v2:
+        use_v2()
+    make(EVAL_DIR) if args.cmd == "make" else ozet(EVAL_DIR)
 
 
 if __name__ == "__main__":

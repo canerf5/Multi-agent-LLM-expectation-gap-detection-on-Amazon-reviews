@@ -1,14 +1,14 @@
 # Tez Kapsamı ve Önerisi
 
 **Öğrenci:** Caner Erenler (21058025) · Yıldız Teknik Üniversitesi, Matematik Mühendisliği
-**Sürüm:** 2.1 · 30 Ekim 2026
+**Sürüm:** 3.0 · 3 Aralık 2026
 
 **Tez Başlığı (Öneri):**
 E-Ticaret Ürün Sayfalarında Çok Ajanlı LLM Tabanlı Beklenti Uyumsuzluğu Tespiti: Amazon Ürün Yorumları Üzerine Bir Uygulama
 
 *(Multi-Agent LLM-Based Expectation Gap Detection for E-Commerce Product Pages: A Case Study on Amazon Reviews)*
 
-Bu doküman çalışmanın kapsamını tanımlar. Uygulamaya ilişkin teknik ayrıntılar (filtreler, şemalar, kontroller, kayıt yapısı, istatistik ayrıntıları) `docs/yontem.md`'dedir; etiketleme kuralları `docs/etiketleme_kurallari.md`'dedir.
+Bu doküman çalışmanın kapsamını tanımlar. Çalışma iki aşamalıdır: **pilot çalışma** (200 ürünlük örneklem, 40 ürünlük test kümesi, GPT-4o-mini) ve **ana çalışma** (pilottan bağımsız 400 ürünlük yeni test kümesi; birincil model Claude Sonnet 5.5, ikincil model GPT-4o-mini). Ana çalışmanın tasarımı etiketlemeden ve sistem koşularından önce ön kayda işlenmiştir (`docs/on_kayit_v2.md`). Uygulamaya ilişkin teknik ayrıntılar (filtreler, şemalar, kontroller, kayıt yapısı, istatistik ayrıntıları) `docs/yontem.md`'dedir; etiketleme kuralları `docs/etiketleme_kurallari.md`'dedir.
 
 ## 1. Problem Tanımı
 
@@ -40,13 +40,14 @@ E-ticaret ürün sayfalarındaki beklenti uyumsuzlukları, çok ajanlı LLM mima
 
 **Tek LLM baseline:** Tüm analizi tek prompt ile yapan model.
 
-İki sistem aynı modeli, aynı girdiyi, aynı etiketleme kurallarını, aynı çıktı şemasını ve aynı tutarlılık kontrolünü kullanır; tek fark mimaridir. Çıktılar sabit JSON şemalarına bağlıdır ve gap tipleri sabit bir listeyle sınırlandırılmıştır. Her kararın kurallara uygunluğu kodla denetlenir; ihlal varsa model bir kez daha sorgulanır. Sistem doğrudan Python ve OpenAI SDK ile, orkestrasyon framework'ü olmadan gerçekleştirilmiştir. Tekrarlanabilirlik tarihli model sürümü ve önbellekle sağlanır; her koşu, modele giden prompt'larla birlikte ayrı olarak saklanır.
+İki sistem aynı modeli, aynı girdiyi, aynı etiketleme kurallarını, aynı çıktı şemasını ve aynı tutarlılık kontrolünü kullanır; tek fark mimaridir. Çıktılar sabit JSON şemalarına bağlıdır ve gap tipleri sabit bir listeyle sınırlandırılmıştır. Her kararın kurallara uygunluğu kodla denetlenir; ihlal varsa model bir kez daha sorgulanır. Sistem doğrudan Python ile ve model sağlayıcılarının resmi SDK'larıyla (OpenAI, Anthropic), orkestrasyon framework'ü olmadan gerçekleştirilmiştir. Tekrarlanabilirlik tarihli model sürümü ve önbellekle sağlanır; her koşu, modele giden prompt'larla birlikte ayrı olarak saklanır.
 
 ## 4. Veri ve Örneklem
 
 - **Veri:** Amazon Reviews 2023 (McAuley Lab), Clothing_Shoes_and_Jewelry kategorisi. Yorum ve ürün meta dosyaları `parent_asin` üzerinden birleştirilir; böylece beden ve renk varyantlarının yorumları tek ürün altında toplanır.
 - **Uygunluk:** En az 10 yorum; en az 3 negatif yorum (puan ≤ 2, en az 5 kelime); kategori yolu giyim, ayakkabı, bot veya spor giyim (takı, saat, çanta, bavul, aksesuar, kostüm hariç); sayfa bilgisi dolu; birebir aynı negatif yorumlar tek sayılır.
-- **Örneklem:** Kuralları sağlayan tüm ürünler (204.789) arasından sabit tohumla (seed = 42) basit rastgele örneklemle 200 ürün: 40 test (altın standart), 5 geliştirme (prompt denemesi), 155 kalan. Ayrıca veri sorunu çıkan test ürünlerinin yerine konmak üzere 10 yedek.
+- **Pilot örneklem:** Kuralları sağlayan tüm ürünler (204.789) arasından sabit tohumla (seed = 42) basit rastgele örneklemle 200 ürün: 40 test (altın standart), 5 geliştirme (prompt denemesi), 155 kalan. Ayrıca veri sorunu çıkan test ürünlerinin yerine konmak üzere 10 yedek.
+- **Ana çalışma örneklemi:** Aynı uygunluk kuralları ve aynı karışık sıradan (seed = 42), pilotun 210 ürünü çıkarılarak sıranın devamından 400 test ürünü + 20 yedek. Pilotla kesişim yoktur; pilot seçimi aynı kodla birebir yeniden üretilerek doğrulanmıştır.
 - **Girdi:** Ürün başına en fazla 15 negatif yorum (dosya sırasına göre ilk 15) kullanılır; sistemlere yorumların ve sayfanın tam metni verilir.
 - **Ayıklama:** Çok kısa yorumlar ön işlemede, ilgisiz şikayetler Ajan 2 tarafından ayıklanır; ayıklama kuralları altın standart etiketlemesindekilerle aynıdır.
 
@@ -76,28 +77,28 @@ Seviye, tek etiketleyicili değerlendirmede tutarlılığı artırmak amacıyla 
 
 ## 6. Değerlendirme
 
-**Altın standart:** 40 test ürünü, yazılı etiketleme kurallarına göre araştırmacı tarafından elle etiketlenir: gap var mı (Evet / Hayır), gap tip(ler)i, gap seviyesi (Yok / Orta / Yüksek). Etiketleme sistemler çalıştırılmadan önce tamamlanmış ve git'e işlenmiştir; kurallar tezin ekinde yer alır. Altın standart etiketlere erişim 29 Ekim 2026'dan itibaren teknik olarak engellenmiştir. Prompt geliştirme yalnızca 5 ürünlük geliştirme kümesiyle ve her sistem için en fazla 3 koşu ile yapılır; ardından prompt'lar dondurulur.
+**Altın standart:** Pilotta 40, ana çalışmada 400 test ürünü, yazılı etiketleme kurallarına göre araştırmacı tarafından elle etiketlenir: gap var mı (Evet / Hayır), gap tip(ler)i, gap seviyesi (Yok / Orta / Yüksek). Etiketleme sistemler çalıştırılmadan önce tamamlanmış ve git'e işlenmiştir; kurallar tezin ekinde yer alır. Altın standart etiketlere erişim 29 Ekim 2026'dan itibaren teknik olarak engellenmiştir. Prompt geliştirme yalnızca 5 ürünlük geliştirme kümesiyle ve her sistem için en fazla 3 koşu ile yapılır; ardından prompt'lar dondurulur. Ana çalışmada prompt geliştirme yapılmamış, pilotta dondurulmuş prompt'lar değiştirilmeden kullanılmıştır.
 
-**Karşılaştırma:** Çok ajanlı sistem ve tek LLM baseline aynı 40 test ürünü üzerinde değerlendirilir.
+**Karşılaştırma:** Çok ajanlı sistem ve tek LLM baseline aynı test ürünleri üzerinde değerlendirilir. Pilotta 40 ürün ve GPT-4o-mini; ana çalışmada 400 ürün ve iki model koşulu: **Claude Sonnet 5.5 (birincil karşılaştırma)** ve GPT-4o-mini (ikincil). İki model koşulunun birbiriyle karşılaştırılması keşifseldir. Ana çalışmanın sonucu tezin ana bulgusudur; pilot sonuçları pilot çalışma olarak raporlanır.
 
 **Metrikler:**
 
 | Düzey | Metrik |
 |---|---|
-| Ana | **Gap tipi micro-F1** (çoklu etiket, 40 ürün × 6 tip) ve 6 tip macro-F1; tip bazında precision / recall / F1. Eksik Bilgi test kümesinde hiç geçmediği için (support = 0) hesaplamadan çıkarılır; bu tipteki yanlış pozitifler ayrıca raporlanır |
-| İkincil | Gap var/yok: iki sınıf için precision / recall / F1 ve Macro F1; accuracy yalnızca çoğunluk referansıyla (hep "Evet": %90, Macro F1 = 0,47) |
-| İkincil | Seviye isabeti, çoğunluk referansıyla (hep "Orta": %70) ve 3 seviye macro-F1 |
+| Ana | **Gap tipi micro-F1** (çoklu etiket, ürün × 6 tip) ve 6 tip macro-F1; tip bazında precision / recall / F1. Eksik Bilgi hesaplamadan çıkarılır (pilotta support = 0; ana çalışmada support = 3, ön kayıttaki 6 tip tanımı korunmuştur); bu tipteki support ve yanlış pozitifler ayrıca raporlanır |
+| İkincil | Gap var/yok: iki sınıf için precision / recall / F1 ve Macro F1; accuracy yalnızca çoğunluk referansıyla (hep "Evet" — pilot: %90, Macro F1 = 0,47; ana çalışma: %86,8, Macro F1 = 0,465) |
+| İkincil | Seviye isabeti, çoğunluk referansıyla (en sık seviye — pilot: "Orta" %70; ana çalışma: "Yüksek" %53,5) ve 3 seviye macro-F1 |
 | Süreç | Her sistem için tutarsız karar sayısı, maliyet ve süre |
 
 Tutarlılık kontrolünden ikinci denemede de geçemeyen ("tutarsız") kararlar olduğu gibi değerlendirilir (gap var, tipler ve seviye doğrudan alınır); elle düzeltilmez.
 
-**İstatistiksel karşılaştırma:** Test kümesi küçük olduğundan her metrik için 1000 tekrarlı bootstrap ile %95 güven aralığı verilir. İki sistem, eşleştirilmiş bootstrap ile karşılaştırılır (her tekrarda aynı ürün örneklemi; fark = çok ajanlı − tek LLM); farkın %95 güven aralığı ve farkın ≤ 0 çıktığı tekrarların oranı raporlanır. Güven aralığı 0'ı içeriyorsa fark anlamlı kabul edilmez.
+**İstatistiksel karşılaştırma:** Her metrik için 1000 tekrarlı bootstrap ile %95 güven aralığı verilir. İki sistem, eşleştirilmiş bootstrap ile karşılaştırılır (her tekrarda aynı ürün örneklemi; fark = çok ajanlı − tek LLM); farkın %95 güven aralığı ve farkın ≤ 0 çıktığı tekrarların oranı raporlanır. Güven aralığı 0'ı içeriyorsa fark anlamlı kabul edilmez.
 
 **Alt sorular ve hata analizi:**
 
-- **Alt Soru 2:** 200 ürünün çok ajanlı sistem çıktısı üzerinde gap tiplerinin sıklığı ve her tip için tipe sahip olan / olmayan ürünlerin ortalama puan farkı (Mann-Whitney U, 7 tip için Holm düzeltmesi); puan, veri setindeki yorumlardan hesaplanır.
-- **Alt Soru 3:** Kalan (155) kümeden sabit tohumla (seed = 42) seçilen 20 ürünün önerileri, iki sistemin önerileri sistem adı gizlenip karışık sırada sunularak araştırmacı tarafından sayfa bağlamıyla tutarlılık açısından 1–5 ölçeğinde puanlanır (rubrik: `docs/yontem.md`).
-- **Hata analizi:** Yanlış tahmin edilen test ürünlerinde hatanın hangi ajandan kaynaklandığı incelenir.
+- **Alt Soru 2:** Pilotun 200 ürününün çok ajanlı sistem çıktısı (GPT-4o-mini) üzerinde gap tiplerinin sıklığı ve her tip için tipe sahip olan / olmayan ürünlerin ortalama puan farkı (Mann-Whitney U, 7 tip için Holm düzeltmesi); puan, veri setindeki yorumlardan hesaplanır.
+- **Alt Soru 3:** Ana çalışmanın değerlendirilen 400 ürününden sabit tohumla (seed = 42) seçilen 20 ürünün Claude Sonnet 5.5 önerileri, iki sistemin önerileri sistem adı gizlenip karışık sırada sunularak araştırmacı tarafından sayfa bağlamıyla tutarlılık açısından 1–5 ölçeğinde puanlanır (rubrik: `docs/yontem.md`); sonuç betimsel olarak raporlanır.
+- **Hata analizi:** Ana çalışmada (Claude Sonnet 5.5) yanlış tahmin edilen test ürünlerinde hatanın hangi ajandan kaynaklandığı incelenir; keşifsel olarak raporlanır.
 
 **Beklenti:** Çok ajanlı sistemin tek LLM'i her metrikte geçmesi zorunlu değildir. Ancak açıklanabilirlik, hata izlenebilirliği ve adım bazlı analiz açısından üstünlük sağlaması beklenmektedir. Sonuçlar objektif olarak raporlanacaktır.
 
@@ -108,10 +109,10 @@ Tutarlılık kontrolünden ikinci denemede de geçemeyen ("tutarsız") kararlar 
 | Platform | Amazon |
 | Kategori | Clothing_Shoes_and_Jewelry (giyim ve ayakkabı) |
 | Veri | Amazon Reviews 2023 |
-| Ürün sayısı | 200 (40 test / 5 geliştirme / 155 kalan) + 10 yedek |
+| Ürün sayısı | Pilot: 200 (40 test / 5 geliştirme / 155 kalan) + 10 yedek; ana çalışma: 400 test + 20 yedek |
 | Ajan sayısı | 3 |
-| Model | OpenAI GPT-4o-mini (`gpt-4o-mini-2024-07-18`) |
-| Değerlendirme | 40 ürün elle etiket; ana metrik gap tipi micro-F1 (+ 6 tip macro-F1); ikincil: gap var/yok Macro F1, seviye isabeti (+ 3 seviye macro-F1); bootstrap %95 güven aralığı ve eşleştirilmiş karşılaştırma |
+| Model | Ana çalışma: Anthropic Claude Sonnet 5.5 (`claude-sonnet-5-5`, birincil) ve OpenAI GPT-4o-mini (`gpt-4o-mini-2024-07-18`, ikincil); pilot: GPT-4o-mini |
+| Değerlendirme | Pilot 40, ana çalışma 400 ürün elle etiket; ana metrik gap tipi micro-F1 (+ 6 tip macro-F1); ikincil: gap var/yok Macro F1, seviye isabeti (+ 3 seviye macro-F1); bootstrap %95 güven aralığı ve eşleştirilmiş karşılaştırma |
 | Karşılaştırma | Çok ajanlı sistem vs tek LLM |
 | Çıktı formatı | JSON (yapılandırılmış) |
 | Çalışma şekli | Offline analiz |
@@ -151,30 +152,32 @@ ana_risk:     Sayfa 'true to size' diyor ama müşteriler 1-2 beden küçük gel
 - Gerçek iade verisi bulunmadığı için iade riski dolaylı olarak ölçülmektedir.
 - Tek kategori ile sınırlıdır; genellenebilirlik sınırlıdır.
 - Tek etiketleyici ile değerlendirme yapılacaktır; etiketleyiciler arası uyum hesaplanmayacaktır.
-- Test setinde sınıf dağılımı dengesizdir: 40 ürünün 36'sında gap vardır, yalnızca 4'ünde yoktur. "Gap yok" sınıfına ilişkin sonuçlar 4 ürüne dayandığı için istatistiksel olarak zayıftır.
-- Eksik Bilgi tipine test setinde rastlanmamıştır; bu tip değerlendirme metriklerinin kapsamı dışında kalmıştır ve sistemlerin bu tipteki başarısı ölçülememiştir.
-- Bazı gap tipleri test setinde az örneklidir (Görsel 2, Renk 5, Kalite 5 ürün). Bu tiplerin F1 değerleri birkaç tahmine bağlı olarak büyük ölçüde değişebilir ve 6 tip üzerinden hesaplanan macro-F1'i belirgin biçimde etkiler; bu nedenle ana metrik micro-F1 olarak seçilmiş, tip bazında sonuçlar bu uyarıyla birlikte yorumlanmıştır.
-- Alt Soru 2, elle etiket yerine çok ajanlı sistemin çıktısına dayanır; sistem hataları bu analize yansır.
+- Test setlerinde sınıf dağılımı dengesizdir: pilotta 40 ürünün 36'sında, ana çalışmada 400 ürünün 347'sinde gap vardır. Pilotta "gap yok" sınıfı 4 ürüne dayandığı için istatistiksel olarak zayıftır.
+- Eksik Bilgi tipine pilot test setinde rastlanmamış, ana çalışmada yalnızca 3 üründe rastlanmıştır; bu tip ana metriğin dışında kalmıştır ve sistemlerin bu tipteki başarısı güvenilir biçimde ölçülememiştir. Ön kayıt Eksik Bilgi'nin "support = 0 ise" çıkarılacağını belirtiyordu; ana çalışmada support 3 olmasına rağmen ön kayıttaki 6 tip tanımı korunmuştur (sapma; 7 tipli nokta tahmini sonucu değiştirmemektedir).
+- Bazı gap tipleri az örneklidir (pilotta Görsel 2, Renk 5, Kalite 5; ana çalışmada Renk 13 ürün). Bu tiplerin F1 değerleri birkaç tahmine bağlı olarak büyük ölçüde değişebilir ve 6 tip üzerinden hesaplanan macro-F1'i belirgin biçimde etkiler; bu nedenle ana metrik micro-F1 olarak seçilmiş, tip bazında sonuçlar bu uyarıyla birlikte yorumlanmıştır.
+- GPT-4o-mini koşulundaki anlamlı farklar ön kayıtlı ikincil analizdir; ön kayıtta çoklu karşılaştırma düzeltmesi tanımlı değildir.
+- Alt Soru 2, elle etiket yerine çok ajanlı sistemin çıktısına dayanır; sistem hataları bu analize yansır. Alt Soru 2 yalnızca pilot verisiyle (GPT-4o-mini) yapılmıştır.
+- Alt Soru 3'te puanlayıcı tektir ve puanlanan 20 ürünü daha önce etiketlemiştir (ürünlere aşinalık; körleme yalnızca sistem kimliğini gizler); puanlanan ürün sayısı küçüktür (14 ürün iki sistemde de puanlandı) ve istatistik testi önceden tanımlanmamıştır.
 - Ürün başına en fazla 15 negatif yorum kullanılır; daha fazla yorumu olan ürünlerde kalan şikayetler değerlendirilmez.
-- Altın standart etiketlemenin son turunda fiyat ve detay alanları etiketleyiciye gösterilmemiştir; sistemler bu alanları görür (`docs/yontem.md`).
-- Amazon veri setinde ürün sayfası içeriği zaman içinde değişmiş olabilir; bu durum veri tutarlılığını etkileyebilir. Örneklemdeki yorumlar 2008–2023 arasına yayılmaktadır.
+- Pilotta altın standart etiketlemenin son turunda fiyat ve detay alanları etiketleyiciye gösterilmemiştir; sistemler bu alanları görür (`docs/yontem.md`). Ana çalışmada etiketleyiciye sistemlere verilen metnin aynısı gösterilmiştir.
+- Amazon veri setinde ürün sayfası içeriği zaman içinde değişmiş olabilir; bu durum veri tutarlılığını etkileyebilir. Pilot örneklemdeki yorumlar 2008–2023, ana çalışma örneklemindekiler 2006–2023 arasına yayılmaktadır.
 - İngilizce veri ile çalışılmaktadır; dil bağımlılığı vardır.
 - Görsel analiz yapılmamaktadır; görsel kaynaklı beklenti uyumsuzlukları dolaylı olarak ele alınmaktadır.
 - Kapsam giyim ve ayakkabı ile sınırlandırılmıştır; takı, saat ve aksesuar ürünleri değerlendirme dışıdır.
 - Kategori yolu yalnızca iki seviyeden oluşan veya 'Westlake' gibi içeriği belirsiz düğümlerdeki ürünler ile kostümler kapsam dışıdır.
-- Amazon bazı farklı ürünleri aynı ürün kimliği altında birleştirmektedir; bu tür kayıtlar gold kümesinde elle tespit edilip çıkarılmakta, kalan kümelerde ise sistem çıktısını etkileyebilmektedir.
+- Amazon bazı farklı ürünleri aynı ürün kimliği altında birleştirmektedir; bu tür kayıtlar altın standart kümelerinde elle tespit edilip çıkarılmakta ("veri uygun değil"; ana çalışmada 2 ürün, yerine sıradaki yedekler), kalan kümelerde ise sistem çıktısını etkileyebilmektedir.
 
 ## 11. Başarı Kriterleri
 
 - Üç ajanlı sistem çalışır durumda olmalıdır.
-- 200 ürün için gap analizi üretilmiş olmalıdır.
-- 40 ürün manuel olarak etiketlenmiş olmalıdır.
+- Pilotta 200 ürün, ana çalışmada 400 ürün için gap analizi üretilmiş olmalıdır.
+- Pilotta 40, ana çalışmada 400 ürün manuel olarak etiketlenmiş olmalıdır.
 - Gap tipi micro-F1 ve macro-F1 (ana), gap var/yok Macro F1 ve seviye isabeti (ikincil) hesaplanmış; iki sistem farkı için 1000 tekrarlı bootstrap ile %95 güven aralığı ve eşleştirilmiş karşılaştırma yapılmış olmalıdır.
-- Tek LLM baseline ile karşılaştırma yapılmış olmalıdır.
+- Tek LLM baseline ile karşılaştırma, ana çalışmada iki model koşulunda yapılmış olmalıdır.
 
 ## 12. Özet
 
-Bu çalışma, e-ticaret ürün sayfalarındaki beklenti uyumsuzluğunu çok ajanlı LLM mimarisiyle tespit eden ve ürün sayfası iyileştirme önerisi üreten bir çerçeve sunmaktadır. Amazon Reviews 2023 veri seti üzerinde 200 ürün ile test edilecek, 40 ürün manuel etiketlenerek doğrulanacak ve tek LLM baseline ile karşılaştırılacaktır. Çalışma, 4 haftalık yoğun bir program dahilinde tamamlanacaktır (teslim: 8 Kasım 2026).
+Bu çalışma, e-ticaret ürün sayfalarındaki beklenti uyumsuzluğunu çok ajanlı LLM mimarisiyle tespit eden ve ürün sayfası iyileştirme önerisi üreten bir çerçeve sunmaktadır. Amazon Reviews 2023 veri seti üzerinde önce 40 ürünlük bir pilot çalışma, ardından pilottan bağımsız 400 ürünlük elle etiketlenmiş bir test kümesiyle ana çalışma yapılmış; çok ajanlı sistem tek LLM baseline ile iki model koşulunda (Claude Sonnet 5.5 birincil, GPT-4o-mini ikincil) karşılaştırılmıştır.
 
 ## 13. Revizyon Notları (Sürüm 1.0'a göre)
 
@@ -201,3 +204,4 @@ Ayrıntılı gerekçeler: `docs/yontem.md`, Ek A.
 | 2.1 | Açık kararlar | Ajan 1 girdisinden "marka" çıkarıldı; tutarsız kararlar olduğu gibi değerlendirilir; seviye isabetine çoğunluk referansı ve 3 seviye macro-F1 eklendi. |
 | 2.1 | Alt Soru 2 ve 3 yöntemi | Alt Soru 2 için Mann-Whitney U (Holm düzeltmeli), Alt Soru 3 için kalan kümeden 20 ürünlük kör puanlama tanımlandı. |
 | 2.1 | Girdi sınırı | Ürün başına en fazla 15 negatif yorum (dosya sırasına göre) kullanıldığı belgelendi. |
+| 3.0 | Pilot → ana çalışma | Pilottaki farkın anlamlılığı küçük test kümesi nedeniyle belirlenemediğinden, pilottan bağımsız 400 ürünlük test kümesi ve iki model koşulu (Sonnet 5.5 birincil, GPT-4o-mini ikincil) ile ön kayıtlı ana çalışma yapıldı; Alt Soru 3 ana çalışmada yapıldı. |

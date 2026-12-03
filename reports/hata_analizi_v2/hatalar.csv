@@ -1,0 +1,426 @@
+parent_asin,tutarsiz,hata,tip,kaynak,alt_neden,a2_en_buyuk_grup
+B07Z5QQTNZ,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07Z5QQTNZ,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B0B3XHL88X,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0B3XHL88X,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B07WGKT9X6,0,tip FN,Görsel,Ajan 2,her grupta < 2 yorum,1
+B07WGKT9X6,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07WGKT9X6,0,seviye Yüksek→Orta,,Ajan 1,altın tiplerinde somut iddia yok,
+B0BVQSKHB5,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07V7KB75X,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07V7KB75X,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B00UD89YN8,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B007H52DW4,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B007H52DW4,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,8
+B007H52DW4,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07X7H3Q24,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07X7H3Q24,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07X7H3Q24,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B0BWF35RSH,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B0BG2BPH9M,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08NGLWQ26,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08YDKRQSJ,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B014WBPQ2O,0,tip FP,Renk,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B01GPRMEDC,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B09WC2ZNW4,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B09WC2ZNW4,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B07BZGVBF7,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08KD3ZLLP,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B07F9Z9WN3,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07VK4C2X6,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B07VK4C2X6,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,4
+B014SLXFBM,0,tip FN,Beden/Kalıp,Ajan 3,aday elendi,2
+B014SLXFBM,0,gap var→yok,,Ajan 3,aday vardı,
+B07VVCQJFX,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0C24JPD97,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B0C24JPD97,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B08DDWW5QS,0,tip FP,Görsel,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07P3G55HK,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B097NC8BZ2,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B097NC8BZ2,0,tip FP,Kalite,Ajan 3,aday olmadan eklendi,1
+B084T8MBKQ,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B081ZZSVK1,0,tip FN,Dayanıklılık,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B081ZZSVK1,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08C6C6T8S,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,6
+B07XYQ8G3Q,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B00NNJJ5SS,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B00NNJJ5SS,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B09C5PJLMC,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B08C1G4PNY,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B08C1G4PNY,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B06XB4ZCTC,0,tip FP,Kalite,Ajan 3,aday olmadan eklendi,1
+B06XB4ZCTC,0,gap yok→var,,Ajan 3,aday olmadan,
+B086ZRNCXV,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B086ZRNCXV,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B086ZRNCXV,0,seviye Yüksek→Orta,,Ajan 1,altın tiplerinde somut iddia yok,
+B087746MYV,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B087746MYV,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B073QP4LTT,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B082HHK2D8,0,tip FP,Görsel,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B082HHK2D8,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B08LHG3ZC8,0,tip FN,Görsel,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B08LHG3ZC8,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,4
+B08Y1M9DXX,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08Y1M9DXX,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B09ZPY3X5X,0,tip FN,Beden/Kalıp,Ajan 3,aday elendi,2
+B09ZPY3X5X,0,gap var→yok,,Ajan 3,aday vardı,
+B09M71SDM2,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B00MOU6OC2,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B00MOU6OC2,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B00MOU6OC2,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B01LYJHWES,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B07SNDSQDV,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07BLYLRBW,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B07BLYLRBW,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B07BLYLRBW,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07Y5ZYGC3,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B07Y5ZYGC3,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B071WW77CD,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B071WW77CD,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B071WW77CD,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07SYJVXB2,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B01MAX67OD,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B00I4SKHJO,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B09PBDQ5VG,0,tip FP,Görsel,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B09JBZJDKP,0,tip FP,Görsel,Ajan 3,aday olmadan eklendi,1
+B09QMD3GMQ,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B09YHG7PR6,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B07432Y6R9,0,tip FP,Görsel,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B07432Y6R9,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B08GKB5R94,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,5
+B094YKNG3Q,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B094YKNG3Q,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B00VE9K7W2,0,tip FN,Görsel,Ajan 2,her grupta < 2 yorum,1
+B00VE9K7W2,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B003JEWHY6,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B003JEWHY6,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B0B49Q72KZ,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B0B49Q72KZ,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B0967TB9TJ,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B078H7W8Z9,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B078H7W8Z9,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B000HHLVLI,0,seviye Yüksek→Orta,,Ajan 1,altın tiplerinde somut iddia yok,
+B09SFCHBMW,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B01KGGSA5O,0,tip FN,Beden/Kalıp,Ajan 3,aday elendi,2
+B01KGGSA5O,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B01B9UA07C,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B074Q4L433,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B074Q4L433,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B00U776S1G,0,tip FN,Görsel,Ajan 2,her grupta < 2 yorum,1
+B00U776S1G,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B09ZJ76HW6,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B09ZJ76HW6,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B085WYFFPN,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B085WYFFPN,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B00151KLDO,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B08VNQVT7L,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B08VNQVT7L,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B007E5V07G,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B007E5V07G,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B08B6Y4XK5,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B0722PCXMG,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B0722PCXMG,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0722PCXMG,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07HSRBS9V,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B07TJ72HZ8,0,tip FN,Kalite,Ajan 3,aday elendi,2
+B093S5T1T4,0,seviye Yüksek→Orta,,Ajan 1,altın tiplerinde somut iddia yok,
+B07CV6JRFP,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B07CV6JRFP,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07F1DLLQH,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B0734LL5M5,0,tip FN,Görsel,Ajan 3,aday elendi,3
+B0734LL5M5,0,tip FN,Kalite,Ajan 3,aday elendi,2
+B08HD1KDYY,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08HD1KDYY,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B075WC6FFY,0,tip FN,Görsel,Ajan 2,her grupta < 2 yorum,1
+B078GFRZXQ,0,tip FN,Dayanıklılık,Ajan 3,aday elendi,2
+B09RDMDSXM,0,tip FN,Beden/Kalıp,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B09RDMDSXM,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B09MTQFKTQ,0,tip FN,Dayanıklılık,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B09MTQFKTQ,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B09MTQFKTQ,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B07F5F4B5M,0,tip FN,Dayanıklılık,Ajan 3,aday elendi,2
+B019D0ZGJC,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B019D0ZGJC,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B001LDIX5E,0,tip FN,Kalite,Ajan 3,aday elendi,4
+B001LDIX5E,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,4
+B0BFQC247F,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B0BFQC247F,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,4
+B0BXBTQFMY,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B0BXBTQFMY,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B07GDVYXH6,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07GDVYXH6,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B00NJT7ZY8,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07CQL7KR2,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,4
+B07CQL7KR2,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B00PS37QFG,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B00PS37QFG,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B086ZXHNMB,0,tip FP,Renk,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B086ZXHNMB,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B01LX2CCVG,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,4
+B07R57ZFDS,0,tip FP,Renk,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08DFDP2XH,0,tip FN,Malzeme,Ajan 3,aday elendi,2
+B08DFDP2XH,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08DFDP2XH,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08DFDP2XH,0,tip FP,Renk,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B08R5F6JKW,0,tip FN,Malzeme,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B08R5F6JKW,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B0758DSN3T,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B09VDDDVL1,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B06XSHJB4G,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B06XSHJB4G,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B07RFTMSPV,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07RFTMSPV,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B08YRY3TTC,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08YRY3TTC,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B08P565SXK,0,tip FP,Kalite,Ajan 3,aday olmadan eklendi,1
+B076WY6MVB,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B078X374WW,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B078X374WW,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B08YR7FRGB,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B0BJD6H546,0,tip FP,Görsel,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0BSZ74WW4,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B08LVQWZTC,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08LVQWZTC,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B06XDJKQ4M,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B01CF4A8GY,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B01CF4A8GY,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B08M7DX56Y,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B00E8FPZ9O,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07L9WSQQJ,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B00KBV59BI,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B07DY567RS,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B075R36LJW,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B0BVW8TQ6K,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07R38WR53,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B01N8SVBEU,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B09C5Y1NH8,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B07HQGX677,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B0C5LJM8LF,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B079VWRQRQ,0,tip FN,Malzeme,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B079VWRQRQ,0,tip FP,Görsel,Ajan 2,Ajan 2 en az 2 yorum topladı,11
+B0B5V4WJK7,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B00W0TK838,0,tip FP,Beden/Kalıp,Ajan 3,aday olmadan eklendi,1
+B00W0TK838,0,gap yok→var,,Ajan 3,aday olmadan,
+B08KYGJJ9X,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07RL5HC47,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07RL5HC47,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B08WJYF8CT,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B01MA1SSLR,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B08G53JVTT,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07TS924VV,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B07TS924VV,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B008X0E9L0,0,tip FN,Görsel,Ajan 2,her grupta < 2 yorum,1
+B008X0E9L0,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08WLYS4MQ,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B08WLYS4MQ,0,tip FP,Görsel,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08WLYS4MQ,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B0838WMMVJ,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,5
+B0838WMMVJ,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B0BKTJDRM6,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B00SM7HG14,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B00SM7HG14,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B01MS03Z8I,0,tip FP,Görsel,Ajan 2,Ajan 2 en az 2 yorum topladı,4
+B01MS03Z8I,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B01MS03Z8I,0,tip FP,Renk,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B01MS03Z8I,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B079K7MMK6,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07YBJ8Z2G,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B09L6NRDC4,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B085B1LQ3K,0,tip FN,Görsel,Ajan 3,aday elendi,2
+B085B1LQ3K,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B085B1LQ3K,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B085X1DXCP,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B085X1DXCP,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B085X1DXCP,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07DK79QC8,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07DK79QC8,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B07ZGHX929,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07ZGHX929,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B07ZGHX929,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B07ZGHX929,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B07JGVVYQ7,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B0777Q85FQ,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B0777Q85FQ,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0777Q85FQ,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B01GTY6LNA,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B074CMKHS6,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B074CMKHS6,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B00E1YJ656,0,tip FP,Kalite,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0BBF1JG9R,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B0BBF1JG9R,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B00S5528F2,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B07ZJTW1Q8,0,tip FN,Kalite,Ajan 3,aday elendi,2
+B07ZJTW1Q8,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B0825Y2B22,0,tip FN,Malzeme,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B0B8BZVHRP,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B00YHSYNK4,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B00YHSYNK4,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B00YHSYNK4,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B095YKJJZ3,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B09JYKSKL5,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B09JYKSKL5,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B0874S9YCB,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B095NRB2JW,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B095NRB2JW,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B005BW8DT2,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B005BW8DT2,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B0773M17N2,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B08951XZPK,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B07ZTPBMGC,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B07ZTPBMGC,0,tip FN,Kalite,Ajan 3,aday elendi,2
+B09C8NY8KP,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B0B1QC5XKW,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B0B1QC5XKW,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B0C96SM2W9,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B0C96SM2W9,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B0C96SM2W9,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0C96SM2W9,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B08CWX143P,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B09M23LHWK,0,tip FN,Beden/Kalıp,Ajan 3,aday elendi,2
+B09M23LHWK,0,tip FN,Görsel,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B09M23LHWK,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B09M23LHWK,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B09M23LHWK,0,tip FP,Renk,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B09M23LHWK,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B083LYQRK7,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B083LYQRK7,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B001AGYT82,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B001AGYT82,0,tip FN,Malzeme,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B07PYYWLMT,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B095VWTWST,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B095VWTWST,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B00JGLOJ88,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B00JGLOJ88,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07MQ3S4HS,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B07MQ3S4HS,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08NTSSY97,0,tip FN,Malzeme,Ajan 3,aday elendi,2
+B08NTSSY97,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07BXLDHW6,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B01A6LLM0Y,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B01A6LLM0Y,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,3
+B08LPNVXF4,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B07ZZZJD7J,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B01G1HYSI0,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B01G1HYSI0,0,tip FN,Kalite,Ajan 3,aday elendi,3
+B01G1HYSI0,0,gap var→yok,,Ajan 3,aday vardı,
+B004I5D2PI,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B004I5D2PI,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B004I5D2PI,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B08FXDQ75J,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B08571YNDC,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B09BCLK9HD,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B07HH9G3VM,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B07HH9G3VM,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B0BHZMK2CY,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B093TFYHLM,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B093TFYHLM,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B093TFYHLM,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B0728GYH3D,0,tip FN,Beden/Kalıp,Ajan 3,aday elendi,2
+B0728GYH3D,0,tip FN,Kalite,Ajan 3,aday elendi,2
+B0728GYH3D,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07RCKP3RQ,0,tip FN,Dayanıklılık,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B07RCKP3RQ,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B07XFQL8JM,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07VK97GS8,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B07VK97GS8,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B07VK97GS8,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B009GWGDFO,0,tip FN,Malzeme,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B009GWGDFO,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B085K33QYV,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B085K33QYV,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B07GTHR2YB,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B07GTHR2YB,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0C3MH989N,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B0C3MH989N,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B0C3MH989N,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B07TQ6FSJW,0,seviye Yüksek→Orta,,Ajan 1,altın tiplerinde somut iddia yok,
+B07JYYTXPJ,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B07JYYTXPJ,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B0BLHYST4T,0,tip FN,Görsel,Ajan 2,her grupta < 2 yorum,1
+B0BLHYST4T,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B0BLHYST4T,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0BLHYST4T,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B09M7J9C3Y,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B09M7J9C3Y,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B09M7J9C3Y,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B01BMYTBDY,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B098D3VTD5,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B098D3VTD5,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B0BNH6H664,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07YT8J9YD,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B079NWT8S9,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B00AH7WOIC,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B00AH7WOIC,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B09G13PY9P,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B09G13PY9P,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B0C2PFNZTP,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B06XSX3SM4,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B06XSX3SM4,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B08YR1L4Q9,0,tip FN,Kalite,Ajan 3,aday elendi,2
+B08YR1L4Q9,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08YR1L4Q9,0,seviye Yüksek→Orta,,Ajan 1,altın tiplerinde somut iddia yok,
+B003YLJ1NY,0,tip FN,Beden/Kalıp,Ajan 3,aday elendi,2
+B003YLJ1NY,0,gap var→yok,,Ajan 3,aday vardı,
+B01GMD711E,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B01GMD711E,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B01GMD711E,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B01GMD711E,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B09X33YMJ2,0,tip FN,Görsel,Ajan 3,aday elendi,2
+B09X33YMJ2,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07WVQ83NN,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B07WVQ83NN,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B09JRYTDP5,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B09JRYTDP5,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07PXPC1X3,0,tip FN,Dayanıklılık,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B07PXPC1X3,0,seviye Yüksek→Orta,,Ajan 1,altın tiplerinde somut iddia yok,
+B07DTL7Y5G,0,tip FN,Beden/Kalıp,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B07DTL7Y5G,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B07DTL7Y5G,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B08HN11273,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B00NAA63DK,0,tip FN,Dayanıklılık,Ajan 3,aday elendi,2
+B00NAA63DK,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B00NAA63DK,0,gap var→yok,,Ajan 3,aday vardı,
+B01LW7JTTP,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B01LW7JTTP,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B01LW7JTTP,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07CL3HG92,0,tip FN,Malzeme,Ajan 3,aday elendi,2
+B07CL3HG92,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07J4MDBM9,0,tip FN,Görsel,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B07J4MDBM9,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B0BS127MY6,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B0B93RX2XF,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B00LK1BB10,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B07QRMY4H9,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B07QRMY4H9,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B07QRMY4H9,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B08F7M4PJK,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B08F7M4PJK,0,tip FN,Görsel,Ajan 2,her grupta < 2 yorum,1
+B08F7M4PJK,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B0BL83GR5S,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B0BL83GR5S,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B08LDL9GZL,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B08LDL9GZL,0,tip FN,Görsel,Ajan 2,her grupta < 2 yorum,1
+B08LDL9GZL,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B08LDL9GZL,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B07PRC8SCP,0,tip FN,Renk,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B002GYW3IA,0,tip FN,Kalite,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),0
+B002GYW3IA,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B0051RVQOG,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B0051RVQOG,0,tip FN,Malzeme,Ajan 2,her grupta < 2 yorum,1
+B0051RVQOG,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B08R8LYNB6,0,tip FN,Beden/Kalıp,Ajan 2,her grupta < 2 yorum,1
+B0733KLG8K,0,seviye Yüksek→Orta,,Ajan 3,"somut iddia vardı, çelişki kurulmadı",
+B01HSIQD1G,0,tip FN,Dayanıklılık,Ajan 2,her grupta < 2 yorum,1
+B01HSIQD1G,0,gap var→yok,,Ajan 2,hiçbir tipte aday yok,
+B01G8O4CYQ,0,tip FN,Kalite,Ajan 2,her grupta < 2 yorum,1
+B01G8O4CYQ,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,6
+B01G8O4CYQ,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,4
+B01G8O4CYQ,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B0B2JT1P2S,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B0B2JT1P2S,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B08FGQJTBT,0,tip FP,Beden/Kalıp,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B08FGQJTBT,0,gap yok→var,,Ajan 2,Ajan 2 aday üretti,
+B09BD2NJ1T,0,tip FP,Dayanıklılık,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B014D3KLCQ,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2
+B014D3KLCQ,0,seviye Orta→Yüksek,,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,
+B00MDU0XCA,0,tip FP,Malzeme,Ajan 2,Ajan 2 en az 2 yorum topladı,2

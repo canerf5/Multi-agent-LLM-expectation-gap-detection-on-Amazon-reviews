@@ -1,6 +1,6 @@
 # İlerleme
 
-Son güncelleme: 3 Aralık 2026
+Son güncelleme: 3 Aralık 2026 (kapsam 3.0)
 
 Çalışma iki aşamalıdır: **pilot** (Faz 1–8; 200 ürünlük örneklem, 40 ürünlük test kümesi, GPT-4o-mini) ve **ana çalışma** (A1–A4; pilottan bağımsız 400 ürünlük yeni test kümesi, Claude Sonnet 5.5 birincil, GPT-4o-mini ikincil). Faz 9 ve 10 iki aşamaya ortaktır.
 
@@ -19,7 +19,7 @@ Son güncelleme: 3 Aralık 2026
 | A2. 400 ürün etiketleme (altın standart v2) | ✅ Bitti (donduruldu) | 30 Kasım 2026 | `8442fe0`, tag `v0.4-data` |
 | A3. Model profili (Sonnet 5.5) + 4 tam koşu | ✅ Bitti | 1 Aralık 2026 | `a5bf904`, `267a675`; `outputs/runs/test_v2/`, `outputs/runs/reserve_v2/` |
 | A4. Değerlendirme (iki model) | ✅ Bitti | 2 Aralık 2026 | `133acbb`, tag `v0.5-results`; `reports/degerlendirme_v2/`, `docs/degerlendirme_hesaplama.md` |
-| **9. Hata analizi + alt sorular** | 🔧 **Devam ediyor** (Alt Soru 2 pilotta bitti; Alt Soru 3 ana çalışmada bitti) | — | — |
+| **9. Hata analizi + alt sorular** | ✅ Bitti (Alt Soru 2 pilotta; Alt Soru 3 ve hata analizi ana çalışmada) | — | — |
 | 10. Tez yazımı | Bekliyor | — | tag `v1.0-final` |
 
 ## Biten fazların özeti
@@ -154,7 +154,7 @@ Toplam ödenen: $18,79 (Sonnet $17,15; GPT-4o-mini $1,65). Sonuçlara bakarak hi
 
 İki sistem aynı 6 üründe öneri üretmedi (gap bulmadı); 14 ürünün hepsinde ikisi de puanlandı. Ürün bazında: 3 ajan 7 üründe daha yüksek, baseline 3 üründe, 4 üründe eşit. Yöntem (§7.5) betimsel özet tanımlar; istatistik testi önceden tanımlanmadığı için yapılmadı (14 eşleştirilmiş ürün).
 
-**Hata analizi (kilit bekliyor; ana çalışma, Sonnet 5.5):** yontem §7.6; `reports/degerlendirme_v2/sonnet/urun_bazinda.csv` ve ajan ara çıktıları; seviye karışıklık matrisi; Dayanıklılık/Renk/Malzeme'de iki sistem farkı. Kullanıcı kilidi açınca yapılır, iş bitince kilit kapatılır.
+**Hata analizi (bitti, 3 Aralık 2026; ana çalışma, Sonnet 5.5, 3 ajan; keşifsel):** `src/10_hata_analizi.py` → `reports/hata_analizi_v2/` (`hatalar.csv`, `ozet.csv`, `rapor.md`, `nitel_notlar.md`). Sabit kurallarla ajan ataması: 400 üründen 244'ünde en az bir hata; 425 hatalı kararın %69'u Ajan 2 (şikayet gruplama), %23'ü Ajan 3, %8'i Ajan 1 (veya ayrıştırılamaz). En sık karışıklık Kalite → Malzeme (aynı örüntü baseline'da da var). Atama kuralı örnek incelemesinden sonra "aynı sorun" kuralına uydurularak düzeltildi; iki sürüm de `nitel_notlar.md`'de.
 
 **Kapanan kararlar (30 Ekim 2026):** fiyat/detay girdi farkı belgelendi (`docs/yontem.md` §3, kapsam sınırlılıkları); "markası" kapsamdan çıkarıldı; tutarsız kararlar olduğu gibi değerlendirilir, sayısı raporlanır; seviye isabeti çoğunluk referansı (%70) ve 3 seviye macro-F1 ile verilir; "aynı sorun" (yön farkı ayrı sorundur) kurallara eklendi; Alt Soru 2 (Mann-Whitney U) ve Alt Soru 3 (kalan kümeden 20 ürün, kör puanlama, rubrik) tanımlandı. Kapsam teknik ayrıntılardan arındırıldı, ayrıntılar `docs/yontem.md`'ye taşındı.
 
@@ -178,8 +178,7 @@ Toplam ödenen: $18,79 (Sonnet $17,15; GPT-4o-mini $1,65). Sonuçlara bakarak hi
 | 2 Aralık 2026 | Alt Soru 3 ana çalışmada yapılacak (pilot puanlama dosyası kullanılmayacak). | 20 ürün değerlendirilen 400 üründen seçildi; puanlayıcı ürünleri etiketlemiştir. | Anahtar SHA-256 puanlamadan önce kaydedildi; tezde aşinalık belirtilir. |
 
 ## Açık notlar
-- `docs/kapsam.md` sürüm 3.0 (pilot → ana çalışma, iki model koşulu, N = 400, Alt Soru 3'ün ana çalışmada yapılması) yazılacak; kullanıcı onayı gerekir. `docs/yontem.md`'ye ana çalışma bölümü eklenecek.
-- Alt Soru 2 yalnızca pilotun 200 ürünüyle yapıldı; ana çalışmada tekrarlanıp tekrarlanmayacağı karara bağlanmadı.
+- Alt Soru 2 yalnızca pilotun 200 ürünüyle yapıldı (kapsam 3.0 ve yontem §9.7'de bu şekilde yazıldı); ana çalışmada tekrarlanması istenirse kapsam değişikliği gerekir.
 - Ana çalışmada tek etiketleyici vardır; etiketleyiciler arası uyum ölçülmedi (sınırlılık).
 - Az örnekli tipler (Görsel 2, Renk 5, Kalite 5) ve "gap yok" sınıfının 4 ürüne dayanması sınırlılıklarda belirtildi.
 - `kapsam.md` §4 "Zaman tutarlılığı": yorum tarih aralığı örneklem raporunda var (2008-06-17 – 2023-09-02); tez metnine taşınacak.

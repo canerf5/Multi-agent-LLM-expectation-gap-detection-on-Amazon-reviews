@@ -161,7 +161,8 @@ Baseline'ın ilk denemedeki ihlalleri: 2 yorum şartı (7), tek konu kuralı (3)
 - **temperature = 0:** Çağrılar `temperature = 0` ile yapılır; ancak bu, OpenAI modellerinde tam belirlenimcilik sağlamaz. Tekrarlanabilirlik tarihli model sürümü ve önbellekle sağlanır.
 - **Önbellek:** Anahtar = model + sistem prompt'u + kullanıcı girdisi + şemanın SHA-256 özeti; aynı girdi ikinci kez API'ye gönderilmez, önbellekteki cevap kullanılır. Önbellek dosyaları isteğin tam metnini ve cevabı içerir.
 - **Çağrı kaydı:** Her çağrı zaman, ajan/ürün etiketi, model, token, maliyet, süre ve önbellek isabetiyle loglanır. Hata veya zaman aşımında en fazla 3 kez artan beklemeyle (2, 4, 8 sn) tekrar denenir.
-- **Sürüm kontrolü:** Örneklem (`v0.1-sample`) ve altın standart (`v0.1-data`) git etiketleriyle dondurulmuştur; sonraki aşamalar `v0.2-agents`, `v0.3-results`, `v1.0-final` etiketleriyle işaretlenir.
+- **Sürüm kontrolü:** Örneklem (`v0.1-sample`) ve altın standart (`v0.1-data`) git etiketleriyle dondurulmuştur; sonraki aşamalar `v0.2-agents`, `v0.3-results`, `v1.0-final` etiketleriyle işaretlenir. Ana çalışmanın altın standardı `v0.4-data`, sonuçları `v0.5-results` etiketindedir.
+- **Ana çalışma modeli (Claude Sonnet 5.5):** §9.3.
 
 ## 6. Koşu ve ölçüm kaydı
 
@@ -249,6 +250,8 @@ Değerlendirme `src/evaluate.py` ile yapılır: altın standart dosyası, iki si
 | 2 | Sayfa veya şikayetle bağ zayıf; sayfada olmayan bir iddiaya dayanıyor ya da şikayetlerde geçmeyen ayrıntı içeriyor |
 | 1 | Öneriler ilgisiz, yanlış ya da sayfa yerine ürünün kendisini değiştirmeyi öneriyor |
 
+**Ana çalışma (3 Aralık 2026):** Alt Soru 3 ana çalışmada aynı yöntemle yapılmıştır; örneklem ve farklar §9.6'dadır. Pilotun puanlama dosyası puanlanmamış ve kullanılmamıştır.
+
 ### 7.6 Hata analizi
 
 Test kümesinde yanlış tahmin edilen ürünlerde (yanlış/eksik tip veya seviye) ajanların ara çıktıları incelenerek hatanın kaynağı belirlenir: Ajan 1 (iddia kaçırma, yanlış konu veya somut/genel ayrımı), Ajan 2 (yanlış gruplama, yanlış tip, uydurma şikayet, ilgisiz şikayeti ilgili sayma), Ajan 3 (kural uygulama veya seviye hatası) ya da tutarsız kalan karar. Geliştirme kümesinde gözlenen ve düzeltilmeden bırakılan hatalar `docs/ilerleme.md`'de listelenmiştir.
@@ -266,6 +269,69 @@ Test kümesinde yanlış tahmin edilen ürünlerde (yanlış/eksik tip veya sevi
 - Sınırlar: Denetim betiği komut metnine bakar; metinde geçmeyen dolaylı erişimi tam olarak yakalayamaz. Bu nedenle denetim script'i ve "test sonuçlarına bakarak prompt değiştirilmez" kuralı ayrıca geçerlidir.
 
 **Olay kaydı:** 29 Ekim 2026'da (bariyer kurulmadan önce) bir maliyet tahmini komutu test ürünlerinin sayfa ve yorum metnini uzunluk hesabı için okumuştur; LLM çağrısı yapılmamış, etiketlere erişilmemiş ve prompt'lar bu içeriğe göre değiştirilmemiştir. 30 Ekim 2026'da bir arama çıktısında örneklem raporundaki ürün tablosu nedeniyle 2 test ürününün ASIN'i ve başlığı görünmüş; etiket görülmemiş ve bu bilgi kullanılmamıştır. Ardından ürün tablosu rapordan çıkarılmış ve örneklem listesi korunan bir klasöre taşınmıştır. Ayrıntılar `docs/ilerleme.md` > Karar kaydı'ndadır.
+
+## 9. Ana çalışma
+
+Pilotta (§1–8) ana metrikteki fark anlamlı değildi ve güven aralığı genişti; bunun başlıca nedeni 40 ürünlük test kümesiydi. Pilot sonuçları örneklem büyüklüğünü belirlemek için kullanılmış ve bağımsız 400 ürünlük test kümesiyle ana çalışma yapılmıştır. Tasarım, etiketlemeden ve sistem koşularından önce ön kayda işlenmiştir (`docs/on_kayit_v2.md`, 26 Kasım 2026; kararlar 30 Kasım 2026). Bu bölümde yazılmayan her şey (girdi, şemalar, tutarlılık kontrolü, metrikler, bootstrap, kayıt yapısı) pilottakiyle aynıdır.
+
+### 9.1 Örneklem
+
+- Uygunluk kuralları ve karışık sıra pilotla aynıdır (§2; seed = 42, 204.789 uygun ürün). `src/07_sample_v2.py` önce pilotun 210 ürününü aynı kodla sıra dahil birebir yeniden üretir (doğrulama), sonra bu ürünleri çıkarıp sıranın devamından 400 test (`test_v2`) + 20 yedek (`reserve_v2`) seçer. Pilotla kesişim yoktur.
+- Çıktı: `data/processed/products_v2.jsonl`; 420 ürünün (dosya sırasıyla) SHA-256 özeti `057d1943db0c8969fd9aa62f8d9f63ff922ec139c0a53dfec1818d05c315306b`. Toplam istatistikler `reports/orneklem_v2_raporu.md` (ürün başına ortalama 176 yorum, 19 negatif yorum; yorum tarihleri 2006-11-06 – 2023-09-06).
+- Ürün sayısı N = 400 sabittir; ara analiz, erken durma, ürün ekleme veya çıkarma yapılmamıştır.
+
+### 9.2 Etiketleme
+
+- Tek etiketleyici (araştırmacı); kurallar sürüm 2 + "aynı sorun" eki, değiştirilmeden; bir tip için en az 2 yorum şartı korunmuştur (3 değerlendirilmiş, pilotla tutarlılık ve pozitif etiket sayısının azalmaması için reddedilmiştir).
+- Etiketleyiciye sistemlere verilen metnin aynısı (fiyat ve detaylar dahil, kesilmeden) gösterilmiştir (`src/08_etiketleme_v2.py`; 50'şer ürünlük 8 parti). Pilottaki "fiyat ve detay alanları etiketleyiciye gösterilmedi" farkı (§3) ana çalışmada yoktur.
+- Dışa aktarma ve doğrulama: `src/09_export_gold_v2.py` (pilotun doğrulama kuralları; başlık denetimi; yalnızca sırası gelen yedekler denetlenir). 2 ürün "veri uygun değil" çıkmış, yerine sıradaki 2 yedek etiketlenmiştir.
+- Altın standart 30 Kasım 2026'da dondurulmuştur (`v0.4-data`): 347 gap var / 53 yok; tip etiketleri Beden/Kalıp 272, Malzeme 127, Dayanıklılık 107, Kalite 105, Görsel 33, Renk 13, Eksik Bilgi 3; en sık seviye Yüksek (214, %53,5).
+- Etiketleme sırasında bu ürünler için hiçbir sistem çıktısı yoktu; sistemler etiketler dondurulduktan sonra çalıştırılmıştır. Gold bariyeri (§8) ana çalışmanın altın standart klasörü için de geçerlidir; ayrıca pipeline `v0.4-data` etiketiyle karşılaştırma yapar (`pipeline.gold_lock_v2`).
+
+### 9.3 Sistemler ve modeller
+
+- **Prompt'lar:** Prompt geliştirme yapılmamıştır; iki sistem pilotta dondurulmuş prompt'larla (`v0.2-agents`) çalışmıştır. Kurallardan çalışma anında doldurulan prompt'ların özetleri pilotla aynıdır (Ajan 1 `f9c0929a0b41`, Ajan 2 `21ded79daa59`, Ajan 3 `6a1e8e85519d`, baseline `243ff2d54474`; kurallar belgesinde yalnızca prompt'a girmeyen bölümler değiştirilmiştir).
+- **Model profilleri:** `config.yaml` > `llm_profiles`; koşuda `--profil` ile seçilir ve koşu kaydına (manifest) yazılır.
+  - `sonnet` (birincil): Anthropic `claude-sonnet-5-5`, effort `medium` (iki sistemde aynı), `max_tokens` 16.000. Bu modelde `temperature` desteklenmediğinden gönderilmez; tekrarlanabilirlik sabit model kimliği ve önbellekle sağlanır. Yapılandırılmış çıktı (`output_config.format` = JSON şeması; OpenAI'daki null'lı tip listeleri `anyOf` biçimine çevrilir, anlam aynıdır). Sistem prompt'u Anthropic prompt önbelleğine alınır (yalnızca maliyeti etkiler). Reddetme veya `max_tokens` ile kesilme hata sayılır. Erişim 1 Aralık 2026'da model listesinden doğrulanmıştır. Fiyatlar (USD / 1M token): girdi 2,00, çıktı 10,00, önbellek yazma 2,50, önbellek okuma 0,10.
+  - `gpt4omini` (ikincil): pilot ayarları aynen (`gpt-4o-mini-2024-07-18`, temperature 0).
+- **Önbellek anahtarı:** Anthropic'te model alanına effort eklenir; OpenAI anahtarları pilotla aynıdır (pilot koşularının önbellekten yeniden oynatılabildiği doğrulanmıştır).
+- **Ölçüm koşusu:** Tam koşudan önce 5 geliştirme ürünüyle Sonnet 5.5 ölçüm koşusu yapılmıştır (ürün başı ~0,038 $); prompt değiştirilmemiştir.
+
+### 9.4 Koşular
+
+Dört koşu `--split test_v2` ile sırayla (log atfının karışmaması için paralel değil) çalıştırılmıştır (1 Aralık 2026). Etiketlemede kullanılan 2 yedek ürün, değerlendirme sırasında koşularda olmadıkları görülünce aynı model ve prompt'larla ayrıca çalıştırılmıştır (`--split reserve_v2`; yedek kümesinin yalnızca bu 2 ürünü).
+
+| Koşu | Ürün | Hatalı | Tekrar gereken | Tutarsız | Ödenen |
+|---|---|---|---|---|---|
+| Sonnet 5.5 — 3 ajan | 400 | 0 | 0 | 0 | $11,69 |
+| Sonnet 5.5 — baseline | 400 | 0 | 24 | 1 | $5,30 |
+| GPT-4o-mini — 3 ajan | 400 | 0 | 218 | 61 | $0,91 |
+| GPT-4o-mini — baseline | 400 | 0 | 310 | 224 | $0,73 |
+| Yedek ürünler (2 × 4 koşu) | 8 | 0 | — | — | $0,16 |
+
+Koşu kayıtları `outputs/runs/test_v2/` ve `outputs/runs/reserve_v2/`. Sonuçlara bakarak hiçbir prompt, kural veya kod değiştirilmemiş, yeniden koşu yapılmamıştır.
+
+### 9.5 Değerlendirme
+
+- `src/evaluate.py`, metrik ve bootstrap kodu değiştirilmeden kullanılmıştır (ön kayıt §5). Ana çalışma için yalnızca şunlar eklenmiştir (sonuçlara bakılmadan önce): ana çalışmanın altın standart klasörü için kilit denetimi; `girdi.json`'da sürüm etiketi `v0.4-data`; bir sistemin ana koşusu ile yedek ürün koşusunun sonuçlarını birleştirme (`--multi` / `--baseline` tekrar verilebilir; bir ürün iki koşuda olamaz, sistem ve model aynı olmalıdır).
+- Değerlendirme her model için ayrı yapılmıştır: `reports/degerlendirme_v2/sonnet/` (birincil), `reports/degerlendirme_v2/gpt4omini/` (ikincil). Hesaplama adımları ve sonuçlar: `docs/degerlendirme_hesaplama.md`.
+- **Eksik Bilgi sapması:** Ön kayıt Eksik Bilgi'nin "support = 0 ise" hesaplamadan çıkarılacağını belirtiyordu; ana çalışmada support 3'tür. Ana metrik ön kayıttaki 6 tip tanımıyla hesaplanmıştır; 7 tipli duyarlılık analizi yapılmamış, yalnızca nokta tahmini keşifsel olarak not edilmiştir (Sonnet 0,772 / 0,778; GPT-4o-mini 0,681 / 0,668; sonuç değişmiyor).
+- **Yorum sınırları:** Birincil karşılaştırma Sonnet 5.5 koşuludur. GPT-4o-mini koşulundaki farklar ön kayıtlı ikincil analizdir; iki model koşulunun karşılaştırılması keşifseldir. Ön kayıtta çoklu karşılaştırma düzeltmesi tanımlı değildir.
+
+### 9.6 Alt Soru 3 (ana çalışma)
+
+- Yöntem §7.5 ile aynıdır (rubrik, körleme, ürün başına A/B sırası, puanlama birimi). Farklar: ürünler ana çalışmanın değerlendirilen 400 ürününden (`products_v2.jsonl` dosya sırasıyla, `random.Random(42)` ile 20 ürün) seçilmiş; öneriler Sonnet 5.5 koşularındandır (`src/05_alt_soru3.py make --v2`). Değerlendirilen ürün listesi Sonnet değerlendirmesinin ürün bazında dosyasının yalnızca `parent_asin` sütunundan alınmıştır.
+- Puanlayıcı bu 20 ürünü daha önce etiketlemiştir; körleme ürünü değil sistem kimliğini gizler. Pilottaki gibi etiketlenmemiş bir "kalan" küme ana çalışmada yoktur.
+- Kanıt zinciri: anahtarın SHA-256 özeti (`0063e873…d931cc71a1`) puanlamadan önce `docs/ilerleme.md`'ye işlenmiş ve puanlama dosyası puanlamadan önce commit'lenmiştir (`2266081`); anahtar açılmadan önce puanlanmış dosyanın SHA-256 özeti (`4f8bcfa5…a3bd427`) kaydedilmiştir.
+- Sonuç betimsel olarak raporlanır (ortalama, medyan, dağılım); istatistik testi önceden tanımlanmamıştır. Çıktılar: `reports/alt_soru3_v2/`.
+
+### 9.7 Hata analizi
+
+§7.6'nın ana çalışmadaki uygulaması (Sonnet 5.5, 3 ajanlı sistem; keşifsel): `src/10_hata_analizi.py` her hatalı kararı (tip yanlış negatif/pozitif, gap var/yok, seviye) ajanların ara çıktılarına bakarak sabit kurallarla bir ajana atar. Ajan 2 adayı: tipi T olan, "ilgili" işaretli gruplardan en az birinde en az 2 yorum (her grup bir "aynı sorun"dur). Kurallar script başlığında, sonuçlar ve nitel notlar `reports/hata_analizi_v2/`'dedir. Kural, örnek incelemesinden sonra "aynı sorun" tanımına uydurulmuştur (önceki sürüm grupları birleştiriyordu); iki sürümün sonucu nitel notlarda verilmiştir.
+
+### 9.8 Alt Soru 2
+
+Alt Soru 2 yalnızca pilot verisiyle (200 ürün, GPT-4o-mini çok ajanlı çıktı; §7.4) yapılmıştır.
 
 ## Ek B. Baseline talimat karşılaştırması
 
@@ -318,3 +384,4 @@ Kapsamın 13. bölümündeki kısa revizyon tablosunun ayrıntılı hali:
 | Açık kararlar (30 Ekim 2026) | Ajan 1 girdisinde "marka"; tutarsız kararların ve seviye metriğinin değerlendirmesi tanımsız | "Marka" çıkarıldı (ne sisteme ne etiketleyiciye verilir); tutarsız kararlar olduğu gibi değerlendirilir; seviye isabeti çoğunluk referansı (%70) ve 3 seviye macro-F1 ile verilir | Girdi tanımının gerçek girdiyle uyumu; seviye isabetinin de çoğunluk sınıfı nedeniyle yanıltıcı olabilmesi |
 | Alt Soru 2 ve 3 yöntemi (30 Ekim 2026) | "Sıklık ve puanla ilişki"; "rastgele 20 ürün, 1–5" | Mann-Whitney U, 7 tip için Holm düzeltmesi, puan veri setindeki yorumlardan hesaplanır; kalan kümeden seed = 42 ile 20 ürün, iki sistem kör ve karışık sırada, rubrikle | Analizlerin önceden ve tekrarlanabilir biçimde tanımlanması |
 | Girdi sınırı (30 Ekim 2026) | Belgelenmemiş | Ürün başına en fazla 15 negatif yorum, dosya sırasına göre ilk 15 | Örneklem script'inde uygulanan sınırın belgelenmesi |
+| Pilot → ana çalışma (26 Kasım – 3 Aralık 2026) | 40 ürünlük test kümesi, GPT-4o-mini | Pilottan bağımsız 400 ürünlük test kümesi (aynı kurallar ve karışık sıranın devamı), iki model koşulu (Claude Sonnet 5.5 birincil, GPT-4o-mini ikincil), prompt geliştirme yok; tasarım ön kayıtta; Alt Soru 3 ana çalışmada | Pilotta ana metrikteki farkın %95 güven aralığı [−0,062, 0,119] idi; 40 ürünle anlamlılık belirlenemiyordu. Pilot sonucu yalnızca örneklem büyüklüğünü belirlemek için kullanıldı; etiketler sistemlerden önce donduruldu, analiz planı önceden yazıldı. Ayrıntı: §9 |

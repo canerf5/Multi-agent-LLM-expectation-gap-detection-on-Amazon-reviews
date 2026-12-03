@@ -1,0 +1,13 @@
+hata,kaynak,alt_neden,sayi
+gap var→yok,Ajan 2,hiçbir tipte aday yok,20
+gap var→yok,Ajan 3,aday vardı,5
+gap yok→var,Ajan 2,Ajan 2 aday üretti,15
+gap yok→var,Ajan 3,aday olmadan,2
+seviye Orta→Yüksek,Ajan 1 / Ajan 3,dayanılan iddia Ajan 1'de somut,28
+seviye Yüksek→Orta,Ajan 1,altın tiplerinde somut iddia yok,7
+seviye Yüksek→Orta,Ajan 3,"somut iddia vardı, çelişki kurulmadı",62
+tip FN,Ajan 2,her grupta < 2 yorum,109
+tip FN,Ajan 2,ilgili grup yok (başka tip / ilgisiz / atlandı),34
+tip FN,Ajan 3,aday elendi,23
+tip FP,Ajan 2,Ajan 2 en az 2 yorum topladı,115
+tip FP,Ajan 3,aday olmadan eklendi,5
